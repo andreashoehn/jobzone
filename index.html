@@ -51,7 +51,6 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .chip.sel{background:linear-gradient(90deg,var(--acc),var(--acc2));border-color:transparent;color:#fff;font-weight:600}
 .row{display:flex;gap:10px;align-items:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;position:relative}
 .av{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:#fff;flex:0 0 auto}
 .photoWrap{position:relative;width:64px;height:64px;flex:0 0 auto}
 .photo{width:64px;height:64px;border-radius:50%;object-fit:cover;border:1px solid var(--line);display:block}
@@ -68,13 +67,10 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .vbadge{color:var(--ok);font-weight:700}
 .jcard.featured{border-color:var(--acc2);box-shadow:0 1px 10px rgba(240,118,42,.16)}
 .featTag{position:absolute;top:10px;right:10px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-size:10px;font-weight:800;letter-spacing:1.2px;padding:3px 9px;border-radius:999px}
-.likeBtn,.passBtn{width:48%;padding:9px;margin-top:10px;font-weight:600}
-.likeBtn{background:linear-gradient(90deg,var(--acc),var(--acc2));border:0;color:#fff}
 .tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;-webkit-overflow-scrolling:touch}
 .tab{border:1px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer;font-size:14.5px;background:#fff;white-space:nowrap}
 .tab.on{background:linear-gradient(90deg,var(--acc),var(--acc2));border-color:transparent;color:#fff;font-weight:600}
 .pane{display:none}.pane.on{display:block}
-.chatwrap{display:grid;grid-template-columns:250px 1fr;gap:14px}
 @media(max-width:760px){.chatwrap{grid-template-columns:1fr}.convlist{display:flex;overflow-x:auto}.convlist .conv{min-width:200px}}
 @media(max-width:600px){
   h1{font-size:26px}
@@ -88,16 +84,6 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
   .top{padding:10px 12px}
   .brand{font-size:17px}
 }
-.conv{padding:11px 12px;border-radius:10px;cursor:pointer;border:1px solid transparent}
-.conv.on{background:#fff;border-color:var(--line)}
-.thread{background:var(--card);border:1px solid var(--line);border-radius:14px;min-height:340px;max-height:62vh;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
-.msg{max-width:78%;padding:9px 12px;border-radius:14px;font-size:14.5px}
-.msg.me{align-self:flex-end;background:linear-gradient(90deg,rgba(255,45,111,.25),rgba(255,122,69,.25));border:1px solid rgba(255,45,111,.4)}
-.msg.you{align-self:flex-start;background:#fff;border:1px solid var(--line)}
-.msg .sig{font-size:11px;color:var(--ok);margin-top:5px}
-.msg.pending .sig{color:var(--warn)}
-.composer{display:flex;gap:8px;margin-top:12px}
-.composer input{flex:1}
 .relaylog{font:12px/1.7 ui-monospace,monospace;color:var(--mut);max-height:220px;overflow-y:auto}
 .relaylog .ok{color:var(--ok)}
 .adcard{border:1px dashed var(--line);border-radius:12px;padding:12px;margin-bottom:10px;font-size:13.5px}
@@ -907,17 +893,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
     <div class="mut" style="margin-top:10px">Tiles: CARTO Voyager via your API key (sandbox-only preview — the key must not end up in public code; move it server-side for production). OSM's tile server requires a valid referer and rate limits — blocked from file:// pages. For production: proxy tiles server-side or self-host (ODbL attribution), per the <a href="https://operations.osmfoundation.org/policies/tiles/" target="_blank" style="color:var(--acc)">OSM tile usage policy</a>.</div>
     <div id="mapNote" class="mut" style="margin-top:6px"></div>
   </div>
-<div class="pane" id="p-chats">
-    <div class="chatwrap">
-      <div class="convlist" id="convList"></div>
-      <div>
-        <div class="thread" id="thread"></div>
-        <div class="composer"><input id="chatInput" placeholder="No small-talk marathons. Say what you want, make a plan."><button id="sendBtn" class="primary" style="width:auto">Send</button></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="pane" id="p-me">
+<div class="pane" id="p-me">
     <div class="grid" style="grid-template-columns:1fr 300px">
       <div>
         <div class="card"><b>My profile</b><div id="meBox" style="margin-top:10px"></div>
@@ -948,7 +924,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
         </div>
         <div class="card"><b>Relay log — local simulation</b>
           <div class="relaylog" id="relayLog"></div>
-          <div class="mut" style="margin-top:8px">Every message is a signed event broadcast to the local relay and verified by the receiving side. Open this page in a second tab to see it sync live.</div>
+          <div class="mut" style="margin-top:8px">Signed identity events and local uploads are logged here. Everything stays in this browser — no servers, no accounts.</div>
         </div>
       </div>
       <div>
@@ -960,24 +936,6 @@ svg.leaflet-image-layer.leaflet-interactive path {
     </div>
   </div>
 </section>
-
-<div class="modal" id="matchModal"><div class="card">
-  <div style="font-size:44px">💥</div>
-  <h2 style="margin:8px 0">It's a match — <span id="matchName"></span></h2>
-  <p class="sub" id="matchSub">Make a plan. No small-talk marathons.</p>
-  <button class="primary" id="matchGo">Open chat</button>
-  <button class="ghost" style="margin-top:8px;width:100%" id="matchSkip">Keep browsing</button>
-</div></div>
-
-<!-- PROFILE DETAIL (opened from map markers / popups) -->
-<div class="modal" id="profileModal"><div class="card" style="text-align:left;max-width:460px;width:100%">
-  <div id="pmBody"></div>
-  <div class="row" style="margin-top:12px;gap:8px">
-    <button class="primary" id="pmMsg" style="flex:1">💬 Message</button>
-    <button class="ghost" id="pmMap" style="flex:1">📍 Show on map</button>
-  </div>
-  <button class="ghost" id="pmClose" style="margin-top:8px;width:100%">Close</button>
-</div></div>
 
 <!-- JOB DETAIL MODAL -->
 <div class="modal" id="jobModal"><div class="card" style="text-align:left;max-width:640px;width:100%;max-height:86vh;overflow:auto">
@@ -994,18 +952,18 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <div id="pjBody"></div>
 </div></div>
 
-<!-- EDIT PROFILE MODAL -->
+<!-- EDIT PROFILE MODAL (jobzone) -->
 <div class="modal" id="editModal"><div class="card" style="text-align:left;max-width:460px;width:100%">
   <h2 style="margin:0 0 4px">Edit profile</h2>
-  <p class="mut" style="margin-bottom:10px">Changes apply immediately — everyone sees the new you.</p>
+  <p class="mut" style="margin-bottom:10px">Shown on your applications and posted jobs.</p>
   <label>Display name <input id="edname" placeholder="e.g. Alex"></label>
-  <div class="row" style="margin-top:10px"><label style="flex:1">Age <input id="edage" type="number" min="18" max="99"></label><label style="flex:1">City <input id="edcity" placeholder="e.g. Berlin"></label></div>
-  <label style="margin-top:10px">Who are you?</label>
-  <div class="chips" id="ewho"><button type="button" class="chip" data-v="Man">Man</button><button type="button" class="chip" data-v="Woman">Woman</button><button type="button" class="chip" data-v="Other">Other</button></div>
-  <label style="margin-top:10px">Who do you want to meet?</label>
-  <div class="chips" id="ewant"><button type="button" class="chip" data-v="Women">Women</button><button type="button" class="chip" data-v="Men">Men</button><button type="button" class="chip" data-v="Both">Both</button><button type="button" class="chip" data-v="Our couple">Our couple</button></div>
-  <label style="margin-top:10px">What are you here for? (multi-select)</label>
-  <div class="chips" id="eintent"><button type="button" class="chip" data-v="Sex">Sex</button><button type="button" class="chip" data-v="FWB">Friends with benefits</button><button type="button" class="chip" data-v="Dates">Dates</button><button type="button" class="chip" data-v="Anything">Open to anything</button></div>
+  <label style="margin-top:10px">City <input id="edcity" placeholder="e.g. Berlin"></label>
+  <label style="margin-top:10px">I am a…</label>
+  <div class="chips" id="ewho"><button type="button" class="chip" data-v="Job seeker">Job seeker</button><button type="button" class="chip" data-v="Employer">Employer</button></div>
+  <label style="margin-top:10px">Work arrangement</label>
+  <div class="chips" id="ewant"><button type="button" class="chip" data-v="Full-time">Full-time</button><button type="button" class="chip" data-v="Part-time">Part-time</button><button type="button" class="chip" data-v="Freelance">Freelance</button><button type="button" class="chip" data-v="Agency">Agency</button></div>
+  <label style="margin-top:10px">What can you do? (multi-select)</label>
+  <div class="chips" id="eintent"><button type="button" class="chip" data-v="Trades">Trades</button><button type="button" class="chip" data-v="Hospitality">Hospitality</button><button type="button" class="chip" data-v="Care">Care</button><button type="button" class="chip" data-v="Cleaning">Cleaning</button><button type="button" class="chip" data-v="Security">Security</button><button type="button" class="chip" data-v="Retail">Retail</button><button type="button" class="chip" data-v="Office">Office</button><button type="button" class="chip" data-v="Tech">Tech</button><button type="button" class="chip" data-v="Customer service">Customer service</button></div>
   <div class="row" style="margin-top:14px"><button id="editSave" class="primary" style="flex:1">Save</button><button id="editCancel" class="ghost">Cancel</button></div>
 </div></div>
 
@@ -3323,48 +3281,6 @@ function loadID(){
     localStorage.setItem('su_pk', hexOf(ID.bytes));
   }catch(e){ ID = null; }
 }
-// prune corrupt chat entries (bad signature hex or missing payload) so one bad message can never break verification
-function sanitizeChats(){
-  try{
-    const c = JSON.parse(localStorage.getItem('su_chats') || '{}');
-    let dirty = false;
-    for(const cid of Object.keys(c)){
-      c[cid] = (c[cid] || []).filter(m => {
-        if(m && m.who === 'me' && (m.sig !== undefined || m.payload !== undefined)){
-          const okSig = typeof m.sig === 'string' && /^[0-9a-f]{128}$/.test(m.sig);
-          const okPay = typeof m.payload === 'string';
-          if(!(okSig && okPay)) dirty = true;
-          return okSig && okPay;
-        }
-        return true;
-      });
-    }
-    if(dirty) localStorage.setItem('su_chats', JSON.stringify(c));
-  }catch(e){}
-}
-function genIdentity(){
-  let sk;
-  do { sk = crypto.getRandomValues(new Uint8Array(32)); } while (BigInt('0x'+hexOf(sk)) >= N);
-  ID = Object.assign({sk}, schnorrGetExtPubKey(sk));
-  localStorage.setItem('su_id', hexOf(sk));
-  localStorage.setItem('su_pk', hexOf(ID.bytes));
-}
-async function selfTest(){
-  try{
-    const challenge = enc.encode('JobZone identity check — signed, not claimed.');
-    const aux = crypto.getRandomValues(new Uint8Array(32));
-    const sig = schnorrSign(challenge, ID.sk, aux);
-    // hard length guard — a wrong-length value can never reach schnorrVerify's abytes check
-    if(!(sig instanceof Uint8Array) || sig.byteLength !== 64 || !(ID.bytes instanceof Uint8Array) || ID.bytes.byteLength !== 32)
-      throw new Error('identity or signature length guard tripped');
-    const ok = await schnorrVerify(sig, challenge, ID.bytes);
-    $('#selfTest').innerHTML = 'Identity check (real BIP-340 Schnorr): ' + (ok ? '<span class="vbadge">✓ PASS</span>' : '<span style="color:var(--acc)">✗ FAIL</span>');
-    logRelay('[self] signed challenge, verified locally — ' + hexOf(sig).slice(0,24) + '…');
-  }catch(e){
-    $('#selfTest').innerHTML = 'Identity check: <span style="color:var(--acc)">✗ ERROR — ' + esc(String((e && e.message) || e)) + '</span>';
-    logRelay('[self] identity check error (contained): ' + esc(String((e && e.message) || e)), false);
-  }
-}
 function renderID(){
   const pk = hexOf(ID.bytes);
   $('#idPill').textContent = 'signed in · ' + pk.slice(0,8) + '…' + pk.slice(-6);
@@ -3391,40 +3307,14 @@ function checkSignup(){
 }
 ['dname','dage'].forEach(id => { const el = $('#'+id); if(el) el.addEventListener('input', checkSignup); });
 
-// ---------- synthetic profiles ----------
-const PROFILES = [
-  {id:'alex',  name:'Alex',         age:'29', city:'Berlin',  km:2,   intents:['Dates','Anything'], v:true,  auto:true,  hue:340},
-  {id:'mia',   name:'Mia',          age:'26', city:'Cologne', km:180, intents:['Dates','Anything'], v:true,  auto:false, hue:200},
-  {id:'chris', name:'Chris & Dana', age:'31', city:'Hamburg', km:165, intents:['Anything'],         v:false, auto:false, hue:260, couple:true},
-  {id:'luna',  name:'Luna',         age:'33', city:'Berlin',  km:5,   intents:['Sex','FWB'],        v:true,  auto:true,  hue:20},
-  {id:'robin', name:'Robin',        age:'27', city:'Berlin',  km:3,   intents:['Dating','Anything'],v:false, auto:false, hue:160},
-  {id:'taylor',name:'Taylor',       age:'35', city:'Leipzig', km:120, intents:['FWB','Sex'],        v:false, auto:true,  hue:280},
-  {id:'jordan',name:'Jordan',       age:'24', city:'Berlin',  km:7,   intents:['Anything'],         v:false, auto:false, hue:100},
-  {id:'sam',   name:'Sam',          age:'34', city:'Berlin',  km:9,   intents:['Sex','Dates'],      v:true,  auto:false, hue:40},
-];
-const liked = new Set();
-const REPLIES = [
-  'Down for that. Where were you thinking?',
-  'Direct for once — I like it. Concrete plan?',
-  'Photos are agreed, not ambushed. Deal?',
-  'I am in the area too — The Velvet Room sometime? First drink is on me.',
-  'JobZone works. What kind of work are you looking for?'
-];
-let replyIx = 0, openConv = null, unread = 0;
-
-function compat(p){
-  const mine = chipGroups.intent || new Set();
-  const ov = p.intents.filter(i => mine.has(i)).length;
-  return 55 + ov*15 + (p.km < 10 ? 6 : 0) + (p.id.charCodeAt(0) % 7);
-}
-// ---------- preview photos (sandbox: synthetic SVG placeholders, 3 per profile) ----------
 const PHOTO_COUNT = 3;
 function photoIdx(id){
   const v = +localStorage.getItem('su_photo_' + id);
   return Number.isInteger(v) && v >= 0 && v < PHOTO_COUNT ? v : 0;
 }
 function photoSVG(p, i){
-  const h1 = (p.hue + i*45) % 360, h2 = (h1 + 70) % 360;
+  const hBase = typeof p.hue === 'number' ? p.hue : [...String(p.id||'x')].reduce((s,c)=>s+c.charCodeAt(0),0) % 360;
+  const h1 = (hBase + i*45) % 360, h2 = (h1 + 70) % 360;
   let motif = '';
   if(i === 0)      motif = `<circle cx='48' cy='34' r='14' fill='hsl(${h2},75%,78%)'/><path d='M20 96 Q48 56 76 96 Z' fill='hsl(${h2},70%,72%)' opacity='.9'/>`;
   else if(i === 1) motif = [0,1,2,3,4].map(k=>`<rect x='${-50+k*26}' y='-20' width='10' height='160' fill='hsl(${h2},70%,72%)' opacity='.45' transform='rotate(25 48 48)'/>`).join('');
@@ -3432,199 +3322,7 @@ function photoSVG(p, i){
   const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='hsl(${h1},65%,45%)'/><stop offset='1' stop-color='hsl(${(h1+60)%360},70%,32%)'/></linearGradient></defs><rect width='96' height='96' fill='url(#g)'/>${motif}</svg>`;
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
 }
-window.__photo = (id, delta) => {
-  const next = (photoIdx(id) + delta + PHOTO_COUNT) % PHOTO_COUNT;
-  localStorage.setItem('su_photo_' + id, next);
-  renderDeck();
-};
 window.__photoSVG = photoSVG; window.__photoIdx = photoIdx; window.__PHOTO_COUNT = PHOTO_COUNT; // shared with map markers
-function renderDeck(){
-  if(!document.getElementById('deck')) return; // dating deck removed — jobs-only build
-  $('#deck').innerHTML = PROFILES.filter(p=>!liked.has(p.id)).map(p => {
-    const pi = photoIdx(p.id);
-    return `
-    <div class="pcard">
-      <div class="row"><div class="photoWrap">
-        <img class="photo" src="${photoSVG(p, pi)}" alt="${esc(p.name)} — preview photo ${pi+1} of ${PHOTO_COUNT}">
-        <button class="photoNav prev" onclick="window.__photo('${p.id}',-1)" aria-label="Previous photo">‹</button>
-        <button class="photoNav next" onclick="window.__photo('${p.id}',1)" aria-label="Next photo">›</button>
-        <div class="photoDots">${Array.from({length:PHOTO_COUNT},(_,k)=>`<span class="${k===pi?'on':''}"></span>`).join('')}</div>
-      </div>
-      <div><div class="pname">${esc(p.name)}${p.couple && p.age.includes('/')?', '+p.age.split('/')[1]:''}, ${p.age}</div>
-      <div class="mut">${p.km} km · ${esc(p.city)} ${p.v?'· <span class="vbadge">✓ verified</span>':''}</div>
-      <div class="mut">match ${compat(p)}%</div></div></div>
-      <div>${p.intents.map(i=>`<span class="intent">${esc(i)}</span>`).join('')}</div>
-      <div class="row"><button class="passBtn" onclick="window.__pass('${p.id}')">Pass</button><button class="likeBtn" onclick="window.__like('${p.id}')">♥ Like</button></div>
-    </div>`;
-  }).join('') || '<div class="card">No one left nearby. Try again later — or widen your filters.</div>';
-}
-window.__pass = id => { logRelay('[profile] passed ' + id); };
-window.__like = id => {
-  const p = PROFILES.find(x=>x.id===id); liked.add(id);
-  logRelay('[event] kind=4 like → ' + p.id + ' sig=' + pseudoSig());
-  if(p.auto){
-    $('#matchName').textContent = p.name;
-    $('#matchModal').classList.add('on');
-    ensureConv(p, true);
-  }
-  renderDeck();
-};
-function pseudoSig(){ const b = crypto.getRandomValues(new Uint8Array(32)); return hexOf(b).slice(0,16)+'…'; }
-const isSigHex = s => typeof s === 'string' && /^[0-9a-f]{128}$/.test(s); // 64-byte BIP-340 signature as hex
-
-// ---------- chats ----------
-function loadChats(){ try{ return JSON.parse(localStorage.getItem('su_chats')||'{}'); }catch(e){ return {}; } }
-function saveChats(c){ localStorage.setItem('su_chats', JSON.stringify(c)); }
-function ensureConv(p, greet){
-  const c = loadChats();
-  if(!c['c_'+p.id]){
-    c['c_'+p.id] = greet ? [{who:'you', name:p.name, text:'Hey — saw your intent. '+(p.intents[0]==='Sex'?'Same here. Straight to the point?':p.intents[0]==='Dates'?'I would love that. Coffee first, or straight to dinner?':'Your move.')}] : [];
-    saveChats(c); unread++;
-  }
-  updateDot();
-}
-function updateDot(){ const c = loadChats(); const n = Object.keys(c).length; const d = document.getElementById('matchDot'); if(d) d.textContent = n ? '('+n+')' : ''; }
-
-// ---------- profile detail modal (map → profile jump) ----------
-let pmProfile = null, pmPhotoIx = 0;
-function renderPmBody(){
-  const p = pmProfile; if(!p) return;
-  const pi = pmPhotoIx;
-  $('#pmBody').innerHTML = `
-    <div class="row" style="gap:14px;align-items:flex-start">
-      <div class="photoWrap" style="width:110px;height:110px">
-        <img class="photo" style="width:110px;height:110px" src="${photoSVG(p, pi)}" alt="${esc(p.name)} — photo ${pi+1} of ${PHOTO_COUNT}">
-        <button class="photoNav prev" style="top:50px" onclick="window.__pmPhoto(-1)" aria-label="Previous photo">‹</button>
-        <button class="photoNav next" style="top:50px" onclick="window.__pmPhoto(1)" aria-label="Next photo">›</button>
-        <div class="photoDots">${Array.from({length:PHOTO_COUNT},(_,k)=>`<span class="${k===pi?'on':''}"></span>`).join('')}</div>
-      </div>
-      <div style="flex:1">
-        <div class="pname" style="font-size:21px">${esc(p.name)}${p.couple?' <span class="mut">· couple</span>':''}</div>
-        <div class="mut" style="margin-top:2px">${esc(p.age)} · ${esc(p.city)} · ~${p.km} km away ${p.v?'· <span class="vbadge">✓ verified</span>':''}</div>
-        <div class="mut" style="margin-top:2px">match ${compat(p)}%</div>
-        <div style="margin-top:8px">${p.intents.map(i=>`<span class="intent">${esc(i)}</span>`).join('')}</div>
-      </div>
-    </div>
-    <div class="mut" style="margin-top:10px;font-size:12.5px">Photos are synthetic placeholders in this sandbox build — the real gallery, videos and verified badges come with the backend.</div>`;
-}
-window.__pmPhoto = d => { if(!pmProfile) return; pmPhotoIx = (pmPhotoIx + d + PHOTO_COUNT) % PHOTO_COUNT; try{ localStorage.setItem('su_photo_'+pmProfile.id, pmPhotoIx); }catch(e){} renderPmBody(); };
-window.__openProfile = id => {
-  const p = (PROFILES||[]).find(x=>x.id===id); if(!p) return;
-  pmProfile = p; pmPhotoIx = photoIdx(id);
-  renderPmBody();
-  $('#profileModal').classList.add('on');
-};
-function switchTab(name){
-  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
-  document.querySelectorAll('.pane').forEach(x=>x.classList.remove('on'));
-  const t = document.querySelector('.tab[data-p="'+name+'"]'); if(t) t.click(); // .click() also runs the map init listener
-  if(t) { t.classList.add('on'); $('#p-'+name).classList.add('on'); }
-}
-$('#pmMsg').onclick = () => {
-  if(!pmProfile) return;
-  ensureConv(pmProfile, true);
-  $('#profileModal').classList.remove('on');
-  switchTab('chats');
-  openConv = 'c_'+pmProfile.id;
-  renderConvList(); renderThread();
-};
-$('#pmMap').onclick = () => {
-  if(!pmProfile) return;
-  const id = pmProfile.id;
-  $('#profileModal').classList.remove('on');
-  switchTab('map');
-  let tries = 0;
-  (function focusRetry(){
-    if(window.__mapFocus && window.__mapFocus(id)) return;
-    if(++tries < 4) setTimeout(focusRetry, 30); // rare fallback only; normally hits on the first try
-  })();
-};
-$('#pmClose').onclick = () => $('#profileModal').classList.remove('on');
-function renderConvList(){
-  const c = loadChats(); const list = $('#convList'); list.innerHTML = '';
-  Object.keys(c).forEach(cid => {
-    const p = PROFILES.find(x=>'c_'+x.id===cid); if(!p) return;
-    const msgs = c[cid];
-    const d = document.createElement('div');
-    d.className = 'conv' + (openConv===cid?' on':'');
-    d.innerHTML = `<b>${esc(p.name)}</b><div class="mut" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${msgs.length?esc(msgs[msgs.length-1].text):'New match — say what you want'}</div>`;
-    d.onclick = () => { openConv = cid; renderConvList(); renderThread(); };
-    list.appendChild(d);
-  });
-}
-function msgHTML(m, verified){
-  const cls = m.who==='me' ? 'me' : 'you';
-  return `<div class="msg ${cls}${verified===false?' pending':''}">${esc(m.text)}${m.who==='me'?`<div class="sig">${verified===true?'✓ signed & verified · '+esc(m.sig.slice(0,20))+'…':verified===false?'⚠ signature check pending…':'signed'}</div>`:''}</div>`;
-}
-function renderThread(){
-  const t = $('#thread'); t.innerHTML = '';
-  if(!openConv){ t.innerHTML = '<div class="mut" style="margin:auto">Pick a conversation. No small-talk marathons.</div>'; return; }
-  const c = loadChats()[openConv] || [];
-  c.forEach((m,i) => {
-    t.insertAdjacentHTML('beforeend', msgHTML(m, m.who==='me' ? undefined : false));
-    if(m.who==='me' && m.sig){
-      // real verification of the stored signature, async — guard against corrupt/stale sig data
-      if(!isSigHex(m.sig) || !m.payload){
-        const node = t.children[i];
-        node.classList.toggle('pending', false);
-        const s = node.querySelector('.sig'); if(s) s.innerHTML = '✗ INVALID (corrupt signature)';
-      } else {
-        let p;
-        try { p = schnorrVerify(Uint8Array.from(m.sig.match(/../g).map(x=>parseInt(x,16))), enc.encode(m.payload), ID.bytes); }
-        catch(e){ const node = t.children[i]; if(node){ node.classList.remove('pending'); const s = node.querySelector('.sig'); if(s) s.innerHTML = '✗ INVALID'; } return; }
-        p.then(ok => {
-          const node = t.children[i];
-          node.classList.toggle('pending', !ok);
-          const s = node.querySelector('.sig'); if(s) s.innerHTML = ok ? '✓ signed & verified · '+m.sig.slice(0,20)+'…' : '✗ INVALID';
-        }).catch(() => {
-          const node = t.children[i];
-          if(node){ node.classList.remove('pending'); const s = node.querySelector('.sig'); if(s) s.innerHTML = '✗ INVALID'; }
-        });
-      }
-    }
-  });
-  t.scrollTop = t.scrollHeight;
-}
-async function sendMsg(){
-  const text = $('#chatInput').value.trim();
-  if(!text || !openConv) return;
-  $('#chatInput').value = '';
-  const p = PROFILES.find(x=>'c_'+x.id===openConv);
-  const payload = JSON.stringify({k:'dm', f:hexOf(ID.bytes), t:openConv, c:text, ts:Date.now()});
-  const aux = crypto.getRandomValues(new Uint8Array(32));
-  const sig = schnorrSign(enc.encode(payload), ID.sk, aux);
-  const sigHex = hexOf(sig);
-  const c = loadChats();
-  c[openConv].push({who:'me', name:'You', text, payload, sig:sigHex});
-  saveChats(c);
-  logRelay('[relay] ✓ stored event kind=dm from ' + hexOf(ID.bytes).slice(0,8) + '… sig=' + sigHex.slice(0,20) + '…');
-  try{ bc.postMessage({type:'dm', conv:openConv, text, sig:sigHex}); }catch(e){}
-  renderThread();
-  // simulated reply with typing indicator
-  const t = $('#thread');
-  const typing = document.createElement('div'); typing.className = 'msg you'; typing.textContent = p.name + ' is typing…'; t.appendChild(typing); t.scrollTop = t.scrollHeight;
-  setTimeout(() => {
-    typing.remove();
-    const reply = {who:'you', name:p.name, text: REPLIES[replyIx++ % REPLIES.length]};
-    c[openConv].push(reply); saveChats(c);
-    logRelay('[relay] ← event from ' + p.id + ' (synthetic member, not signed)');
-    renderThread();
-  }, 1200);
-}
-
-// ---------- multi-tab relay ----------
-const bc = new BroadcastChannel('straightup-relay');
-bc.onmessage = e => {
-  const m = e.data;
-  if(m.type==='dm' && m.conv){
-    const c = loadChats();
-    if(c[m.conv]){ c[m.conv].push({who:'you', name:'Other tab', text:m.text, sig: isSigHex(m.sig) ? m.sig : undefined}); saveChats(c); }
-    logRelay('[relay] ← dm synced from another tab sig=' + (m.sig||'').slice(0,20)+'…');
-    if(openConv===m.conv) renderThread();
-    renderConvList();
-  }
-};
-
 // ---------- my photos (real uploads, compressed to local thumbnails) ----------
 const MAX_MYPHOTOS = 3;
 function loadMyPhotos(){ try{ const a = JSON.parse(localStorage.getItem('su_myphotos')||'[]'); return Array.isArray(a) ? a.filter(x => typeof x==='string' && x.startsWith('data:image')) : []; }catch(e){ return []; } }
@@ -3658,14 +3356,14 @@ async function onPhotoFiles(e){
   for(const f of files){ try{ cur.push(await compressImage(f)); added++; }catch(_){}
     if(cur.length >= MAX_MYPHOTOS) break; }
   saveMyPhotos(cur); renderMyPhotos(); renderMe();
-  logRelay('[photo] stored ' + added + ' compressed thumbnail(s) locally' + (cur.length >= MAX_MYPHOTOS ? ' — deck is full (3 max)' : ''));
+  logRelay('[photo] stored ' + added + ' compressed thumbnail(s) locally' + (cur.length >= MAX_MYPHOTOS ? ' — album is full (3 max)' : ''));
   e.target.value = '';
 }
 
-// ---------- profile edit ----------
+// ---------- profile edit (jobzone) ----------
 function openEdit(){
   const pr = JSON.parse(localStorage.getItem('su_profile') || 'null'); if(!pr) return;
-  $('#edname').value = pr.name || ''; $('#edage').value = pr.age || 18; $('#edcity').value = pr.city || '';
+  $('#edname').value = pr.name || ''; $('#edcity').value = pr.city || '';
   chipGroups.ewho = new Set(pr.who ? [pr.who] : []);
   chipGroups.ewant = new Set(pr.want ? [pr.want] : []);
   chipGroups.eintent = new Set(pr.intents || []);
@@ -3677,15 +3375,13 @@ function openEdit(){
 $('#editSave') && ($('#editSave').onclick = () => {
   const pr = JSON.parse(localStorage.getItem('su_profile') || 'null') || {};
   const name = $('#edname').value.trim();
-  if(!name){ $('#importMsg').textContent = ''; alert('Display name is required.'); return; }
-  const age = +$('#edage').value;
-  if(!(age >= 18 && age <= 99)){ alert('Age must be 18–99.'); return; }
-  if(!chipGroups.ewho.size || !chipGroups.ewant.size || !chipGroups.eintent.size){ alert('Pick who you are, who you want, and at least one intent.'); return; }
-  Object.assign(pr, { name, age, city: $('#edcity').value.trim(), who: [...chipGroups.ewho][0], want: [...chipGroups.ewant][0], intents: [...chipGroups.eintent] });
+  if(!name){ alert('Display name is required.'); return; }
+  if(!chipGroups.ewho.size || !chipGroups.ewant.size || !chipGroups.eintent.size){ alert('Pick who you are, arrangement, and at least one skill.'); return; }
+  Object.assign(pr, { name, city: $('#edcity').value.trim(), who: [...chipGroups.ewho][0], want: [...chipGroups.ewant][0], intents: [...chipGroups.eintent] });
   localStorage.setItem('su_profile', JSON.stringify(pr));
   $('#editModal').classList.remove('on');
   renderID(); renderMe();
-  logRelay('[profile] updated — ' + name + ', ' + age + ', ' + (pr.city || '?'));
+  logRelay('[profile] updated — ' + name + (pr.city ? ', ' + pr.city : ''));
 });
 $('#editCancel') && ($('#editCancel').onclick = () => $('#editModal').classList.remove('on'));
 $('#editProfBtn') && ($('#editProfBtn').onclick = openEdit);
@@ -3710,36 +3406,18 @@ $('#importBtn') && ($('#importBtn').onclick = () => {
 });
 
 // ---------- navigation ----------
-function goApp(){ renderID(); selfTest(); renderDeck(); renderMyPhotos(); renderConvList(); updateDot(); }
+function goApp(){ renderID(); selfTest(); renderMyPhotos(); }
 function renderMe(){
   const pr = JSON.parse(localStorage.getItem('su_profile')||'null'); if(!pr) return '<div class="mut">no profile</div>';
-  return `<b>${esc(pr.name)}, ${pr.age}</b> · ${esc(pr.city)}<div class="mut">${esc(pr.who)} · wants ${esc(pr.want)}</div><div style="margin-top:6px">${(pr.intents||[]).map(i=>`<span class="intent">${esc(i)}</span>`).join('')}</div><div class="mut" style="margin-top:6px">Intent on every profile — before the first message.</div>`;
+  const chips = (pr.intents||[]).map(x=>`<span class="intent">${esc(x)}</span>`).join('');
+  return `<b>${esc(pr.name||'—')}</b> · ${esc(pr.city||'?')}${pr.who?`<div class="mut" style="margin-top:2px">${esc(pr.who)} · ${esc(pr.want||'')}</div>`:''}${chips?`<div style="margin-top:6px">${chips}</div>`:''}`;
 }
 
-// gate — age auto-calculated from date of birth (manual entry in signup overrides it)
-let dobAge = null, ageManual = false;
-function calcAge(dateStr){
-  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr || ''); if(!m) return null;
-  const b = new Date(+m[1], +m[2]-1, +m[3]);
-  if(isNaN(b)) return null;
-  const now = new Date();
-  let a = now.getFullYear() - b.getFullYear();
-  const mo = now.getMonth() - b.getMonth(), day = now.getDate() - b.getDate();
-  if(mo < 0 || (mo === 0 && day < 0)) a--;
-  return a >= 0 ? a : null;
-}
-if($('#dob')) $('#dob').addEventListener('change', () => {
-  const v = $('#dob').value;
-  dobAge = calcAge(v);
-  localStorage.setItem('su_dob', v);
-  if(dobAge !== null){ const d = $('#dage'); if(d){ d.value = dobAge; } }
-});
-if($('#dage')) $('#dage').addEventListener('input', () => { ageManual = true; });
 $('#enterBtn').onclick = () => { show(); $('#v-signup').classList.add('on'); };
 wireChips('who'); wireChips('want'); wireChips('intent');
 ['dname','dage'].forEach(id => { const el = $('#'+id); if(el) el.addEventListener('input', checkSignup); });
 $('#signupBtn').onclick = () => {
-  localStorage.setItem('su_profile', JSON.stringify({name:$('#dname').value.trim(), age:+(($('#dage')||{}).value||25), city:$('#dcity').value.trim(), who:[...chipGroups.who][0], want:[...chipGroups.want][0], intents:[...chipGroups.intent]}));
+  localStorage.setItem('su_profile', JSON.stringify({name:$('#dname').value.trim(), city:$('#dcity').value.trim(), who:[...chipGroups.who][0], want:[...chipGroups.want][0], intents:[...chipGroups.intent]}));
   show(); $('#v-idn').classList.add('on');
   if(ID){ $('#genBtn').textContent = 'Restore my saved identity'; }
 };
@@ -3750,23 +3428,15 @@ document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
   document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
   document.querySelectorAll('.pane').forEach(x=>x.classList.remove('on'));
   t.classList.add('on'); $('#p-'+t.dataset.p).classList.add('on');
-  if(t.dataset.p==='chats'){ renderConvList(); renderThread(); }
 });
-$('#sendBtn').onclick = sendMsg;
-$('#chatInput').addEventListener('keydown', e => { if(e.key==='Enter') sendMsg(); });
-$('#matchGo').onclick = () => { $('#matchModal').classList.remove('on'); document.querySelectorAll('.tab')[1].click(); };
-$('#matchSkip').onclick = () => $('#matchModal').classList.remove('on');
 $('#showNsec').onclick = () => $('#nsecBox').style.display = 'block';
 $('#copyNsec').onclick = () => navigator.clipboard.writeText(hexOf(ID.sk)).then(()=>$('#copyNsec').textContent='Copied').catch(()=>{});
-$('#dlNsec').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([hexOf(ID.sk)],{type:'text/plain'})); a.download = 'straightup-secret-key.backup.txt'; a.click(); };
-wireChips('ewho'); wireChips('ewant'); wireChips('eintent');
+$('#dlNsec').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([hexOf(ID.sk)],{type:'text/plain'})); a.download = 'jobzone-secret-key.backup.txt'; a.click(); };
 $('#photoFile').addEventListener('change', onPhotoFiles);
 
-window.__PROFILES = PROFILES;
 
 // boot: restore identity if present, else start at gate
 loadID();
-sanitizeChats();
 if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').classList.add('on'); }
 
 </script>
@@ -3823,7 +3493,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
   // Instant focus: no polling, no timers — initialize the map synchronously if needed,
   // jump without animation, re-render markers in the same tick, then open the popup.
   window.__mapFocus = function(id){
-    const p = ((window.__JOBS ? window.__JOBS() : (window.__PROFILES||[])).find(x=>x.id===id)); if(!p) return false;
+    const p = ((window.__JOBS ? window.__JOBS() : []).find(x=>x.id===id)); if(!p) return false;
     if(!map){ if(window.__initMapNow) window.__initMapNow(); if(!map) return false; }
     const ll = L.latLng(profileCoords(p));
     map.setView(ll, Math.max(map.getZoom(), 14), {animate:false}); // instant jump
@@ -3865,7 +3535,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
   }
   function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
   function visibleJobs(){
-    const list = window.__JOBS ? window.__JOBS() : (window.__PROFILES||[]);
+    const list = window.__JOBS ? window.__JOBS() : [];
     return list.filter(p => {
       if(filters.cats.size && p.cat && !filters.cats.has(p.cat)) return false;
       if(filters.types.size && p.type && !filters.types.has(p.type)) return false;
