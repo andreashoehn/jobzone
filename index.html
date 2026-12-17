@@ -897,13 +897,13 @@ svg.leaflet-image-layer.leaflet-interactive path {
       <div id="mapFilterPanel" class="mapFilterPanel" style="display:none"></div>
       <button id="mapLocateBtn" class="mapLocateBtn" title="Locate me">📍</button>
       <div class="mapTileBox"><select id="tileProvider" title="Map tile provider">
-        <option value="voyager" selected>CARTO Voyager (key)</option>
+        <option value="voyager" selected>CARTO Voyager (proxied)</option>
         <option value="light">CARTO Light</option>
         <option value="osm">OSM direct</option>
       </select></div>
       <div id="posBubble">Your approximate position — employers see the area, never your address</div>
     </div>
-    <div class="mut" style="margin-top:10px">Tiles: CARTO Voyager via your API key (sandbox-only preview — the key must not end up in public code; move it server-side for production). OSM's tile server requires a valid referer and rate limits — blocked from file:// pages. For production: proxy tiles server-side or self-host (ODbL attribution), per the <a href="https://operations.osmfoundation.org/policies/tiles/" target="_blank" style="color:var(--acc)">OSM tile usage policy</a>.</div>
+    <div class="mut" style="margin-top:10px">Tiles: CARTO Voyager through a server-side proxy (<code>/tiles/*</code> Pages Function) — the API key never reaches the browser; it lives in the Cloudflare env var <code>CARTO_KEY</code>. OSM's tile server requires a valid referer and rate limits — blocked from file:// pages. Attribution per the <a href="https://operations.osmfoundation.org/policies/tiles/" target="_blank" style="color:var(--acc)">OSM tile usage policy</a> (ODbL).</div>
     <div id="mapNote" class="mut" style="margin-top:6px"></div>
   </div>
 <div class="pane" id="p-me">
@@ -3730,12 +3730,16 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
   function haversine(a,b){ const R=6371, d2r=Math.PI/180; const dLat=(a[0]-b[0])*d2r, dLon=(a[1]-b[1])*d2r;
     const h=Math.sin(dLat/2)**2+Math.cos(a[0]*d2r)*Math.cos(b[0]*d2r)*Math.sin(dLon/2)**2; return 2*R*Math.asin(Math.sqrt(h)); }
   let tileLayer=null;
-  const CARTO_KEY = 'cb1_5ray_1_84f1a1615fe104e30756d88b'; // user-provided CARTO key — sandbox preview only
-  function tileUrl(provider){
-    if(provider==='voyager') return 'https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key='+CARTO_KEY;
+  // The CARTO key no longer lives in client code — on deployed origins (http/https)
+  // tiles go through /tiles/*, a Cloudflare Pages Function that injects the key
+  // server-side from the CARTO_KEY environment variable.
+  const tileUrl = provider => {
+    const deployed = location.protocol === 'https:' || location.protocol === 'http:';
+    if(provider==='voyager') return deployed ? '/tiles/rastertiles/voyager/{z}/{x}/{y}.png' : 'https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png';
     if(provider==='osm') return 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+    if(provider==='light' && deployed) return '/tiles/light_all/{z}/{x}/{y}.png';
     return 'https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png';
-  }
+  };
   function setTiles(provider){
     if(!map) return;
     if(tileLayer) map.removeLayer(tileLayer);
