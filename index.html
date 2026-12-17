@@ -3738,6 +3738,24 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
 .mePin{width:16px;height:16px;border-radius:50%;background:#3b82f6;border:3px solid #fff;animation:mePulse 1.8s infinite}
 @keyframes mePulse{0%,100%{box-shadow:0 0 0 5px rgba(59,130,246,.45)}50%{box-shadow:0 0 0 12px rgba(59,130,246,0)}}
 .suPop{color:#17181d;min-width:180px}
+.suPop.jzCard:not(.open){cursor:pointer}
+.jzHead{display:flex;gap:10px;align-items:center;cursor:pointer;padding:1px 0}
+.jzHeadTxt{min-width:0;flex:1}
+.jzHeadTxt b{font-size:14.5px;line-height:1.3;padding-right:12px}
+.jzVer{color:#16a34a;font-weight:700}
+.jzSal{color:#0f766e;font-weight:700}
+.jzChips{margin-top:6px;display:flex;flex-wrap:wrap;gap:5px}
+.jzHint{margin-top:8px;font-size:11.5px;color:#94a3b8;text-align:center;max-height:26px;overflow:hidden;transition:max-height .25s ease,opacity .2s ease,margin-top .25s ease}
+.jzCard.open .jzHint{max-height:0;opacity:0;margin-top:0}
+.jzMore{max-height:0;opacity:0;overflow:hidden;transition:max-height .3s cubic-bezier(.4,0,.2,1),opacity .25s ease}
+.jzCard.open .jzMore{opacity:1}
+.jzSalChip{color:#0f766e;font-weight:700}
+.jzSec{margin-top:10px;font-weight:700;font-size:12.5px}
+.jzDesc{white-space:pre-wrap;margin-top:3px;font-size:12.5px;max-height:26vh;overflow-y:auto}
+.jzReqs{margin:3px 0 0;padding-inline-start:18px;font-size:12.5px}
+.jzReqs li{margin-bottom:3px}
+.jzFoot{display:flex;gap:8px;margin-top:12px;align-items:center}
+.jzRelocSm{margin-top:4px}
 .suPop .mut{color:#667}
 .suPop .intent{display:inline-block;background:#ffe4ec;color:#be1857;border:1px solid #ffc4d4;border-radius:999px;padding:2px 9px;font-size:11.5px;margin:2px 2px 0 0}
 .leaflet-popup-content-wrapper{border-radius:12px}
@@ -3910,27 +3928,21 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
   const escInitial = p => String(p.title||p.name||'?').trim().charAt(0).toUpperCase();
   const escSal = p => p.salMin!=null ? ('€'+p.salMin+'–'+p.salMax+' '+p.unit) : '';
   function popupHTML(p, km){
-    return '<div class="suPop" data-jid="' + p.id + '" style="cursor:pointer"><div class="row" style="gap:10px;align-items:center">'
-      + '<div class="jAvatar" style="background:' + catColor(p) + '">' + escInitial(p) + '</div>'
-      + '<div><b>' + escapeHtml(p.title||p.name||'Job') + '</b><div class="mut">' + escapeHtml(p.company||'') + (p.verified ? ' · <span style="color:#16a34a;font-weight:700">✓ verified</span>' : '') + '</div>'
-      + '<div class="mut">' + escapeHtml(p.city||'') + ' · ~' + km + ' km</div>'
-      + '<div class="mut" style="color:#0f766e;font-weight:600">' + escSal(p) + '</div>'
-      + (p.reloc ? '<div class="relocBadge" style="margin-top:2px">🌍 relocation package · accepts abroad applicants</div>' : '')
-      + '</div></div>'
-      + '<div style="margin-top:8px">' + (p.langs||[]).map(i => '<span class="intent">' + escapeHtml(i) + '</span>').join('') + '</div>'
-      + '<div class="mut" style="margin-top:7px;font-size:11.5px;text-align:center">👆 tap card for full details</div></div>';
-  }
-  function expandedHTML(p, km){
     const sal = escSal(p);
-    return '<div class="suPop">'
-      + '<div class="row" style="gap:10px;align-items:flex-start">'
-      + '<div class="jAvatar" style="background:' + catColor(p) + ';flex:none">' + escInitial(p) + '</div>'
-      + '<div style="min-width:0"><b style="font-size:15px;line-height:1.3">' + escapeHtml(p.title||'Job') + '</b>'
-      + '<div class="mut" style="margin-top:2px">' + escapeHtml(p.company||'') + (p.verified ? ' · <span style="color:#16a34a;font-weight:700">✓ verified employer</span>' : '') + '</div></div></div>'
-      + '<div style="margin-top:9px;display:flex;flex-wrap:wrap;gap:5px">'
-      + (sal ? '<span class="intent" style="color:#0f766e;font-weight:700">' + sal + '</span>' : '')
+    return '<div class="suPop jzCard" data-jid="' + p.id + '">'
+      + '<div class="jzHead" onclick="window.__jzEl(this, event)">'
+      + '<div class="jAvatar" style="background:' + catColor(p) + '">' + escInitial(p) + '</div>'
+      + '<div class="jzHeadTxt"><b>' + escapeHtml(p.title||p.name||'Job') + '</b>'
+      + '<div class="mut">' + escapeHtml(p.company||'') + (p.verified ? ' · <span class="jzVer">✓ verified</span>' : '') + '</div>'
+      + '<div class="mut">' + escapeHtml(p.city||'') + ' · ~' + km + ' km' + (sal ? ' · <b class="jzSal">' + sal + '</b>' : '') + '</div>'
+      + '<div class="jzChips">' + (p.type ? '<span class="intent">' + escapeHtml(p.type) + '</span>' : '') + '<span class="intent">' + escapeHtml(p.cat||'') + '</span></div>'
+      + (p.reloc ? '<div class="relocBadge jzRelocSm">🌍 relocation package</div>' : '')
+      + '</div></div>'
+      + '<div class="jzHint">👆 tap for full details</div>'
+      + '<div class="jzMore">'
+      + '<div class="jzChips" style="margin-top:9px">'
+      + (sal ? '<span class="intent jzSalChip">' + sal + '</span>' : '')
       + '<span class="intent">📍 ' + escapeHtml(p.city||'') + ' · ~' + km + ' km</span>'
-      + '<span class="intent">' + escapeHtml(p.type||'') + '</span>'
       + '<span class="intent">🕐 ' + (p.posted||0) + ' d ago</span>'
       + '<span class="intent">👥 ' + (p.applies||0) + ' applied</span>'
       + (p.remote ? '<span class="intent">🏠 remote</span>' : '')
@@ -3938,60 +3950,54 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
       + (p.langs||[]).map(i => '<span class="intent">🗣 ' + escapeHtml(i) + '</span>').join('')
       + '</div>'
       + (p.reloc ? '<div class="relocBadge" style="margin-top:7px">🌍 relocation package · accepts abroad applicants</div>' : '')
-      + '<div style="margin-top:10px;font-weight:700;font-size:12.5px">About this job</div>'
-      + '<div style="white-space:pre-wrap;margin-top:3px;font-size:12.5px;max-height:26vh;overflow-y:auto">' + escapeHtml(p.desc||'') + '</div>'
-      + ((p.reqs && p.reqs.length) ? '<div style="margin-top:10px;font-weight:700;font-size:12.5px">Requirements</div><ul style="margin:3px 0 0;padding-inline-start:18px;font-size:12.5px">' + p.reqs.map(r => '<li style="margin-bottom:3px">' + escapeHtml(r) + '</li>').join('') + '</ul>' : '')
-      + '<div class="row" style="gap:8px;margin-top:12px">'
+      + '<div class="jzSec">About this job</div>'
+      + '<div class="jzDesc">' + escapeHtml(p.desc||'') + '</div>'
+      + ((p.reqs && p.reqs.length) ? '<div class="jzSec">Requirements</div><ul class="jzReqs">' + p.reqs.map(r => '<li>' + escapeHtml(r) + '</li>').join('') + '</ul>' : '')
+      + '<div class="jzFoot">'
       + '<button class="primary" style="flex:1;margin:0" onclick="window.__openJob(\'' + p.id + '\')">Open full job · apply →</button>'
-      + '<button class="ghost" style="width:auto;margin:0;padding:9px 12px" title="Close" onclick="window.__jobCardsClose(\'' + p.id + '\')">✕</button>'
-      + '</div></div>';
+      + '<button class="ghost" style="width:auto;margin:0;padding:9px 12px" title="Collapse" onclick="window.__jzEl(this, event)">▲ collapse</button>'
+      + '</div></div></div>';
   }
-  window.__jobCards = {};
-  window.__jobCardsClose = function(jid){ const r = window.__jobCards[jid]; if(r && r.m) r.m.closePopup(); };
-  function registerJobCard(p, m, km){
-    const rec = {m:m, p:p, km:km};
-    window.__jobCards[p.id] = rec;
-    try{
-      const pop = m.getPopup();
-      if(pop) pop.on('close', function(){
-        try{
-          pop.setContent(popupHTML(rec.p, rec.km));
-          const c = pop._container;
-          if(c){
-            const w = c.querySelector('.leaflet-popup-content-wrapper'); if(w) w.style.maxWidth = '';
-            const ct = c.querySelector('.leaflet-popup-content'); if(ct){ ct.style.maxHeight = ''; ct.style.overflowY = ''; }
-          }
-        }catch(e){}
-      });
-    }catch(e){}
+  function jzResetOnOpen(m){
+    const pop = m.getPopup();
+    if(!pop) return;
+    pop.on('open', function(){
+      try{
+        const c = pop._container;
+        const cd = c && c.querySelector('.suPop.open');
+        if(cd){ cd.classList.remove('open'); const mo = cd.querySelector('.jzMore'); if(mo) mo.style.maxHeight = '0px'; }
+      }catch(e){}
+    });
   }
-  function jobCardExpand(el, jid){
-    const rec = window.__jobCards[jid];
-    if(!rec) return;
-    const popEl = el.closest('.leaflet-popup');
-    if(!popEl) return;
-    const wrapper = popEl.querySelector('.leaflet-popup-content-wrapper');
-    const content = popEl.querySelector('.leaflet-popup-content');
-    if(!content) return;
-    if(wrapper) wrapper.style.maxWidth = '330px';
-    content.style.maxHeight = '62vh';
-    content.style.overflowY = 'auto';
-    content.innerHTML = expandedHTML(rec.p, rec.km);
-    try{ const pop = rec.m.getPopup(); if(pop) pop.update(); }catch(e){}
-  }
+  window.__jzCard = function(card, open){
+    if(!card) return;
+    const more = card.querySelector('.jzMore');
+    if(open){
+      card.classList.add('open');
+      if(more) more.style.maxHeight = more.scrollHeight + 'px';
+    }else{
+      card.classList.remove('open');
+      if(more) more.style.maxHeight = '0px';
+    }
+  };
+  window.__jzEl = function(el, ev){
+    if(ev && ev.stopPropagation) ev.stopPropagation();
+    const card = el && el.closest ? el.closest('.suPop') : null;
+    if(!card) return;
+    window.__jzCard(card, !card.classList.contains('open'));
+  };
   document.addEventListener('click', function(e){
     const t = e.target;
     if(!t || !t.closest) return;
     const el = t.closest('.suPop[data-jid]');
-    if(el && el.dataset && el.dataset.jid) jobCardExpand(el, el.dataset.jid);
+    if(el && !el.classList.contains('open')) window.__jzCard(el, true);
   });
   function addAvatar(p, ll, center){
     const km = haversine([ll.lat, ll.lng], [center.lat, center.lng]).toFixed(1);
     const html = '<div class="avWrap st-' + (p.remote==='onsite'?'active':'online') + '" title="' + escapeHtml(p.title||p.name||'') + '"><div class="jAvatar" style="background:' + catColor(p) + '">' + escInitial(p) + '</div></div>' + (p.verified?'<span class="avCheck">✓</span>':'');
     const m = L.marker(ll, {icon: L.divIcon({className:'su-marker', html, iconSize:[50,50], iconAnchor:[25,25]}), title: p.title||p.name});
-    m.bindPopup(popupHTML(p, km), {maxWidth:240});
-    registerJobCard(p, m, km);
-    m.on('click', () => map.flyTo(ll, Math.min(Math.max(map.getZoom()+1, 14), 16), {duration:0.6}));
+    m.bindPopup(popupHTML(p, km), {maxWidth:300, autoPanPadding:[18,18]});
+    jzResetOnOpen(m);
     markerById[p.id] = m;
     markerLayer.addLayer(m);
   }
@@ -4000,9 +4006,8 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
     const col = catColor(p);
     const html = '<svg width="24" height="32" viewBox="0 0 24 32"><path d="M12 31C12 31 3.5 20.8 3.5 12.5 3.5 7.2 7.3 3 12 3s8.5 4.2 8.5 9.5C20.5 20.8 12 31 12 31z" fill="' + col + '" stroke="#fff" stroke-width="1.5"/><circle cx="12" cy="12.5" r="3.5" fill="#fff"/></svg>';
     const m = L.marker(ll, {icon: L.divIcon({className:'su-marker', html, iconSize:[24,32], iconAnchor:[12,31]}), title: p.name});
-    m.bindPopup(popupHTML(p, km), {maxWidth:240});
-    registerJobCard(p, m, km);
-    m.on('click', () => map.flyTo(ll, 13, {duration:0.6}));
+    m.bindPopup(popupHTML(p, km), {maxWidth:300, autoPanPadding:[18,18]});
+    jzResetOnOpen(m);
     markerById[p.id] = m;
     markerLayer.addLayer(m);
   }
