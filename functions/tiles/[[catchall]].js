@@ -1,14 +1,20 @@
 /**
  * Cloudflare Pages Function: /tiles/*
- * Proxies CARTO raster tiles and injects the API key server-side,
- * so the key never appears in client code.
- *
- * Set the key in the dashboard:
- *   jobzone project → Settings → Environment variables → CARTO_KEY
- * If the variable is missing, requests degrade gracefully to the
- * keyless light_all style instead of 403-ing.
+ * Proxies CARTO raster tiles with the API key injected server-side, and
+ * falls back to OSM tiles whenever CARTO is unavailable:
+ *   key set     → CARTO voyager/light +key  → on 401/402/403/429/error → OSM
+ *   key missing → CARTO keyless light_all   → on error → OSM
+ * Set the key: jobzone → Settings → Variables and secrets → CARTO_KEY (encrypted).
  */
-const BASE = 'https://basemaps.cartocdn.com/';
+const CARTO_BASE = 'https://basemaps.cartocdn.com/';
+const OSM_BASE = 'https://tile.openstreetmap.org/';
+const UA = 'jobzone/1.0 (https://jobzone.pages.dev)';
+
+const withCache = (h) => {
+  h.set('Cache-Control', 'public, max-age=86400, s-maxage=604800');
+  h.set('Access-Control-Allow-Origin', '*');
+  return h;
+};
 
 export async function onRequest(context) {
   const { request, env } = context;
@@ -16,18 +22,24 @@ export async function onRequest(context) {
   let p = u.pathname.replace(/^\/tiles\//, '');
   const key = env && env.CARTO_KEY ? String(env.CARTO_KEY).trim() : '';
 
-  if (key) {
-    p += (p.includes('?') ? '&' : '?') + 'key=' + encodeURIComponent(key);
-  } else {
-    // graceful degradation: voyager → keyless light_all equivalent
+  if (!key) {
+    // no key: use the keyless CARTO style instead of 403-ing
     p = p.replace(/^rastertiles\/voyager\//, 'light_all/');
   }
 
-  const resp = await fetch(BASE + p, {
-    headers: { 'User-Agent': 'jobzone/1.0 (https://jobzone.pages.dev)' }
-  });
-  const h = new Headers(resp.headers);
-  h.set('Cache-Control', 'public, max-age=86400, s-maxage=604800');
-  h.set('Access-Control-Allow-Origin', '*');
-  return new Response(resp.body, { status: resp.status, headers: h });
+  const url = CARTO_BASE + p + (key ? (p.includes('?') ? '&' : '?') + 'key=' + encodeURIComponent(key) : '');
+  const resp = await fetch(url, { headers: { 'User-Agent': UA } });
+
+  if (resp.ok) return new Response(resp.body, { status: resp.status, headers: withCache(new Headers(resp.headers)) });
+
+  // CARTO quota/auth error or outage → OSM fallback (needs no key)
+  const m = p.match(/(\d+)\/(\d+)\/(\d+)\.(png|jpe?g)/i);
+  if (m) {
+    const ext = /png/i.test(m[4]) ? 'png' : 'jpg';
+    const osm = await fetch(OSM_BASE + m[1] + '/' + m[2] + '/' + m[3] + '.' + ext, { headers: { 'User-Agent': UA } });
+    if (osm.ok) return new Response(osm.body, { status: 200, headers: withCache(new Headers()) });
+  }
+
+  // last resort: pass CARTO's error through unchanged
+  return new Response(resp.body, { status: resp.status, headers: withCache(new Headers(resp.headers)) });
 }
