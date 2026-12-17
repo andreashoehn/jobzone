@@ -15,6 +15,9 @@
 <meta property="og:site_name" content="JobZone">
 <meta property="og:image" content="https://jobzone.pages.dev/android-chrome-512x512.png">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://jobzone.pages.dev/android-chrome-512x512.png">
+<meta property="og:image:alt" content="JobZone — jobs near you, in your language">
+<meta name="application-name" content="JobZone">
 <meta name="theme-color" content="#f7f8fa">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="alternate icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -26,7 +29,13 @@
 {"@context":"https://schema.org","@type":"WebSite","name":"JobZone","url":"https://jobzone.pages.dev/","description":"Free job board with automatic translation and a live job map.","potentialAction":{"@type":"SearchAction","target":"https://jobzone.pages.dev/?q={search_term_string}","query-input":"required name=search_term_string"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"JobBoard","name":"JobZone","url":"https://jobzone.pages.dev/"}
+{"@context":"https://schema.org","@type":"JobBoard","name":"JobZone","url":"https://jobzone.pages.dev/","logo":"https://jobzone.pages.dev/favicon-192x192.png"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"JobZone","url":"https://jobzone.pages.dev/","logo":"https://jobzone.pages.dev/favicon-192x192.png","description":"Free local job board for Europe: verified employers, transparent salaries, automatic translation and a live job map.","email":"support@jobzone.pages.dev"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is JobZone really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No premium tier, no coins, no paywalled messages. JobZone earns from clearly labeled featured ad slots only — advertisers buy attention, not your wallet."}},{"@type":"Question","name":"Can I apply for jobs in my own language?","acceptedAnswer":{"@type":"Answer","text":"Yes. Write your application in your own language and JobZone translates it automatically into the employer's language. Employer replies come back to you in your language. Over 19 languages are supported."}},{"@type":"Question","name":"Why does every listing show a salary?","acceptedAnswer":{"@type":"Answer","text":"Transparency builds trust. Employers must state a salary range (€/h or €/month) — no salary, no listing."}},{"@type":"Question","name":"What does the verified badge mean?","acceptedAnswer":{"@type":"Answer","text":"The employer passed a verification check. Verified employers show a ✓ badge on their listings."}},{"@type":"Question","name":"What is a featured job slot?","acceptedAnswer":{"@type":"Answer","text":"A paid placement at the top of the city feed with a FEATURED badge. From €29 per week, sold in 4-week blocks (€116). Maximum 3 labeled slots per page — no pop-ups, no interstitials."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"In the current sandbox build, everything — your identity, saved jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password."}},{"@type":"Question","name":"Can I find remote or relocation jobs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Filter by work arrangement (onsite, hybrid, remote) and 'relocation OK only' — listings with relocation support are clearly marked."}},{"@type":"Question","name":"Which countries does JobZone cover?","acceptedAnswer":{"@type":"Answer","text":"60 seed listings across 28 European cities — including Germany, the UK, France, the Netherlands, Belgium, Ireland, Spain, Portugal, Italy, Austria, Czechia, Poland, Denmark, Sweden, Norway, Finland, Greece and Switzerland."}}]}
 </script>
 <style>
 :root{--bg:#f7f8fa;--card:#ffffff;--line:#dfe3e8;--txt:#1c2028;--mut:#6b7280;--acc:#e0356e;--acc2:#f0762a;--ok:#0d9e6e;--warn:#d97706}
@@ -134,6 +143,28 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .foot{color:var(--mut);font-size:12.5px;text-align:center;margin-top:26px}
 .note{font-size:13px;color:var(--warn);background:rgba(245,185,66,.08);border:1px solid rgba(245,185,66,.3);border-radius:10px;padding:10px;margin:10px 0}
 .sandwich{position:fixed;bottom:0;left:0;right:0;background:rgba(14,15,19,.95);border-top:1px solid var(--line);padding:10px 16px;font-size:13px;color:var(--mut);text-align:center;z-index:6}
+/* static SEO sections (crawlable content below the app) */
+.seo{max-width:920px;margin:64px auto 0;padding:0 4px}
+.seo h2{font-size:24px;margin:36px 0 14px;font-weight:800}
+.seogrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.seogrid .card,.seo>.card{margin-bottom:12px}
+.seo ol{padding-left:20px}
+.seo ol li{margin:6px 0}
+.seopills{display:flex;flex-wrap:wrap;gap:8px}
+.seopill{display:inline-block;font-size:13.5px;color:var(--txt);border:1px solid var(--line);border-radius:99px;padding:6px 13px;text-decoration:none;background:var(--card)}
+.seopill:hover{border-color:var(--acc)}
+.seopill b{color:var(--mut);font-weight:600;margin-left:4px}
+.seodetails{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:10px;overflow:hidden}
+.seodetails summary{padding:14px 16px;cursor:pointer;font-weight:600;list-style:none}
+.seodetails summary::-webkit-details-marker{display:none}
+.seodetails summary::before{content:'+';color:var(--acc);font-weight:800;margin-right:10px}
+.seodetails[open] summary::before{content:'−'}
+.seodetails .ans{padding:0 16px 14px;color:var(--mut)}
+.seofeat{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.featTag2{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.6px;color:#fff;background:linear-gradient(90deg,var(--acc),var(--acc2));border-radius:99px;padding:2px 10px;margin-bottom:8px}
+.seofoot{color:var(--mut);font-size:12.5px;text-align:center;margin:44px 0 12px;line-height:2}
+.seofoot a{color:var(--mut);text-decoration:none}
+.seofoot a:hover{color:var(--acc)}
 </style>
 <style>
 /* required styles */
@@ -1014,6 +1045,99 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <div class="row" style="margin-top:14px"><button id="editSave" class="primary" style="flex:1">Save</button><button id="editCancel" class="ghost">Cancel</button></div>
 </div></div>
 
+<!-- STATIC SEO CONTENT — crawlable without JavaScript -->
+<section class="seo" aria-label="About JobZone, browsing and FAQ">
+  <h2>Why JobZone?</h2>
+  <div class="seogrid">
+    <div class="card"><b>Free means free</b><p class="mut">No premium tier, no coins, no paywalled messages. We earn from clearly labeled featured ad slots — advertisers buy attention, not your wallet.</p></div>
+    <div class="card"><b>Apply in your language</b><p class="mut">Write your application in your own language; JobZone translates it for the employer and brings replies back to you in yours. 19+ languages.</p></div>
+    <div class="card"><b>Salaries up front</b><p class="mut">Every listing states its salary range (€/h or €/mo). No salary, no listing. Verified employers carry a ✓ badge.</p></div>
+    <div class="card"><b>Jobs near you</b><p class="mut">Live map with city search, distance filters (≤ 5–100 km) and relocation filters — local intent, local results.</p></div>
+  </div>
+
+  <h2>How it works</h2>
+  <div class="seogrid">
+    <div class="card"><b>For job seekers</b>
+      <ol>
+        <li>Create your identity — one key pair, no email or password.</li>
+        <li>Browse or search: city, category, salary, remote, language.</li>
+        <li>Apply in your language — your application is auto-translated for the employer.</li>
+      </ol>
+    </div>
+    <div class="card"><b>For employers</b>
+      <ol>
+        <li>Post a job with a transparent salary range.</li>
+        <li>Receive translated applications — shortlist, reject or reply.</li>
+        <li>Feature your job: top of the feed with a FEATURED badge, from €29/week.</li>
+      </ol>
+    </div>
+  </div>
+
+  <h2>Browse jobs by category</h2>
+  <div class="seopills">
+    <a class="seopill" href="/c/hospitality.html">Hospitality <b>19</b></a>
+    <a class="seopill" href="/c/logistics.html">Logistics <b>12</b></a>
+    <a class="seopill" href="/c/cleaning.html">Cleaning <b>5</b></a>
+    <a class="seopill" href="/c/retail.html">Retail <b>5</b></a>
+    <a class="seopill" href="/c/care.html">Care <b>4</b></a>
+    <a class="seopill" href="/c/tech.html">Tech <b>4</b></a>
+    <a class="seopill" href="/c/office.html">Office <b>3</b></a>
+    <a class="seopill" href="/c/trades.html">Trades <b>3</b></a>
+    <a class="seopill" href="/c/security.html">Security <b>3</b></a>
+    <a class="seopill" href="/c/customer-service.html">Customer service <b>2</b></a>
+  </div>
+
+  <h2>Jobs by city</h2>
+  <div class="seopills">
+    <a class="seopill" href="/city/berlin.html">Berlin <b>13</b></a>
+    <a class="seopill" href="/city/london.html">London <b>4</b></a>
+    <a class="seopill" href="/city/hamburg.html">Hamburg <b>3</b></a>
+    <a class="seopill" href="/city/paris.html">Paris <b>3</b></a>
+    <a class="seopill" href="/city/amsterdam.html">Amsterdam <b>2</b></a>
+    <a class="seopill" href="/city/barcelona.html">Barcelona <b>2</b></a>
+    <a class="seopill" href="/city/brussels.html">Brussels <b>2</b></a>
+    <a class="seopill" href="/city/cologne.html">Cologne <b>2</b></a>
+    <a class="seopill" href="/city/duesseldorf.html">Düsseldorf <b>2</b></a>
+    <a class="seopill" href="/city/frankfurt.html">Frankfurt <b>2</b></a>
+    <a class="seopill" href="/city/leipzig.html">Leipzig <b>2</b></a>
+    <a class="seopill" href="/city/madrid.html">Madrid <b>2</b></a>
+    <a class="seopill" href="/cities.html">All 28 cities →</a>
+  </div>
+
+  <h2>Featured jobs</h2>
+  <div class="seofeat">
+    <div class="card"><span class="featTag2">FEATURED</span><br><a href="/job/hamburg-warehouse-team-lead.html" style="font-weight:700">Warehouse Team Lead</a><br><span class="mut">HansaLogistik · Hamburg · €2,800–3,300/mo · Full-time</span></div>
+    <div class="card"><span class="featTag2">FEATURED</span><br><a href="/job/frankfurt-it-support-technician.html" style="font-weight:700">IT Support Technician</a><br><span class="mut">TechCo · Frankfurt · €3,100–3,600/mo · Hybrid</span></div>
+    <div class="card"><span class="featTag2">FEATURED</span><br><a href="/job/duesseldorf-forklift-driver.html" style="font-weight:700">Forklift Driver</a><br><span class="mut">LogiNord · Düsseldorf · €16–18/h · Agency</span></div>
+  </div>
+  <p style="margin-top:10px"><a href="https://jobzone.pages.dev/" style="color:var(--acc)">Open the live job feed — 60 listings, searchable and mapped →</a></p>
+
+  <h2>Frequently asked questions</h2>
+  <details class="seodetails"><summary>Is JobZone really free?</summary><div class="ans">Yes. No premium tier, no coins, no paywalled messages. JobZone earns from clearly labeled featured ad slots only — advertisers buy attention, not your wallet.</div></details>
+  <details class="seodetails"><summary>Can I apply for jobs in my own language?</summary><div class="ans">Yes. Write your application in your own language and JobZone translates it automatically into the employer's language. Employer replies come back to you in your language. Over 19 languages are supported.</div></details>
+  <details class="seodetails"><summary>Why does every listing show a salary?</summary><div class="ans">Transparency builds trust. Employers must state a salary range (€/h or €/month) — no salary, no listing.</div></details>
+  <details class="seodetails"><summary>What does the verified badge mean?</summary><div class="ans">The employer passed a verification check. Verified employers show a ✓ badge on their listings.</div></details>
+  <details class="seodetails"><summary>What is a featured job slot?</summary><div class="ans">A paid placement at the top of the city feed with a FEATURED badge. From €29 per week, sold in 4-week blocks (€116). Maximum 3 labeled slots per page — no pop-ups, no interstitials.</div></details>
+  <details class="seodetails"><summary>Where is my data stored?</summary><div class="ans">In the current sandbox build, everything — your identity, saved jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password.</div></details>
+  <details class="seodetails"><summary>Can I find remote or relocation jobs?</summary><div class="ans">Yes. Filter by work arrangement (onsite, hybrid, remote) and 'relocation OK only' — listings with relocation support are clearly marked.</div></details>
+  <details class="seodetails"><summary>Which countries does JobZone cover?</summary><div class="ans">60 seed listings across 28 European cities — including Germany, the UK, France, the Netherlands, Belgium, Ireland, Spain, Portugal, Italy, Austria, Czechia, Poland, Denmark, Sweden, Norway, Finland, Greece and Switzerland.</div></details>
+
+  <h2>For employers &amp; advertisers</h2>
+  <div class="card">
+    <b>Your brand in front of job seekers who actually apply.</b>
+    <p class="mut" style="margin-top:6px">Featured slots put your job at the top of the city feed with a FEATURED badge — from €29/week, 4-week blocks at €116, city targeting, max 3 labeled slots per page. No pop-ups, no interstitials, no autoplay. Few, relevant, labeled.</p>
+    <p style="margin-top:8px"><a href="/for-employers.html" style="color:var(--acc);font-weight:700">See advertising &amp; pricing →</a></p>
+  </div>
+
+  <h2>For search engines &amp; AI agents</h2>
+  <div class="card"><p class="mut" style="margin:0">All content is crawlable without JavaScript. Machine-readable versions of everything:</p>
+    <p style="margin-top:8px"><a class="seopill" href="/llms.txt">llms.txt</a> <a class="seopill" href="/llms-full.txt">llms-full.txt</a> <a class="seopill" href="/data/jobs.json">data/jobs.json</a> <a class="seopill" href="/sitemap.xml">sitemap.xml</a></p>
+  </div>
+</section>
+<div class="seofoot">
+  <a href="https://jobzone.pages.dev/">Jobs</a> · <a href="/cities.html">Cities</a> · <a href="/for-employers.html">For employers</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a><br>
+  © 2026 JobZone · Sandbox build — listings and applications stay in this browser · <a href="https://jobzone.pages.dev/">jobzone.pages.dev</a>
+</div>
 </main>
 <div class="sandwich">Free means free. We make money from advertisers — not you. No premium tier. No coins. No paywalled messages.</div>
 <script>
@@ -4819,6 +4943,32 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
   const inboxTab = document.querySelector('.tab[data-p="inbox"]'); if(inboxTab) inboxTab.addEventListener('click', renderInbox);
   const meTab = document.querySelector('.tab[data-p="me"]'); if(meTab) meTab.addEventListener('click', renderMyPosted);
   if(LANG !== 'en') ensureUiLang();
+})();
+</script>
+<script>
+/* JobZone local analytics (sandbox): events stay in this browser only. Read by /dashboard/. */
+(function(){
+  function track(name, data){
+    try{
+      var ev = {t:name, d:data||{}, ts:Date.now()};
+      var a; try{ a = JSON.parse(localStorage.getItem('jz_events')||'[]'); }catch(e){ a=[]; }
+      if(!Array.isArray(a)) a=[];
+      a.push(ev); if(a.length>300) a=a.slice(-300);
+      localStorage.setItem('jz_events', JSON.stringify(a));
+    }catch(e){}
+  }
+  window.jzTrack = track;
+  document.addEventListener('click', function(e){
+    var t = e.target; if(!t || !t.closest) return;
+    var jbk = t.closest('.jbk'); if(jbk){ track('save_toggle'); return; }
+    var jc = t.closest('.jcard'); if(jc){ track('job_view', {id:jc.dataset.id||'', title:((jc.querySelector('.jtitle')||{}).textContent||'').trim()}); return; }
+    var tab = t.closest('.tab'); if(tab){ track('tab_switch', {pane:tab.dataset.p||''}); return; }
+    var rep = t.closest('.report'); if(rep){ track('ad_slot_click', {label:((rep.textContent)||'').trim().slice(0,40)}); return; }
+    if(t.closest('#apSend')){ track('apply_send'); }
+  }, true);
+  document.addEventListener('change', function(e){
+    var s = e.target; if(s && s.id === 'jdTrSel') track('job_translate', {to:s.value});
+  }, true);
 })();
 </script>
 </body>

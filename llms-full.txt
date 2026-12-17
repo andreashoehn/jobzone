@@ -1,0 +1,423 @@
+# JobZone — full site content
+
+> https://jobzone.pages.dev · Free local job board: verified employers, transparent salaries, automatic translation (apply in your own language), live job map.
+
+Generated 2026-12-17 · 60 listings · 28 cities · 10 categories.
+
+## How it works
+- Job seekers create a key-pair identity (no email/password), browse jobs, apply free; applications are auto-translated into the employer's language.
+- Employers post jobs with mandatory salary ranges; candidates can attach a CV.
+- Revenue: featured ad slots only, from €29/week, max 3 labeled slots per page, no pop-ups or interstitials.
+- Sandbox build: all data lives in the visitor's browser (localStorage); nothing is uploaded.
+
+## Job catalog
+
+### [Weekend Barback — Café Amarillo (Berlin)](https://jobzone.pages.dev/job/berlin-weekend-barback.html)
+- Hospitality · Part-time · 16–19 €/h · On-site · verified
+- Applicable in: English, Spanish · posted 1 day ago
+- Busy latin café next to Boxhaggstraße. Pouring, glass washing, restocking, 6–8 evening shifts per week. Tips included, food included, crew is international and chill.
+- Requirements: 18+; Reliable on weekends; Basic German or English; No experience needed — we train
+
+### [Delivery Rider (moped) — SwiftParcel (Berlin)](https://jobzone.pages.dev/job/berlin-delivery-rider-moped.html)
+- Logistics · Freelance · 18–24 €/h · Mobile / field · unverified
+- Applicable in: German, Turkish, English · posted 2 days ago
+- Last-mile parcel deliveries in Berlin districts. App-based dispatch, own moped or bike. Pay per delivered parcel plus hourly guarantee on slow days.
+- Requirements: Valid driver licence / moped; Smartphone + data plan; Own transport; German A2+ for addresses
+
+### [Night Care Assistant — CareBridge (Berlin)](https://jobzone.pages.dev/job/berlin-night-care-assistant.html)
+- Care · Full-time · 17–21 €/h · On-site · verified
+- Applicable in: German, Polish, Ukrainian · posted 3 days ago
+- Night shifts in a shared apartment for elderly residents. Companionship, light meals, medication reminders, shift handover. Training in dementia care provided.
+- Requirements: Care experience or willingness to learn; Clean criminal record (EU standard); Patience + basic German; EU work permit or residence permit
+
+### [Hotel Cleaner — Hotel Prenzlauer (Berlin)](https://jobzone.pages.dev/job/berlin-hotel-cleaner.html)
+- Cleaning · Full-time · 3000–3400 €/mo · On-site · verified
+- Applicable in: German, English, Bulgarian · posted 1 day ago
+- Daily room turnover for a 60-room boutique hotel. Linen, bathrooms, vacuuming. Free breakfast, clean uniform provided, fixed schedule Mon–Fri.
+- Requirements: Attention to detail; Physically fit; Guest-facing attitude a plus; No agency fees — direct contract
+
+### [Warehouse Picker — LogiNord (Hamburg)](https://jobzone.pages.dev/job/hamburg-warehouse-picker.html)
+- Logistics · Agency · 15–17 €/h · On-site · unverified · relocation OK
+- Applicable in: Polish, German, English · posted 2 days ago
+- Picking, packing and labelling for an e-commerce fulfilment centre. Agency contract, possible take-over after 6 months. Free shuttle from Altona.
+- Requirements: 18+; Valid work permit in DE; Scan-scanner handling; Staying on your feet for shifts
+
+### [Retail Associate — ModeKiez (Berlin)](https://jobzone.pages.dev/job/berlin-retail-associate.html)
+- Retail · Part-time · 16.5 €/h · On-site · verified
+- Applicable in: English, German, Turkish · posted 4 days ago
+- Streetwear store in Neukölln. Serving customers, folding, window dressing. Evenings and Saturdays. Styling eye is a plus, not a requirement.
+- Requirements: Friendly, direct communication; Evening availability; English OK, German welcome
+
+### [Receptionist — Clinic Neukölln (Berlin)](https://jobzone.pages.dev/job/berlin-receptionist.html)
+- Office · Full-time · 2900–3300 €/mo · Hybrid · verified
+- Applicable in: German, Turkish, Arabic · posted 5 days ago
+- Front desk at a private physio clinic. Greeting patients, phone routing, appointment scheduling with an online calendar. Hybrid: 3 days desk, 2 days remote admin.
+- Requirements: B2 German (spoken); Basic MS Office / calendar tools; Polite phone manner; 1 year front-desk experience
+
+### [Junior Web Developer — StartupKiez (Berlin)](https://jobzone.pages.dev/job/berlin-junior-web-developer.html)
+- Tech · Full-time · 2400–3000 €/mo · Remote · verified
+- Applicable in: English, German · posted 2 days ago
+- Small product team, React + Node stack, weekly in-person syncs in Kreuzberg. You ship real features from week one with code review from seniors.
+- Requirements: JS/TS basics, portfolio or GitHub; English working proficiency; Self-starter, async communication; Berlin or remote within EU
+
+### [Electrician (journeyman) — VoltBau (Berlin)](https://jobzone.pages.dev/job/berlin-electrician-journeyman.html)
+- Trades · Freelance · 3200–3900 €/mo · On-site · verified · relocation OK
+- Applicable in: German, Turkish, Russian, Serbian · posted 3 days ago
+- Commercial fit-outs: lighting, sockets, panels, maintenance contracts. Tool set required, own transport a plus. Steady pipeline from property companies.
+- Requirements: Gesellenbrief or EU equivalent; Valid DE work permit; Own tools; Safety certification (DGUV)
+
+### [Customer Support (EN/DE) — TechCo (Berlin)](https://jobzone.pages.dev/job/berlin-customer-support-en-de.html)
+- Customer service · Full-time · 2700–3200 €/mo · Remote · verified
+- Applicable in: English, German, Polish, Ukrainian · posted 1 day ago
+- Remote support for a SaaS product: chat, email, occasional phone. Full remote, quiet hours rota, equipment provided, quarterly bonus.
+- Requirements: Native-level English; Second EU language B2+; 1+ years support experience; Stable internet setup
+
+### [Security Guard — SafeNight (Berlin)](https://jobzone.pages.dev/job/berlin-security-guard.html)
+- Security · Full-time · 16–18 €/h · On-site · unverified
+- Applicable in: German, English, Russian · posted 6 days ago
+- Event and retail security. Patrols, access control, incident reports. Night and weekend shifts, 5-day weeks possible.
+- Requirements: 31/Sicherheitsbewacher certificate (training offered); 18+; Alertness, clean record; German B1
+
+### [Kitchen Porter — Trattoria Roma (Berlin)](https://jobzone.pages.dev/job/berlin-kitchen-porter.html)
+- Hospitality · Part-time · 15.5–17 €/h · On-site · verified · relocation OK
+- Applicable in: Italian, German, English · posted 2 days ago
+- Classic trattoria kitchen. Dishwashing, prep support, waste rotation. Pasta makes the difference here — team dinners included.
+- Requirements: Reliability under pressure; Kitchen basics; Italian a big plus, not required
+
+### [Translator DE↔EN (freelance) — LinguaWorks (Berlin)](https://jobzone.pages.dev/job/berlin-translator-de-en-freelance.html)
+- Tech · Freelance · 1800–2600 €/mo · Remote · verified
+- Applicable in: German, English, French, Russian · posted 1 day ago
+- Ongoing localization work for app interfaces and marketing copy. Project-based volume with a monthly floor. CAT tools preferred but not required.
+- Requirements: Native DE + fluent EN; Deadline discipline; Portfolio of 2 samples; Availability 10–20 h/week
+
+### [Housekeeping Assistant — GreenLeaf Hotels (Berlin)](https://jobzone.pages.dev/job/berlin-housekeeping-assistant.html)
+- Cleaning · Full-time · 3050–3350 €/mo · On-site · verified · relocation OK
+- Applicable in: English, German, Romanian, Bulgarian · posted 4 days ago
+- Sustainable hotel group, eco-certified cleaning products. Rooms, public areas, laundry. Rota system with predictable weekends off.
+- Requirements: Detail-oriented; Experience with hotel linen standards; EU work permit; Team player
+
+### [Warehouse Team Lead — HansaLogistik (Hamburg)](https://jobzone.pages.dev/job/hamburg-warehouse-team-lead.html)
+- Logistics · Full-time · 2800–3300 €/mo · On-site · verified · FEATURED
+- Applicable in: German, Polish, English · posted 1 day ago
+- Lead a 12-person picking team in an e-commerce hub near the port. Shift planning, quality checks, forklift coordination. Team bonus on throughput.
+- Requirements: 2+ years warehouse experience; Forklift licence (RTW); German B1; Team leadership experience
+
+### [Night Shift Baker — Bäckerei Mond (Munich)](https://jobzone.pages.dev/job/munich-night-shift-baker.html)
+- Hospitality · Full-time · 18–20 €/h · On-site · verified · relocation OK
+- Applicable in: German, Turkish, English · posted 2 days ago
+- Bread and pretzel production from 22:00 to 06:00 for a bakery chain with 8 locations. Warm meals, travel allowance, shift bonus.
+- Requirements: Bakery experience or eager learner; Early shift availability; German A2+; Food hygiene certificate (HACCP)
+
+### [Delivery Driver (van) — ParcelPlus (Cologne)](https://jobzone.pages.dev/job/cologne-delivery-driver-van.html)
+- Logistics · Full-time · 16.5–18.5 €/h · Mobile / field · unverified
+- Applicable in: Turkish, German, English · posted 3 days ago
+- Daily van routes through Cologne city districts. Loading plan by app, 20–30 stops per shift, weekly pay, company van provided.
+- Requirements: Category B licence; German A2+ for addresses; Smartphone; Own reliability, no agency fees
+
+### [Care Worker (day shifts) — CareBridge (Leipzig)](https://jobzone.pages.dev/job/leipzig-care-worker-day-shifts.html)
+- Care · Part-time · 17–19 €/h · On-site · verified
+- Applicable in: German, Russian, Ukrainian · posted 4 days ago
+- Daytime companionship and light housekeeping for seniors in their own apartments. Flexible 4–6 hour shifts, 2–3 days per week.
+- Requirements: Clean criminal record (EU standard); Patience + basic German; Willingness to take short training; EU work permit
+
+### [IT Support Technician — TechCo (Frankfurt)](https://jobzone.pages.dev/job/frankfurt-it-support-technician.html)
+- Tech · Full-time · 3100–3600 €/mo · Hybrid · verified · relocation OK · FEATURED
+- Applicable in: German, English, Italian · posted 1 day ago
+- First-level support for a fintech office: hardware, accounts, onboarding laptops. Hybrid 3/2, on-call rotation 1 week in 6, free parking.
+- Requirements: German B2 + English B2; 1+ years IT support; MS 365 / Intune basics; Customer-friendly attitude
+
+### [Retail Cashier (evenings) — ModeKiez (Stuttgart)](https://jobzone.pages.dev/job/stuttgart-retail-cashier-evenings.html)
+- Retail · Part-time · 15.5–16 €/h · On-site · verified
+- Applicable in: German, English, Romanian · posted 5 days ago
+- Evening and Saturday shifts at a fashion store. Register, window dressing, stock checks. Free store clothing after probation.
+- Requirements: Reliability; Evening availability; English welcome, German B1; 18+
+
+### [Forklift Driver — LogiNord (Düsseldorf)](https://jobzone.pages.dev/job/duesseldorf-forklift-driver.html)
+- Logistics · Agency · 16–18 €/h · On-site · unverified · relocation OK · FEATURED
+- Applicable in: Polish, German, Ukrainian · posted 2 days ago
+- Counterbalance and reach-truck operation for a building-materials depot. Early shifts possible, agency contract with take-over chance after 3 months.
+- Requirements: Forklift licence (TSC); 18+; Valid work permit in DE; Physical stamina
+
+### [Hotel Front Desk (EN/DE) — Hotel Prenzlauer (Hanover)](https://jobzone.pages.dev/job/hanover-hotel-front-desk-en-de.html)
+- Hospitality · Full-time · 2900–3200 €/mo · On-site · verified · relocation OK
+- Applicable in: German, English, Arabic · posted 6 days ago
+- Check-in/out, reservations, guest requests at a 90-room hotel near the fairground. Shift system Mon–Sat, dinner discount, city-tax included.
+- Requirements: German B2 + English B1; 1 year front-desk or reception experience; PMS software (Fidelio a plus); Willingness for night shifts
+
+### [Barista (mornings) — Thameside Bakery (London)](https://jobzone.pages.dev/job/london-barista-mornings.html)
+- Hospitality · Part-time · 14–16 €/h · On-site · verified
+- Applicable in: English, French · posted 2 days ago
+- Cosy bakery near Tower Bridge. Espresso, pastries, cash desk. Early shifts, tips, free breakfast.
+- Requirements: 2+ yrs espresso machine or fast training; Morning shifts only; Customer-friendly
+
+### [Warehouse Operative — Dock2Go (London)](https://jobzone.pages.dev/job/london-warehouse-operative.html)
+- Logistics · Full-time · 15–17 €/h · On-site · unverified
+- Applicable in: English, Polish · posted 1 day ago
+- Picker/packer role in East London fulfilment centre. Scanning, palletising, van loading. Weekly pay.
+- Requirements: Able to lift 20 kg; Shift work (early/late); No experience needed
+
+### [Live-in Care Worker — CareBridge EU (London)](https://jobzone.pages.dev/job/london-live-in-care-worker.html)
+- Care · Full-time · 1800–2200 €/mo · On-site · verified · relocation OK
+- Applicable in: English, Polish, Ukrainian · posted 3 days ago
+- 24/7 live-in care for an elderly couple in Hackney. Company flat, meals, pension contributions, visa sponsorship available.
+- Requirements: Care experience or willingness to train; Clean criminal record (EU); Reliable transport to shops
+
+### [Hotel Receptionist — King's Cross Inn (London)](https://jobzone.pages.dev/job/london-hotel-receptionist.html)
+- Hospitality · Full-time · 15–16 €/h · On-site · unverified
+- Applicable in: English, Spanish, Arabic · posted 5 days ago
+- Front desk at a 120-room inn. Check-in/out, phone, breakfast service. Night shifts included in rota.
+- Requirements: English fluency; Comfort with booking software; Evening/night availability
+
+### [Garçon de café — Café Marais (Paris)](https://jobzone.pages.dev/job/paris-garcon-de-cafe.html)
+- Hospitality · Part-time · 13–15 €/h · On-site · unverified
+- Applicable in: French, English · posted 2 days ago
+- Terrace service in the Marais. Espresso, croissants, midday rush. Strong tips, team of 6.
+- Requirements: Basic French; Standing shifts (4h blocks); Weekend mornings
+
+### [Coursier à vélo — PedalFast (Paris)](https://jobzone.pages.dev/job/paris-coursier-a-velo.html)
+- Logistics · Freelance · 16–20 €/h · Mobile / field · unverified
+- Applicable in: French, English, Arabic · posted 1 day ago
+- City-centre parcel runs in Paris. App dispatch, own bike or e-bike (rental offered). Pay per drop + guaranteed minimum.
+- Requirements: Smartphone; Valid ID; Ability to navigate Paris
+
+### [Auxiliaire de vie — Santé Pro (Paris)](https://jobzone.pages.dev/job/paris-auxiliaire-de-vie.html)
+- Care · Full-time · 1700–2000 €/mo · On-site · verified · relocation OK
+- Applicable in: French, Romanian · posted 4 days ago
+- Home visits for elderly clients in the 11th arrondissement. Meals, hygiene, companionship. Full contract, paid holidays.
+- Requirements: Care experience; French B1; EU residence permit
+
+### [Steward — Canal Boat Co. (Amsterdam)](https://jobzone.pages.dev/job/amsterdam-steward.html)
+- Hospitality · Part-time · 14–16 €/h · On-site · unverified
+- Applicable in: English, Dutch, German · posted 2 days ago
+- Cleaning and guest support on canal boats. Flexible evening shifts, free lunch, crew housing possible.
+- Requirements: Docker-style basics optional; English or Dutch; Punctual
+
+### [Logistics Assistant — PortShift (Amsterdam)](https://jobzone.pages.dev/job/amsterdam-logistics-assistant.html)
+- Logistics · Full-time · 16–18 €/h · On-site · unverified
+- Applicable in: Dutch, English · posted 1 day ago
+- Container handling support at Rijnmond yard. Forklift training provided. Day shifts Mon–Fri.
+- Requirements: Forklift cert is a plus; 20+ yrs; Safety awareness
+
+### [Commis de cuisine — Brasserie des Arts (Brussels)](https://jobzone.pages.dev/job/brussels-commis-de-cuisine.html)
+- Hospitality · Full-time · 14–16 €/h · On-site · unverified
+- Applicable in: French, Dutch, English · posted 3 days ago
+- Brasserie kitchen near Grand Place. Prep, plating, service aux plats. Free family meal, tips shared.
+- Requirements: Kitchen basics; French or Dutch; 5-day shifts
+
+### [Security Officer — EU District Security (Brussels)](https://jobzone.pages.dev/job/brussels-security-officer.html)
+- Security · Full-time · 15–17 €/h · On-site · unverified
+- Applicable in: English, French · posted 6 days ago
+- Static guard duty near European Quarter offices. Patrolls, access control, incident reports. Uniform provided.
+- Requirements: 18+; Clean record; EU work permit
+
+### [Line Cook — The Harp Kitchen (Dublin)](https://jobzone.pages.dev/job/dublin-line-cook.html)
+- Hospitality · Full-time · 15–16 €/h · On-site · verified · relocation OK
+- Applicable in: English · posted 2 days ago
+- Busy kitchen in Temple Bar. Grill + pass. Accommodation available for relocators, signing bonus.
+- Requirements: 1+ yr line cook; Food hygiene cert; Relocation ready
+
+### [Camarero/a — Taberna Sol (Madrid)](https://jobzone.pages.dev/job/madrid-camarero-a.html)
+- Hospitality · Full-time · 12–14 €/h · On-site · verified · relocation OK
+- Applicable in: Spanish, English, Italian · posted 1 day ago
+- Tapas bar in Malasaña. Service, counter, dishwashing rotation. Housing stipend for out-of-EU hires.
+- Requirements: Spanish B1; Customer friendly; Housing help available
+
+### [Limpiador/a industrial — CleanPro Madrid (Madrid)](https://jobzone.pages.dev/job/madrid-limpiador-a-industrial.html)
+- Cleaning · Part-time · 11–13 €/h · On-site · unverified
+- Applicable in: Spanish · posted 4 days ago
+- Night cleaning of an office block in Chamberí. Machines provided. Early finish, no weekends.
+- Requirements: No experience needed; Evening shifts; Able to walk route
+
+### [Vendedor/a de tienda — Mercado Llibre (Barcelona)](https://jobzone.pages.dev/job/barcelona-vendedor-a-de-tienda.html)
+- Retail · Full-time · 12–14 €/h · On-site · unverified
+- Applicable in: Spanish, Catalan, English · posted 2 days ago
+- Shop assistant in a market hall on La Rambla. Stock, serving tourists, cash register.
+- Requirements: Spanish or Catalan; Weekend availability; Tourist-minded
+
+### [Chef de partie (junior) — Restaurant Garrotxa (Barcelona)](https://jobzone.pages.dev/job/barcelona-chef-de-partie-junior.html)
+- Hospitality · Full-time · 16–18 €/h · On-site · verified · relocation OK
+- Applicable in: Catalan, Spanish, English · posted 3 days ago
+- Catalan cuisine kitchen, tasting-menu format. Prep to station cook. Relocation support and shared flat.
+- Requirements: 2+ yrs kitchen; English ok; Relocation ready
+
+### [Camareiro/a hoteleiro — Hotel Alfama (Lisbon)](https://jobzone.pages.dev/job/lisbon-camareiro-a-hoteleiro.html)
+- Hospitality · Full-time · 1100–1300 €/mo · On-site · verified · relocation OK
+- Applicable in: Portuguese, Spanish, English · posted 5 days ago
+- Room attendant at a boutique hotel near São Jorge castle. Linens, cleaning, guest requests. Housing provided.
+- Requirements: Cleaning basics; English or Spanish; Relocation ready
+
+### [Addetto sala — Trattoria Centrale (Rome)](https://jobzone.pages.dev/job/rome-addetto-sala.html)
+- Hospitality · Part-time · 12–14 €/h · On-site · unverified
+- Applicable in: Italian, English · posted 1 day ago
+- Waiter at a family trattoria near Piazza Navona. Orders, service, wine list. Tips + pasta lunch.
+- Requirements: Italian or good English; Evening shifts; No smoking indoors
+
+### [Magazziniere — Logistica Roma (Rome)](https://jobzone.pages.dev/job/rome-magazziniere.html)
+- Logistics · Full-time · 13–15 €/h · On-site · unverified
+- Applicable in: Italian · posted 2 days ago
+- Warehouse work at EUR district. Loading dock, picking, forklift (trained in-house).
+- Requirements: No experience needed; Shift work; EU work permit
+
+### [Operaio edile — Costruzioni Milano (Milan)](https://jobzone.pages.dev/job/milan-operaio-edile.html)
+- Trades · Full-time · 16–18 €/h · On-site · verified · relocation OK
+- Applicable in: Italian, Romanian, German · posted 1 day ago
+- Site helper on residential renovation. Material handling, mixing, basic finishing. Accommodation for seasonal workers.
+- Requirements: Physical fitness; EU work permit; Relocation housing
+
+### [Barista — Espresso Duomo (Milan)](https://jobzone.pages.dev/job/milan-barista.html)
+- Hospitality · Full-time · 13–15 €/h · On-site · unverified
+- Applicable in: Italian, English · posted 3 days ago
+- Espresso bar near the Duomo. 7am–3pm shifts, high volume, live tips.
+- Requirements: 1+ yr machine time; Italian; Early mornings
+
+### [Küchenhilfe — Gasthaus Steinhof (Vienna)](https://jobzone.pages.dev/job/vienna-kuechenhilfe.html)
+- Hospitality · Full-time · 14–16 €/h · On-site · unverified · relocation OK
+- Applicable in: German, Turkish · posted 2 days ago
+- Kitchen assistant in a traditional Beisl. Prep, washing, deliveries. Free meals, live-in option for crew.
+- Requirements: German B1; Shift work; Team player
+
+### [Lagerist — WienLog (Vienna)](https://jobzone.pages.dev/job/vienna-lagerist.html)
+- Logistics · Full-time · 15–16 €/h · On-site · unverified
+- Applicable in: German · posted 1 day ago
+- Warehouse picker in Donau City. Scanners, packing, dispatch. Day shifts.
+- Requirements: German B1; Able to lift 15 kg; EU work permit
+
+### [Obsluha — Restaurace Vltava (Prague)](https://jobzone.pages.dev/job/prague-obsluha.html)
+- Hospitality · Part-time · 13–16 €/h · On-site · unverified
+- Applicable in: English, Czech · posted 2 days ago
+- River-view restaurant server. Evenings + weekends, tourist crowds, tips are good.
+- Requirements: Basic English; Flexible evenings; No Czech needed
+
+### [Pakowacz — PackCenter (Warsaw)](https://jobzone.pages.dev/job/warsaw-pakowacz.html)
+- Logistics · Full-time · 14–16 €/h · On-site · unverified
+- Applicable in: Polish, English · posted 3 days ago
+- Packing line for e-commerce. Station work, palletising, bonus per line.
+- Requirements: No experience needed; Night shifts ok; EU work permit
+
+### [Butiksassistent — Nørrebro Retail (Copenhagen)](https://jobzone.pages.dev/job/copenhagen-butiksassistent.html)
+- Retail · Part-time · 13–15 €/h · On-site · unverified
+- Applicable in: Danish, English · posted 1 day ago
+- Boutique sales in Nørrebro. Folding, serving customers, window dressing. Staff discount.
+- Requirements: Danish or English; Weekend availability; Fashion interest
+
+### [Städstjänst — RenSthlm (Stockholm)](https://jobzone.pages.dev/job/stockholm-staedstjaenst.html)
+- Cleaning · Full-time · 15–17 €/h · On-site · unverified
+- Applicable in: Swedish, English · posted 2 days ago
+- Commercial cleaning contracts in central Stockholm. Mornings, equipment provided, union rates.
+- Requirements: No experience needed; Early shifts; Swedish B2 or English
+
+### [Konsernvakt — Oslo Sikkerhet (Oslo)](https://jobzone.pages.dev/job/oslo-konsernvakt.html)
+- Security · Full-time · 17–19 €/h · On-site · unverified
+- Applicable in: English · posted 4 days ago
+- Night security at a logistics hub. Patrols, CCTV monitoring, incident logging. Heated break room.
+- Requirements: 18+; Clean record; EU/EEA work permit
+
+### [Sihteeri — Helsinki Office Hub (Helsinki)](https://jobzone.pages.dev/job/helsinki-sihteeri.html)
+- Office · Full-time · 16–18 €/h · On-site · unverified
+- Applicable in: English, Finnish · posted 1 day ago
+- Front office at a co-working hub. Member check-in, meetings, events. Modern building, free coffee.
+- Requirements: English fluency; 1+ yr reception; Lift up to 10 kg
+
+### [Barista — Kafeneion Plaka (Athens)](https://jobzone.pages.dev/job/athens-barista.html)
+- Hospitality · Part-time · 11–13 €/h · On-site · verified · relocation OK
+- Applicable in: Greek, English · posted 2 days ago
+- Traditional café in Plaka. Greek coffee, souvlaki counter, tourists all day. Seasonal housing possible.
+- Requirements: English or Greek; Outdoor shifts; Relocation help
+
+### [Detailhandelsangestellter — Coop City (Zurich)](https://jobzone.pages.dev/job/zurich-detailhandelsangestellter.html)
+- Retail · Full-time · 17–19 €/h · On-site · unverified
+- Applicable in: German, French · posted 3 days ago
+- Shop assistant in a city-centre supermarket. Checkout, stocking, fresh counter.
+- Requirements: Swiss work permit; German B1; Evening shifts
+
+### [Restaurantfachmann — Hofbräu Stubn (Munich)](https://jobzone.pages.dev/job/munich-restaurantfachmann.html)
+- Hospitality · Full-time · 14–16 €/h · On-site · unverified
+- Applicable in: German, English · posted 1 day ago
+- Beer hall service. Tray carrying, table clearing, keg handling. Tips + free beer allowance.
+- Requirements: German B1; Standing shifts; Weekend availability
+
+### [IT-Support Junior — MainTech (Frankfurt)](https://jobzone.pages.dev/job/frankfurt-it-support-junior.html)
+- Tech · Full-time · 2800–3200 €/mo · Hybrid · verified
+- Applicable in: English, German · posted 2 days ago
+- First-level support: tickets, remote fixes, hardware. 2 days home office. Training budget included.
+- Requirements: A2+ English; Basic networking; Willingness to learn
+
+### [Reinigungskraft — KölnSauber (Cologne)](https://jobzone.pages.dev/job/cologne-reinigungskraft.html)
+- Cleaning · Part-time · 13–15 €/h · On-site · unverified
+- Applicable in: German, Turkish · posted 1 day ago
+- Office cleaning after hours in the city. Reliable route, products provided, evening shifts only.
+- Requirements: No experience needed; 2–3 evenings/week; Able to lift 10 kg
+
+### [Buchhalter Junior — Kanzlei Nord (Leipzig)](https://jobzone.pages.dev/job/leipzig-buchhalter-junior.html)
+- Office · Full-time · 2400–2800 €/mo · On-site · unverified
+- Applicable in: German · posted 2 days ago
+- Junior bookkeeping: invoices, bank reconciliation, monthly closing support. Small friendly firm.
+- Requirements: German B2; Accounting basics; Exact, detail-minded
+
+### [Hafenlogistiker — Elbe Terminal (Hamburg)](https://jobzone.pages.dev/job/hamburg-hafenlogistiker.html)
+- Logistics · Full-time · 16–18 €/h · On-site · unverified
+- Applicable in: German, English · posted 1 day ago
+- Yard operations at the port. Container checks, gate control, planning support. Port pass assistance.
+- Requirements: German B1; Shift work; EU work permit
+
+### [Produktionshelfer — Swabian Parts (Stuttgart)](https://jobzone.pages.dev/job/stuttgart-produktionshelfer.html)
+- Trades · Full-time · 15–17 €/h · On-site · unverified
+- Applicable in: German, Turkish · posted 2 days ago
+- Assembly line in a Tier-1 supplier. Machine tending, quality checks, bonus scheme.
+- Requirements: No experience needed; 2-shift rotation; Safety-conscious
+
+### [Call Center Agent — Rhineland Connect (Düsseldorf)](https://jobzone.pages.dev/job/duesseldorf-call-center-agent.html)
+- Customer service · Full-time · 15–17 €/h · Remote · unverified
+- Applicable in: English, Turkish, German · posted 1 day ago
+- Multilingual inbound support for a logistics client. 5 days/week, equipment provided, bonus per resolved ticket.
+- Requirements: B2 English + one more; Stable internet; Headset setup at home
+
+## Categories
+- [Hospitality jobs](https://jobzone.pages.dev/c/hospitality.html) — 19 positions
+- [Logistics jobs](https://jobzone.pages.dev/c/logistics.html) — 12 positions
+- [Care jobs](https://jobzone.pages.dev/c/care.html) — 4 positions
+- [Cleaning jobs](https://jobzone.pages.dev/c/cleaning.html) — 5 positions
+- [Retail jobs](https://jobzone.pages.dev/c/retail.html) — 5 positions
+- [Office jobs](https://jobzone.pages.dev/c/office.html) — 3 positions
+- [Tech jobs](https://jobzone.pages.dev/c/tech.html) — 4 positions
+- [Trades jobs](https://jobzone.pages.dev/c/trades.html) — 3 positions
+- [Customer service jobs](https://jobzone.pages.dev/c/customer-service.html) — 2 positions
+- [Security jobs](https://jobzone.pages.dev/c/security.html) — 3 positions
+
+## Cities
+- [Jobs in Berlin](https://jobzone.pages.dev/city/berlin.html) — 13 positions
+- [Jobs in Hamburg](https://jobzone.pages.dev/city/hamburg.html) — 3 positions
+- [Jobs in Munich](https://jobzone.pages.dev/city/munich.html) — 2 positions
+- [Jobs in Cologne](https://jobzone.pages.dev/city/cologne.html) — 2 positions
+- [Jobs in Leipzig](https://jobzone.pages.dev/city/leipzig.html) — 2 positions
+- [Jobs in Frankfurt](https://jobzone.pages.dev/city/frankfurt.html) — 2 positions
+- [Jobs in Stuttgart](https://jobzone.pages.dev/city/stuttgart.html) — 2 positions
+- [Jobs in Düsseldorf](https://jobzone.pages.dev/city/duesseldorf.html) — 2 positions
+- [Jobs in Hanover](https://jobzone.pages.dev/city/hanover.html) — 1 positions
+- [Jobs in London](https://jobzone.pages.dev/city/london.html) — 4 positions
+- [Jobs in Paris](https://jobzone.pages.dev/city/paris.html) — 3 positions
+- [Jobs in Amsterdam](https://jobzone.pages.dev/city/amsterdam.html) — 2 positions
+- [Jobs in Brussels](https://jobzone.pages.dev/city/brussels.html) — 2 positions
+- [Jobs in Dublin](https://jobzone.pages.dev/city/dublin.html) — 1 positions
+- [Jobs in Madrid](https://jobzone.pages.dev/city/madrid.html) — 2 positions
+- [Jobs in Barcelona](https://jobzone.pages.dev/city/barcelona.html) — 2 positions
+- [Jobs in Lisbon](https://jobzone.pages.dev/city/lisbon.html) — 1 positions
+- [Jobs in Rome](https://jobzone.pages.dev/city/rome.html) — 2 positions
+- [Jobs in Milan](https://jobzone.pages.dev/city/milan.html) — 2 positions
+- [Jobs in Vienna](https://jobzone.pages.dev/city/vienna.html) — 2 positions
+- [Jobs in Prague](https://jobzone.pages.dev/city/prague.html) — 1 positions
+- [Jobs in Warsaw](https://jobzone.pages.dev/city/warsaw.html) — 1 positions
+- [Jobs in Copenhagen](https://jobzone.pages.dev/city/copenhagen.html) — 1 positions
+- [Jobs in Stockholm](https://jobzone.pages.dev/city/stockholm.html) — 1 positions
+- [Jobs in Oslo](https://jobzone.pages.dev/city/oslo.html) — 1 positions
+- [Jobs in Helsinki](https://jobzone.pages.dev/city/helsinki.html) — 1 positions
+- [Jobs in Athens](https://jobzone.pages.dev/city/athens.html) — 1 positions
+- [Jobs in Zurich](https://jobzone.pages.dev/city/zurich.html) — 1 positions
+
+## Machine-readable
+- [data/jobs.json](https://jobzone.pages.dev/data/jobs.json) — full catalog as JSON (same fields as above)
+- [sitemap.xml](https://jobzone.pages.dev/sitemap.xml)
+- JSON-LD JobPosting on every /job/*.html page
+
+## Advertising
+Featured slots: €29/week (4-week block €116), top of feed, FEATURED badge, city targeting. See [for-employers.html](https://jobzone.pages.dev/for-employers.html).

@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>JobZone — Owner Dashboard (internal)</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--line:#dfe3e8;--txt:#1c2028;--mut:#6b7280;--acc:#e0356e;--acc2:#f0762a;--ok:#0d9e6e;--warn:#d97706;--err:#dc2626}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--txt);font:15px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:12px 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top h1{font-size:18px;font-weight:800}
+.top h1 b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.badge{font-size:11px;font-weight:700;border-radius:99px;padding:3px 10px;white-space:nowrap}
+.badge.demo{background:rgba(217,119,6,.12);color:var(--warn);border:1px solid rgba(217,119,6,.35)}
+.sp{flex:1}
+.wrap{max-width:1120px;margin:0 auto;padding:18px 14px 60px}
+section{margin-bottom:26px}
+h2{font-size:16px;font-weight:800;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi .l{font-size:11.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.4px}
+.kpi .v{font-size:22px;font-weight:800;margin-top:2px}
+.kpi .s{font-size:11.5px;color:var(--mut);margin-top:2px}
+.kpi.good .v{color:var(--ok)}.kpi.warn .v{color:var(--warn)}
+.grid2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.slots{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.slot{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card)}
+.slot.sold{border-color:rgba(13,158,110,.45)}
+.slot.soon{border-color:rgba(217,119,6,.5);box-shadow:0 0 0 1px rgba(217,119,6,.15)}
+.slot .st{font-size:10.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+.slot.sold .st{color:var(--ok)}.slot.open .st{color:var(--mut)}.slot.soon .st{color:var(--warn)}
+.slot .ad{font-weight:700;font-size:15px;margin:4px 0 1px}
+.slot .meta{font-size:12px;color:var(--mut)}
+.slot .days{font-size:12px;font-weight:700;margin-top:6px}
+.slot .days.urgent{color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{color:var(--mut);text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid var(--line);padding:6px 8px}
+td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+tr:hover td{background:rgba(224,53,110,.03)}
+.tag{display:inline-block;font-size:11px;font-weight:700;border-radius:99px;padding:2px 9px}
+.tag.paid{background:rgba(13,158,110,.12);color:var(--ok)}
+.tag.pending{background:rgba(217,119,6,.12);color:var(--warn)}
+.tag.refunded{background:rgba(220,38,38,.1);color:var(--err)}
+.tag.open{background:rgba(107,114,128,.12);color:var(--mut)}
+button,select,input,textarea{font:inherit}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 14px;cursor:pointer;font-weight:600}
+.btn:hover{border-color:var(--acc)}
+.btn.primary{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;border:0}
+.btn.danger{color:var(--err);border-color:rgba(220,38,38,.4)}
+.frow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.frow select,.frow input{border:1px solid var(--line);border-radius:10px;padding:7px 10px;background:#fff}
+.formgrid{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+.formgrid input,.formgrid select,.formgrid textarea{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fff;width:100%}
+.formgrid .wide{grid-column:1/-1}
+.mut{color:var(--mut)}.small{font-size:12.5px}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
+.bar .bl{width:110px;font-size:12.5px;flex-shrink:0;text-align:right}
+.bar .bt{flex:1;background:rgba(224,53,110,.12);border-radius:6px;height:14px;overflow:hidden}
+.bar .bf{height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));border-radius:6px}
+.bar .bn{font-size:11.5px;color:var(--mut);width:26px}
+.evt{display:flex;gap:8px;font-size:12.5px;padding:5px 0;border-bottom:1px solid var(--line)}
+.evt .et{font-weight:700;white-space:nowrap}
+.evt .ed{color:var(--mut);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.evt .ee{color:var(--mut);white-space:nowrap}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#1c2028;color:#fff;padding:10px 18px;border-radius:12px;font-size:13px;opacity:0;transition:opacity .25s;z-index:9}
+.toast.on{opacity:1}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:30px;line-height:1.8}
+.foot a{color:var(--mut)}
+@media(max-width:640px){.formgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>💼 <b>JobZone</b> · Owner dashboard</h1>
+  <span class="badge demo">SANDBOX — demo data</span>
+  <span class="sp"></span>
+  <span class="small mut" id="asOf"></span>
+  <a class="btn" href="/">← Site</a>
+</div>
+<div class="wrap">
+
+<section>
+  <h2>📊 Key numbers</h2>
+  <div class="kpis" id="kpis"></div>
+</section>
+
+<div class="grid2">
+<section>
+  <h2>🎯 Banner inventory <span class="small mut" id="slotCount"></span></h2>
+  <div class="slots" id="slots"></div>
+</section>
+
+<section>
+  <h2>💶 Recent sales — quick record</h2>
+  <div class="card">
+    <form id="saleForm" class="formgrid">
+      <input id="sAdv" placeholder="Advertiser (employer / brand)" required>
+      <input id="sSlot" placeholder="Slot id, e.g. feat-berlin-2" required>
+      <select id="sType"><option value="featured">featured</option><option value="display">display</option><option value="native">native</option></select>
+      <select id="sTarget"><option value="">target (city / page)</option></select>
+      <input id="sStart" type="date" required title="start">
+      <input id="sEnd" type="date" required title="end">
+      <select id="sStatus"><option value="paid">paid</option><option value="invoice-pending">invoice-pending</option><option value="refunded">refunded</option></select>
+      <select id="sMethod"><option value="bank transfer">bank transfer</option><option value="card">card</option><option value="invoice">invoice</option><option value="other">other</option></select>
+      <input id="sAmount" type="number" min="1" step="1" placeholder="amount €" required>
+      <input id="sWeeks" type="number" min="1" value="4" title="weeks in period">
+      <textarea id="sNote" class="wide" rows="2" placeholder="note (optional)"></textarea>
+      <button class="btn primary" type="submit">＋ Record sale</button>
+    </form>
+    <p class="small mut" style="margin-top:8px">Saved to this browser (localStorage overlay) until committed to <code>data/ledger.json</code>. Use <b>Export merged JSON</b> and send it to your agent to commit.</p>
+  </div>
+</section>
+</div>
+
+<section>
+  <h2>🧾 Transactions <span class="small mut" id="txCount"></span></h2>
+  <div class="frow" style="margin-bottom:10px">
+    <select id="fStatus"><option value="">all statuses</option><option>paid</option><option>invoice-pending</option><option>refunded</option></select>
+    <input id="fAdv" placeholder="filter advertiser…">
+    <select id="fMonth"><option value="">all months</option></select>
+    <span class="sp"></span>
+    <button class="btn" id="csvBtn">⬇ CSV</button>
+    <button class="btn" id="expBtn">⬇ Export merged JSON</button>
+    <button class="btn danger" id="clearOv">Clear overlay</button>
+  </div>
+  <div class="card" style="overflow-x:auto"><table id="txTable"></table></div>
+  <p class="small" id="txTotals" style="margin-top:8px;font-weight:700"></p>
+</section>
+
+<div class="grid2">
+<section>
+  <h2>🧑‍💼 Job market</h2>
+  <div class="card" id="market"></div>
+</section>
+<section>
+  <h2>📡 Local activity <span class="small mut" id="evtCount"></span></h2>
+  <div class="card" id="events" style="max-height:340px;overflow:auto"></div>
+  <p class="small mut" style="margin-top:8px">Events from the live site in <b>this browser only</b> (no backend in sandbox). Real visitor analytics come with the production build.</p>
+</section>
+</div>
+
+<div class="foot">
+  <a href="/">JobZone</a> · <a href="/for-employers.html">Advertisers</a> · <a href="/llms.txt">llms.txt</a><br>
+  Data: <code>data/ledger.json</code> (committed) + browser overlay · Dashboard is noindex &amp; unlinked — move behind auth before launch.
+</div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TODAY = new Date(); TODAY.setHours(12,0,0,0);
+const fmtDate = iso => { if(!iso) return '—'; const d = new Date(iso+'T12:00:00'); return d.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}); };
+const daysTo = iso => { if(!iso) return null; const d = new Date(iso+'T12:00:00'); return Math.round((d-TODAY)/86400000); };
+const eur = n => '€' + Number(n||0).toLocaleString('en-GB');
+function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('on'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('on'),2600); }
+
+let LEDGER = {slots:[],transactions:[]}, JOBS = null, OVERLAY = {slots:[],transactions:[]};
+try{ OVERLAY = JSON.parse(localStorage.getItem('jz_ledger_overlay')||'{"slots":[],"transactions":[]}'); }catch(e){}
+
+async function load(){
+  try{
+    const [lr, jr] = await Promise.all([fetch('data/ledger.json',{cache:'no-store'}), fetch('data/jobs.json',{cache:'no-store'})]);
+    LEDGER = await lr.json(); JOBS = await jr.json();
+  }catch(e){ $('#kpis').innerHTML = '<div class="kpi warn"><div class="l">Error</div><div class="v">⚠</div><div class="s">'+esc(e.message)+' — open via http (file:// blocks fetch)</div></div>'; return; }
+  renderAll();
+}
+
+function merged(){
+  const slots = [...(LEDGER.slots||[])]; const tx = [...(LEDGER.transactions||[])];
+  (OVERLAY.slots||[]).forEach(s=>{ const i=slots.findIndex(x=>x.id===s.id); if(i>=0) slots[i]=Object.assign(slots[i],s); else slots.push(s); });
+  (OVERLAY.transactions||[]).forEach(t=>{ const i=tx.findIndex(x=>x.id===t.id); if(i>=0) tx[i]=Object.assign(tx[i],t); else tx.push(t); });
+  return {slots, tx};
+}
+
+function renderKpis(M){
+  const tx = M.tx;
+  const paid = tx.filter(t=>t.status==='paid');
+  const pending = tx.filter(t=>t.status==='invoice-pending');
+  const refunded = tx.filter(t=>t.status==='refunded');
+  const billed = paid.concat(pending).reduce((a,t)=>a+Number(t.amount||0),0);
+  const got = paid.reduce((a,t)=>a+Number(t.amount||0),0);
+  const sold = M.slots.filter(s=>s.status==='sold');
+  const open = M.slots.filter(s=>s.status!=='sold');
+  const active = sold.filter(s=>(daysTo(s.end)??-999)>=0);
+  const runRate = active.reduce((a,s)=>a+Number(s.rateWeek||29),0);
+  const soon = sold.map(s=>({s,d:daysTo(s.end)})).filter(x=>x.d!==null&&x.d>=0&&x.d<=14).sort((a,b)=>a.d-b.d)[0];
+  const jobs = JOBS?JOBS.jobs:[];
+  const featured = jobs.filter(j=>j.promoted).length;
+  const applies = jobs.reduce((a,j)=>a+(j.applies||0),0);
+  const thisMonth = paid.filter(t=>t.date&&t.date.slice(0,7)===TODAY.toISOString().slice(0,7)).reduce((a,t)=>a+Number(t.amount||0),0);
+  $('#asOf').textContent = 'as of ' + TODAY.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
+  $('#kpis').innerHTML = [
+    ['Billed (all-time)', eur(billed), paid.length+' paid · '+pending.length+' pending · '+(refunded.length?refunded.length+' refunded':'no refunds'), billed>0?'good':''],
+    ['Received', eur(got), 'this month: '+eur(thisMonth), ''],
+    ['Weekly run rate', eur(runRate), active.length+' active featured slots', runRate>0?'good':''],
+    ['Slots', sold.length+' sold / '+open.length+' open', M.slots.length+' total in inventory', ''],
+    ['Next renewal', soon?soon.d+' days':'—', soon?esc(soon.s.advertiser)+' · '+esc(soon.s.target):'nothing in 14 days', soon&&soon.d<=3?'warn':''],
+    ['Jobs live', jobs.length+' listings', featured+' promoted · '+applies+' applications (seed)', ''],
+  ].map(([l,v,s,cls])=>'<div class="kpi '+cls+'"><div class="l">'+esc(l)+'</div><div class="v">'+esc(v)+'</div><div class="s">'+esc(s)+'</div></div>').join('');
+}
+
+function renderSlots(M){
+  const sold = M.slots.filter(s=>s.status==='sold');
+  const soonCount = sold.filter(s=>{const d=daysTo(s.end);return d!==null&&d>=0&&d<=14;}).length;
+  $('#slotCount').textContent = M.slots.length+' slots · '+sold.length+' sold · '+soonCount+' renewals due ≤14d';
+  $('#slots').innerHTML = M.slots.map(s=>{
+    const d = daysTo(s.end);
+    const isSold = s.status==='sold';
+    const cls = !isSold?'open':(d!==null&&d>=0&&d<=14?'soon':'sold');
+    const daysTxt = !isSold?'available now':(d===null?'':(d<0?'expired '+(-d)+'d ago':(d===0?'ends today':d+'d left')));
+    return '<div class="slot '+cls+'"><div class="st">'+(isSold?'SOLD':'OPEN')+'</div>'+
+      '<div class="ad">'+esc(s.advertiser||'(open slot)')+'</div>'+
+      '<div class="meta">'+esc(s.type||'featured')+' · '+esc(s.target||'')+(s.linkedJobId?' · job '+esc(s.linkedJobId):'')+'</div>'+
+      '<div class="meta">'+(isSold?fmtDate(s.start)+' → '+fmtDate(s.end):'from '+eur(s.rateWeek||29)+'/week · '+eur((s.rateWeek||29)*(s.blockWeeks||4))+' per block')+'</div>'+
+      '<div class="days '+(isSold&&d!==null&&d>=0&&d<=3?'urgent':'')+'">'+daysTxt+(s.renewals?' · renewed ×'+s.renewals:'')+'</div></div>';
+  }).join('');
+  const targets = new Set();
+  (JOBS?JOBS.jobs:[]).forEach(j=>targets.add(j.city));
+  const sel = $('#sTarget');
+  sel.innerHTML = '<option value="">target (city / page)</option>'+[...targets].sort().map(c=>'<option>'+esc(c)+' feed</option>').join('');
+}
+
+function renderMarket(){
+  if(!JOBS){ $('#market').innerHTML='<p class="mut">no job data</p>'; return; }
+  const jobs = JOBS.jobs;
+  const byCat={}, byCity={}, byType={};
+  jobs.forEach(j=>{ byCat[j.cat]=(byCat[j.cat]||0)+1; byCity[j.city]=(byCity[j.city]||0)+1; byType[j.type]=(byType[j.type]||0)+1; });
+  const max = Math.max(...Object.values(byCat));
+  const topCities = Object.entries(byCity).sort((a,b)=>b[1]-a[1]).slice(0,10);
+  $('#market').innerHTML =
+    Object.entries(byCat).sort((a,b)=>b[1]-a[1]).map(([c,n])=>'<div class="bar"><span class="bl">'+esc(c)+'</span><span class="bt"><span class="bf" style="width:'+Math.round(n/max*100)+'%"></span></span><span class="bn">'+n+'</span></div>').join('')+
+    '<p class="small mut" style="margin:10px 0 4px"><b>Top cities</b></p>'+
+    '<div class="frow small">'+topCities.map(([c,n])=>'<span class="tag open">'+esc(c)+' · '+n+'</span>').join(' ')+
+    '<p class="small mut" style="margin:10px 0 4px"><b>Work modes</b></p>'+
+    Object.entries(byType).map(([t,n])=>'<span class="tag open">'+esc(t)+' · '+n+'</span>').join(' ')+'</div>';
+}
+
+function tag(status){ const m={paid:'paid',pending:'invoice-pending',refunded:'refunded',open:'open'}; return '<span class="tag '+esc(m[status]||status)+'">'+esc(status)+'</span>'; }
+
+function renderTx(M){
+  const fS=$('#fStatus').value, fA=($('#fAdv').value||'').toLowerCase(), fM=$('#fMonth').value;
+  let rows=[...M.tx].sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  const months=[...new Set(rows.map(t=>(t.date||'').slice(0,7)).filter(Boolean))].sort().reverse();
+  const mSel=$('#fMonth'); const cur=mSel.value;
+  mSel.innerHTML='<option value="">all months</option>'+months.map(m=>'<option value="'+m+'">'+m+'</option>').join(''); if(cur&&months.includes(cur))mSel.value=cur;
+  rows=rows.filter(t=>(!fS||t.status===fS)&&(!fA||(t.advertiser||'').toLowerCase().includes(fA))&&(!fM||((t.date||'').slice(0,7)===fM)));
+  $('#txCount').textContent = rows.length+' of '+M.tx.length+' transactions';
+  const head='<tr><th>Date</th><th>Slot</th><th>Advertiser</th><th>Amount</th><th>Period</th><th>Status</th><th>Method</th><th>Note</th></tr>';
+  $('#txTable').innerHTML = head + (rows.length?rows.map(t=>'<tr><td>'+esc(fmtDate(t.date))+'</td><td class="small">'+esc(t.slotId||'—')+'</td><td><b>'+esc(t.advertiser||'—')+'</b></td><td style="font-weight:700">'+eur(t.amount)+'</td><td class="small">'+esc(fmtDate(t.periodStart))+' → '+esc(fmtDate(t.periodEnd))+'<br><span class="mut">'+(t.periodWeeks||'?')+' wk</span></td><td>'+tag(t.status)+'</td><td class="small">'+esc(t.method||'—')+'</td><td class="small mut">'+esc(t.note||'')+'</td></tr>').join(''):'<tr><td colspan="8" class="mut" style="text-align:center;padding:18px">no transactions match</td></tr>');
+  const paid=rows.filter(t=>t.status==='paid').reduce((a,t)=>a+Number(t.amount||0),0);
+  const pend=rows.filter(t=>t.status==='invoice-pending').reduce((a,t)=>a+Number(t.amount||0),0);
+  $('#txTotals').textContent='Shown: '+eur(paid)+' received · '+eur(pend)+' pending'+(rows.length?'':' · (filtered view)');
+}
+
+function renderEvents(){
+  let ev=[]; try{ ev=JSON.parse(localStorage.getItem('jz_events')||'[]'); }catch(e){}
+  if(!Array.isArray(ev))ev=[];
+  $('#evtCount').textContent=ev.length+' events';
+  const ago=ts=>{const m=Math.round((Date.now()-ts)/60000);if(m<1)return'now';if(m<60)return m+'m';const h=Math.round(m/60);if(h<24)return h+'h';return Math.round(h/24)+'d';};
+  $('#events').innerHTML = ev.length? [...ev].reverse().slice(0,60).map(e=>'<div class="evt"><span class="et">'+esc(e.t)+'</span><span class="ed">'+esc(JSON.stringify(e.d||{}))+'</span><span class="ee">'+ago(e.ts)+'</span></div>').join('') : '<p class="mut small">No events yet. Click around the live site (job cards, tabs, ad slots) in this browser and they show up here.</p>';
+}
+
+function renderAll(){ const M=merged(); renderKpis(M); renderSlots(M); renderTx(M); renderMarket(); renderEvents(); }
+
+/* filters */
+$('#fStatus').addEventListener('change',()=>renderTx(merged()));
+$('#fAdv').addEventListener('input',()=>renderTx(merged()));
+$('#fMonth').addEventListener('change',()=>renderTx(merged()));
+
+/* CSV + exports */
+function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:type||'text/csv'}));a.download=name;a.click();URL.revokeObjectURL(a.href);}
+$('#csvBtn').addEventListener('click',()=>{
+  const M=merged();
+  const head='date,slotId,advertiser,amount,periodWeeks,periodStart,periodEnd,status,method,note\n';
+  const rows=M.tx.map(t=>[t.date,t.slotId,t.advertiser,t.amount,t.periodWeeks,t.periodStart,t.periodEnd,t.status,t.method,(t.note||'').replace(/,/g,' ')].map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');
+  download('jobzone-transactions.csv',head+rows); toast('CSV downloaded');
+});
+$('#expBtn').addEventListener('click',()=>{
+  const M=merged();
+  download('ledger-merged.json',JSON.stringify({version:LEDGER.version,updated:new Date().toISOString().slice(0,10),currency:LEDGER.currency||'EUR',rateModel:LEDGER.rateModel,slots:M.slots,transactions:M.tx},null,2),'application/json');
+  toast('Merged ledger exported — send to your agent to commit');
+});
+$('#clearOv').addEventListener('click',()=>{
+  if(confirm('Clear local overlay edits? (committed ledger.json is untouched)')){ localStorage.removeItem('jz_ledger_overlay'); OVERLAY={slots:[],transactions:[]}; renderAll(); toast('Overlay cleared'); }
+});
+
+/* record sale */
+$('#saleForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const start=$('#sStart').value,end=$('#sEnd').value;
+  if(end<start){toast('end date must be after start');return;}
+  const weeks=Math.max(1,parseInt($('#sWeeks').value)||4);
+  const amount=Math.max(1,Number($('#sAmount').value)||0);
+  const slotId=$('#sSlot').value.trim();
+  const t={id:'T-LOCAL-'+Date.now(),date:TODAY.toISOString().slice(0,10),slotId,advertiser:$('#sAdv').value.trim(),amount,periodWeeks:weeks,periodStart:start,periodEnd:end,status:$('#sStatus').value,method:$('#sMethod').value,note:$('#sNote').value.trim(),local:true};
+  let s=(OVERLAY.slots||[]).find(x=>x.id===slotId);
+  if(!s){ s={id:slotId,type:$('#sType').value,target:$('#sTarget').value||$('#sAdv').value.trim()+' feed',advertiser:$('#sAdv').value.trim(),rateWeek:Math.round(amount/weeks),status:'sold',soldDate:t.date,start,end,renewals:0,local:true}; OVERLAY.slots.push(s); }
+  else { Object.assign(s,{status:'sold',advertiser:t.advertiser,start,end,soldDate:t.date}); }
+  OVERLAY.transactions.push(t);
+  localStorage.setItem('jz_ledger_overlay',JSON.stringify(OVERLAY));
+  renderAll(); e.target.reset(); $('#sWeeks').value=4;
+  toast('Sale recorded locally — export & send to commit');
+});
+
+load();
+</script>
+</body>
+</html>

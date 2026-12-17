@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "currency": "EUR",
+  "rateModel": {
+    "featuredWeek": 29,
+    "blockWeeks": 4,
+    "blockPrice": 116,
+    "maxSlotsPerPage": 3,
+    "pricingNote": "Demo pricing - not yet live billing"
+  },
+  "slots": [
+    {
+      "id": "feat-hamburg-1",
+      "type": "featured",
+      "target": "Hamburg job feed",
+      "advertiser": "HansaLogistik",
+      "linkedJobId": "j15",
+      "rateWeek": 29,
+      "status": "sold",
+      "soldDate": "2026-11-20",
+      "start": "2026-11-23",
+      "end": "2026-12-20",
+      "renewals": 1,
+      "note": "Renewing slot - first advertiser"
+    },
+    {
+      "id": "feat-frankfurt-1",
+      "type": "featured",
+      "target": "Frankfurt job feed",
+      "advertiser": "TechCo",
+      "linkedJobId": "j19",
+      "rateWeek": 29,
+      "status": "sold",
+      "soldDate": "2026-12-01",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
+      "renewals": 0,
+      "note": ""
+    },
+    {
+      "id": "feat-duesseldorf-1",
+      "type": "featured",
+      "target": "Düsseldorf job feed",
+      "advertiser": "LogiNord",
+      "linkedJobId": "j21",
+      "rateWeek": 29,
+      "status": "sold",
+      "soldDate": "2026-12-07",
+      "start": "2026-12-07",
+      "end": "2027-01-03",
+      "renewals": 0,
+      "note": "Agency contract, payment pending"
+    },
+    {
+      "id": "feat-london-1",
+      "type": "featured",
+      "target": "London job feed",
+      "advertiser": null,
+      "linkedJobId": null,
+      "rateWeek": 29,
+      "status": "open",
+      "soldDate": null,
+      "start": null,
+      "end": null,
+      "renewals": 0,
+      "note": ""
+    },
+    {
+      "id": "feat-paris-1",
+      "type": "featured",
+      "target": "Paris job feed",
+      "advertiser": null,
+      "linkedJobId": null,
+      "rateWeek": 29,
+      "status": "open",
+      "soldDate": null,
+      "start": null,
+      "end": null,
+      "renewals": 0,
+      "note": ""
+    },
+    {
+      "id": "feat-berlin-1",
+      "type": "featured",
+      "target": "Berlin job feed",
+      "advertiser": null,
+      "linkedJobId": null,
+      "rateWeek": 29,
+      "status": "open",
+      "soldDate": null,
+      "start": null,
+      "end": null,
+      "renewals": 0,
+      "note": ""
+    },
+    {
+      "id": "feat-madrid-1",
+      "type": "featured",
+      "target": "Madrid job feed",
+      "advertiser": null,
+      "linkedJobId": null,
+      "rateWeek": 29,
+      "status": "open",
+      "soldDate": null,
+      "start": null,
+      "end": null,
+      "renewals": 0,
+      "note": ""
+    }
+  ],
+  "transactions": [
+    {
+      "id": "T-2026-0001",
+      "date": "2026-11-20",
+      "slotId": "feat-hamburg-1",
+      "advertiser": "HansaLogistik",
+      "amount": 116,
+      "periodWeeks": 4,
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-12-20",
+      "status": "paid",
+      "method": "bank transfer (demo)",
+      "note": "First featured sale - 4-week block"
+    },
+    {
+      "id": "T-2026-0002",
+      "date": "2026-12-01",
+      "slotId": "feat-frankfurt-1",
+      "advertiser": "TechCo",
+      "amount": 116,
+      "periodWeeks": 4,
+      "periodStart": "2026-12-01",
+      "periodEnd": "2026-12-28",
+      "status": "paid",
+      "method": "bank transfer (demo)",
+      "note": "First-time featured sale"
+    },
+    {
+      "id": "T-2026-0003",
+      "date": "2026-12-07",
+      "slotId": "feat-duesseldorf-1",
+      "advertiser": "LogiNord",
+      "amount": 116,
+      "periodWeeks": 4,
+      "periodStart": "2026-12-07",
+      "periodEnd": "2027-01-03",
+      "status": "invoice-pending",
+      "method": "invoice (demo)",
+      "note": "Agency contract - payment pending"
+    }
+  ]
+}
