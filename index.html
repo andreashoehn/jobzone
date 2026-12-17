@@ -3379,10 +3379,15 @@ const relayOnMsg = raw => {
   if(ID && ev.pubkey === hexOf(ID.bytes)) return; // own echo
   handleEvent(ev);
 };
+let OUTBOX = []; try{ OUTBOX = JSON.parse(localStorage.getItem('su_relay_outbox')||'[]'); }catch(e){}
 const relayPublish = (kind, tags, obj) => {
   const ev = buildEvent(kind, tags, obj);
   if(!ev) return null;
-  if(!RELAY.on){ logRelay('[relay] offline — event kept for next connect', false); return ev; }
+  if(!RELAY.on){
+    OUTBOX.push(ev); try{ localStorage.setItem('su_relay_outbox', JSON.stringify(OUTBOX.slice(-50))); }catch(e){}
+    logRelay('[relay] offline — queued for next connect ('+OUTBOX.length+' waiting)', false);
+    return ev;
+  }
   try{
     RELAY.ws.send(JSON.stringify(['EVENT', ev]));
     logRelay('[relay] → published kind ' + kind + ' · ' + ev.id.slice(0, 8) + '…');
@@ -3406,6 +3411,9 @@ const connectRelay = auto => {
     try{
       RELAY.ws.send(JSON.stringify(['SUB', 'jobzone', [{ kinds: [4001, 4002, 4003], limit: 200 }]]));
       RELAY.ws.send(JSON.stringify(['REQ', 'mine4003', [{ kinds: [4003], '#p': [hexOf(ID.bytes)], limit: 100 }]]));
+      const q = OUTBOX.splice(0);
+      q.forEach(e => { try{ RELAY.ws.send(JSON.stringify(['EVENT', e])); }catch(err){} });
+      if(q.length){ try{ localStorage.setItem('su_relay_outbox','[]'); }catch(e){} logRelay('[relay] → flushed '+q.length+' queued event(s)'); }
     }catch(e){}
     relayUI('on', 'Live · ' + url.replace('wss://', ''));
     logRelay('[relay] connected to ' + url);
