@@ -66,6 +66,8 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .mut{color:var(--mut);font-size:13.5px}
 .intent{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:99px;padding:2px 8px;color:var(--mut);margin:2px 2px 0 0}
 .vbadge{color:var(--ok);font-weight:700}
+.jcard.featured{border-color:var(--acc2);box-shadow:0 1px 10px rgba(240,118,42,.16)}
+.featTag{position:absolute;top:10px;right:10px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-size:10px;font-weight:800;letter-spacing:1.2px;padding:3px 9px;border-radius:999px}
 .likeBtn,.passBtn{width:48%;padding:9px;margin-top:10px;font-weight:600}
 .likeBtn{background:linear-gradient(90deg,var(--acc),var(--acc2));border:0;color:#fff}
 .tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;-webkit-overflow-scrolling:touch}
@@ -950,10 +952,10 @@ svg.leaflet-image-layer.leaflet-interactive path {
         </div>
       </div>
       <div>
-        <div class="adcard"><div class="adlabel">AD</div><b>The Velvet Room</b> — cocktail bar, 2 min away. First drink on us when you say what you want.<div class="report" onclick="alert('Report sent (demo) — every report gets read.')">Report ad</div></div>
-        <div class="adcard"><div class="adlabel">AD</div><b>Studio Flow</b> — wellness &amp; flexibility classes for couples.<div class="report" onclick="alert('Report sent (demo) — every report gets read.')">Report ad</div></div>
-        <div class="adcard"><div class="adlabel">AD</div><b>Adult shop Neukoelln</b> — toys, lube, accessories. Discreet packaging.<div class="report" onclick="alert('Report sent (demo) — every report gets read.')">Report ad</div></div>
-        <div class="mut">Hard cap: max 3 labeled ad slots per page. No pop-ups, no interstitials, no autoplay. Adult filter applies to ads too.</div>
+        <div class="adcard"><div class="adlabel">FEATURED</div><b>Warehouse Team Lead</b> — HansaLogistik, Hamburg · €2,800–3,300/mo. Pinned to the top of the feed — this is what a sold slot looks like.<div class="report" onclick="alert('Slot booked (demo) — featured ads go live in Phase 1.')">Book slot</div></div>
+        <div class="adcard"><div class="adlabel">FEATURED</div><b>IT Support Technician</b> — TechCo, Frankfurt · €3,100–3,600/mo. Hybrid 3/2, badge + top-of-feed placement.<div class="report" onclick="alert('Slot booked (demo) — featured ads go live in Phase 1.')">Book slot</div></div>
+        <div class="adcard"><div class="adlabel">AD</div><b>Your ad here</b> — featured job slots from €29/week: top of feed, FEATURED badge, city targeting.<div class="report" onclick="alert('Slot booked (demo) — featured ads go live in Phase 1.')">Book slot</div></div>
+        <div class="mut" data-i18n="ads.max">Max 3 labeled ad slots per page. No pop-ups, no interstitials.</div>
       </div>
     </div>
   </div>
@@ -4062,6 +4064,9 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Save','jobs.unsave':'Unsave',
     'jobs.empty':'No jobs match your filters. Widen the search — or post the job yourself.',
     'jobs.note':'Sandbox build: synthetic listings, applications and employer replies stay in this browser. Nothing is uploaded.',
+    'jobs.featured':'FEATURED',
+    'ads.slot':'Featured slot','ads.slotSub':'Top of the feed, badge, city targeting. From €29/week (demo pricing).',
+    'ads.book':'Book slot','ads.max':'Max 3 labeled ad slots per page. No pop-ups, no interstitials.',
     'jd.about':'About this job','jd.reqs':'Requirements','jd.company':'Employer','jd.langs':'Languages',
     'jd.tr':'🌐 Translate','jd.trTo':'Translate to','jd.trBusy':'Translating…','jd.trDone':'translated','jd.trFail':'Translation unavailable (quota/offline) — showing original.',
     'jd.close':'Close','jd.applyNow':'Apply now','jd.showOnMap':'📍 Show on map',
@@ -4144,7 +4149,31 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
      reqs:['Native DE + fluent EN','Deadline discipline','Portfolio of 2 samples','Availability 10–20 h/week']},
     {id:'j14', title:'Housekeeping Assistant', company:'GreenLeaf Hotels', cat:'Cleaning', city:'Berlin', km:3, type:'Full-time', salMin:3050, salMax:3350, unit:'€/mo', remote:'onsite', posted:4, applies:13, verified:true, langs:['en','de','ro','bg'],
      desc:'Sustainable hotel group, eco-certified cleaning products. Rooms, public areas, laundry. Rota system with predictable weekends off.',
-     reqs:['Detail-oriented','Experience with hotel linen standards','EU work permit','Team player']}
+     reqs:['Detail-oriented','Experience with hotel linen standards','EU work permit','Team player']},
+    {id:'j15', title:'Warehouse Team Lead', company:'HansaLogistik', cat:'Logistics', city:'Hamburg', km:0, type:'Full-time', salMin:2800, salMax:3300, unit:'€/mo', remote:'onsite', posted:1, applies:6, verified:true, langs:['de','pl','en'], promoted:true,
+     desc:'Lead a 12-person picking team in an e-commerce hub near the port. Shift planning, quality checks, forklift coordination. Team bonus on throughput.',
+     reqs:['2+ years warehouse experience','Forklift licence (RTW)','German B1','Team leadership experience']},
+    {id:'j16', title:'Night Shift Baker', company:'Bäckerei Mond', cat:'Hospitality', city:'Munich', km:2, type:'Full-time', salMin:18, salMax:20, unit:'€/h', remote:'onsite', posted:2, applies:9, verified:true, langs:['de','tr','en'],
+     desc:'Bread and pretzel production from 22:00 to 06:00 for a bakery chain with 8 locations. Warm meals, travel allowance, shift bonus.',
+     reqs:['Bakery experience or eager learner','Early shift availability','German A2+','Food hygiene certificate (HACCP)']},
+    {id:'j17', title:'Delivery Driver (van)', company:'ParcelPlus', cat:'Logistics', city:'Cologne', km:5, type:'Full-time', salMin:16.5, salMax:18.5, unit:'€/h', remote:'mobile', posted:3, applies:14, verified:false, langs:['tr','de','en'],
+     desc:'Daily van routes through Cologne city districts. Loading plan by app, 20–30 stops per shift, weekly pay, company van provided.',
+     reqs:['Category B licence','German A2+ for addresses','Smartphone','Own reliability, no agency fees']},
+    {id:'j18', title:'Care Worker (day shifts)', company:'CareBridge', cat:'Care', city:'Leipzig', km:3, type:'Part-time', salMin:17, salMax:19, unit:'€/h', remote:'onsite', posted:4, applies:8, verified:true, langs:['de','ru','uk'],
+     desc:'Daytime companionship and light housekeeping for seniors in their own apartments. Flexible 4–6 hour shifts, 2–3 days per week.',
+     reqs:['Clean criminal record (EU standard)','Patience + basic German','Willingness to take short training','EU work permit']},
+    {id:'j19', title:'IT Support Technician', company:'TechCo', cat:'Tech', city:'Frankfurt', km:7, type:'Full-time', salMin:3100, salMax:3600, unit:'€/mo', remote:'hybrid', posted:1, applies:17, verified:true, langs:['de','en','it'], promoted:true,
+     desc:'First-level support for a fintech office: hardware, accounts, onboarding laptops. Hybrid 3/2, on-call rotation 1 week in 6, free parking.',
+     reqs:['German B2 + English B2','1+ years IT support','MS 365 / Intune basics','Customer-friendly attitude']},
+    {id:'j20', title:'Retail Cashier (evenings)', company:'ModeKiez', cat:'Retail', city:'Stuttgart', km:1, type:'Part-time', salMin:15.5, salMax:16, unit:'€/h', remote:'onsite', posted:5, applies:4, verified:true, langs:['de','en','ro'],
+     desc:'Evening and Saturday shifts at a fashion store. Register, window dressing, stock checks. Free store clothing after probation.',
+     reqs:['Reliability','Evening availability','English welcome, German B1','18+']},
+    {id:'j21', title:'Forklift Driver', company:'LogiNord', cat:'Logistics', city:'Düsseldorf', km:9, type:'Agency', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:2, applies:11, verified:false, langs:['pl','de','uk'], promoted:true,
+     desc:'Counterbalance and reach-truck operation for a building-materials depot. Early shifts possible, agency contract with take-over chance after 3 months.',
+     reqs:['Forklift licence (TSC)','18+','Valid work permit in DE','Physical stamina']},
+    {id:'j22', title:'Hotel Front Desk (EN/DE)', company:'Hotel Prenzlauer', cat:'Hospitality', city:'Hanover', km:4, type:'Full-time', salMin:2900, salMax:3200, unit:'€/mo', remote:'onsite', posted:6, applies:7, verified:true, langs:['de','en','ar'],
+     desc:'Check-in/out, reservations, guest requests at a 90-room hotel near the fairground. Shift system Mon–Sat, dinner discount, city-tax included.',
+     reqs:['German B2 + English B1','1 year front-desk or reception experience','PMS software (Fidelio a plus)','Willingness for night shifts']}
   ];
   let EXTRA = []; try{ EXTRA = JSON.parse(localStorage.getItem('su_jobs_extra')||'[]'); }catch(e){}
   const allJobs = () => seedJobs.concat(EXTRA);
@@ -4171,10 +4200,11 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     });
     if(sort==='sal') list.sort((a,b)=>b.salMax-a.salMax);
     else if(sort==='km') list.sort((a,b)=>a.km-b.km);
-    else list.sort((a,b)=>a.posted-b.posted);
+    else list.sort((a,b)=>(b.promoted?1:0)-(a.promoted?1:0)||a.posted-b.posted);
     $('#jobNote').textContent = t('jobs.note');
     feed.innerHTML = list.length ? list.map(j => `
-      <div class="jcard" style="position:relative" data-id="${j.id}">
+      <div class="jcard ${j.promoted?'featured':''}" style="position:relative" data-id="${j.id}">
+        ${j.promoted?`<span class="featTag">${t('jobs.featured')}</span>`:''}
         <button class="jbk ${SAVED.includes(j.id)?'on':''}" data-save="${j.id}" title="${t(SAVED.includes(j.id)?'jobs.unsave':'jobs.save')}">🔖</button>
         <div class="jtitle">${esc(j.title)}</div>
         <div class="mut" style="font-size:13px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}</div>
