@@ -917,6 +917,15 @@ svg.leaflet-image-layer.leaflet-interactive path {
           <label for="photoFile" style="display:inline-block;margin-top:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer">+ Add photos<input id="photoFile" type="file" accept="image/*" multiple style="display:none"></label>
           <div id="myPhotoBox" style="margin-top:10px"></div>
         </div>
+        <div class="card"><b>🔗 Relay sync <span style="font-size:10.5px;color:var(--mut)">beta</span></b>
+          <div class="mut" style="font-size:12.5px;margin-top:4px">Connect to a Nostr relay to publish jobs and receive applications — from any device. Jobs &amp; applications are publicly visible on the relay; contact details only if you type them in.</div>
+          <div class="row" style="margin-top:8px;align-items:center;gap:8px">
+            <span id="relayDot" style="width:10px;height:10px;border-radius:50%;background:#8a8a96;flex:0 0 auto"></span>
+            <span id="relayState" class="mut" style="font-size:12.5px">Off</span>
+            <button class="ghost" id="relayBtn" style="width:auto;margin-left:auto">Connect</button>
+          </div>
+          <input id="relayUrls" placeholder="Relays — comma-separated wss:// URLs" style="margin-top:8px;width:100%;font-size:12px">
+        </div>
         <div class="card"><b data-i18n="me.employer">Employer profile</b>
           <div class="mut" style="margin-top:6px" data-i18n="me.empSub">Shown to candidates on applications you receive.</div>
           <input id="empFirm" placeholder="Company name" style="margin-top:8px;width:100%" data-i18n-ph="me.firmPh">
@@ -3284,6 +3293,140 @@ const hexOf = b => Array.from(b, x => x.toString(16).padStart(2,'0')).join('');
 const N = BigInt('0x' + 'fffffffffffffffffffffffffffffffebaaedce6af48a03bbfd25e8cd0364141');
 const show = id => document.querySelectorAll('.screen').forEach(s => s.classList.remove('on'));
 const logRelay = (txt, ok=true) => { const d = document.createElement('div'); d.className = ok ? 'ok' : ''; d.textContent = txt; $('#relayLog').prepend(d); };
+// ---------- Nostr relay sync (v0.5 beta) ----------
+const DEF_RELAYS = ['wss://relay.damus.io', 'wss://nos.lol', 'wss://relay.primal.net'];
+const hexB = h => new Uint8Array((h || '').match(/.{1,2}/g) || []).map(x => parseInt(x, 16));
+const RELAY = { on: false, ws: null, url: '', backoff: 2000, timer: null };
+const relayCfg = {
+  urls(){ try{ const v = JSON.parse(localStorage.getItem('su_relays') || 'null'); return (v && v.length ? v : DEF_RELAYS.slice()); }catch(e){ return DEF_RELAYS.slice(); } },
+  auto(){ try{ return localStorage.getItem('su_relayauto') !== '0'; }catch(e){ return true; } }
+};
+const relayUI = (state, extra) => {
+  const dot = $('#relayDot'), txt = $('#relayState'), btn = $('#relayBtn');
+  if(dot) dot.style.background = state === 'on' ? 'var(--ok)' : state === 'busy' ? '#e9a23b' : state === 'err' ? 'var(--acc)' : '#8a8a96';
+  if(txt) txt.textContent = extra !== undefined ? extra : (state === 'on' ? 'Live · ' + RELAY.url.replace('wss://', '') : state === 'busy' ? 'Connecting…' : state === 'err' ? 'Offline — tap to retry' : 'Off');
+  if(btn) btn.textContent = RELAY.on ? 'Disconnect' : 'Connect';
+};
+const evCanon = ev => JSON.stringify([0, ev.pubkey, ev.created_at, ev.kind, ev.tags, ev.content]);
+const signEvent = ev => {
+  const idb = sha256(enc.encode(evCanon(ev)));
+  ev.id = hexOf(idb);
+  ev.sig = hexOf(schnorrSign(idb, ID.sk));
+  return ev;
+};
+const buildEvent = (kind, tags, obj) => {
+  if(!ID) return null;
+  const ev = { pubkey: hexOf(ID.bytes), created_at: Math.floor(Date.now() / 1000), kind, tags, content: typeof obj === 'string' ? obj : JSON.stringify(obj) };
+  return signEvent(ev);
+};
+const verifyEvent = ev => {
+  try{
+    if(!ev || !ev.id || !ev.sig || !ev.pubkey) return false;
+    const idb = sha256(enc.encode(evCanon(ev)));
+    if(hexOf(idb) !== ev.id) return false;
+    return schnorrVerify(hexB(ev.sig), idb, hexB(ev.pubkey));
+  }catch(e){ return false; }
+};
+const seenIds = new Set();
+const handleEvent = ev => {
+  let c = {};
+  try{ c = JSON.parse(ev.content); }catch(e){ return; }
+  const me = ID ? hexOf(ID.bytes) : '';
+  if(ev.kind === 4001){ // job posting from someone else
+    if(!c.slug || !c.title || jobById(c.slug)) return;
+    REMOTE.push(Object.assign({}, c, { id: c.slug, remote: true, applies: 0 }));
+    try{ localStorage.setItem('su_jobs_remote', JSON.stringify(REMOTE.slice(-200))); }catch(e){}
+    logRelay('[relay] ← new job: ' + c.title + ' @ ' + (c.company || '?') + ' (' + (c.city || '?') + ')');
+    try{ renderJobs(); }catch(e){}
+  } else if(ev.kind === 4002){ // application for my job
+    if(!c.employerPub || c.employerPub !== me) return;
+    if(!jobById(c.slug)){
+      EXTRA.push({ id: c.slug, title: c.title || 'Posted job', company: c.company || '', city: c.city || '', cat: 'other', type: 'onsite', salMin: 0, salMax: 0, unit: '€', remote: 'onsite', posted: 0, applies: 0, verified: false, langs: [], desc: '', reqs: [], stub: true });
+      try{ localStorage.setItem('su_jobs_extra', JSON.stringify(EXTRA)); }catch(e){}
+    }
+    APPLIED[c.slug] = { name: c.name || 'Applicant', contact: '', msg: c.msg || '', lang: c.lang || 'en', sentAt: (ev.created_at || 0) * 1000, cv: null, status: 'new', replies: [], via: 'relay', replyPub: ev.pubkey };
+    saveSets();
+    logRelay('[relay] ← application for ' + (c.title || '?') + ' from ' + (c.name || '?'));
+    try{ renderInbox(); renderApps(); }catch(e){}
+  } else if(ev.kind === 4003){ // employer reply to me
+    if(!c.toPub || c.toPub !== me) return;
+    const a = APPLIED[c.slug];
+    if(!a) return;
+    a.replies = a.replies || [];
+    a.replies.push({ who: 'employer', text: c.text || '', at: (ev.created_at || 0) * 1000 });
+    if(c.status && c.status !== a.status) a.status = c.status;
+    saveSets();
+    logRelay('[relay] ← reply from employer' + (c.status ? ' [' + c.status + ']' : '') + ': "' + (c.text || '').slice(0, 40) + '”');
+    try{ renderInbox(); renderApps(); }catch(e){}
+  }
+};
+const relayOnMsg = raw => {
+  let m;
+  try{ m = JSON.parse(raw); }catch(e){ return; }
+  if(!Array.isArray(m) || m[0] !== 'EVENT') return;
+  const ev = m[1];
+  if(!verifyEvent(ev) || seenIds.has(ev.id)) return;
+  seenIds.add(ev.id);
+  if(ID && ev.pubkey === hexOf(ID.bytes)) return; // own echo
+  handleEvent(ev);
+};
+const relayPublish = (kind, tags, obj) => {
+  const ev = buildEvent(kind, tags, obj);
+  if(!ev) return null;
+  if(!RELAY.on){ logRelay('[relay] offline — event kept for next connect', false); return ev; }
+  try{
+    RELAY.ws.send(JSON.stringify(['EVENT', ev]));
+    logRelay('[relay] → published kind ' + kind + ' · ' + ev.id.slice(0, 8) + '…');
+  }catch(e){ logRelay('[relay] publish failed: ' + e.message, false); }
+  return ev;
+};
+const publishJob = j => relayPublish(4001, [['d', j.city || ''], ['t', j.cat || '']], { slug: j.id, title: j.title, company: j.company, city: j.city, cat: j.cat, type: j.type, salMin: j.salMin, salMax: j.salMax, unit: j.unit, remote: j.remote, langs: j.langs, desc: (j.desc || '').slice(0, 600), reqs: j.reqs, employerPub: ID ? hexOf(ID.bytes) : '' });
+const publishApp = (j, a) => relayPublish(4002, [['e', j.id]].concat(j.employerPub ? [['p', j.employerPub]] : []), { slug: j.id, title: j.title, company: j.company, city: j.city, name: a.name, msg: (a.msg || '').slice(0, 400), lang: a.lang, employerPub: j.employerPub || '' });
+const publishReply = (j, a, status, text) => relayPublish(4003, [['e', j.id]].concat(a.replyPub ? [['p', a.replyPub]] : []), { slug: j.id, toPub: a.replyPub || '', status: status || '', text: text || '' });
+const connectRelay = auto => {
+  if(RELAY.on || !ID) return;
+  const urls = relayCfg.urls();
+  if(!urls.length){ relayUI('err', 'No relay URL configured'); return; }
+  relayUI('busy', 'Connecting…');
+  const url = urls[Math.floor(Math.random() * urls.length)];
+  try{ RELAY.ws = new WebSocket(url); }catch(e){ relayUI('err', 'Bad relay URL'); return; }
+  RELAY.url = url;
+  RELAY.ws.onopen = () => {
+    RELAY.on = true;
+    RELAY.backoff = 2000;
+    try{
+      RELAY.ws.send(JSON.stringify(['SUB', 'jobzone', [{ kinds: [4001, 4002, 4003], limit: 200 }]]));
+      RELAY.ws.send(JSON.stringify(['REQ', 'mine4003', [{ kinds: [4003], '#p': [hexOf(ID.bytes)], limit: 100 }]]));
+    }catch(e){}
+    relayUI('on', 'Live · ' + url.replace('wss://', ''));
+    logRelay('[relay] connected to ' + url);
+  };
+  RELAY.ws.onmessage = e => relayOnMsg(e.data);
+  RELAY.ws.onclose = () => {
+    RELAY.on = false;
+    if(auto && RELAY.backoff < 60000){
+      RELAY.timer = setTimeout(() => { RELAY.backoff = Math.min(RELAY.backoff * 2, 60000); connectRelay(auto); }, RELAY.backoff);
+      relayUI('busy', 'Disconnected — retrying…');
+    } else relayUI('err', 'Offline — tap to retry');
+  };
+  RELAY.ws.onerror = () => relayUI('err', 'Connection error');
+};
+const disconnectRelay = () => {
+  if(RELAY.timer) clearTimeout(RELAY.timer);
+  RELAY.on = false;
+  try{ if(RELAY.ws) RELAY.ws.close(); }catch(e){}
+  relayUI('', 'Off');
+};
+if($('#relayBtn')) $('#relayBtn').onclick = () => { RELAY.on ? disconnectRelay() : connectRelay(false); };
+if($('#relayUrls')) {
+  $('#relayUrls').value = relayCfg.urls().join(', ');
+  $('#relayUrls').onchange = () => {
+    const v = $('#relayUrls').value.split(',').map(s => s.trim()).filter(s => /^wss:\/\//.test(s));
+    if(v.length) localStorage.setItem('su_relays', JSON.stringify(v));
+    logRelay('[relay] relay list updated (' + v.length + ')');
+  };
+}
+
 // last-resort guards: unexpected async errors are logged to the relay instead of crashing the page
 window.addEventListener('unhandledrejection', e => { try { logRelay('[guard] unhandled rejection contained: ' + String((e && e.reason && e.reason.message) || (e && e.reason) || 'unknown'), false); } catch(_){} e.preventDefault(); });
 
@@ -3449,7 +3592,7 @@ $('#importBtn') && ($('#importBtn').onclick = () => {
 });
 
 // ---------- navigation ----------
-function goApp(){ renderID(); selfTest(); renderMyPhotos(); }
+function goApp(){ renderID(); selfTest(); renderMyPhotos(); try{ if(relayCfg.auto()) connectRelay(true); }catch(e){} }
 const RELOC_LABEL = {'none':'Not open to relocate','50km':'Open to relocate — within 50 km','country':'Open to relocate — within country','abroad':'Open to relocate — abroad'};
 function renderMe(){
   const pr = JSON.parse(localStorage.getItem('su_profile')||'null'); if(!pr) return '<div class="mut">no profile</div>';
@@ -3939,7 +4082,8 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
      reqs:['German B2 + English B1','1 year front-desk or reception experience','PMS software (Fidelio a plus)','Willingness for night shifts']}
   ];
   let EXTRA = []; try{ EXTRA = JSON.parse(localStorage.getItem('su_jobs_extra')||'[]'); }catch(e){}
-  const allJobs = () => seedJobs.concat(EXTRA);
+  let REMOTE = []; try{ REMOTE = JSON.parse(localStorage.getItem('su_jobs_remote')||'[]'); }catch(e){}
+  const allJobs = () => seedJobs.concat(EXTRA, REMOTE);
   const jobById = id => allJobs().find(j => j.id===id);
   let SAVED = []; try{ SAVED = JSON.parse(localStorage.getItem('su_saved')||'[]'); }catch(e){}
   let APPLIED = {}; try{ APPLIED = JSON.parse(localStorage.getItem('su_applied')||'{}'); }catch(e){}
@@ -4111,6 +4255,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
       }
       APPLIED[j.id] = {name, contact:$('#apContact').value.trim(), msg, lang:from, sentAt:Date.now(), cv, status:'new', replies:[]};
       saveSets();
+      if(ID){ APPLIED[j.id].replyPub = hexOf(ID.bytes); try{ publishApp(j, APPLIED[j.id]); }catch(e){} }
       const log = (typeof logRelay === 'function') ? logRelay : (()=>{});
       log('[job] application → ' + j.company + ' · ' + j.title + (note? ' · '+note : ''));
       $('#apMsgBox').textContent = t('ap.sent') + (note? ' '+note : '');
@@ -4158,7 +4303,8 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
         salMin:min, salMax:max||min, unit:$('#pjUnit').value, remote:'onsite', posted:0, applies:0, verified:false, langs,
         desc, reqs:[]});
       try{ localStorage.setItem('su_jobs_extra', JSON.stringify(EXTRA)); }catch(e){}
-      if(typeof logRelay === 'function') logRelay('[job] published: ' + title + ' @ ' + firm + ' (sandbox, local only)');
+      if(typeof logRelay === 'function') logRelay('[job] published: ' + title + ' @ ' + firm + (RELAY.on ? ' → relay ✓' : ' (sandbox, local only)'));
+      try{ publishJob(EXTRA[EXTRA.length - 1]); }catch(e){}
       $('#postModal').classList.remove('on');
       renderJobs();
     };
@@ -4225,9 +4371,9 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
         + '<div class="row" style="margin-top:8px;gap:6px"><input class="ibIn" data-id="' + id + '" placeholder="' + esc(t('ib.replyTo')) + '" style="flex:1"><button class="ghost ibSend" data-id="' + id + '" style="width:auto">➤</button></div>'
         + '</div></div>';
     }).join('');
-    box.querySelectorAll('.ibSl').forEach(b => b.addEventListener('click', () => { const a=APPLIED[b.dataset.id]; if(!a) return; a.status='shortlisted'; saveSets(); renderInbox(); renderApps(); }));
-    box.querySelectorAll('.ibRj').forEach(b => b.addEventListener('click', () => { const a=APPLIED[b.dataset.id]; if(!a) return; a.status='rejected'; saveSets(); renderInbox(); renderApps(); }));
-    box.querySelectorAll('.ibSend').forEach(b => b.addEventListener('click', () => { const a=APPLIED[b.dataset.id]; if(!a) return; const inp=box.querySelector('.ibIn[data-id="'+b.dataset.id+'"]'); const txt=((inp&&inp.value)||'').trim(); if(!txt) return; a.replies=a.replies||[]; a.replies.push({who:'employer', text:txt, at:Date.now()}); inp.value=''; saveSets(); renderInbox(); renderApps(); }));
+    box.querySelectorAll('.ibSl').forEach(b => b.addEventListener('click', () => { const a=APPLIED[b.dataset.id]; if(!a) return; a.status='shortlisted'; saveSets(); try{ const jj=jobById(b.dataset.id); if(jj) publishReply(jj, a, 'shortlisted', ''); }catch(e){} renderInbox(); renderApps(); }));
+    box.querySelectorAll('.ibRj').forEach(b => b.addEventListener('click', () => { const a=APPLIED[b.dataset.id]; if(!a) return; a.status='rejected'; saveSets(); try{ const jj=jobById(b.dataset.id); if(jj) publishReply(jj, a, 'rejected', ''); }catch(e){} renderInbox(); renderApps(); }));
+    box.querySelectorAll('.ibSend').forEach(b => b.addEventListener('click', () => { const a=APPLIED[b.dataset.id]; if(!a) return; const inp=box.querySelector('.ibIn[data-id="'+b.dataset.id+'"]'); const txt=((inp&&inp.value)||'').trim(); if(!txt) return; a.replies=a.replies||[]; a.replies.push({who:'employer', text:txt, at:Date.now()}); inp.value=''; saveSets(); try{ const jj=jobById(b.dataset.id); if(jj) publishReply(jj, a, a.status, txt); }catch(e){} renderInbox(); renderApps(); }));
   }
   function initEmployerProfile(){
     const btn = document.getElementById('empSave');
