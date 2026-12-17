@@ -1,0 +1,10 @@
+# JobZone
+
+JobZone is a free job board: verified employers, transparent salaries, automatic translation (apply in your own language), and a live job map.
+
+- Single-page app at /: jobs feed, applications, employer inbox, job map, multilingual UI (19 languages via MyMemory)
+- Jobs data and applications live in browser localStorage (sandbox build)
+- Employer flow: post a job -> receive applications -> shortlist/reject/reply; candidates can attach a CV
+- Map: city search, status-colored pins, clustering, photo avatars at street zoom
+
+No login required to browse. No data leaves the browser.
