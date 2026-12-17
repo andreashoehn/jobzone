@@ -3422,8 +3422,6 @@ $('#signupBtn').onclick = () => {
   if(ID){ $('#genBtn').textContent = 'Restore my saved identity'; }
 };
 $('#genBtn').onclick = () => { if(!ID) genIdentity(); goApp(); show(); $('#v-app').classList.add('on'); };
-// restore saved date of birth on reload so the age stays in sync
-if($('#dob') && localStorage.getItem('su_dob')){ $('#dob').value = localStorage.getItem('su_dob'); $('#dob').dispatchEvent(new Event('change')); }
 document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
   document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
   document.querySelectorAll('.pane').forEach(x=>x.classList.remove('on'));
