@@ -865,12 +865,12 @@ svg.leaflet-image-layer.leaflet-interactive path {
       <label class="chk" style="white-space:nowrap"><input type="checkbox" id="jobSavedOnly" data-i18n-ph="jobs.savedOnly"> Saved only</label>
       <label class="chk" style="white-space:nowrap"><input type="checkbox" id="jobRelocOnly"> 🌍 Relocation OK only</label>
       <label class="chk" style="white-space:nowrap">Scope: <select id="jobScope" style="margin-left:4px">
-        <option value="100" selected>Nearby ≤ 100 km</option>
+        <option value="any" selected>Anywhere · Worldwide</option>
+        <option value="europe">Elsewhere · Europe</option>
+        <option value="country">Elsewhere · same country</option>
+        <option value="100">Nearby ≤ 100 km</option>
         <option value="25">Nearby ≤ 25 km</option>
         <option value="5">Nearby ≤ 5 km</option>
-        <option value="country">Elsewhere · same country</option>
-        <option value="europe">Elsewhere · Europe</option>
-        <option value="any">Elsewhere · anywhere</option>
       </select></label>
     </div>
     <div id="jobFeed" class="grid"></div>
@@ -3883,7 +3883,7 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
     tileLayer.on('tileerror', ()=>{ document.getElementById('mapNote').textContent='Tiles blocked by this provider (referer/rate-limit policy) or offline — markers and search still work. Try the other provider.'; });
   }
   function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-  function __scopeOK(j){ const el=document.getElementById('jobScope'); const sv=(el&&el.value)||'100'; if(sv==='country'||sv==='europe'||sv==='any') return true; const n=+sv; return n?((j.km||0)<=n):true; }
+  function __scopeOK(j){ const el=document.getElementById('jobScope'); const sv=(el&&el.value)||'any'; if(sv==='country'||sv==='europe'||sv==='any') return true; const n=+sv; return n?((j.km||0)<=n):true; }
   function visibleJobs(){
     const list = window.__JOBS ? window.__JOBS() : [];
     return list.filter(p => {
@@ -4370,11 +4370,11 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
       if(city && j.city!==city) return false;
       if($('#jobSavedOnly').checked && !SAVED.includes(j.id)) return false;
       if(($('#jobRelocOnly')||{}).checked && !j.reloc) return false;
-      const scF = ($('#jobScope')||{}).value || '100';
+      const scF = ($('#jobScope')||{}).value || 'any';
       if(scF!=='country' && scF!=='europe' && scF!=='any' && (j.km||0) > (+scF)) return false;
       return true;
     });
-    const scv = ($('#jobScope')||{}).value || '100';
+    const scv = ($('#jobScope')||{}).value || 'any';
     const elsewhere = scv==='country'||scv==='europe'||scv==='any';
     if(elsewhere && sort!=='km' && sort!=='sal') list.sort((a,b)=>(b.reloc?1:0)-(a.reloc?1:0)||a.km-b.km);
     else if(sort==='sal') list.sort((a,b)=>b.salMax-a.salMax);
