@@ -102,6 +102,14 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .jbk{position:absolute;top:10px;right:10px;background:transparent;border:0;cursor:pointer;font-size:17px;color:var(--mut);padding:4px}
 .jbk.on{color:var(--acc)}
 .jchip{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:99px;padding:2px 8px;color:var(--mut);margin:2px 2px 0 0}
+.relocBadge{color:#0f766e;font-weight:700;white-space:nowrap}
+.scopeSeg{display:flex;gap:2px;background:#eef2f7;border-radius:10px;padding:3px;flex:0 0 auto}
+.scopeSeg button{border:0;background:transparent;font-size:12px;font-weight:600;color:var(--mut);padding:5px 10px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.scopeSeg button.on{background:#fff;color:var(--acc);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.relocRow{margin-top:10px}
+.relocRow label{display:block;font-weight:600;margin-bottom:4px}
+.VisaRow{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:13px}
+.VisaRow input{width:auto;margin:0}
 .jchip.hi{border-color:var(--acc);color:var(--acc)}
 .jdsec{margin-top:12px}
 .jdsec h4{margin:0 0 6px;font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.6px}
@@ -850,6 +858,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
       <select id="jobCity"></select>
       <select id="jobSort"></select>
       <label class="chk" style="white-space:nowrap"><input type="checkbox" id="jobSavedOnly" data-i18n-ph="jobs.savedOnly"> Saved only</label>
+      <label class="chk" style="white-space:nowrap"><input type="checkbox" id="jobRelocOnly"> 🌍 Relocation OK only</label>
     </div>
     <div id="jobFeed" class="grid"></div>
     <div id="jobNote" class="mut" style="margin-top:10px"></div>
@@ -877,6 +886,10 @@ svg.leaflet-image-layer.leaflet-interactive path {
     <div class="mapWrap">
       <div id="leafletMap" style="height:520px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#f2f4f7"></div>
       <div class="mapSearchBar">
+        <div class="scopeSeg" id="mapScope" role="group" aria-label="Search scope">
+          <button type="button" data-s="nearby" class="on" title="Jobs near your position">📍 Nearby</button>
+          <button type="button" data-s="elsewhere" title="Search anywhere — country or Europe">🌍 Elsewhere</button>
+        </div>
         <span class="icon">🔍</span>
         <input id="mapSearch" placeholder="Search by city — e.g. Berlin" autocomplete="off">
         <button id="mapFilterBtn" title="Quick filters">⚙</button>
@@ -964,6 +977,11 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <div class="chips" id="ewant"><button type="button" class="chip" data-v="Full-time">Full-time</button><button type="button" class="chip" data-v="Part-time">Part-time</button><button type="button" class="chip" data-v="Freelance">Freelance</button><button type="button" class="chip" data-v="Agency">Agency</button></div>
   <label style="margin-top:10px">What can you do? (multi-select)</label>
   <div class="chips" id="eintent"><button type="button" class="chip" data-v="Trades">Trades</button><button type="button" class="chip" data-v="Hospitality">Hospitality</button><button type="button" class="chip" data-v="Care">Care</button><button type="button" class="chip" data-v="Cleaning">Cleaning</button><button type="button" class="chip" data-v="Security">Security</button><button type="button" class="chip" data-v="Retail">Retail</button><button type="button" class="chip" data-v="Office">Office</button><button type="button" class="chip" data-v="Tech">Tech</button><button type="button" class="chip" data-v="Customer service">Customer service</button></div>
+  <div class="relocRow">
+    <label>Open to relocate</label>
+    <div class="chips" id="ereloc"><button type="button" class="chip" data-v="none">Not open</button><button type="button" class="chip" data-v="50km">Within 50 km</button><button type="button" class="chip" data-v="country">Within country</button><button type="button" class="chip" data-v="abroad">Abroad</button></div>
+    <div class="VisaRow"><input type="checkbox" id="ervis"><label for="ervis" style="font-weight:400;margin:0">I need visa sponsorship</label></div>
+  </div>
   <div class="row" style="margin-top:14px"><button id="editSave" class="primary" style="flex:1">Save</button><button id="editCancel" class="ghost">Cancel</button></div>
 </div></div>
 
@@ -3367,7 +3385,9 @@ function openEdit(){
   chipGroups.ewho = new Set(pr.who ? [pr.who] : []);
   chipGroups.ewant = new Set(pr.want ? [pr.want] : []);
   chipGroups.eintent = new Set(pr.intents || []);
-  [['ewho', chipGroups.ewho], ['ewant', chipGroups.ewant], ['eintent', chipGroups.eintent]].forEach(([id, sel]) => {
+  chipGroups.ereloc = new Set([pr.reloc || 'none']);
+  const vs = document.getElementById('ervis'); if(vs) vs.checked = !!pr.visa;
+  [['ewho', chipGroups.ewho], ['ewant', chipGroups.ewant], ['eintent', chipGroups.eintent], ['ereloc', chipGroups.ereloc]].forEach(([id, sel]) => {
     document.querySelectorAll('#' + id + ' .chip').forEach(c => c.classList.toggle('sel', sel.has(c.dataset.v)));
   });
   $('#editModal').classList.add('on');
@@ -3377,11 +3397,11 @@ $('#editSave') && ($('#editSave').onclick = () => {
   const name = $('#edname').value.trim();
   if(!name){ alert('Display name is required.'); return; }
   if(!chipGroups.ewho.size || !chipGroups.ewant.size || !chipGroups.eintent.size){ alert('Pick who you are, arrangement, and at least one skill.'); return; }
-  Object.assign(pr, { name, city: $('#edcity').value.trim(), who: [...chipGroups.ewho][0], want: [...chipGroups.ewant][0], intents: [...chipGroups.eintent] });
+  Object.assign(pr, { name, city: $('#edcity').value.trim(), who: [...chipGroups.ewho][0], want: [...chipGroups.ewant][0], intents: [...chipGroups.eintent], reloc: [...(chipGroups.ereloc || ['none'])][0], visa: !!(document.getElementById('ervis')||{}).checked });
   localStorage.setItem('su_profile', JSON.stringify(pr));
   $('#editModal').classList.remove('on');
-  renderID(); renderMe();
-  logRelay('[profile] updated — ' + name + (pr.city ? ', ' + pr.city : ''));
+  renderID(); renderMe(); renderJobs();
+  logRelay('[profile] updated — ' + name + (pr.city ? ', ' + pr.city : '') + (pr.reloc && pr.reloc!=='none' ? ' · open to relocate: ' + ({'50km':'within 50 km','country':'within country','abroad':'abroad'}[pr.reloc]||pr.reloc) + (pr.visa?' (needs sponsorship)':'') : ''));
 });
 $('#editCancel') && ($('#editCancel').onclick = () => $('#editModal').classList.remove('on'));
 $('#editProfBtn') && ($('#editProfBtn').onclick = openEdit);
@@ -3407,10 +3427,12 @@ $('#importBtn') && ($('#importBtn').onclick = () => {
 
 // ---------- navigation ----------
 function goApp(){ renderID(); selfTest(); renderMyPhotos(); }
+const RELOC_LABEL = {'none':'Not open to relocate','50km':'Open to relocate — within 50 km','country':'Open to relocate — within country','abroad':'Open to relocate — abroad'};
 function renderMe(){
   const pr = JSON.parse(localStorage.getItem('su_profile')||'null'); if(!pr) return '<div class="mut">no profile</div>';
   const chips = (pr.intents||[]).map(x=>`<span class="intent">${esc(x)}</span>`).join('');
-  return `<b>${esc(pr.name||'—')}</b> · ${esc(pr.city||'?')}${pr.who?`<div class="mut" style="margin-top:2px">${esc(pr.who)} · ${esc(pr.want||'')}</div>`:''}${chips?`<div style="margin-top:6px">${chips}</div>`:''}`;
+  const rel = pr.reloc && pr.reloc!=='none' ? `<div class="relocBadge" style="margin-top:6px">🌍 ${esc(RELOC_LABEL[pr.reloc]||pr.reloc)}${pr.visa?' · needs visa sponsorship':''}</div>` : '';
+  return `<b>${esc(pr.name||'—')}</b> · ${esc(pr.city||'?')}${pr.who?`<div class="mut" style="margin-top:2px">${esc(pr.who)} · ${esc(pr.want||'')}</div>`:''}${chips?`<div style="margin-top:6px">${chips}</div>`:''}${rel}`;
 }
 
 $('#enterBtn').onclick = () => { show(); $('#v-signup').classList.add('on'); };
@@ -3472,6 +3494,8 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
 .mapSearchBar input{flex:1;border:none;outline:none;background:transparent;color:#17181d;font-size:14px;min-width:0}
 .mapSearchBar button{border:none;background:#f1f2f4;width:32px;height:30px;border-radius:8px;cursor:pointer;font-size:15px;color:#444}
 .mapSearchBar button:hover{background:#e4e5e9}
+.mapSearchBar .scopeSeg button{width:auto;height:auto;padding:5px 10px;border-radius:8px;font-size:12px;background:transparent;color:var(--mut)}
+.mapSearchBar .scopeSeg button.on{background:#fff;color:var(--acc);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .mapFilterPanel{position:absolute;top:58px;left:12px;z-index:1000;width:250px;background:rgba(255,255,255,.97);border-radius:12px;padding:12px 14px;box-shadow:0 6px 20px rgba(0,0,0,.3);color:#17181d}
 .mapFilterPanel input{background:#fff;color:#17181d;border:1px solid #ccd;border-radius:6px;padding:5px 7px;width:100%;font-size:13px}
 .mapFilterPanel .chip{background:#eef0f4;color:#333;border:1px solid #d8dae2;cursor:pointer;border-radius:999px;padding:4px 10px;font-size:12px;display:inline-block;margin:2px 3px 0 0}
@@ -3579,7 +3603,9 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
       + '<div class="jAvatar" style="background:' + catColor(p) + '">' + escInitial(p) + '</div>'
       + '<div><b>' + escapeHtml(p.title||p.name||'Job') + '</b><div class="mut">' + escapeHtml(p.company||'') + (p.verified ? ' · <span style="color:#16a34a;font-weight:700">✓ verified</span>' : '') + '</div>'
       + '<div class="mut">' + escapeHtml(p.city||'') + ' · ~' + km + ' km</div>'
-      + '<div class="mut" style="color:#0f766e;font-weight:600">' + escSal(p) + '</div></div></div>'
+      + '<div class="mut" style="color:#0f766e;font-weight:600">' + escSal(p) + '</div>'
+      + (p.reloc ? '<div class="relocBadge" style="margin-top:2px">🌍 relocation package · accepts abroad applicants</div>' : '')
+      + '</div></div>'
       + '<div style="margin-top:8px">' + (p.langs||[]).map(i => '<span class="intent">' + escapeHtml(i) + '</span>').join('') + '</div>'
       + '<button class="primary" style="width:100%;margin-top:9px;padding:9px" onclick="window.__openJob(\'' + p.id + '\')">View job →</button></div>';
   }
@@ -3682,7 +3708,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
   async function searchCity(q){
     q = (q||'').trim(); if(!q) return;
     const key = q.toLowerCase();
-    for(const ck of Object.keys(CITY_COORDS)){ if(ck.startsWith(key)){ map.setView(CITY_COORDS[ck], 12); renderMarkers(); document.getElementById('mapNote').textContent = 'Centered on ' + q + '. ' + visibleJobs().length + ' jobs nearby.'; return; } }
+    for(const ck of Object.keys(CITY_COORDS)){ if(ck.startsWith(key)){ map.setView(CITY_COORDS[ck], 12); renderMarkers(); document.getElementById('mapNote').textContent = 'Centered on ' + q + '. ' + visibleJobs().length + ' jobs ' + (SCOPE==='elsewhere'?'listed in this area.':SCOPE==='nearby'?'nearby.':'in this area.'); return; } }
     try{
       const r = await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&q='+encodeURIComponent(q));
       const j = await r.json();
@@ -3703,6 +3729,27 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     }, err=>{ document.getElementById('mapNote').textContent = 'Location denied or unavailable ('+err.code+'). Map stays centered on Berlin.'; });
   }
   document.getElementById('mapSearch').addEventListener('keydown', e=>{ if(e.key==='Enter') searchCity(e.target.value); });
+
+  // ---- scope: Nearby vs Elsewhere ----
+  let SCOPE = 'nearby', nearbyView = null;
+  function setScope(s){
+    if(!map) return;
+    SCOPE = s;
+    document.querySelectorAll('#mapScope button').forEach(b => b.classList.toggle('on', b.dataset.s === s));
+    const inp = document.getElementById('mapSearch');
+    if(s === 'elsewhere'){
+      nearbyView = { c: map.getCenter(), z: map.getZoom() };
+      map.setView([51.2, 8.6], 5);
+      inp.placeholder = 'Search anywhere — city or country, e.g. Warsaw, Milan…';
+      document.getElementById('mapNote').textContent = 'Elsewhere mode: listings across Europe — search a city, or pan the map. Distances are from each job’s own location.';
+    } else {
+      inp.placeholder = 'Search by city — e.g. Berlin';
+      if(nearbyView) map.setView(nearbyView.c, nearbyView.z);
+      document.getElementById('mapNote').textContent = 'Nearby mode: distances measured from your position.';
+    }
+    renderMarkers();
+  }
+  document.querySelectorAll('#mapScope button').forEach(b => { b.addEventListener('click', () => setScope(b.dataset.s)); });
   document.getElementById('mapFilterBtn').addEventListener('click', ()=>{
     const p = document.getElementById('mapFilterPanel');
     p.style.display = p.style.display === 'none' ? 'block' : 'none';
@@ -3813,7 +3860,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     {id:'j4', title:'Hotel Cleaner', company:'Hotel Prenzlauer', cat:'Cleaning', city:'Berlin', km:1, type:'Full-time', salMin:3000, salMax:3400, unit:'€/mo', remote:'onsite', posted:1, applies:15, verified:true, langs:['de','en','bg'],
      desc:'Daily room turnover for a 60-room boutique hotel. Linen, bathrooms, vacuuming. Free breakfast, clean uniform provided, fixed schedule Mon–Fri.',
      reqs:['Attention to detail','Physically fit','Guest-facing attitude a plus','No agency fees — direct contract']},
-    {id:'j5', title:'Warehouse Picker', company:'LogiNord', cat:'Logistics', city:'Hamburg', km:165, type:'Agency', salMin:15, salMax:17, unit:'€/h', remote:'onsite', posted:2, applies:9, verified:false, langs:['pl','de','en'],
+    {id:'j5', title:'Warehouse Picker', company:'LogiNord', cat:'Logistics', city:'Hamburg', km:165, type:'Agency', salMin:15, salMax:17, unit:'€/h', remote:'onsite', posted:2, applies:9, verified:false, reloc:true, langs:['pl','de','en'],
      desc:'Picking, packing and labelling for an e-commerce fulfilment centre. Agency contract, possible take-over after 6 months. Free shuttle from Altona.',
      reqs:['18+','Valid work permit in DE','Scan-scanner handling','Staying on your feet for shifts']},
     {id:'j6', title:'Retail Associate', company:'ModeKiez', cat:'Retail', city:'Berlin', km:1, type:'Part-time', salMin:16.5, salMax:16.5, unit:'€/h', remote:'onsite', posted:4, applies:6, verified:true, langs:['en','de','tr'],
@@ -3825,7 +3872,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     {id:'j8', title:'Junior Web Developer', company:'StartupKiez', cat:'Tech', city:'Berlin', km:2, type:'Full-time', salMin:2400, salMax:3000, unit:'€/mo', remote:'remote', posted:2, applies:34, verified:true, langs:['en','de'],
      desc:'Small product team, React + Node stack, weekly in-person syncs in Kreuzberg. You ship real features from week one with code review from seniors.',
      reqs:['JS/TS basics, portfolio or GitHub','English working proficiency','Self-starter, async communication','Berlin or remote within EU']},
-    {id:'j9', title:'Electrician (journeyman)', company:'VoltBau', cat:'Trades', city:'Berlin', km:6, type:'Freelance', salMin:3200, salMax:3900, unit:'€/mo', remote:'onsite', posted:3, applies:4, verified:true, langs:['de','tr','ru','sr'],
+    {id:'j9', title:'Electrician (journeyman)', company:'VoltBau', cat:'Trades', city:'Berlin', km:6, type:'Freelance', salMin:3200, salMax:3900, unit:'€/mo', remote:'onsite', posted:3, applies:4, verified:true, reloc:true, langs:['de','tr','ru','sr'],
      desc:'Commercial fit-outs: lighting, sockets, panels, maintenance contracts. Tool set required, own transport a plus. Steady pipeline from property companies.',
      reqs:['Gesellenbrief or EU equivalent','Valid DE work permit','Own tools','Safety certification (DGUV)']},
     {id:'j10', title:'Customer Support (EN/DE)', company:'TechCo', cat:'Customer service', city:'Berlin', km:3, type:'Full-time', salMin:2700, salMax:3200, unit:'€/mo', remote:'remote', posted:1, applies:27, verified:true, langs:['en','de','pl','uk'],
@@ -3834,19 +3881,19 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     {id:'j11', title:'Security Guard', company:'SafeNight', cat:'Security', city:'Berlin', km:2, type:'Full-time', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:6, applies:7, verified:false, langs:['de','en','ru'],
      desc:'Event and retail security. Patrols, access control, incident reports. Night and weekend shifts, 5-day weeks possible.',
      reqs:['31/Sicherheitsbewacher certificate (training offered)','18+','Alertness, clean record','German B1']},
-    {id:'j12', title:'Kitchen Porter', company:'Trattoria Roma', cat:'Hospitality', city:'Berlin', km:1, type:'Part-time', salMin:15.5, salMax:17, unit:'€/h', remote:'onsite', posted:2, applies:5, verified:true, langs:['it','de','en'],
+    {id:'j12', title:'Kitchen Porter', company:'Trattoria Roma', cat:'Hospitality', city:'Berlin', km:1, type:'Part-time', salMin:15.5, salMax:17, unit:'€/h', remote:'onsite', posted:2, applies:5, verified:true, reloc:true, langs:['it','de','en'],
      desc:'Classic trattoria kitchen. Dishwashing, prep support, waste rotation. Pasta makes the difference here — team dinners included.',
      reqs:['Reliability under pressure','Kitchen basics','Italian a big plus, not required']},
     {id:'j13', title:'Translator DE↔EN (freelance)', company:'LinguaWorks', cat:'Tech', city:'Berlin', km:5, type:'Freelance', salMin:1800, salMax:2600, unit:'€/mo', remote:'remote', posted:1, applies:19, verified:true, langs:['de','en','fr','ru'],
      desc:'Ongoing localization work for app interfaces and marketing copy. Project-based volume with a monthly floor. CAT tools preferred but not required.',
      reqs:['Native DE + fluent EN','Deadline discipline','Portfolio of 2 samples','Availability 10–20 h/week']},
-    {id:'j14', title:'Housekeeping Assistant', company:'GreenLeaf Hotels', cat:'Cleaning', city:'Berlin', km:3, type:'Full-time', salMin:3050, salMax:3350, unit:'€/mo', remote:'onsite', posted:4, applies:13, verified:true, langs:['en','de','ro','bg'],
+    {id:'j14', title:'Housekeeping Assistant', company:'GreenLeaf Hotels', cat:'Cleaning', city:'Berlin', km:3, type:'Full-time', salMin:3050, salMax:3350, unit:'€/mo', remote:'onsite', posted:4, applies:13, verified:true, reloc:true, langs:['en','de','ro','bg'],
      desc:'Sustainable hotel group, eco-certified cleaning products. Rooms, public areas, laundry. Rota system with predictable weekends off.',
      reqs:['Detail-oriented','Experience with hotel linen standards','EU work permit','Team player']},
     {id:'j15', title:'Warehouse Team Lead', company:'HansaLogistik', cat:'Logistics', city:'Hamburg', km:0, type:'Full-time', salMin:2800, salMax:3300, unit:'€/mo', remote:'onsite', posted:1, applies:6, verified:true, langs:['de','pl','en'], promoted:true,
      desc:'Lead a 12-person picking team in an e-commerce hub near the port. Shift planning, quality checks, forklift coordination. Team bonus on throughput.',
      reqs:['2+ years warehouse experience','Forklift licence (RTW)','German B1','Team leadership experience']},
-    {id:'j16', title:'Night Shift Baker', company:'Bäckerei Mond', cat:'Hospitality', city:'Munich', km:2, type:'Full-time', salMin:18, salMax:20, unit:'€/h', remote:'onsite', posted:2, applies:9, verified:true, langs:['de','tr','en'],
+    {id:'j16', title:'Night Shift Baker', company:'Bäckerei Mond', cat:'Hospitality', city:'Munich', km:2, type:'Full-time', salMin:18, salMax:20, unit:'€/h', remote:'onsite', posted:2, applies:9, verified:true, reloc:true, langs:['de','tr','en'],
      desc:'Bread and pretzel production from 22:00 to 06:00 for a bakery chain with 8 locations. Warm meals, travel allowance, shift bonus.',
      reqs:['Bakery experience or eager learner','Early shift availability','German A2+','Food hygiene certificate (HACCP)']},
     {id:'j17', title:'Delivery Driver (van)', company:'ParcelPlus', cat:'Logistics', city:'Cologne', km:5, type:'Full-time', salMin:16.5, salMax:18.5, unit:'€/h', remote:'mobile', posted:3, applies:14, verified:false, langs:['tr','de','en'],
@@ -3855,16 +3902,16 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     {id:'j18', title:'Care Worker (day shifts)', company:'CareBridge', cat:'Care', city:'Leipzig', km:3, type:'Part-time', salMin:17, salMax:19, unit:'€/h', remote:'onsite', posted:4, applies:8, verified:true, langs:['de','ru','uk'],
      desc:'Daytime companionship and light housekeeping for seniors in their own apartments. Flexible 4–6 hour shifts, 2–3 days per week.',
      reqs:['Clean criminal record (EU standard)','Patience + basic German','Willingness to take short training','EU work permit']},
-    {id:'j19', title:'IT Support Technician', company:'TechCo', cat:'Tech', city:'Frankfurt', km:7, type:'Full-time', salMin:3100, salMax:3600, unit:'€/mo', remote:'hybrid', posted:1, applies:17, verified:true, langs:['de','en','it'], promoted:true,
+    {id:'j19', title:'IT Support Technician', company:'TechCo', cat:'Tech', city:'Frankfurt', km:7, type:'Full-time', salMin:3100, salMax:3600, unit:'€/mo', remote:'hybrid', posted:1, applies:17, verified:true, reloc:true, langs:['de','en','it'], promoted:true,
      desc:'First-level support for a fintech office: hardware, accounts, onboarding laptops. Hybrid 3/2, on-call rotation 1 week in 6, free parking.',
      reqs:['German B2 + English B2','1+ years IT support','MS 365 / Intune basics','Customer-friendly attitude']},
     {id:'j20', title:'Retail Cashier (evenings)', company:'ModeKiez', cat:'Retail', city:'Stuttgart', km:1, type:'Part-time', salMin:15.5, salMax:16, unit:'€/h', remote:'onsite', posted:5, applies:4, verified:true, langs:['de','en','ro'],
      desc:'Evening and Saturday shifts at a fashion store. Register, window dressing, stock checks. Free store clothing after probation.',
      reqs:['Reliability','Evening availability','English welcome, German B1','18+']},
-    {id:'j21', title:'Forklift Driver', company:'LogiNord', cat:'Logistics', city:'Düsseldorf', km:9, type:'Agency', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:2, applies:11, verified:false, langs:['pl','de','uk'], promoted:true,
+    {id:'j21', title:'Forklift Driver', company:'LogiNord', cat:'Logistics', city:'Düsseldorf', km:9, type:'Agency', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:2, applies:11, verified:false, reloc:true, langs:['pl','de','uk'], promoted:true,
      desc:'Counterbalance and reach-truck operation for a building-materials depot. Early shifts possible, agency contract with take-over chance after 3 months.',
      reqs:['Forklift licence (TSC)','18+','Valid work permit in DE','Physical stamina']},
-    {id:'j22', title:'Hotel Front Desk (EN/DE)', company:'Hotel Prenzlauer', cat:'Hospitality', city:'Hanover', km:4, type:'Full-time', salMin:2900, salMax:3200, unit:'€/mo', remote:'onsite', posted:6, applies:7, verified:true, langs:['de','en','ar'],
+    {id:'j22', title:'Hotel Front Desk (EN/DE)', company:'Hotel Prenzlauer', cat:'Hospitality', city:'Hanover', km:4, type:'Full-time', salMin:2900, salMax:3200, unit:'€/mo', remote:'onsite', posted:6, applies:7, verified:true, reloc:true, langs:['de','en','ar'],
      desc:'Check-in/out, reservations, guest requests at a 90-room hotel near the fairground. Shift system Mon–Sat, dinner discount, city-tax included.',
      reqs:['German B2 + English B1','1 year front-desk or reception experience','PMS software (Fidelio a plus)','Willingness for night shifts']}
   ];
@@ -3889,6 +3936,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
       if(rem==='remote' && !(j.remote==='remote'||j.remote==='hybrid')) return false;
       if(city && j.city!==city) return false;
       if($('#jobSavedOnly').checked && !SAVED.includes(j.id)) return false;
+      if(($('#jobRelocOnly')||{}).checked && !j.reloc) return false;
       return true;
     });
     if(sort==='sal') list.sort((a,b)=>b.salMax-a.salMax);
@@ -3900,7 +3948,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
         ${j.promoted?`<span class="featTag">${t('jobs.featured')}</span>`:''}
         <button class="jbk ${SAVED.includes(j.id)?'on':''}" data-save="${j.id}" title="${t(SAVED.includes(j.id)?'jobs.unsave':'jobs.save')}">🔖</button>
         <div class="jtitle">${esc(j.title)}</div>
-        <div class="mut" style="font-size:13px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}</div>
+        <div class="mut" style="font-size:13px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}${j.reloc?' · <span class="relocBadge">🌍 relocation OK</span>':''}</div>
         <div class="jmeta">
           <span class="jsal">${fmtSal(j)}</span>
           <span>${esc(j.city)} · ${j.km} km</span>
@@ -3930,6 +3978,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     $('#jobSort').innerHTML = '<option value="new">Newest first</option><option value="sal">Highest salary</option><option value="km">Closest first</option>';
     ['jobSearch','jobCat','jobType','jobRemote','jobCity','jobSort'].forEach(id => $('#'+id).addEventListener('input', renderJobs));
     $('#jobSavedOnly').addEventListener('change', renderJobs);
+    const rel = $('#jobRelocOnly'); if(rel) rel.addEventListener('change', renderJobs);
   }
 
   // ---------- job detail + translate ----------
@@ -3956,7 +4005,16 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
         <span>${esc(j.city)} · ~${j.km} km</span><span>${esc(j.type)}</span>
         <span>posted ${j.posted} d ago</span><span>${j.applies} applicants</span>
       </div>
-      <div style="margin-top:6px">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span></div>
+      <div style="margin-top:6px">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.reloc?`<span class="jchip relocBadge">🌍 relocation OK</span>`:''}</div>
+      ${(()=>{const pr=JSON.parse(localStorage.getItem('su_profile')||'null')||{};if(!pr.reloc||pr.reloc==='none')return '';
+        const open={'50km':'within 50 km','country':'within country','abroad':'abroad'}[pr.reloc]||pr.reloc;
+        let out=j.reloc
+          ? `<div style="margin-top:8px" class="relocBadge">🌍 Match: you are open to relocate (${esc(open)}) — this employer offers relocation.</div>`
+          : `<div style="margin-top:8px;color:#b45309;font-size:12.5px">⚠ You are open to relocate (${esc(open)}), but this employer does not advertise relocation support — ask directly.</div>`;
+        if(pr.visa) out += j.reloc
+          ? `<div style="margin-top:4px;color:var(--ok);font-size:12.5px">✓ You need visa sponsorship — this employer accepts applications from abroad.</div>`
+          : `<div style="margin-top:4px;color:#b45309;font-size:12.5px">⚠ You need visa sponsorship and this employer does not flag abroad applicants.</div>`;
+        return out;})()}
       ${APPLIED[j.id]?'<div style="margin-top:10px;color:var(--ok)">'+esc(t('jobs.applied'))+'</div>':''}
       <div class="jdsec"><h4>${esc(t('jd.about'))}</h4>
         <div style="white-space:pre-wrap">${esc(body)}</div>
