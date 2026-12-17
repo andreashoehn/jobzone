@@ -28,7 +28,9 @@ export async function onRequest(context) {
   }
 
   const url = CARTO_BASE + p + (key ? (p.includes('?') ? '&' : '?') + 'key=' + encodeURIComponent(key) : '');
-  const resp = await fetch(url, { headers: { 'User-Agent': UA } });
+  // The CARTO key is referer-restricted to jobzone.pages.dev; server-side
+  // fetches carry no referer by default, so send ours explicitly.
+  const resp = await fetch(url, { headers: { 'User-Agent': UA, 'Referer': 'https://jobzone.pages.dev/' } });
 
   // TEMP DIAGNOSTIC: reveals whether the secret reached the Function (boolean only, never the key)
   const diag = (r) => { const hh = withCache(new Headers(r.headers)); hh.set('X-Jobzone-Key', key ? 'present' : 'missing'); return new Response(r.body, { status: r.status, headers: hh }); };
