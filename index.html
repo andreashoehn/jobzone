@@ -3433,8 +3433,33 @@ $('#dlNsec').onclick = () => { const a = document.createElement('a'); a.href = U
 $('#photoFile').addEventListener('change', onPhotoFiles);
 
 
+// ---------- one-time migration: dating-era profiles -> jobzone ----------
+function migrateProfile(){
+  let pr;
+  try{ pr = JSON.parse(localStorage.getItem('su_profile') || 'null'); }catch(e){ return; }
+  if(!pr || typeof pr !== 'object') return;
+  const OLD_WHO  = ['Man','Woman','Nonbinary','Diverse','Couple'];
+  const OLD_WANT = ['Women','Men','Everyone','Anyone','Couples'];
+  const OLD_INT  = ['Sex','FWB','Dates','Dating','Hookup','Relationship','Anything'];
+  const SKILLS   = ['Trades','Hospitality','Retail','Office','Tech','Care','Cleaning','Security','Customer service'];
+  let changed = false;
+  if(OLD_WHO.includes(pr.who)){ pr.who = 'Job seeker'; changed = true; }
+  if(OLD_WANT.includes(pr.want)){ pr.want = 'Full-time'; changed = true; }
+  if(Array.isArray(pr.intents) && pr.intents.some(i => OLD_INT.includes(i))){
+    const kept = pr.intents.filter(i => SKILLS.includes(i));
+    if(!kept.length) kept.push('Office');
+    pr.intents = kept; changed = true;
+  }
+  if('age' in pr) delete pr.age; // age no longer part of a jobzone profile
+  if(changed){
+    localStorage.setItem('su_profile', JSON.stringify(pr));
+    logRelay('[profile] migrated to jobzone format — ' + (pr.name || 'profile') + ' (dating-era fields replaced)');
+  }
+}
+
 // boot: restore identity if present, else start at gate
 loadID();
+migrateProfile();
 if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').classList.add('on'); }
 
 </script>
