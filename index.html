@@ -3508,7 +3508,7 @@ const relayOnMsg = raw => {
   if(ID && ev.pubkey === hexOf(ID.bytes)) return; // own echo
   handleEvent(ev);
 };
-let OUTBOX = []; try{ OUTBOX = JSON.parse(localStorage.getItem('su_relay_outbox')||'[]'); }catch(e){}
+let OUTBOX = []; try{ const o = JSON.parse(localStorage.getItem('su_relay_outbox')||'[]'); OUTBOX = Array.isArray(o)?o:[]; }catch(e){}
 const relayPublish = (kind, tags, obj) => {
   const ev = buildEvent(kind, tags, obj);
   if(!ev) return null;
@@ -3974,7 +3974,7 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
   // Known cities first, then a persistent Nominatim geocode cache (su_geo_cache),
   // then async geocoding for anything unknown — previously every unknown city
   // (e.g. Palma de Mallorca) silently fell back to Berlin.
-  const GEO_CACHE = (()=>{ try{ return JSON.parse(localStorage.getItem('su_geo_cache')||'{}'); }catch(e){ return {}; } })();
+  const GEO_CACHE = (()=>{ try{ const g = JSON.parse(localStorage.getItem('su_geo_cache')||'{}'); return (g && typeof g==='object' && !Array.isArray(g)) ? g : {}; }catch(e){ return {}; } })();
   const GEO_PENDING = new Set();
   function cityCoords(city){
     const key = (city||'').toLowerCase().trim();
@@ -4284,7 +4284,7 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
   langSel.value = LANGS[LANG] ? LANG : 'en';
 
   // ---------- translation cache (MyMemory, free tier; localStorage-backed) ----------
-  let TR = {}; try{ TR = JSON.parse(localStorage.getItem('su_tr')||'{}'); }catch(e){ TR={}; }
+  let TR = {}; try{ const t = JSON.parse(localStorage.getItem('su_tr')||'{}'); TR = (t && typeof t==='object' && !Array.isArray(t)) ? t : {}; }catch(e){ TR={}; }
   const saveTR = () => { try{ localStorage.setItem('su_tr', JSON.stringify(TR)); }catch(e){} };
   let trPending = 0;
   async function trText(text, from, to){
@@ -4540,12 +4540,15 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
      desc:'Multilingual inbound support for a logistics client. 5 days/week, equipment provided, bonus per resolved ticket.',
      reqs:['B2 English + one more', 'Stable internet', 'Headset setup at home']},
   ];
-  let EXTRA = []; try{ EXTRA = JSON.parse(localStorage.getItem('su_jobs_extra')||'[]'); }catch(e){}
-  let REMOTE = []; try{ REMOTE = JSON.parse(localStorage.getItem('su_jobs_remote')||'[]'); }catch(e){}
+  const _lsA = k => { try{ const v = JSON.parse(localStorage.getItem(k)||'[]'); return Array.isArray(v)?v:[]; }catch(e){ return []; } };
+  const _lsO = k => { try{ const v = JSON.parse(localStorage.getItem(k)||'{}'); return (v && typeof v==='object' && !Array.isArray(v)) ? v : {}; }catch(e){ return {}; } };
+  const _lsJobs = k => _lsA(k).filter(j => j && typeof j==='object');
+  let EXTRA = _lsJobs('su_jobs_extra');
+  let REMOTE = _lsJobs('su_jobs_remote');
   const allJobs = () => seedJobs.concat(EXTRA, REMOTE);
   const jobById = id => allJobs().find(j => j.id===id);
-  let SAVED = []; try{ SAVED = JSON.parse(localStorage.getItem('su_saved')||'[]'); }catch(e){}
-  let APPLIED = {}; try{ APPLIED = JSON.parse(localStorage.getItem('su_applied')||'{}'); }catch(e){}
+  let SAVED = _lsA('su_saved');
+  let APPLIED = _lsO('su_applied');
   const saveSets = () => { try{ localStorage.setItem('su_saved', JSON.stringify(SAVED)); localStorage.setItem('su_applied', JSON.stringify(APPLIED)); }catch(e){} };
   // ---------- state machine (helpers live in the deferred relay module) ----------
   // Local defaults keep the UI alive before/without the module; the wrappers upgrade

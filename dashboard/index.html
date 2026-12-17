@@ -158,20 +158,27 @@ const eur = n => '€' + Number(n||0).toLocaleString('en-GB');
 function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('on'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('on'),2600); }
 
 let LEDGER = {slots:[],transactions:[]}, JOBS = null, OVERLAY = {slots:[],transactions:[]};
-try{ OVERLAY = JSON.parse(localStorage.getItem('jz_ledger_overlay')||'{"slots":[],"transactions":[]}'); }catch(e){}
+try{ OVERLAY = JSON.parse(localStorage.getItem('jz_ledger_overlay')||'{}'); }catch(e){ OVERLAY={}; }
+if(!OVERLAY || typeof OVERLAY!=='object' || Array.isArray(OVERLAY)) OVERLAY={};
+if(!Array.isArray(OVERLAY.slots)) OVERLAY.slots=[];
+if(!Array.isArray(OVERLAY.transactions)) OVERLAY.transactions=[];
 
 async function load(){
   try{
     const [lr, jr] = await Promise.all([fetch('data/ledger.json',{cache:'no-store'}), fetch('data/jobs.json',{cache:'no-store'})]);
     LEDGER = await lr.json(); JOBS = await jr.json();
+    let normalized = false;
+    if(!LEDGER || !Array.isArray(LEDGER.slots) || !Array.isArray(LEDGER.transactions)){ LEDGER = {version:(LEDGER&&LEDGER.version)||'?', currency:'EUR', rateModel:'flat', slots:[], transactions:[]}; normalized = true; }
+    if(!JOBS || !Array.isArray(JOBS.jobs)){ JOBS = {jobs:[]}; normalized = true; }
+    if(normalized) toast('⚠ data file(s) malformed — showing empty; check data/ledger.json + data/jobs.json');
   }catch(e){ $('#kpis').innerHTML = '<div class="kpi warn"><div class="l">Error</div><div class="v">⚠</div><div class="s">'+esc(e.message)+' — open via http (file:// blocks fetch)</div></div>'; return; }
   renderAll();
 }
 
 function merged(){
-  const slots = [...(LEDGER.slots||[])]; const tx = [...(LEDGER.transactions||[])];
-  (OVERLAY.slots||[]).forEach(s=>{ const i=slots.findIndex(x=>x.id===s.id); if(i>=0) slots[i]=Object.assign(slots[i],s); else slots.push(s); });
-  (OVERLAY.transactions||[]).forEach(t=>{ const i=tx.findIndex(x=>x.id===t.id); if(i>=0) tx[i]=Object.assign(tx[i],t); else tx.push(t); });
+  const slots = [...(Array.isArray(LEDGER.slots)?LEDGER.slots:[])]; const tx = [...(Array.isArray(LEDGER.transactions)?LEDGER.transactions:[])];
+  (Array.isArray(OVERLAY.slots)?OVERLAY.slots:[]).forEach(s=>{ const i=slots.findIndex(x=>x.id===s.id); if(i>=0) slots[i]=Object.assign(slots[i],s); else slots.push(s); });
+  (Array.isArray(OVERLAY.transactions)?OVERLAY.transactions:[]).forEach(t=>{ const i=tx.findIndex(x=>x.id===t.id); if(i>=0) tx[i]=Object.assign(tx[i],t); else tx.push(t); });
   return {slots, tx};
 }
 
@@ -187,8 +194,8 @@ function renderKpis(M){
   const active = sold.filter(s=>(daysTo(s.end)??-999)>=0);
   const runRate = active.reduce((a,s)=>a+Number(s.rateWeek||29),0);
   const soon = sold.map(s=>({s,d:daysTo(s.end)})).filter(x=>x.d!==null&&x.d>=0&&x.d<=14).sort((a,b)=>a.d-b.d)[0];
-  const jobs = JOBS?JOBS.jobs:[];
-  const featured = jobs.filter(j=>j.promoted).length;
+  const jobs = (JOBS&&Array.isArray(JOBS.jobs))?JOBS.jobs:[];
+  const featured = jobs.filter(j=>j&&j.promoted).length;
   const applies = jobs.reduce((a,j)=>a+(j.applies||0),0);
   const thisMonth = paid.filter(t=>t.date&&t.date.slice(0,7)===TODAY.toISOString().slice(0,7)).reduce((a,t)=>a+Number(t.amount||0),0);
   $('#asOf').textContent = 'as of ' + TODAY.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
@@ -218,14 +225,14 @@ function renderSlots(M){
       '<div class="days '+(isSold&&d!==null&&d>=0&&d<=3?'urgent':'')+'">'+daysTxt+(s.renewals?' · renewed ×'+s.renewals:'')+'</div></div>';
   }).join('');
   const targets = new Set();
-  (JOBS?JOBS.jobs:[]).forEach(j=>targets.add(j.city));
+  ((JOBS&&Array.isArray(JOBS.jobs)?JOBS.jobs:[])).forEach(j=>{ if(j&&j.city) targets.add(j.city); });
   const sel = $('#sTarget');
   sel.innerHTML = '<option value="">target (city / page)</option>'+[...targets].sort().map(c=>'<option>'+esc(c)+' feed</option>').join('');
 }
 
 function renderMarket(){
-  if(!JOBS){ $('#market').innerHTML='<p class="mut">no job data</p>'; return; }
-  const jobs = JOBS.jobs;
+  const jobs = (JOBS&&Array.isArray(JOBS.jobs))?JOBS.jobs:[];
+  if(!jobs.length){ $('#market').innerHTML='<p class="mut">no job data</p>'; return; }
   const byCat={}, byCity={}, byType={};
   jobs.forEach(j=>{ byCat[j.cat]=(byCat[j.cat]||0)+1; byCity[j.city]=(byCity[j.city]||0)+1; byType[j.type]=(byType[j.type]||0)+1; });
   const max = Math.max(...Object.values(byCat));
