@@ -30,6 +30,10 @@ body{background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-syste
 .brand b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .top .sp{flex:1}
 .pill{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw}
+.hdRelay{cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;background:transparent;max-width:none}
+.hdRelay:hover{border-color:var(--acc);color:var(--text)}
+.hdRelay .hddot{width:9px;height:9px;border-radius:50%;background:#8a8a96;display:inline-block;margin-right:6px;flex:0 0 auto;transition:background .25s}
+@media (max-width:560px){ .hdRelay #hdrRelayTxt{display:none} .hdRelay{padding:4px 8px} }
 main{max-width:1180px;margin:0 auto;padding:22px 16px 90px}
 .screen{display:none;max-width:640px;margin:0 auto}
 .screen.on{display:block}
@@ -793,6 +797,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <header class="top">
   <div class="brand">💼 <b>JobZone</b></div>
   <div class="sp"></div>
+  <button class="pill hdRelay" id="hdrRelay" type="button" title="Relay status — tap to see details in Me &amp; account"><span class="hddot" id="hdrRelayDot"></span><span id="hdrRelayTxt">Relay · off</span></button>
   <div class="pill" id="idPill">not signed in</div>
   <select id="langSel" class="langSel" title="Interface language"></select>
 </header>
@@ -925,7 +930,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
           <label for="photoFile" style="display:inline-block;margin-top:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer">+ Add photos<input id="photoFile" type="file" accept="image/*" multiple style="display:none"></label>
           <div id="myPhotoBox" style="margin-top:10px"></div>
         </div>
-        <div class="card"><b>🔗 Relay sync <span style="font-size:10.5px;color:var(--mut)">beta</span></b>
+        <div class="card" id="relayCard"><b>🔗 Relay sync <span style="font-size:10.5px;color:var(--mut)">beta</span></b>
           <div class="mut" style="font-size:12.5px;margin-top:4px">Connect to a Nostr relay to publish jobs and receive applications — from any device. Jobs &amp; applications are publicly visible on the relay; contact details only if you type them in.</div>
           <div class="row" style="margin-top:8px;align-items:center;gap:8px">
             <span id="relayDot" style="width:10px;height:10px;border-radius:50%;background:#8a8a96;flex:0 0 auto"></span>
@@ -3314,6 +3319,10 @@ const relayUI = (state, extra) => {
   if(dot) dot.style.background = state === 'on' ? 'var(--ok)' : state === 'busy' ? '#e9a23b' : state === 'err' ? 'var(--acc)' : '#8a8a96';
   if(txt) txt.textContent = extra !== undefined ? extra : (state === 'on' ? 'Live · ' + RELAY.url.replace('wss://', '') : state === 'busy' ? 'Connecting…' : state === 'err' ? 'Offline — tap to retry' : 'Off');
   if(btn) btn.textContent = RELAY.on ? 'Disconnect' : 'Connect';
+  // header pill mirrors the same state
+  const hd = $('#hdrRelayDot'), ht = $('#hdrRelayTxt');
+  if(hd) hd.style.background = state === 'on' ? 'var(--ok)' : state === 'busy' ? '#e9a23b' : state === 'err' ? 'var(--acc)' : '#8a8a96';
+  if(ht) ht.textContent = state === 'on' ? 'Relay · live' : state === 'busy' ? 'Relay · connecting…' : state === 'err' ? 'Relay · offline' : 'Relay · off';
 };
 const evCanon = ev => JSON.stringify([0, ev.pubkey, ev.created_at, ev.kind, ev.tags, ev.content]);
 const signEvent = ev => {
@@ -3339,34 +3348,23 @@ const seenIds = new Set();
 const handleEvent = ev => {
   let c = {};
   try{ c = JSON.parse(ev.content); }catch(e){ return; }
+  const b = window.__board; // UI bridge — the job board lives in a separate classic script
+  if(!b) return;
   const me = ID ? hexOf(ID.bytes) : '';
   if(ev.kind === 4001){ // job posting from someone else
-    if(!c.slug || !c.title || jobById(c.slug)) return;
-    REMOTE.push(Object.assign({}, c, { id: c.slug, remote: true, applies: 0 }));
-    try{ localStorage.setItem('su_jobs_remote', JSON.stringify(REMOTE.slice(-200))); }catch(e){}
+    if(!c.slug || !c.title || b.jobById(c.slug)) return;
+    b.addRemoteJob(c);
     logRelay('[relay] ← new job: ' + c.title + ' @ ' + (c.company || '?') + ' (' + (c.city || '?') + ')');
-    try{ renderJobs(); }catch(e){}
   } else if(ev.kind === 4002){ // application for my job
     if(!c.employerPub || c.employerPub !== me) return;
-    if(!jobById(c.slug)){
-      EXTRA.push({ id: c.slug, title: c.title || 'Posted job', company: c.company || '', city: c.city || '', cat: 'other', type: 'onsite', salMin: 0, salMax: 0, unit: '€', remote: 'onsite', posted: 0, applies: 0, verified: false, langs: [], desc: '', reqs: [], stub: true });
-      try{ localStorage.setItem('su_jobs_extra', JSON.stringify(EXTRA)); }catch(e){}
-    }
-    APPLIED[c.slug] = { name: c.name || 'Applicant', contact: '', msg: c.msg || '', lang: c.lang || 'en', sentAt: (ev.created_at || 0) * 1000, cv: null, status: 'new', replies: [], via: 'relay', replyPub: ev.pubkey };
-    saveSets();
+    if(!b.jobById(c.slug)) b.addStubJob(c);
+    b.addApplication(c.slug, { name: c.name || 'Applicant', contact: '', msg: c.msg || '', lang: c.lang || 'en', sentAt: (ev.created_at || 0) * 1000, cv: null, status: 'new', replies: [], via: 'relay', replyPub: ev.pubkey });
     logRelay('[relay] ← application for ' + (c.title || '?') + ' from ' + (c.name || '?'));
     try{ renderInbox(); renderApps(); }catch(e){}
   } else if(ev.kind === 4003){ // employer reply to me
     if(!c.toPub || c.toPub !== me) return;
-    const a = APPLIED[c.slug];
-    if(!a) return;
-    a.replies = a.replies || [];
-    a.replies.push({ who: 'employer', text: c.text || '', at: (ev.created_at || 0) * 1000 });
-    a.timeline = a.timeline || [];
-    if(c.status && c.status !== a.status) { a.status = c.status; a.timeline.push({ s: c.status, at: (ev.created_at || 0) * 1000 }); }
-    saveSets();
+    if(!b.addEmployerReply(c.slug, c.status, c.text, (ev.created_at || 0) * 1000)) return;
     logRelay('[relay] ← reply from employer' + (c.status ? ' [' + c.status + ']' : '') + ': "' + (c.text || '').slice(0, 40) + '”');
-    try{ renderInbox(); renderApps(); }catch(e){}
   }
 };
 const relayOnMsg = raw => {
@@ -3444,6 +3442,10 @@ const disconnectRelay = () => {
   relayUI('', 'Off');
 };
 if($('#relayBtn')) $('#relayBtn').onclick = () => { RELAY.on ? disconnectRelay() : connectRelay(false); };
+if($('#hdrRelay')) $('#hdrRelay').onclick = () => {
+  try{ const t = document.querySelector('.tab[data-p="me"]'); if(t) t.click(); }catch(e){}
+  setTimeout(() => { const c = $('#relayCard'); if(c) { try{ c.scrollIntoView({behavior:'smooth', block:'center'}); }catch(e){ c.scrollIntoView(); } } }, 250);
+};
 if($('#relayUrls')) {
   $('#relayUrls').value = relayCfg.urls().join(', ');
   $('#relayUrls').onchange = () => {
@@ -3467,7 +3469,7 @@ const STATE_META = {
 const stChip = s => { const m = STATE_META[s] || STATE_META.new; return '<span class="vbadge" style="background:' + m.bg + ';color:' + m.c + ';border:0">' + m.i + ' ' + esc(t(m.k)) + '</span>'; };
 const nextOf = s => { const i = STATES.indexOf(s); return (i >= 0 && i < STATES.length - 1) ? STATES[i + 1] : null; };
 const TERMINAL = ['hired', 'rejected', 'withdrawn'];
-const migrateStates = () => { Object.values(APPLIED).forEach(a => { if(a.status === 'shortlisted') a.status = 'screening'; if(!a.timeline) a.timeline = []; if(a.status && a.status !== 'new' && !a.timeline.length) a.timeline.push({ s: a.status, at: a.sentAt || Date.now() }); }); };
+const migrateStates = () => { Object.values((window.__board && window.__board.APPLIED) || {}).forEach(a => { if(a.status === 'shortlisted') a.status = 'screening'; if(!a.timeline) a.timeline = []; if(a.status && a.status !== 'new' && !a.timeline.length) a.timeline.push({ s: a.status, at: a.sentAt || Date.now() }); }); };
 
 // last-resort guards: unexpected async errors are logged to the relay instead of crashing the page
 window.addEventListener('unhandledrejection', e => { try { logRelay('[guard] unhandled rejection contained: ' + String((e && e.reason && e.reason.message) || (e && e.reason) || 'unknown'), false); } catch(_){} e.preventDefault(); });
@@ -3692,6 +3694,11 @@ loadID();
 migrateProfile();
 if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').classList.add('on'); }
 
+// bridge: the job board UI (classic script) publishes through here
+window.__relay = { publishJob, publishApp, publishReply, logRelay, RELAY, hexOf, getID: () => ID };
+// bridge: UI script reads the state-machine helpers through here
+window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
+
 </script>
 
 <style>
@@ -3734,18 +3741,66 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
 <script>
 (function(){
   const CITY_COORDS = {
+    // Germany
     'berlin':[52.520,13.405],'cologne':[50.938,6.961],'koeln':[50.938,6.961],'hamburg':[53.551,9.994],
     'munich':[48.137,11.580],'muenchen':[48.137,11.580],'frankfurt':[50.111,8.681],'stuttgart':[48.776,9.182],
-    'dusseldorf':[51.228,6.773],'leipzig':[51.340,12.375],'dresden':[51.051,13.737],'hannover':[52.376,9.733],
-    'bremen':[53.079,8.802],'nuernberg':[49.452,11.077],'nuremberg':[49.452,11.077],'potzdam':[52.434,13.106],
-    'dortmund':[51.466,7.208],'essen':[51.441,7.009],'kiel':[54.321,10.130],'london':[51.507,-0.128],
-    'paris':[48.857,2.352],'amsterdam':[52.370,4.895],'vienna':[48.208,16.373],'wien':[48.208,16.373],
-    'zurich':[47.377,8.545],'zuerich':[47.377,8.545],'milan':[45.464,9.190],'mailand':[45.464,9.190],
-    'barcelona':[41.390,2.165],'madrid':[40.417,-3.703],'rome':[41.902,12.496],'roma':[41.902,12.496],
-    'prague':[50.076,14.438],'praha':[50.076,14.438],'warsha':[52.230,21.011],'warsaw':[52.230,21.011],
-    'brussels':[50.851,4.352],'dublin':[53.349,-6.260],'lisbon':[38.722,-9.140],'copenhagen':[55.676,12.568],
-    'stockholm':[59.329,18.065],'oslo':[59.914,10.750],'helsinki':[60.170,24.935],'athens':[37.984,23.728],
-    'düsseldorf':[51.227,6.960]
+    'dusseldorf':[51.228,6.773],'düsseldorf':[51.227,6.960],'leipzig':[51.340,12.375],'dresden':[51.051,13.737],
+    'hannover':[52.376,9.733],'bremen':[53.079,8.802],'nuernberg':[49.452,11.077],'nuremberg':[49.452,11.077],
+    'potzdam':[52.434,13.106],'dortmund':[51.466,7.208],'essen':[51.441,7.009],'kiel':[54.321,10.130],
+    'bonn':[50.735,7.103],'mainz':[49.993,8.270],'bielefeld':[52.021,8.518],'erfurt':[50.975,11.028],
+    // UK & Ireland
+    'london':[51.507,-0.128],'manchester':[53.479,-2.245],'birmingham':[52.486,-1.890],'bristol':[51.455,-2.590],
+    'leeds':[53.800,-1.549],'glasgow':[55.862,-4.251],'edinburgh':[55.953,-3.188],'liverpool':[53.408,-2.983],
+    'belfast':[54.597,-5.930],'cardiff':[51.481,-3.178],'newcastle':[54.978,-1.611],'dublin':[53.349,-6.260],
+    // France
+    'paris':[48.857,2.352],'lyon':[45.764,4.836],'marseille':[43.297,5.370],'nice':[43.710,7.265],
+    'toulouse':[43.605,1.444],'bordeaux':[44.837,-0.579],'nantes':[47.218,-1.554],'strasbourg':[48.573,7.752],
+    'lille':[50.629,3.057],'rennes':[48.117,-1.678],'montpellier':[43.611,3.877],'grenoble':[45.188,5.725],
+    // Spain & Portugal
+    'barcelona':[41.390,2.165],'madrid':[40.417,-3.703],'valencia':[39.470,-0.376],'sevilla':[37.390,-5.984],
+    'zaragoza':[41.649,-0.888],'bilbao':[43.263,-2.934],'alicante':[38.345,-0.480],'murcia':[37.992,-1.125],
+    'granada':[37.177,-3.599],'malaga':[36.721,-4.421],'palma de mallorca':[39.570,2.650],'palma':[39.570,2.650],
+    'ibiza':[38.909,1.433],'eivissa':[38.909,1.433],'vigo':[42.241,-8.720],'coruna':[43.362,-8.411],
+    'pamplona':[42.818,-1.644],'san sebastian':[43.318,-1.982],
+    'lisbon':[38.722,-9.140],'lisboa':[38.722,-9.140],'porto':[41.158,-8.629],'braga':[41.546,-8.428],
+    'coimbra':[40.203,-8.415],'faro':[37.019,-7.933],
+    // Italy
+    'rome':[41.902,12.496],'roma':[41.902,12.496],'milan':[45.464,9.190],'mailand':[45.464,9.190],
+    'naples':[40.836,14.269],'napoli':[40.836,14.269],'turin':[45.069,7.689],'torino':[45.069,7.689],
+    'bologna':[44.495,11.343],'florence':[43.770,11.277],'firenze':[43.770,11.277],'venice':[45.441,12.334],
+    'venezia':[45.441,12.334],'verona':[45.437,10.993],'pisa':[43.723,10.396],'genoa':[44.406,8.946],
+    'genova':[44.406,8.946],'palermo':[38.116,13.362],'catania':[37.502,15.087],'bari':[41.117,16.871],
+    'trieste':[45.649,13.777],
+    // Benelux & DACH
+    'amsterdam':[52.370,4.895],'rotterdam':[51.924,4.478],'the hague':[52.071,4.300],'den haag':[52.071,4.300],
+    'antwerp':[51.219,4.403],'gent':[51.054,3.722],'eindhoven':[51.439,5.478],'luxembourg':[49.611,6.130],
+    'brussels':[50.851,4.352],
+    'vienna':[48.208,16.373],'wien':[48.208,16.373],'salzburg':[47.809,13.050],'graz':[47.071,15.439],
+    'innsbruck':[47.270,11.404],'zurich':[47.377,8.545],'zuerich':[47.377,8.545],'geneva':[46.204,6.143],
+    'basel':[47.555,7.587],'bern':[46.948,7.447],'lausanne':[46.520,6.633],
+    // Nordics & Baltics
+    'copenhagen':[55.676,12.568],'aarhus':[56.163,10.208],'gothenburg':[57.709,11.974],'malmo':[55.583,13.004],
+    'oslo':[59.914,10.750],'bergen':[60.391,5.325],'stockholm':[59.329,18.065],'uppsala':[59.859,17.638],
+    'helsinki':[60.170,24.935],'tallinn':[59.437,24.753],'riga':[56.949,24.106],'vilnius':[54.687,25.270],
+    'reykjavik':[64.147,-21.942],
+    // Central & Eastern Europe
+    'prague':[50.076,14.438],'praha':[50.076,14.438],'brno':[49.195,16.578],
+    'bratislava':[48.146,17.107],'budapest':[47.498,19.041],
+    'warsha':[52.230,21.011],'warsaw':[52.230,21.011],'krakow':[50.065,19.941],'cracow':[50.065,19.941],
+    'wroclaw':[51.108,17.038],'poznan':[52.406,16.925],'gdansk':[54.352,18.646],'lodz':[51.746,19.454],
+    'bucharest':[44.432,26.103],'cluj':[46.771,23.624],'timisoara':[45.749,21.249],'constanta':[43.962,28.609],
+    'sofia':[42.698,23.321],'plovdiv':[42.136,24.744],'varna':[43.214,27.915],
+    'belgrade':[44.818,20.457],'beograd':[44.818,20.457],'zagreb':[45.815,15.982],'split':[43.508,16.440],
+    'dubrovnik':[42.650,18.090],'ljubljana':[46.056,14.505],'sarajevo':[43.856,18.413],'skopje':[41.998,21.427],
+    'podgorica':[42.441,19.263],'tirana':[41.328,19.819],
+    // South & SE Europe + islands
+    'athens':[37.984,23.728],'thessaloniki':[40.843,22.879],'nicosia':[35.173,33.368],'limassol':[34.917,33.386],
+    'valletta':[35.898,14.514],'malta':[35.898,14.514],
+    // East + Turkey
+    'kyiv':[50.450,30.523],'kiev':[50.450,30.523],'odessa':[46.482,30.727],'lviv':[49.842,24.030],
+    'kharkiv':[49.994,36.227],'chisinau':[47.011,28.864],
+    'istanbul':[41.008,28.978],'ankara':[39.933,32.859],'izmir':[38.423,27.143],
+    'moscow':[55.756,37.617],'saint petersburg':[59.939,30.316],'spb':[59.939,30.316]
   };
   let map=null, userMarker=null, markerLayer=null, markerById={};
   // Instant focus: no polling, no timers — initialize the map synchronously if needed,
@@ -3766,12 +3821,44 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
   let filters = {cats:new Set(), types:new Set()};
   const hash = s => { let h=0; for(let i=0;i<s.length;i++){ h=(h*31+s.charCodeAt(i))>>>0; } return h; };
   const jitter = (name) => { const h=hash(name); return [ (h%100)/5000 - 0.01 + 0.02*((h>>7)%50)/50, ((h>>13)%100)/5000 - 0.01 + 0.02*((h>>19)%50)/50 ]; };
+  // Known cities first, then a persistent Nominatim geocode cache (su_geo_cache),
+  // then async geocoding for anything unknown — previously every unknown city
+  // (e.g. Palma de Mallorca) silently fell back to Berlin.
+  const GEO_CACHE = (()=>{ try{ return JSON.parse(localStorage.getItem('su_geo_cache')||'{}'); }catch(e){ return {}; } })();
+  const GEO_PENDING = new Set();
+  function cityCoords(city){
+    const key = (city||'').toLowerCase().trim();
+    const first = key.split(/[-,]/)[0].trim();
+    return CITY_COORDS[key] || CITY_COORDS[first] || GEO_CACHE[key] || GEO_CACHE[first] || null;
+  }
+  async function geocodeCity(name){
+    const key = (name||'').toLowerCase().trim();
+    if(!key || GEO_CACHE[key] || GEO_PENDING.has(key)) return;
+    GEO_PENDING.add(key);
+    try{
+      const r = await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&featuretype=city&q='+encodeURIComponent(name));
+      const j = await r.json();
+      if(j && j.length){
+        GEO_CACHE[key] = [+j[0].lat, +j[0].lon];
+        try{ localStorage.setItem('su_geo_cache', JSON.stringify(GEO_CACHE)); }catch(e){}
+        if(map) renderMarkers();
+        if(window.__board && window.__board.renderJobs) try{ window.__board.renderJobs(); }catch(e){}
+      }
+    }catch(e){}
+    GEO_PENDING.delete(key);
+  }
   function profileCoords(p){
-    const city = (p.city||'').toLowerCase().split(/[-,]/)[0].trim();
-    const base = CITY_COORDS[city];
+    const base = cityCoords(p.city);
     if(base){ const j=jitter(p.title||p.name||'x'); return [base[0]+j[0], base[1]+j[1]]; }
+    geocodeCity(p.city); // async: real coordinates arrive and the map re-renders
     const h=hash(p.name||'anon'); return [52.520 + ((h%200)-100)/2000, 13.405 + (((h>>9)%200)-100)/2000];
   }
+  // exposed for the job board: distance between two city names (null if unknown)
+  window.__cityKm = (fromCity, toCity) => {
+    const a = cityCoords(fromCity), b = cityCoords(toCity);
+    if(!a || !b) return null;
+    return Math.round(haversine(a, b));
+  };
   function haversine(a,b){ const R=6371, d2r=Math.PI/180; const dLat=(a[0]-b[0])*d2r, dLon=(a[1]-b[1])*d2r;
     const h=Math.sin(dLat/2)**2+Math.cos(a[0]*d2r)*Math.cos(b[0]*d2r)*Math.sin(dLon/2)**2; return 2*R*Math.asin(Math.sqrt(h)); }
   let tileLayer=null;
@@ -3974,6 +4061,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
   document.getElementById('mapLocateBtn').addEventListener('click', locate);
   document.getElementById('tileProvider').addEventListener('change', e=>setTiles(e.target.value));
   document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEventListener('click', ()=>setTimeout(initMap,60)); });
+  window.__refreshMap = () => { try{ if(map) renderMarkers(); }catch(e){} };
 })();
 </script>
 
@@ -4255,6 +4343,14 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
   let SAVED = []; try{ SAVED = JSON.parse(localStorage.getItem('su_saved')||'[]'); }catch(e){}
   let APPLIED = {}; try{ APPLIED = JSON.parse(localStorage.getItem('su_applied')||'{}'); }catch(e){}
   const saveSets = () => { try{ localStorage.setItem('su_saved', JSON.stringify(SAVED)); localStorage.setItem('su_applied', JSON.stringify(APPLIED)); }catch(e){} };
+  // ---------- state machine (helpers live in the deferred relay module) ----------
+  // Local defaults keep the UI alive before/without the module; the wrappers upgrade
+  // to the module versions once it has loaded, so there is one source of truth.
+  const STATES = ['new', 'screening', 'interview', 'offer', 'hired'];
+  const nextOf = s => { const f = window.__flow; if(f && f.nextOf) return f.nextOf(s); const i = STATES.indexOf(s); return (i >= 0 && i < STATES.length - 1) ? STATES[i + 1] : null; };
+  const TERMINAL = ['hired', 'rejected', 'withdrawn'];
+  const stChip = s => { const f = window.__flow; if(f && f.stChip) return f.stChip(s); return '<span class="vbadge" style="background:#8a8a96;color:#fff">' + String(s || 'new') + '</span>'; };
+  const migrateStates = () => { const f = window.__flow; if(f && f.migrateStates) f.migrateStates(); };
 
   // ---------- feed ----------
   const fmtSal = j => '€' + j.salMin.toLocaleString('en-US') + '–' + j.salMax.toLocaleString('en-US') + ' ' + j.unit;
@@ -4263,6 +4359,8 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     const feed = $('#jobFeed'); if(!feed) return;
     const q = ($('#jobSearch').value||'').toLowerCase().trim();
     const PR0 = (()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
+    // remote jobs arrive without km — fill from known city coords when possible
+    if(window.__cityKm && (PR0.city||'').trim()){ const myC = PR0.city.trim(); REMOTE.forEach(j => { if(j.remote && j.km == null){ const k = window.__cityKm(myC, j.city || ''); if(k != null) j.km = k; } }); }
     const cat = $('#jobCat').value, type = $('#jobType').value, rem = $('#jobRemote').value, city = $('#jobCity').value, sort = $('#jobSort').value;
     let list = allJobs().filter(j => {
       if(q && !((j.title+' '+j.company+' '+j.desc+' '+j.cat).toLowerCase().includes(q))) return false;
@@ -4292,7 +4390,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
         <div class="mut" style="font-size:13px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}${j.reloc?' · <span class="relocBadge">🌍 relocation OK</span>':''}</div>
         <div class="jmeta">
           <span class="jsal">${fmtSal(j)}</span>
-          <span>${esc(j.city)} · ${j.km} km</span>
+          <span>${esc(j.city)}${(j.km == null) ? '' : ' · ' + j.km + ' km'}</span>
           <span>${esc(j.type)}</span>
           <span>${j.posted}d ago</span>
           <span>${j.applies} applicants</span>
@@ -4344,7 +4442,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
       </div>
       <div class="jmeta" style="margin-top:8px">
         <span class="jsal" style="font-size:16px">${fmtSal(j)}</span>
-        <span>${esc(j.city)} · ~${j.km} km</span><span>${esc(j.type)}</span>
+        <span>${esc(j.city)}${(j.km == null) ? '' : ' · ~' + j.km + ' km'}</span><span>${esc(j.type)}</span>
         <span>posted ${j.posted} d ago</span><span>${j.applies} applicants</span>
       </div>
       <div style="margin-top:6px">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.reloc?`<span class="jchip relocBadge">🌍 relocation OK</span>`:''}</div>
@@ -4430,8 +4528,9 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
       }
       APPLIED[j.id] = {name, contact:$('#apContact').value.trim(), msg, lang:from, sentAt:Date.now(), cv, status:'new', replies:[]};
       saveSets();
-      if(ID){ APPLIED[j.id].replyPub = hexOf(ID.bytes); try{ publishApp(j, APPLIED[j.id]); }catch(e){} }
-      const log = (typeof logRelay === 'function') ? logRelay : (()=>{});
+      const R4 = window.__relay;
+      if(R4 && R4.getID()){ APPLIED[j.id].replyPub = R4.hexOf(R4.getID().bytes); try{ R4.publishApp(j, APPLIED[j.id]); }catch(e){} }
+      const log = (R4 && R4.logRelay) ? R4.logRelay : (()=>{});
       log('[job] application → ' + j.company + ' · ' + j.title + (note? ' · '+note : ''));
       $('#apMsgBox').textContent = t('ap.sent') + (note? ' '+note : '');
       renderJobs();
@@ -4447,7 +4546,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     const prof = (()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
     $('#pjBody').innerHTML = `
       <div style="font-size:17px;font-weight:800">${esc(t('pj.title'))}</div>
-      <div class="mut" style="margin-bottom:10px">Sandbox: published jobs stay in this browser only.</div>
+      <div class="mut" style="margin-bottom:10px">Published jobs sync to your other devices via the relay — offline posts queue and flush on reconnect.</div>
       <label>${esc(t('pj.firm'))}<input id="pjFirm" value="${esc(prof.name?prof.name+' GmbH':'' || '')}" placeholder="Company name"></label>
       <label style="margin-top:10px">${esc(t('pj.t1'))}<input id="pjT1" placeholder="e.g. Barista"></label>
       <div class="row" style="margin-top:10px;gap:8px">
@@ -4479,8 +4578,9 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
         salMin:min, salMax:max||min, unit:$('#pjUnit').value, remote:'onsite', posted:0, applies:0, verified:false, reloc:($('#pjReloc')||{}).checked||false, langs,
         desc, reqs:[]});
       try{ localStorage.setItem('su_jobs_extra', JSON.stringify(EXTRA)); }catch(e){}
-      if(typeof logRelay === 'function') logRelay('[job] published: ' + title + ' @ ' + firm + (RELAY.on ? ' → relay ✓' : ' (sandbox, local only)'));
-      try{ publishJob(EXTRA[EXTRA.length - 1]); }catch(e){}
+      const R5 = window.__relay;
+      if(R5 && R5.logRelay) R5.logRelay('[job] published: ' + title + ' @ ' + firm + (R5.RELAY && R5.RELAY.on ? ' → relay ✓ syncing to other devices' : ' (offline — queued, flushes on reconnect)'));
+      try{ if(R5 && R5.publishJob) R5.publishJob(EXTRA[EXTRA.length - 1]); }catch(e){}
       $('#postModal').classList.remove('on');
       renderJobs();
     };
@@ -4566,7 +4666,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     const setStatus = (a, s, note) => {
       a.status = s; a.timeline = a.timeline || []; a.timeline.push({ s: s, at: Date.now() });
       saveSets();
-      try{ const jj = jobById(Object.keys(APPLIED).find(k => APPLIED[k] === a)); if(jj) publishReply(jj, a, s, note || ''); }catch(e){}
+      try{ const R6 = window.__relay; const jj = jobById(Object.keys(APPLIED).find(k => APPLIED[k] === a)); if(jj && R6 && R6.publishReply) R6.publishReply(jj, a, s, note || ''); }catch(e){}
     };
     box.querySelectorAll('.ibAdv').forEach(b => b.addEventListener('click', () => { const a = APPLIED[b.dataset.id]; if(a) setStatus(a, b.dataset.to, ''); renderInbox(); renderApps(); }));
     box.querySelectorAll('.ibRj').forEach(b => b.addEventListener('click', () => { const a = APPLIED[b.dataset.id]; if(a) setStatus(a, 'rejected', ''); renderInbox(); renderApps(); }));
@@ -4577,7 +4677,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
       a.replies = a.replies || [];
       a.replies.push({ who: 'employer', text: txt, at: Date.now() });
       inp.value = ''; saveSets();
-      try{ const jj = jobById(b.dataset.id); if(jj) publishReply(jj, a, a.status, txt); }catch(e){}
+      try{ const R7 = window.__relay; const jj = jobById(b.dataset.id); if(jj && R7 && R7.publishReply) R7.publishReply(jj, a, a.status, txt); }catch(e){}
       renderInbox(); renderApps();
     }));
   }
@@ -4602,6 +4702,39 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
   initEmployerProfile();
   window.__JOBS = allJobs;      // map script reads jobs instead of profiles
   window.__openJob = openJob;   // map popup "View job →"
+  // bridge: the relay module (type=module) delivers remote events here
+  window.__board = {
+    jobById, allJobs, renderJobs, renderApps, renderInbox, saveSets,
+    get APPLIED(){ return APPLIED; },
+    addRemoteJob(c){
+      REMOTE.push(Object.assign({}, c, { id: c.slug, remote: true, applies: 0 }));
+      try{ localStorage.setItem('su_jobs_remote', JSON.stringify(REMOTE.slice(-200))); }catch(e){}
+      try{ renderJobs(); }catch(e){}
+      try{ if(window.__refreshMap) window.__refreshMap(); }catch(e){}
+    },
+    addStubJob(c){
+      EXTRA.push({ id: c.slug, title: c.title || 'Posted job', company: c.company || '', city: c.city || '', cat: 'other', type: 'onsite', salMin: 0, salMax: 0, unit: '€', remote: 'onsite', posted: 0, applies: 0, verified: false, langs: [], desc: '', reqs: [], stub: true });
+      try{ localStorage.setItem('su_jobs_extra', JSON.stringify(EXTRA)); }catch(e){}
+      try{ if(window.__refreshMap) window.__refreshMap(); }catch(e){}
+    },
+    addApplication(slug, app){
+      APPLIED[slug] = app;
+      saveSets();
+      try{ renderInbox(); }catch(e){}
+      try{ renderApps(); }catch(e){}
+    },
+    addEmployerReply(slug, status, text, at){
+      const a = APPLIED[slug]; if(!a) return false;
+      a.replies = a.replies || [];
+      a.replies.push({ who: 'employer', text: text || '', at: at || Date.now() });
+      a.timeline = a.timeline || [];
+      if(status && status !== a.status){ a.status = status; a.timeline.push({ s: status, at: at || Date.now() }); }
+      saveSets();
+      try{ renderInbox(); }catch(e){}
+      try{ renderApps(); }catch(e){}
+      return true;
+    }
+  };
   const appsTab = document.querySelector('.tab[data-p="apps"]'); if(appsTab) appsTab.addEventListener('click', renderApps);
   const inboxTab = document.querySelector('.tab[data-p="inbox"]'); if(inboxTab) inboxTab.addEventListener('click', renderInbox);
   const meTab = document.querySelector('.tab[data-p="me"]'); if(meTab) meTab.addEventListener('click', renderMyPosted);
