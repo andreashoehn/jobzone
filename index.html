@@ -3304,7 +3304,7 @@ const logRelay = (txt, ok=true) => { const d = document.createElement('div'); d.
 // ---------- Nostr relay sync (v0.5 beta) ----------
 const DEF_RELAYS = ['wss://relay.damus.io', 'wss://nos.lol', 'wss://relay.primal.net'];
 const hexB = h => new Uint8Array((h || '').match(/.{1,2}/g) || []).map(x => parseInt(x, 16));
-const RELAY = { on: false, ws: null, url: '', backoff: 2000, timer: null };
+const RELAY = { on: false, ws: null, url: '', backoff: 2000, timer: null, socks: {}, onCount: 0 };
 const relayCfg = {
   urls(){ try{ const v = JSON.parse(localStorage.getItem('su_relays') || 'null'); return (v && v.length ? v : DEF_RELAYS.slice()); }catch(e){ return DEF_RELAYS.slice(); } },
   auto(){ try{ return localStorage.getItem('su_relayauto') !== '0'; }catch(e){ return true; } }
@@ -3388,50 +3388,59 @@ const relayPublish = (kind, tags, obj) => {
     logRelay('[relay] offline — queued for next connect ('+OUTBOX.length+' waiting)', false);
     return ev;
   }
-  try{
-    RELAY.ws.send(JSON.stringify(['EVENT', ev]));
-    logRelay('[relay] → published kind ' + kind + ' · ' + ev.id.slice(0, 8) + '…');
-  }catch(e){ logRelay('[relay] publish failed: ' + e.message, false); }
+  const payload = JSON.stringify(['EVENT', ev]);
+  let sent = 0;
+  for(const k in RELAY.socks){ const ws = RELAY.socks[k]; if(ws.readyState === 1){ try{ ws.send(payload); sent++; }catch(e){} } }
+  if(sent){ logRelay('[relay] → published kind ' + kind + ' · ' + ev.id.slice(0, 8) + '… to ' + sent + ' relay(s)'); }
+  else { OUTBOX.push(ev); try{ localStorage.setItem('su_relay_outbox', JSON.stringify(OUTBOX.slice(-50))); }catch(e){} logRelay('[relay] no open socket — queued (' + OUTBOX.length + ')', false); }
   return ev;
 };
 const publishJob = j => relayPublish(4001, [['d', j.city || ''], ['t', j.cat || '']], { slug: j.id, title: j.title, company: j.company, city: j.city, cat: j.cat, type: j.type, salMin: j.salMin, salMax: j.salMax, unit: j.unit, remote: j.remote, langs: j.langs, desc: (j.desc || '').slice(0, 600), reqs: j.reqs, reloc: !!j.reloc, employerPub: ID ? hexOf(ID.bytes) : '' });
 const publishApp = (j, a) => relayPublish(4002, [['e', j.id]].concat(j.employerPub ? [['p', j.employerPub]] : []), { slug: j.id, title: j.title, company: j.company, city: j.city, name: a.name, msg: (a.msg || '').slice(0, 400), lang: a.lang, employerPub: j.employerPub || '' });
 const publishReply = (j, a, status, text) => relayPublish(4003, [['e', j.id]].concat(a.replyPub ? [['p', a.replyPub]] : []), { slug: j.id, toPub: a.replyPub || '', status: status || '', text: text || '' });
 const connectRelay = auto => {
-  if(RELAY.on || !ID) return;
+  if(!ID) return;
   const urls = relayCfg.urls();
   if(!urls.length){ relayUI('err', 'No relay URL configured'); return; }
   relayUI('busy', 'Connecting…');
-  const url = urls[Math.floor(Math.random() * urls.length)];
-  try{ RELAY.ws = new WebSocket(url); }catch(e){ relayUI('err', 'Bad relay URL'); return; }
-  RELAY.url = url;
-  RELAY.ws.onopen = () => {
-    RELAY.on = true;
-    RELAY.backoff = 2000;
-    try{
-      RELAY.ws.send(JSON.stringify(['SUB', 'jobzone', [{ kinds: [4001, 4002, 4003], limit: 200 }]]));
-      RELAY.ws.send(JSON.stringify(['REQ', 'mine4003', [{ kinds: [4003], '#p': [hexOf(ID.bytes)], limit: 100 }]]));
-      const q = OUTBOX.splice(0);
-      q.forEach(e => { try{ RELAY.ws.send(JSON.stringify(['EVENT', e])); }catch(err){} });
-      if(q.length){ try{ localStorage.setItem('su_relay_outbox','[]'); }catch(e){} logRelay('[relay] → flushed '+q.length+' queued event(s)'); }
-    }catch(e){}
-    relayUI('on', 'Live · ' + url.replace('wss://', ''));
-    logRelay('[relay] connected to ' + url);
-  };
-  RELAY.ws.onmessage = e => relayOnMsg(e.data);
-  RELAY.ws.onclose = () => {
-    RELAY.on = false;
-    if(auto && RELAY.backoff < 60000){
-      RELAY.timer = setTimeout(() => { RELAY.backoff = Math.min(RELAY.backoff * 2, 60000); connectRelay(auto); }, RELAY.backoff);
-      relayUI('busy', 'Disconnected — retrying…');
-    } else relayUI('err', 'Offline — tap to retry');
-  };
-  RELAY.ws.onerror = () => relayUI('err', 'Connection error');
+  RELAY.onCount = 0;
+  urls.forEach(url => {
+    if(RELAY.socks[url] && RELAY.socks[url].readyState <= 1) return;
+    let ws;
+    try{ ws = new WebSocket(url); }catch(e){ logRelay('[relay] bad URL skipped: ' + url, false); return; }
+    RELAY.socks[url] = ws;
+    ws.onopen = () => {
+      RELAY.onCount++; RELAY.on = true; RELAY.backoff = 2000;
+      try{
+        ws.send(JSON.stringify(['SUB', 'jobzone', [{ kinds: [4001, 4002, 4003], limit: 200 }]]));
+        ws.send(JSON.stringify(['REQ', 'mine4003', [{ kinds: [4003], '#p': [hexOf(ID.bytes)], limit: 100 }]]));
+        const q = OUTBOX.splice(0);
+        q.forEach(e => { try{ ws.send(JSON.stringify(['EVENT', e])); }catch(err){} });
+        if(q.length){ try{ localStorage.setItem('su_relay_outbox','[]'); }catch(e){} logRelay('[relay] → flushed '+q.length+' queued event(s)'); }
+      }catch(e){}
+      relayUI('on', 'Live · ' + url.replace('wss://', '') + (RELAY.onCount > 1 ? ' +' + (RELAY.onCount - 1) + ' more' : ''));
+      logRelay('[relay] connected to ' + url);
+    };
+    ws.onmessage = e => relayOnMsg(e.data);
+    ws.onclose = () => {
+      delete RELAY.socks[url];
+      RELAY.onCount = Math.max((RELAY.onCount || 1) - 1, 0);
+      if(RELAY.onCount > 0){ RELAY.on = true; const first = Object.keys(RELAY.socks)[0]; if(first) relayUI('on', 'Live · ' + first.replace('wss://', '')); }
+      else {
+        RELAY.on = false;
+        if(auto && RELAY.backoff < 60000){
+          RELAY.timer = setTimeout(() => { RELAY.backoff = Math.min(RELAY.backoff * 2, 60000); connectRelay(auto); }, RELAY.backoff);
+          relayUI('busy', 'Disconnected — retrying…');
+        } else relayUI('err', 'Offline — tap to retry');
+      }
+    };
+    ws.onerror = () => logRelay('[relay] socket error: ' + url, false);
+  });
 };
 const disconnectRelay = () => {
   if(RELAY.timer) clearTimeout(RELAY.timer);
-  RELAY.on = false;
-  try{ if(RELAY.ws) RELAY.ws.close(); }catch(e){}
+  RELAY.on = false; RELAY.onCount = 0;
+  Object.keys(RELAY.socks).forEach(u => { try{ RELAY.socks[u].close(); }catch(e){} delete RELAY.socks[u]; });
   relayUI('', 'Off');
 };
 if($('#relayBtn')) $('#relayBtn').onclick = () => { RELAY.on ? disconnectRelay() : connectRelay(false); };
