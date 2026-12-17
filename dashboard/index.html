@@ -164,14 +164,20 @@ if(!Array.isArray(OVERLAY.slots)) OVERLAY.slots=[];
 if(!Array.isArray(OVERLAY.transactions)) OVERLAY.transactions=[];
 
 async function load(){
+  // read a data file as JSON; if the server answered HTML (SPA fallback / file:// preview), say so clearly instead of a parse error
+  const readJson = async (r, name) => {
+    const t = await r.text();
+    if(/^\s*<!doctype|^\s*<html/i.test(t)) throw new Error(name+' answered with HTML (page fallback, not the JSON file) — open the site via http(s) with the data/ folder deployed');
+    try{ return JSON.parse(t); }catch(e){ throw new Error(name+' is not valid JSON ('+e.message+')'); }
+  };
   try{
-    const [lr, jr] = await Promise.all([fetch('data/ledger.json',{cache:'no-store'}), fetch('data/jobs.json',{cache:'no-store'})]);
-    LEDGER = await lr.json(); JOBS = await jr.json();
+    const [lr, jr] = await Promise.all([fetch('/data/ledger.json',{cache:'no-store'}), fetch('/data/jobs.json',{cache:'no-store'})]);
+    LEDGER = await readJson(lr,'data/ledger.json'); JOBS = await readJson(jr,'data/jobs.json');
     let normalized = false;
     if(!LEDGER || !Array.isArray(LEDGER.slots) || !Array.isArray(LEDGER.transactions)){ LEDGER = {version:(LEDGER&&LEDGER.version)||'?', currency:'EUR', rateModel:'flat', slots:[], transactions:[]}; normalized = true; }
     if(!JOBS || !Array.isArray(JOBS.jobs)){ JOBS = {jobs:[]}; normalized = true; }
     if(normalized) toast('⚠ data file(s) malformed — showing empty; check data/ledger.json + data/jobs.json');
-  }catch(e){ $('#kpis').innerHTML = '<div class="kpi warn"><div class="l">Error</div><div class="v">⚠</div><div class="s">'+esc(e.message)+' — open via http (file:// blocks fetch)</div></div>'; return; }
+  }catch(e){ $('#kpis').innerHTML = '<div class="kpi warn"><div class="l">Error</div><div class="v">⚠</div><div class="s">'+esc(e.message)+'</div></div>'; return; }
   renderAll();
 }
 

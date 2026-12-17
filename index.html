@@ -3956,7 +3956,7 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
   // Instant focus: no polling, no timers — initialize the map synchronously if needed,
   // jump without animation, re-render markers in the same tick, then open the popup.
   window.__mapFocus = function(id){
-    const p = ((window.__JOBS ? window.__JOBS() : []).find(x=>x.id===id)); if(!p) return false;
+    const p = (((window.__JOBS ? window.__JOBS() : []) || []).find(x=>x.id===id)); if(!p) return false;
     if(!map){ if(window.__initMapNow) window.__initMapNow(); if(!map) return false; }
     const ll = L.latLng(profileCoords(p));
     map.setView(ll, Math.max(map.getZoom(), 14), {animate:false}); // instant jump
@@ -4035,8 +4035,8 @@ window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
   function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
   function __scopeOK(j){ const el=document.getElementById('jobScope'); const sv=(el&&el.value)||'any'; if(sv==='country'||sv==='europe'||sv==='any') return true; const n=+sv; return n?((j.km||0)<=n):true; }
   function visibleJobs(){
-    const list = window.__JOBS ? window.__JOBS() : [];
-    return list.filter(p => {
+    const list = (window.__JOBS ? window.__JOBS() : []) || [];
+    return (Array.isArray(list) ? list : []).filter(p => {
       if(!__scopeOK(p)) return false;
       if(filters.cats.size && p.cat && !filters.cats.has(p.cat)) return false;
       if(filters.types.size && p.type && !filters.types.has(p.type)) return false;
