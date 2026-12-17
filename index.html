@@ -3299,6 +3299,29 @@ function loadID(){
     localStorage.setItem('su_pk', hexOf(ID.bytes));
   }catch(e){ ID = null; }
 }
+function genIdentity(){
+  let sk;
+  do { sk = crypto.getRandomValues(new Uint8Array(32)); } while (BigInt('0x'+hexOf(sk)) >= N);
+  ID = Object.assign({sk}, schnorrGetExtPubKey(sk));
+  localStorage.setItem('su_id', hexOf(sk));
+  localStorage.setItem('su_pk', hexOf(ID.bytes));
+}
+async function selfTest(){
+  try{
+    const challenge = enc.encode('JobZone identity check — signed, not claimed.');
+    const aux = crypto.getRandomValues(new Uint8Array(32));
+    const sig = schnorrSign(challenge, ID.sk, aux);
+    // hard length guard — a wrong-length value can never reach schnorrVerify's abytes check
+    if(!(sig instanceof Uint8Array) || sig.byteLength !== 64 || !(ID.bytes instanceof Uint8Array) || ID.bytes.byteLength !== 32)
+      throw new Error('identity or signature length guard tripped');
+    const ok = await schnorrVerify(sig, challenge, ID.bytes);
+    $('#selfTest').innerHTML = 'Identity check (real BIP-340 Schnorr): ' + (ok ? '<span class="vbadge">✓ PASS</span>' : '<span style="color:var(--acc)">✗ FAIL</span>');
+    logRelay('[self] signed challenge, verified locally — ' + hexOf(sig).slice(0,24) + '…');
+  }catch(e){
+    $('#selfTest').innerHTML = 'Identity check: <span style="color:var(--acc)">✗ ERROR — ' + esc(String((e && e.message) || e)) + '</span>';
+    logRelay('[self] identity check error (contained): ' + esc(String((e && e.message) || e)), false);
+  }
+}
 function renderID(){
   const pk = hexOf(ID.bytes);
   $('#idPill').textContent = 'signed in · ' + pk.slice(0,8) + '…' + pk.slice(-6);
