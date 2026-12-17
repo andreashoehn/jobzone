@@ -3354,7 +3354,8 @@ const handleEvent = ev => {
     if(!a) return;
     a.replies = a.replies || [];
     a.replies.push({ who: 'employer', text: c.text || '', at: (ev.created_at || 0) * 1000 });
-    if(c.status && c.status !== a.status) a.status = c.status;
+    a.timeline = a.timeline || [];
+    if(c.status && c.status !== a.status) { a.status = c.status; a.timeline.push({ s: c.status, at: (ev.created_at || 0) * 1000 }); }
     saveSets();
     logRelay('[relay] ← reply from employer' + (c.status ? ' [' + c.status + ']' : '') + ': "' + (c.text || '').slice(0, 40) + '”');
     try{ renderInbox(); renderApps(); }catch(e){}
@@ -3426,6 +3427,22 @@ if($('#relayUrls')) {
     logRelay('[relay] relay list updated (' + v.length + ')');
   };
 }
+
+// ---------- application states (P1 #6) ----------
+const STATES = ['new', 'screening', 'interview', 'offer', 'hired'];
+const STATE_META = {
+  new:        { k: 'st.new',       c: '#8a8a96',  bg: '#ffffff', i: '●' },
+  screening:  { k: 'st.screening', c: '#2f5ea8',  bg: '#eef3fb', i: '◐' },
+  interview:  { k: 'st.interview', c: '#b06a12',  bg: '#fdf3e3', i: '◑' },
+  offer:      { k: 'st.offer',     c: '#6d3bbf',  bg: '#f3edfd', i: '◕' },
+  hired:      { k: 'st.hired',     c: 'var(--ok)',  bg: '#0e2b22', i: '✓' },
+  rejected:   { k: 'st.rejected',  c: 'var(--acc)', bg: '#2b1420', i: '✗' },
+  withdrawn:  { k: 'st.withdrawn', c: '#8a8a96',  bg: '#f4f4f6', i: '↩' }
+};
+const stChip = s => { const m = STATE_META[s] || STATE_META.new; return '<span class="vbadge" style="background:' + m.bg + ';color:' + m.c + ';border:0">' + m.i + ' ' + esc(t(m.k)) + '</span>'; };
+const nextOf = s => { const i = STATES.indexOf(s); return (i >= 0 && i < STATES.length - 1) ? STATES[i + 1] : null; };
+const TERMINAL = ['hired', 'rejected', 'withdrawn'];
+const migrateStates = () => { Object.values(APPLIED).forEach(a => { if(a.status === 'shortlisted') a.status = 'screening'; if(!a.timeline) a.timeline = []; if(a.status && a.status !== 'new' && !a.timeline.length) a.timeline.push({ s: a.status, at: a.sentAt || Date.now() }); }); };
 
 // last-resort guards: unexpected async errors are logged to the relay instead of crashing the page
 window.addEventListener('unhandledrejection', e => { try { logRelay('[guard] unhandled rejection contained: ' + String((e && e.reason && e.reason.message) || (e && e.reason) || 'unknown'), false); } catch(_){} e.preventDefault(); });
@@ -3983,6 +4000,8 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     'ap.title':'Apply','ap.name':'Your name','ap.contact':'Email or phone','ap.msg':'Short message (why you, what you can do)','ap.lang':'Write in','ap.send':'Send application','ap.sent':'✓ Application sent — employer notified (sandbox).','ap.err':'Write a short message first.','ap.translated':'message translated to %s before sending',
     'pj.title':'Post a job','pj.firm':'Company / employer','pj.t1':'Job title','pj.cat':'Category','pj.city':'City','pj.type':'Contract type','pj.salMin':'Min','pj.salMax':'Max','pj.unit':'Unit (€/h or €/mo)','pj.desc':'Description','pj.langs':'Languages you write in','pj.pub':'Publish job','pj.close':'Close','pj.err':'Fill in at least title, company, city and description.',
     'common.close':'Close',
+    'st.new':'Received','st.screening':'Screening','st.interview':'Interview','st.offer':'Offer','st.hired':'Hired','st.rejected':'Rejected','st.withdrawn':'Withdrawn',
+    'ib.advance':'Move to','ib.hist':'Timeline','ib.closed':'Closed — no further action','apps.withdraw':'Withdraw',
     'tabs.inbox':'Inbox','ib.headline':'Employer inbox.','ib.sub':'Applications land here — in your job’s language. Review, shortlist, reject, reply.','ib.empty':'No applications received yet — apply to a job, or post one and apply as a demo candidate.','ib.cvTooBig':'file too large to attach (> 800 KB)','ib.short':'✓ Shortlist','ib.rej':'✗ Reject','ib.new':'new','ib.shortlisted':'shortlisted','ib.rejected':'rejected','ib.replyTo':'Reply to candidate…','ib.yours':'✓ your company','me.employer':'Employer profile','me.empSub':'Shown to candidates on applications you receive.','me.firmPh':'Company name','me.mailPh':'Contact email','me.empSave':'Save employer profile','me.empSaved':'✓ saved','me.yourPosted':'Your posted jobs','ap.cv':'CV / resume (optional, max 800 KB)','ap.cvTooBig':'File too large to attach (max 800 KB)'
   };
   function t(key){
@@ -4128,7 +4147,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
           <span>${j.applies} applicants</span>
         </div>
         <div style="margin-top:6px">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.langs.map(l=>`<span class="jchip">${LANGS[l]?LANGS[l].slice(0,7):l}</span>`).join('')}</div>
-        ${APPLIED[j.id]?`<div style="margin-top:8px;color:var(--ok);font-size:12.5px">${t('jobs.applied')}</div>`:''}
+        ${APPLIED[j.id]?`<div style="margin-top:8px">${stChip(APPLIED[j.id].status||'new')}</div>`:''}
       </div>`).join('') : `<div class="card">${esc(t('jobs.empty'))}</div>`;
     feed.querySelectorAll('.jcard').forEach(c => {
       c.addEventListener('click', e => {
@@ -4186,7 +4205,7 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
           ? `<div style="margin-top:4px;color:var(--ok);font-size:12.5px">✓ You need visa sponsorship — this employer accepts applications from abroad.</div>`
           : `<div style="margin-top:4px;color:#b45309;font-size:12.5px">⚠ You need visa sponsorship and this employer does not flag abroad applicants.</div>`;
         return out;})()}
-      ${APPLIED[j.id]?'<div style="margin-top:10px;color:var(--ok)">'+esc(t('jobs.applied'))+'</div>':''}
+      ${APPLIED[j.id]?'<div style="margin-top:10px">'+stChip(APPLIED[j.id].status||'new')+'</div>':''}
       <div class="jdsec"><h4>${esc(t('jd.about'))}</h4>
         <div style="white-space:pre-wrap">${esc(body)}</div>
         ${jdTrText?`<div style="margin-top:6px"><span class="trBadge trDone">${esc(t('jd.trDone'))} · ${esc(LANGS[jdTrLang]||jdTrLang)}</span></div>`:''}
@@ -4319,16 +4338,22 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
     const box = document.getElementById('appsList'); if(!box) return;
     const ids = Object.keys(APPLIED);
     if(!ids.length){ box.innerHTML = '<div class="card">' + esc(t('apps.empty')) + '</div>'; return; }
+    migrateStates();
     box.innerHTML = ids.map(id => { const j = jobById(id), a = APPLIED[id]; if(!j) return '';
       return '<div class="card" style="text-align:left">'
         + '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><b>' + esc(j.title) + '</b><div class="mut">' + esc(j.company) + ' · ' + esc(j.city) + ' · sent ' + new Date(a.sentAt).toLocaleString() + (a.cv ? ' · <a download="' + esc(a.cv.name) + '" href="' + a.cv.data + '" style="color:var(--acc)">📎 CV</a>' : '') + '</div></div>'
-        + '<span class="vbadge" style="background:#0e2b22;color:var(--ok);border:0">✓ sent</span></div>'
+        + '<div style="margin-top:6px;display:flex;gap:8px;align-items:center">' + stChip(a.status || 'new') + ((TERMINAL.indexOf(a.status || 'new') >= 0) ? '' : '<button class="ghost ibWd" data-id="' + id + '" style="width:auto;font-size:11.5px;padding:3px 9px">↩ ' + esc(t('apps.withdraw')) + '</button>') + '</div>'
         + '<div style="margin-top:10px;border-left:3px solid var(--line);padding-left:10px">'
         + '<div class="mut" style="font-size:12px">You' + (a.lang ? ' · ' + esc(LANGS[a.lang]||a.lang) : '') + '</div><div>' + esc(a.msg) + '</div>'
         + ((a.replies && a.replies.length ? a.replies : [{who:'employer', text:'We received your application — interview this week. Please bring your certificates.'}]).map(r => '<div class="mut" style="font-size:12px;margin-top:8px">' + (r.who==='you' ? 'You' : esc(j.company)) + ' · ' + (r.at ? new Date(r.at).toLocaleString() : esc(t('apps.replied'))) + '</div><div>' + esc(r.text) + '</div>').join(''))
         + '<div class="row" style="margin-top:8px;gap:6px"><input class="fuIn" data-id="' + id + '" placeholder="' + esc(t('apps.follow')) + '" style="flex:1"><button class="ghost fuBtn" data-id="' + id + '" style="width:auto">' + esc(t('apps.send')) + '</button></div>'
         + '<div class="fuOut mut" data-id="' + id + '" style="font-size:13px"></div></div></div>';
     }).join('');
+    box.querySelectorAll('.ibWd').forEach(b => b.addEventListener('click', () => {
+      const a = APPLIED[b.dataset.id]; if(!a || TERMINAL.indexOf(a.status || 'new') >= 0) return;
+      a.status = 'withdrawn'; a.timeline = a.timeline || []; a.timeline.push({ s: 'withdrawn', at: Date.now() });
+      saveSets(); renderApps(); renderInbox();
+    }));
     box.querySelectorAll('.fuBtn').forEach(b => b.addEventListener('click', () => {
       const jj = jobById(b.dataset.id); if(!jj) return;
       const inp = box.querySelector('.fuIn[data-id="' + b.dataset.id + '"]');
@@ -4354,31 +4379,56 @@ if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').class
   }
 
   // ---------- employer inbox ----------
+  // ---------- employer inbox (state machine) ----------
   function renderInbox(){
     const box = document.getElementById('inboxList'); if(!box) return;
-    let emp = {}; try{ emp = JSON.parse(localStorage.getItem('su_employer')||'{}'); }catch(e){}
     const ids = Object.keys(APPLIED);
     if(!ids.length){ box.innerHTML = '<div class="card">' + esc(t('ib.empty')) + '</div>'; return; }
-    ids.forEach(id=>{ const a=APPLIED[id]; if(!a.replies) a.replies=[{who:'employer', text:'We received your application — interview this week. Please bring your certificates.', at:Date.now()}]; if(!a.status) a.status='new'; });
-    const chip = s => s==='shortlisted' ? '<span class="vbadge" style="background:#0e2b22;color:var(--ok);border:0">✓ '+esc(t('ib.shortlisted'))+'</span>'
-      : s==='rejected' ? '<span class="vbadge" style="background:#2b1420;color:var(--acc);border:0">✗ '+esc(t('ib.rejected'))+'</span>'
-      : '<span class="vbadge" style="background:#fff;color:var(--mut);border:0">● '+esc(t('ib.new'))+'</span>';
-    box.innerHTML = ids.map(id=>{ const j=jobById(id), a=APPLIED[id]; if(!j) return '';
-      const mine = emp.firm && (j.company||'').toLowerCase() === (emp.firm||'').toLowerCase();
+    migrateStates();
+    box.innerHTML = ids.map(id => { const j = jobById(id), a = APPLIED[id]; if(!j) return '';
+      if(!a.replies) a.replies = [];
+      const st = a.status || 'new';
+      const nx = nextOf(st);
+      const closed = TERMINAL.indexOf(st) >= 0;
+      const hist = (a.timeline && a.timeline.length)
+        ? a.timeline.map(e => esc(t('st.' + e.s) || e.s)).join(' → ')
+        : esc(t('st.new'));
       return '<div class="card" style="text-align:left">'
-        + '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><b>' + esc(a.name||'Candidate') + '</b><div class="mut">' + esc(j.title) + ' · ' + esc(j.company) + (mine ? ' · <b style="color:var(--ok)">✓ ' + esc(t('ib.yours')) + '</b>' : '') + '</div><div class="mut" style="font-size:12px">' + esc(a.contact||'') + ' · ' + new Date(a.sentAt).toLocaleString() + (a.lang ? ' · ' + esc(LANGS[a.lang]||a.lang) : '') + '</div></div><div>' + chip(a.status||'new') + '</div></div>'
+        + '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><b>' + esc(a.name || 'Candidate') + '</b><div class="mut">' + esc(j.title) + ' · ' + esc(j.company) + '</div></div><div>' + stChip(st) + '</div></div>'
+        + '<div class="mut" style="margin-top:6px;font-size:11.5px">' + esc(t('ib.hist')) + ': ' + hist + '</div>'
         + '<div style="margin-top:10px;border-left:3px solid var(--line);padding-left:10px">'
         + (a.cv ? '<div style="margin-bottom:6px">📎 <a download="' + esc(a.cv.name) + '" href="' + a.cv.data + '" style="color:var(--acc)">' + esc(a.cv.name) + '</a></div>' : '')
         + '<div>' + esc(a.msg) + '</div>'
-        + (a.replies||[]).map(r => '<div class="mut" style="font-size:12px;margin-top:8px">' + (r.who==='you' ? 'You' : 'Employer · ' + esc(j.company)) + (r.at ? ' · ' + new Date(r.at).toLocaleString() : '') + '</div><div style="font-size:13.5px">' + esc(r.text) + '</div>').join('')
-        + '<div class="row" style="margin-top:8px;gap:6px"><button class="primary ibSl" data-id="' + id + '" style="width:auto;flex:1">' + esc(t('ib.short')) + '</button><button class="ghost ibRj" data-id="' + id + '" style="width:auto">' + esc(t('ib.rej')) + '</button></div>'
-        + '<div class="row" style="margin-top:8px;gap:6px"><input class="ibIn" data-id="' + id + '" placeholder="' + esc(t('ib.replyTo')) + '" style="flex:1"><button class="ghost ibSend" data-id="' + id + '" style="width:auto">➤</button></div>'
-        + '</div></div>';
+        + a.replies.map(r => '<div class="mut" style="font-size:12px;margin-top:8px">' + (r.who === 'you' ? 'You' : 'Employer') + (r.at ? ' · ' + new Date(r.at).toLocaleDateString() : '') + ': ' + esc(r.text) + '</div>').join('')
+        + '</div>'
+        + (closed
+          ? '<div class="mut" style="margin-top:10px;font-size:12.5px">🔒 ' + esc(t('ib.closed')) + '</div>'
+          : '<div class="row" style="margin-top:10px;gap:6px">'
+            + (nx ? '<button class="primary ibAdv" data-id="' + id + '" data-to="' + nx + '" style="width:auto;flex:1">' + esc(t('ib.advance')) + ' — ' + esc(t('st.' + nx)) + ' →</button>' : '')
+            + '<button class="ibRj" data-id="' + id + '" style="width:auto">✗ ' + esc(t('ib.rejected')) + '</button>'
+            + '</div>'
+            + '<div class="row" style="margin-top:8px;gap:6px"><input class="ibIn" data-id="' + id + '" placeholder="' + esc(t('ib.replyTo')) + '" style="flex:1"><button class="ibSend" data-id="' + id + '" style="width:auto">➤</button></div>')
+        + '</div>';
     }).join('');
-    box.querySelectorAll('.ibSl').forEach(b => b.addEventListener('click', () => { const a=APPLIED[b.dataset.id]; if(!a) return; a.status='shortlisted'; saveSets(); try{ const jj=jobById(b.dataset.id); if(jj) publishReply(jj, a, 'shortlisted', ''); }catch(e){} renderInbox(); renderApps(); }));
-    box.querySelectorAll('.ibRj').forEach(b => b.addEventListener('click', () => { const a=APPLIED[b.dataset.id]; if(!a) return; a.status='rejected'; saveSets(); try{ const jj=jobById(b.dataset.id); if(jj) publishReply(jj, a, 'rejected', ''); }catch(e){} renderInbox(); renderApps(); }));
-    box.querySelectorAll('.ibSend').forEach(b => b.addEventListener('click', () => { const a=APPLIED[b.dataset.id]; if(!a) return; const inp=box.querySelector('.ibIn[data-id="'+b.dataset.id+'"]'); const txt=((inp&&inp.value)||'').trim(); if(!txt) return; a.replies=a.replies||[]; a.replies.push({who:'employer', text:txt, at:Date.now()}); inp.value=''; saveSets(); try{ const jj=jobById(b.dataset.id); if(jj) publishReply(jj, a, a.status, txt); }catch(e){} renderInbox(); renderApps(); }));
+    const setStatus = (a, s, note) => {
+      a.status = s; a.timeline = a.timeline || []; a.timeline.push({ s: s, at: Date.now() });
+      saveSets();
+      try{ const jj = jobById(Object.keys(APPLIED).find(k => APPLIED[k] === a)); if(jj) publishReply(jj, a, s, note || ''); }catch(e){}
+    };
+    box.querySelectorAll('.ibAdv').forEach(b => b.addEventListener('click', () => { const a = APPLIED[b.dataset.id]; if(a) setStatus(a, b.dataset.to, ''); renderInbox(); renderApps(); }));
+    box.querySelectorAll('.ibRj').forEach(b => b.addEventListener('click', () => { const a = APPLIED[b.dataset.id]; if(a) setStatus(a, 'rejected', ''); renderInbox(); renderApps(); }));
+    box.querySelectorAll('.ibSend').forEach(b => b.addEventListener('click', () => {
+      const a = APPLIED[b.dataset.id]; if(!a) return;
+      const inp = box.querySelector('.ibIn[data-id="' + b.dataset.id + '"]');
+      const txt = ((inp && inp.value) || '').trim(); if(!txt) return;
+      a.replies = a.replies || [];
+      a.replies.push({ who: 'employer', text: txt, at: Date.now() });
+      inp.value = ''; saveSets();
+      try{ const jj = jobById(b.dataset.id); if(jj) publishReply(jj, a, a.status, txt); }catch(e){}
+      renderInbox(); renderApps();
+    }));
   }
+
   function initEmployerProfile(){
     const btn = document.getElementById('empSave');
     if(btn) btn.addEventListener('click', () => {
