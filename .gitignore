@@ -1,0 +1,7 @@
+scraper/keys.json
+scraper/state.json.tmp
+scraper/sources.json.tmp
+data/scraped.json.tmp
+__pycache__/
+*.pyc
+.DS_Store

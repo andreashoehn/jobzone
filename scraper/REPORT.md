@@ -1,0 +1,30 @@
+# JobZone scraper report
+
+Agent runs, appended pass by pass.
+Sources: `sources.json` · State: `state.json` · Feed: `../data/scraped.json`
+
+## Pass 1 — 2026-12-18T10:32:07+00:00
+
+| step | detail | result |
+|---|---|---|
+| validate | jobs.de (DE) | ok |
+| validate | interamt.de (DE) | dead |
+| validate | jobmensa.de (DE) | ok |
+| validate | arbeitsagentur.de (DE) | ok |
+| validate | stepstone.de (DE) | ok |
+| validate | indeed.de (DE) | dead |
+| validate | jobscout24.de (DE) | dead |
+| validate | adzuna (DE) | dead |
+| validate | jooble (DE) | dead |
+| scrape BA | Berlin, 2 pages, 48 kept | ok |
+| scrape jobs.de | 0 kept | ok |
+| scrape jobmensa.de | 0 kept | ok |
+| merge | +47 new, 1 updated | 47 in feed |
+
+**Feed:** 47 jobs live · by country: {"DE": 47}
+
+**Next steps:**
+- DE feed 47/1612 — run more passes (BA max pages 12; jobs.de/jobmensa 60 fetches each).
+- Adzuna key: register free at https://developer.adzuna.com → put id+key in scraper/keys.json (gitignored).
+- Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
+- Dead sources (verify manually, maybe fix URL): interamt.de, indeed.de, jobscout24.de, adzuna, jooble

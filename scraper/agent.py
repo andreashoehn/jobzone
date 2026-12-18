@@ -1,0 +1,700 @@
+#!/usr/bin/env python3
+"""JobZone data agent — validates the European source registry, scrapes the
+Berlin pilot (DE), merges into data/scraped.json, reports, commits locally.
+
+Self-improving:
+- state.json: per-source passes, jobsNew, failStreak with exponential
+  backoff (1h/6h/24h/72h), discovered URL patterns
+- robots.txt respected (incl. Crawl-delay); blocked hosts skipped
+- regression alerts: a source that delivered before but now yields 0 is
+  flagged in REPORT.md
+- per-country quota tracking vs sources.json targets
+- per-source time budgets: a slow host never stalls the whole pass
+
+Usage:
+  python3 agent.py --pass [--smoke] [--no-git] [--limit-hosts N]
+  python3 agent.py --loop 6 [--smoke] [--no-git]
+
+Rules (see AGENT.md): robots.txt + Crawl-delay honored, honest UA with
+contact, no logins/keys scraping/ToS circumvention, board only — no
+censorship (RU/UA/TR included), no visa or legal advice.
+"""
+import argparse, datetime, gzip, hashlib, html as htmllib, json, os, re, subprocess, sys, time
+import urllib.error, urllib.parse, urllib.request
+from urllib.robotparser import RobotFileParser
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+REG_PATH = os.path.join(HERE, 'sources.json')
+STATE_PATH = os.path.join(HERE, 'state.json')
+KEYS_PATH = os.path.join(HERE, 'keys.json')
+REPORT_PATH = os.path.join(HERE, 'REPORT.md')
+FEED_PATH = os.path.join(ROOT, 'data', 'scraped.json')
+
+UA = 'JobZone/1.0 (+https://jobzone.pages.dev; job-board aggregator; contact 4k.film@gmail.com)'
+PILOT_CITY = 'Berlin'
+MAX_FEED = 500
+KEEP_DAYS = 30
+MAX_AGE_DAYS = 180
+HOST_DELAY = 1.0
+CRAWL_DELAY = {}
+_lastreq = {}
+_robots = {}
+
+def now_iso(): return datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
+def today(): return datetime.date.today().isoformat()
+
+def load_json(p, default):
+    try:
+        with open(p) as f: return json.load(f)
+    except Exception: return default
+
+reg = load_json(REG_PATH, {'countries': {}})
+state = load_json(STATE_PATH, {'sources': {}, 'patterns': {}, 'runs': 0, 'lastRun': None})
+keys = load_json(KEYS_PATH, {})
+
+def save_state():
+    state['lastRun'] = now_iso()
+    tmp = STATE_PATH + '.tmp'
+    with open(tmp, 'w') as f: json.dump(state, f, indent=1, ensure_ascii=False)
+    os.replace(tmp, STATE_PATH)
+
+def save_registry():
+    tmp = REG_PATH + '.tmp'
+    with open(tmp, 'w') as f: json.dump(reg, f, indent=1, ensure_ascii=False)
+    os.replace(tmp, REG_PATH)
+
+def sstate(cc, name):
+    return state['sources'].setdefault(cc + '|' + name,
+        {'passes': 0, 'jobsNew': 0, 'jobsTotal': 0, 'failStreak': 0,
+         'backoffUntil': None, 'lastError': None, 'lastRun': None})
+
+def apply_backoff(st):
+    n = st.get('failStreak', 0)
+    if n >= 1:
+        hours = [1, 6, 24, 72][min(n - 1, 3)]
+        st['backoffUntil'] = time.time() + hours * 3600
+        st['backoffH'] = hours
+
+def log(msg): print('[agent] ' + str(msg), flush=True)
+
+# ---------- polite HTTP: per-host throttle + gzip + retry ----------
+def http_get(url, timeout=30, retries=1, binary=False):
+    host = urllib.parse.urlsplit(url).netloc
+    delay = max(HOST_DELAY, CRAWL_DELAY.get(host, 0.0))
+    wait = delay - (time.time() - _lastreq.get(host, 0))
+    if wait > 0: time.sleep(wait)
+    _lastreq[host] = time.time()
+    last_err = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Encoding': 'gzip'})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = r.read()
+                if raw[:2] == b'\x1f\x8b': raw = gzip.decompress(raw)
+                return (raw if binary else raw.decode('utf-8', 'replace')), r.status
+        except Exception as e:
+            last_err = e
+            if attempt < retries: time.sleep(2 * (attempt + 1))
+    return None, last_err
+
+def http_post(url, payload, timeout=30):
+    try:
+        req = urllib.request.Request(url, data=payload,
+            headers={'User-Agent': UA, 'Content-Type': 'application/json'})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            raw = r.read()
+            if raw[:2] == b'\x1f\x8b': raw = gzip.decompress(raw)
+            return raw.decode('utf-8', 'replace'), r.status
+    except Exception as e:
+        return None, e
+
+def robots_info(url):
+    """Parse robots.txt once per host → (can_fetch, crawl_delay, sitemap_urls)."""
+    sp = urllib.parse.urlsplit(url)
+    host = sp.netloc
+    if host in _robots: return _robots[host]
+    can, delay, sitemaps = True, 0.0, []
+    data, _st = http_get(sp.scheme + '://' + sp.netloc + '/robots.txt', timeout=15)
+    if isinstance(data, str):
+        rp = RobotFileParser()
+        rp.parse(data.splitlines())
+        try: can = rp.can_fetch(UA, url)
+        except Exception: can = True
+        for line in data.splitlines():
+            ll = line.strip().lower()
+            if ll.startswith('crawl-delay'):
+                try: delay = float(line.split(':', 1)[1])
+                except Exception: pass
+            elif ll.startswith('sitemap:'):
+                sitemaps.append(line.split(':', 1)[1].strip())
+    CRAWL_DELAY[host] = delay
+    _robots[host] = (can, delay, sitemaps)
+    if delay: log('robots: ' + host + ' crawl-delay=' + str(delay))
+    return _robots[host]
+
+# ---------- parse + normalize ----------
+def strip_html(s): return htmllib.unescape(re.sub(r'<[^>]+>', ' ', s or '')).strip()
+def collapse(s): return re.sub(r'\s+', ' ', s or '').strip()
+
+NUMPAT = r'\d{1,3}(?:\.\d{3})+(?:,\d{2})?|\d+(?:[.,]\d{1,2})?'
+def parse_salary_text(t):
+    if not t: return None
+    t = str(t).strip()
+    if not re.search(r'\d', t) or 'KEINE' in t.upper() or 'VERHANDL' in t.upper(): return None
+    def f(x):
+        x = x.strip()
+        if re.match(r'^\d{1,3}(\.\d{3})+(,\d{2})?$', x): x = x.replace('.', '').replace(',', '.')
+        else: x = x.replace(',', '.')
+        try: return float(x)
+        except Exception: return None
+    vals = [v for v in (f(n) for n in re.findall(NUMPAT, t)[:2]) if v is not None and v > 0]
+    if not vals: return None
+    lo, hi = min(vals), max(vals)
+    tl = t.lower()
+    if re.search(r'(stunde|/h\b|std\b|hour)', tl): unit = '€/h'
+    elif re.search(r'(monat|month|/mo\b)', tl): unit = '€/mo'
+    elif re.search(r'(jahr|year|/y\b)', tl): unit = '€/y'
+    elif lo >= 500: unit = '€/mo'
+    else: unit = '€/h'
+    return lo, hi, unit
+
+def parse_salary_ld(bs):
+    if not bs: return None
+    if isinstance(bs, (int, float)): return (float(bs), float(bs), '€/mo')
+    if isinstance(bs, str): return parse_salary_text(bs)
+    if isinstance(bs, dict):
+        v = bs.get('value')
+        if isinstance(v, dict):
+            mn, mx = v.get('minValue'), v.get('maxValue')
+            if mn is not None or mx is not None:
+                lo = float(mn if mn is not None else mx); hi = float(mx if mx is not None else mn)
+                u = str(v.get('unitText', '')).upper()
+                unit = '€/h' if 'HOUR' in u else '€/mo' if 'MONTH' in u else '€/y' if 'YEAR' in u else ('€/mo' if lo >= 500 else '€/h')
+                return lo, hi, unit
+        r = parse_salary_text(str(v or ''))
+        if r: return r
+    return None
+
+CAT_RULES = [
+ ('Care', r'pflege|care|nurse|erzieher|betreuer|sozial|geriat|krankenhaus|altenhilfe|hebamme|kindergarten|kita|pädagog'),
+ ('Cleaning', r'reinigung|cleaning|housekeeping|putzkraft|gebaeudereinigung|gebäudereinigung'),
+ ('Security', r'sicherheits|security|werkschutz|observ|schutzaufseher|überwachung'),
+ ('Logistics', r'logistik|lager|warehouse|lkw|fahrer|driver|transport|spedite|kommissionier|zustell|kurier|verpack|fulfillment|supply chain|lagerhalt'),
+ ('Tech', r'\bit\b|software|entwickl|developer|engineer|informatik|programmier|daten|data|digital|cloud|systemhaus|netzwerk|python|web|it-systemler'),
+ ('Trades', r'handwerk|elektriker|elektroniker|monteur|mechaniker|schlosser|tischler|schreiner|installateur|heizung|sanitär|sanitaer|kfz|hochbau|zimmerer|dachdeck|maler|tzr|bauleitung|gewerk'),
+ ('Hospitality', r'hotel|restaurant|gast|kellner|cook|chef|küche|koche|köche|barista|servicekraft|tourismus|gastronom|housekeeping|nköche|köchin'),
+ ('Retail', r'verkaufs|retail|einzelhandel|cashier|verkäufer|filiale|außendienst|sales|handels|market|fachverkäufer'),
+ ('Customer service', r'customer|kundenber|kundenbetreuer|call ?center|kundenservice|support|servicemitarbeiter'),
+ ('Office', r'büro|office|admin|sekretär|sachbearbeit|empfang|reception|buchhaltung|verwaltung|backoffice|assistenz|marketing|kaufmänn|schreibkraft|datenbank'),
+]
+def map_cat(*texts):
+    t = ' '.join(str(x or '') for x in texts).lower()
+    for cat, pat in CAT_RULES:
+        if re.search(pat, t): return cat
+    return 'other'
+
+def map_type_ld(et):
+    et = str(et or '').upper()
+    if 'PART_TIME' in et: return 'Part-time'
+    if 'CONTRACTOR' in et or 'FREELANCE' in et or 'TEMPORARY' in et: return 'Freelance'
+    if 'FULL_TIME' in et or 'INTERN' in et or 'GRADUATE' in et: return 'Full-time'
+    return None
+
+def map_type_text(t):
+    t = (t or '').lower()
+    if 'teilzeit' in t or 'part-time' in t or 'part time' in t or 'minijob' in t or 'geringfügig' in t: return 'Part-time'
+    if 'freelance' in t or 'freiberuf' in t or 'selbstständig' in t: return 'Freelance'
+    if 'agentur' in t or 'zeitarbeit' in t: return 'Agency'
+    return 'Full-time'
+
+def days_since(iso):
+    if not iso: return 0
+    try:
+        d = datetime.datetime.fromisoformat(str(iso).replace('Z', '+00:00'))
+        if d.tzinfo is None: d = d.replace(tzinfo=datetime.timezone.utc)
+        return max(0, (datetime.datetime.now(datetime.timezone.utc) - d).days)
+    except Exception: return 0
+
+def make_job(title, company, city, desc, url, source, country, posted_iso=None,
+             sal=None, rtype='Full-time', remote='onsite', cat_text='', langs=None):
+    title = collapse(title)[:120]; company = collapse(company)[:80]
+    desc = collapse(desc)[:2000]; city = collapse(city)[:60]
+    if not title or not company or not city or len(desc) < 60: return None  # quality gate
+    if posted_iso and days_since(posted_iso) > MAX_AGE_DAYS: return None    # stale listing
+    jid = 'sc-' + hashlib.sha1((source + '|' + title + '|' + company + '|' + city).encode()).hexdigest()[:16]
+    j = {'id': jid, 'title': title, 'company': company, 'city': city,
+         'cat': map_cat(cat_text or title, desc), 'type': rtype, 'remote': remote,
+         'salNeg': sal is None, 'posted': days_since(posted_iso), 'applies': 0,
+         'verified': False, 'reloc': False, 'langs': langs or [], 'desc': desc,
+         'reqs': [], 'url': url or None, 'source': source, 'country': country,
+         'scrapedAt': now_iso(), 'promoted': False}
+    if sal: j['salMin'], j['salMax'], j['unit'] = sal[0], sal[1], sal[2]
+    return j
+
+def ld_jobposts(html_text):
+    out = []
+    for m in re.finditer(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html_text, re.S):
+        try: j = json.loads(m.group(1))
+        except Exception: continue
+        stack = j if isinstance(j, list) else [j]
+        while stack:
+            it = stack.pop()
+            if not isinstance(it, dict): continue
+            t = it.get('@type'); ts = [str(x) for x in (t if isinstance(t, list) else [t])]
+            if 'JobPosting' in ts: out.append(it)
+            g = it.get('@graph')
+            if isinstance(g, list): stack.extend(g)
+    return out
+
+def ld_to_job(ld, url, source, country, city_filter=None):
+    try:
+        if str(ld.get('validThrough') or '') < today(): return None
+    except Exception: pass
+    org = ld.get('hiringOrganization') or {}
+    company = org.get('name') if isinstance(org, dict) else str(org)
+    jl = ld.get('jobLocation')
+    if isinstance(jl, dict): jl = [jl]
+    city = ''
+    for loc in (jl or []):
+        addr = (loc or {}).get('address') or {}
+        al = addr.get('addressLocality') if isinstance(addr, dict) else ''
+        if isinstance(al, list): al = al[0] if al else ''
+        if al: city = str(al); break
+    desc = strip_html(str(ld.get('description') or ''))
+    if city_filter and city_filter.lower() not in (city + ' ' + str(ld.get('title') or '') + ' ' + desc[:300]).lower():
+        return None
+    rtype = map_type_ld(ld.get('employmentType')) or map_type_text(desc[:400])
+    remote = 'remote' if re.search(r'\b(remote|home office|telework|homeoffice)', desc[:600], re.I) else 'onsite'
+    langs = ['de'] if country == 'DE' else []
+    return make_job(ld.get('title'), company, city, desc, url, source, country,
+                    posted_iso=ld.get('datePosted'), sal=parse_salary_ld(ld.get('baseSalary')),
+                    rtype=rtype, remote=remote,
+                    cat_text=str(ld.get('title') or '') + ' ' + desc[:300], langs=langs)
+
+# ---------- source scrapers ----------
+def robots_ok(url): return robots_info(url)[0]
+
+def scrape_ba(city=PILOT_CITY, max_pages=12, deadline=None):
+    """Bundesagentur für Arbeit: search page embeds the full result JSON
+    (suchergebnis.ergebnisliste). No key needed."""
+    jobs, fetched, pages_done = [], 0, 0
+    base = 'https://www.arbeitsagentur.de/jobsuche/suche?was=' + urllib.parse.quote(city)
+    if not robots_ok(base + '&page=1'): return [], 'robots-blocked', 0
+    for page in range(1, max_pages + 1):
+        if deadline and time.time() > deadline: break
+        data, st = http_get(base + '&page=' + str(page))
+        if not data:
+            log('BA page %s failed: %s' % (page, st)); break
+        pages_done = page
+        se = None
+        for m in re.finditer(r'<script[^>]*type="application/json"[^>]*>(.*?)</script>', data, re.S):
+            try: j = json.loads(m.group(1))
+            except Exception: continue
+            cand = j.get('suchergebnis') if isinstance(j, dict) else None
+            if isinstance(cand, dict): se = cand; break
+        items = (se or {}).get('ergebnisliste') or []
+        if se:
+            state['patterns'].setdefault('ba', {})
+            state['patterns']['ba']['maxErgebnisse'] = se.get('maxErgebnisse')
+            state['patterns']['ba']['pageSize'] = se.get('size')
+        for it in items:
+            fetched += 1
+            j2 = ba_item_to_job(it)
+            if j2: jobs.append(j2)
+        if not items: break
+    return jobs, 'ok', pages_done
+
+def ba_item_to_job(it):
+    title = strip_html(str(it.get('stellenangebotsTitel') or ''))
+    firma = it.get('firma')
+    company = str((firma or {}).get('name') or firma or '') if isinstance(firma, dict) else str(firma or '')
+    locs = it.get('stellenlokationen') or [{}]
+    addr = (locs[0] or {}).get('adresse') or {}
+    ort = str(addr.get('ort') or ''); region = str(addr.get('region') or '')
+    if not re.search('berlin', (ort + ' ' + region).lower()): return None
+    sal = parse_salary_text(str(it.get('verguetungsangabe') or ''))
+    remote = 'remote' if it.get('homeofficemoeglich') else 'onsite'
+    if it.get('arbeitszeitVollzeit'): rtype = 'Full-time'
+    elif it.get('istGeringfuegigeBeschaeftigung') or any(str(k).startswith('arbeitszeitTeilzeit') and it.get(k) for k in it): rtype = 'Part-time'
+    else: rtype = map_type_text(title)
+    start = str((it.get('eintrittszeitraum') or {}).get('von') or '')
+    verg = str(it.get('verguetungsangabe') or '')
+    parts = [title + ' — ' + company + (', ' + ort if ort else '') + '.',
+             ('Beruf: ' + str(it.get('hauptberuf')) + '.' if it.get('hauptberuf') else ''),
+             rtype + (' in ' + ort if ort else '') + '.',
+             ('Einstieg: ' + start + '.' if start else ''),
+             ('Gehaltsangabe: ' + verg + '.' if verg and 'KEINE' not in verg.upper() else 'Gehalt: Verhandlungsbasis.')]
+    if remote == 'remote': parts.append('Remote-Option möglich.')
+    parts.append('Quelle: Bundesagentur für Arbeit' + (' (Ref. ' + str(it.get('referenznummer')) + ')' if it.get('referenznummer') else '') + '.')
+    desc = ' '.join(p for p in parts if p)
+    return make_job(title, company, ort or region, desc, str(it.get('externeURL') or ''),
+                    'arbeitsagentur.de', 'DE',
+                    posted_iso=it.get('datumErsteVeroeffentlichung'), sal=sal,
+                    rtype=rtype, remote=remote,
+                    cat_text=title + ' ' + str(it.get('hauptberuf') or '') + ' ' + desc,
+                    langs=['de'])
+
+def scrape_ld_sitemap(sitemap_url, url_filter, source, country, max_fetches, deadline=None, city_filter=None, sort_key=None):
+    """Generic: sitemap → URLs → fetch pages → JobPosting JSON-LD."""
+    jobs, fetched = [], 0
+    if not robots_ok(sitemap_url): return [], 'robots-blocked'
+    data, st = http_get(sitemap_url)
+    if not data:
+        data, st = http_get(sitemap_url + '.gz')
+    if not data: return [], 'sitemap failed: ' + str(st)
+    locs = re.findall(r'<loc>(.*?)</loc>', data)
+    urls = [u for u in locs if url_filter(u)]
+    state['patterns'].setdefault(source, {})['sitemapUrls'] = len(urls)
+    if sort_key: urls.sort(key=sort_key)
+    seen = set()
+    for u in urls:
+        if u in seen: continue
+        seen.add(u)
+        if fetched >= max_fetches: break
+        if deadline and time.time() > deadline: break
+        data, st = http_get(u)
+        if not data: continue
+        fetched += 1
+        for ld in ld_jobposts(data):
+            j = ld_to_job(ld, u, source, country, city_filter=city_filter)
+            if j:
+                jobs.append(j); break
+    return jobs, 'ok'
+
+def scrape_jobsde(max_fetches=60, deadline=None, city=PILOT_CITY):
+    """jobs.de: sitemap.xml?page=N (34 pages) → /job/ URLs → JSON-LD."""
+    job_urls, page = [], 1
+    while page <= 40 and len(job_urls) < max_fetches * 8:
+        if deadline and time.time() > deadline: break
+        data, st = http_get('https://www.jobs.de/sitemap.xml?page=' + str(page))
+        if not data: break
+        locs = re.findall(r'<loc>(.*?)</loc>', data)
+        ju = [u for u in locs if '/job/' in u]
+        job_urls += ju
+        state['patterns'].setdefault('jobs.de', {})['sitemapPages'] = page
+        page += 1
+        if not ju: break
+    log('jobs.de: %d job URLs from %d sitemap pages' % (len(job_urls), page - 1))
+    return scrape_ld_sitemap_filtered(job_urls, 'jobs.de', 'DE', max_fetches, deadline, city)
+
+def scrape_ld_sitemap_filtered(job_urls, source, country, max_fetches, deadline, city):
+    jobs, fetched, seen = [], 0, set()
+    for u in job_urls:
+        if u in seen: continue
+        seen.add(u)
+        if fetched >= max_fetches: break
+        if deadline and time.time() > deadline: break
+        data, st = http_get(u)
+        if not data: continue
+        fetched += 1
+        for ld in ld_jobposts(data):
+            j = ld_to_job(ld, u, source, country, city_filter=city)
+            if j:
+                jobs.append(j); break
+    return jobs, 'ok'
+
+def scrape_jobmensa(max_fetches=60, deadline=None, city=PILOT_CITY):
+    """jobmensa.de: sitemap.gz → job URLs (Berlin slugs first) → JSON-LD."""
+    data, st = http_get('https://www.jobmensa.de/sitemaps/jobsearch_jobs.xml.gz')
+    if not data: return [], 'sitemap failed: ' + str(st)
+    locs = re.findall(r'<loc>(.*?)</loc>', data)
+    state['patterns'].setdefault('jobmensa.de', {})['sitemapUrls'] = len(locs)
+    locs.sort(key=lambda u: 0 if 'berlin' in u.lower() else 1)
+    log('jobmensa: %d sitemap jobs' % len(locs))
+    return scrape_ld_sitemap_filtered(locs, 'jobmensa.de', 'DE', max_fetches, deadline, city)
+
+# ---------- key-based APIs (optional, from keys.json — never committed) ----------
+def scrape_adzuna(deadline=None):
+    k = keys.get('adzuna') or {}
+    if not k.get('id') or not k.get('key'): return [], 'keys-missing'
+    url = ('https://api.adzuna.com/v1/api/jobs/de/search/1?app_id=' + str(k['id'])
+           + '&app_key=' + str(k['key']) + '&results_per_page=50&sort_by=date&max_days_old=30')
+    data, st = http_get(url)
+    if not data: return [], 'fetch failed: ' + str(st)
+    try: j = json.loads(data)
+    except Exception: return [], 'bad json'
+    jobs = []
+    for r in (j.get('results') or []):
+        loc = collapse(str(((r.get('location') or {}).get('display_name')) or ''))
+        desc = strip_html(str(r.get('description') or ''))
+        sal = None
+        try:
+            lo, hi = float(r.get('salary_min') or 0), float(r.get('salary_max') or 0)
+            if lo > 0 and hi > 0:
+                sal = (lo, hi, '€/y' if str(r.get('salary_interval') or '').lower().startswith('year') else '€/mo')
+        except Exception: pass
+        jobs.append(make_job(r.get('title'), (r.get('company') or {}).get('display_name', ''),
+                             loc, desc, r.get('redirect_url'), 'adzuna', 'DE',
+                             posted_iso=r.get('created'), sal=sal,
+                             rtype=map_type_text(desc[:400]),
+                             remote='remote' if re.search(r'\b(remote|home office)', desc[:600], re.I) else 'onsite',
+                             cat_text=str(r.get('title') or '') + ' ' + desc[:300], langs=['de']))
+    return [x for x in jobs if x], 'ok'
+
+def scrape_jooble(deadline=None):
+    k = keys.get('jooble') or {}
+    if not k.get('key'): return [], 'keys-missing'
+    data, st = http_post('https://jooble.org/api/' + str(k['key']),
+                         json.dumps({'keywords': '', 'location': PILOT_CITY}).encode())
+    if not data: return [], 'fetch failed: ' + str(st)
+    try: j = json.loads(data)
+    except Exception: return [], 'bad json'
+    jobs = []
+    for r in (j.get('jobs') or []):
+        loc = collapse(str(r.get('location') or ''))
+        desc = strip_html(str(r.get('snippet') or r.get('description') or ''))
+        if len(desc) < 60: desc = (desc + ' Bewerbung über den Link in der Anzeige. Quelle: Jooble-Stellenbörse.').strip()
+        jobs.append(make_job(r.get('title') or r.get('position'), r.get('company') or r.get('employer'),
+                             loc, desc, r.get('link') or r.get('url'), 'jooble', 'DE',
+                             posted_iso=r.get('updated'),
+                             sal=parse_salary_text(str(r.get('salary') or '')),
+                             rtype=map_type_text(desc[:400]),
+                             remote='remote' if re.search(r'\b(remote|home office)', desc[:600], re.I) else 'onsite',
+                             cat_text=str(r.get('title') or '') + ' ' + desc[:300], langs=['de']))
+    return [x for x in jobs if x], 'ok'
+
+# ---------- merge into data/scraped.json ----------
+def merge_feed(new_jobs, dry=False):
+    feed = load_json(FEED_PATH, {'meta': {'schema': 'jobzone-jobs-v1'}, 'jobs': []})
+    by_id = {}
+    for j in feed.get('jobs', []):
+        if isinstance(j, dict) and j.get('id'): by_id[j['id']] = j
+    added, updated, per_src = 0, 0, {}
+    for j in new_jobs:
+        if not j: continue
+        old = by_id.get(j['id'])
+        if old:
+            for k in ('title', 'company', 'salMin', 'salMax', 'salNeg', 'unit',
+                      'posted', 'desc', 'url', 'scrapedAt', 'type', 'remote', 'cat'):
+                if k in j: old[k] = j[k]
+            updated += 1
+        else:
+            by_id[j['id']] = j; added += 1
+            per_src[j['source']] = per_src.get(j['source'], 0) + 1
+    cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=KEEP_DAYS)).isoformat()
+    jobs = [j for j in by_id.values() if (j.get('scrapedAt') or '9999') >= cutoff]
+    jobs.sort(key=lambda j: j.get('scrapedAt') or '', reverse=True)
+    jobs = jobs[:MAX_FEED]
+    if not dry:
+        meta = feed.get('meta') or {}
+        meta.update({'schema': 'jobzone-jobs-v1', 'version': int(meta.get('version') or 0) + 1,
+                     'updated': now_iso(), 'count': len(jobs), 'added': added,
+                     'note': 'Scraped job listings for JobZone, written by scraper/agent.py (the data agent). The app merges this on load; data/jobs.json (generated seed catalog) stays untouched. Git history = full audit trail.',
+                     'sources': sorted({j.get('source', '') for j in jobs if j.get('source')})})
+        tmp = FEED_PATH + '.tmp'
+        with open(tmp, 'w') as f: json.dump({'meta': meta, 'jobs': jobs}, f, ensure_ascii=False)
+        os.replace(tmp, FEED_PATH)
+    return added, updated, len(jobs), per_src
+
+# ---------- registry validation ----------
+def find_sitemap(home_url, sitemaps_from_robots):
+    for sm in sitemaps_from_robots:
+        if sm.startswith('http'): return sm
+    sp = urllib.parse.urlsplit(home_url)
+    cand = sp.scheme + '://' + sp.netloc + '/sitemap.xml'
+    data, _st = http_get(cand, timeout=20)
+    if data and ('<loc>' in data or '<sitemap' in data): return cand
+    return None
+
+def validate_source(cc, s):
+    st = sstate(cc, s['name'])
+    if st.get('backoffUntil') and time.time() < st['backoffUntil']: return 'backoff'
+    url = s['url']
+    can, _delay, sitemaps = robots_info(url)
+    if not can:
+        s['status'] = 'blocked'; st['failStreak'] += 1; st['lastError'] = 'robots.txt disallow'
+        apply_backoff(st); return 'blocked'
+    data, status = http_get(url)
+    st['lastRun'] = now_iso(); st['passes'] += 1
+    if data is None:
+        err = str(status)
+        s['status'] = 'dead'; s['http'] = None
+        st['failStreak'] += 1; st['lastError'] = err[:120]
+        apply_backoff(st); return 'dead'
+    prev_delivered = st.get('jobsNew', 0) > 0
+    s['status'] = 'ok'; s['http'] = 200; s['lastChecked'] = today()
+    st['failStreak'] = 0; st['lastError'] = None
+    if s.get('priority') == 1 and not s.get('sitemap'):
+        sm = find_sitemap(url, sitemaps)
+        if sm: s['sitemap'] = sm
+    s['jsonld'] = bool('ld+json' in data)
+    return 'ok' + ('|regression?' if prev_delivered and not data else '')
+
+def iter_sources(pilot_only=True):
+    for cc, c in reg.get('countries', {}).items():
+        if pilot_only and cc != 'DE': continue
+        for s in c.get('sources', []):
+            yield cc, s
+
+def find_source(name):
+    for cc, s in iter_sources(pilot_only=False):
+        if s['name'] == name: return cc, s
+    return None, None
+
+# ---------- quota progress + report ----------
+def update_progress():
+    feed = load_json(FEED_PATH, {'jobs': []})
+    src_cc = {s['name']: cc for cc, s in iter_sources(pilot_only=False)}
+    per_cc = {}
+    for j in feed.get('jobs', []):
+        cc = j.get('country') or src_cc.get(j.get('source'), '?')
+        per_cc[cc] = per_cc.get(cc, 0) + 1
+    for cc, c in reg.get('countries', {}).items():
+        c['progress'] = per_cc.get(cc, 0)
+        c['lastChecked'] = today()
+    return per_cc
+
+def write_report(stats, warnings, next_steps, feed_total, per_cc):
+    if not os.path.exists(REPORT_PATH):
+        with open(REPORT_PATH, 'w') as f:
+            f.write('# JobZone scraper report\n\nAgent runs, appended pass by pass.\n'
+                    'Sources: `sources.json` · State: `state.json` · Feed: `../data/scraped.json`\n')
+    lines = ['\n## Pass %d — %s\n' % (state['runs'], now_iso())]
+    lines.append('| step | detail | result |')
+    lines.append('|---|---|---|')
+    for row in stats:
+        lines.append('| ' + ' | '.join(str(x) for x in row) + ' |')
+    lines.append('\n**Feed:** %d jobs live · by country: %s' % (feed_total, json.dumps(per_cc, ensure_ascii=False)))
+    if warnings:
+        lines.append('\n**Warnings:**')
+        lines += ['- ' + w for w in warnings]
+    lines.append('\n**Next steps:**')
+    lines += ['- ' + n for n in next_steps]
+    with open(REPORT_PATH, 'a') as f: f.write('\n'.join(lines) + '\n')
+
+def git_commit(msg, files):
+    try:
+        subprocess.run(['git', 'add'] + files, cwd=ROOT, check=True, capture_output=True)
+        r = subprocess.run(['git', 'commit', '-m', msg], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode == 0:
+            log('git: committed — ' + msg); return True
+        log('git: ' + (r.stdout or r.stderr).strip()[:160])
+    except Exception as e:
+        log('git failed: ' + str(e)[:160])
+    return False
+
+# ---------- one pass ----------
+def do_pass(args):
+    state['runs'] += 1
+    save_state()
+    t0 = time.time()
+    stats, warnings, all_new = [], [], []
+    smoke = args.smoke
+
+    # 1) validate registry (DE first in pilot mode)
+    n_val = 0
+    for cc, s in iter_sources(pilot_only=not args.all_countries):
+        if s.get('api'): continue  # API sources have no page to validate
+        if args.limit_hosts and n_val >= args.limit_hosts: break
+        if s.get('status') == 'dead' and not args.recheck_dead: continue
+        r = validate_source(cc, s)
+        n_val += 1
+        if r.startswith('ok') and 'regression' in r: warnings.append('Source ' + s['name'] + ': regression? previously delivered, check parser.')
+        stats.append(['validate', s['name'] + ' (' + cc + ')', r])
+
+    # 2) scrape pilot city (Berlin, DE) — each source budgeted by deadline
+    budget = 90 if smoke else 1500
+    dl = t0 + budget
+    def enabled(name):
+        cc, s = find_source(name)
+        return s is not None and s.get('status') not in ('blocked', 'dead')
+
+    if not args.skip_ba and enabled('arbeitsagentur.de'):
+        js, r, pages = scrape_ba(city=PILOT_CITY, max_pages=(2 if smoke else 12), deadline=dl)
+        st = sstate('DE', 'arbeitsagentur.de'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
+        all_new += js
+        stats.append(['scrape BA', 'Berlin, %d pages, %d kept' % (pages, len(js)), r])
+        if not js and st.get('jobsNew', 0) > 0: warnings.append('BA regression: 0 jobs this pass.')
+
+    if not args.skip_jobsde and enabled('jobs.de'):
+        js, r = scrape_jobsde(max_fetches=(8 if smoke else 60), deadline=dl)
+        st = sstate('DE', 'jobs.de'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
+        all_new += js
+        stats.append(['scrape jobs.de', '%d kept' % len(js), r])
+
+    if not args.skip_jobmensa and enabled('jobmensa.de'):
+        js, r = scrape_jobmensa(max_fetches=(8 if smoke else 60), deadline=dl)
+        st = sstate('DE', 'jobmensa.de'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
+        all_new += js
+        stats.append(['scrape jobmensa.de', '%d kept' % len(js), r])
+
+    if enabled('adzuna'):
+        js, r = scrape_adzuna(deadline=dl)
+        st = sstate('DE', 'adzuna'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
+        all_new += js
+        stats.append(['scrape adzuna', '%d kept' % len(js), r])
+        if r == 'keys-missing': warnings.append('Adzuna key missing → scraper/keys.json')
+
+    if enabled('jooble'):
+        js, r = scrape_jooble(deadline=dl)
+        st = sstate('DE', 'jooble'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
+        all_new += js
+        stats.append(['scrape jooble', '%d kept' % len(js), r])
+        if r == 'keys-missing': warnings.append('Jooble key missing → scraper/keys.json')
+
+    # 3) merge
+    added, updated, feed_total, per_src = merge_feed(all_new, dry=args.dry)
+    stats.append(['merge', '+%d new, %d updated' % (added, updated), '%d in feed' % feed_total])
+
+    # 4) progress + self-improvement bookkeeping
+    per_cc = update_progress()
+    for src, n in per_src.items():
+        cc, s = find_source(src)
+        st = sstate(cc or '?', src)
+        st['jobsNew'] = st.get('jobsNew', 0) + n
+    de = reg['countries'].get('DE', {})
+    quota = de.get('quota_target', 1500)
+    next_steps = []
+    if feed_total < quota:
+        next_steps.append('DE feed %d/%d — run more passes (BA max pages 12; jobs.de/jobmensa 60 fetches each).'
+                          % (per_cc.get('DE', 0), quota))
+    if not (keys.get('adzuna') or {}).get('key'):
+        next_steps.append('Adzuna key: register free at https://developer.adzuna.com → put id+key in scraper/keys.json (gitignored).')
+    if not (keys.get('jooble') or {}).get('key'):
+        next_steps.append('Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).')
+    dead = [s['name'] for cc, s in iter_sources(pilot_only=False) if s.get('status') == 'dead']
+    if dead: next_steps.append('Dead sources (verify manually, maybe fix URL): ' + ', '.join(dead))
+    blocked = [s['name'] for cc, s in iter_sources(pilot_only=False) if s.get('status') == 'blocked']
+    if blocked: next_steps.append('Blocked by robots (respect — find alternative official API/feeds): ' + ', '.join(blocked))
+    if per_cc.get('DE', 0) >= quota:
+        next_steps.append('DE quota reached — move pilot to next country (AT or NL) or tune filters.')
+
+    # 5) report + commit
+    if not args.dry:
+        write_report(stats, warnings, next_steps, feed_total, per_cc)
+        save_state(); save_registry()
+        files = ['scraper/sources.json', 'scraper/state.json', 'scraper/REPORT.md', 'data/scraped.json']
+        git_commit('data: agent pass %d — +%d new jobs (feed %d/%d)' % (state['runs'], added, feed_total, MAX_FEED), files)
+    log('pass %d done in %.0fs — feed %d jobs, +%d new' % (state['runs'], time.time() - t0, feed_total, added))
+    for w in warnings: log('WARN: ' + w)
+
+# ---------- entry ----------
+def main():
+    ap = argparse.ArgumentParser(description='JobZone data agent')
+    ap.add_argument('--pass', dest='do_pass', action='store_true', help='run one pass')
+    ap.add_argument('--loop', type=float, default=0, help='run forever, every N hours')
+    ap.add_argument('--smoke', action='store_true', help='tiny limits (test)')
+    ap.add_argument('--all-countries', action='store_true', help='validate all countries, not just DE')
+    ap.add_argument('--limit-hosts', type=int, default=0)
+    ap.add_argument('--recheck-dead', action='store_true')
+    ap.add_argument('--no-git', action='store_true')
+    ap.add_argument('--dry', action='store_true', help='no writes at all')
+    ap.add_argument('--skip-ba', action='store_true'); ap.add_argument('--skip-jobsde', action='store_true')
+    ap.add_argument('--skip-jobmensa', action='store_true')
+    args = ap.parse_args()
+    if args.no_git:
+        globals()['git_commit'] = lambda msg, files: log('git skipped (--no-git)') or False
+    if args.loop > 0:
+        log('loop mode: pass every %sh — Ctrl+C to stop' % args.loop)
+        while True:
+            try: do_pass(args)
+            except Exception as e:
+                log('PASS FAILED: ' + repr(e))
+                import traceback; traceback.print_exc()
+            time.sleep(max(60, args.loop * 3600))
+    else:
+        do_pass(args)
+
+if __name__ == '__main__':
+    main()

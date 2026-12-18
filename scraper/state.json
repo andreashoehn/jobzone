@@ -1,0 +1,104 @@
+{
+ "sources": {
+  "DE|jobs.de": {
+   "passes": 1,
+   "jobsNew": 0,
+   "jobsTotal": 0,
+   "failStreak": 0,
+   "backoffUntil": null,
+   "lastError": null,
+   "lastRun": "2026-12-18T10:32:07+00:00"
+  },
+  "DE|interamt.de": {
+   "passes": 1,
+   "jobsNew": 0,
+   "jobsTotal": 0,
+   "failStreak": 1,
+   "backoffUntil": 1797593454.496391,
+   "lastError": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag",
+   "lastRun": "2026-12-18T10:30:54+00:00",
+   "backoffH": 1
+  },
+  "DE|jobmensa.de": {
+   "passes": 1,
+   "jobsNew": 0,
+   "jobsTotal": 0,
+   "failStreak": 0,
+   "backoffUntil": null,
+   "lastError": null,
+   "lastRun": "2026-12-18T10:32:07+00:00"
+  },
+  "DE|arbeitsagentur.de": {
+   "passes": 1,
+   "jobsNew": 47,
+   "jobsTotal": 48,
+   "failStreak": 0,
+   "backoffUntil": null,
+   "lastError": null,
+   "lastRun": "2026-12-18T10:31:17+00:00"
+  },
+  "DE|stepstone.de": {
+   "passes": 1,
+   "jobsNew": 0,
+   "jobsTotal": 0,
+   "failStreak": 0,
+   "backoffUntil": null,
+   "lastError": null,
+   "lastRun": "2026-12-18T10:30:58+00:00"
+  },
+  "DE|indeed.de": {
+   "passes": 1,
+   "jobsNew": 0,
+   "jobsTotal": 0,
+   "failStreak": 1,
+   "backoffUntil": 1797593461.6961017,
+   "lastError": "HTTP Error 403: Forbidden",
+   "lastRun": "2026-12-18T10:31:01+00:00",
+   "backoffH": 1
+  },
+  "DE|jobscout24.de": {
+   "passes": 1,
+   "jobsNew": 0,
+   "jobsTotal": 0,
+   "failStreak": 1,
+   "backoffUntil": 1797593467.9858627,
+   "lastError": "<urlopen error [Errno -2] Name or service not known>",
+   "lastRun": "2026-12-18T10:31:07+00:00",
+   "backoffH": 1
+  },
+  "DE|adzuna": {
+   "passes": 1,
+   "jobsNew": 0,
+   "jobsTotal": 0,
+   "failStreak": 1,
+   "backoffUntil": 1797593472.250876,
+   "lastError": "HTTP Error 403: Forbidden",
+   "lastRun": "2026-12-18T10:31:12+00:00",
+   "backoffH": 1
+  },
+  "DE|jooble": {
+   "passes": 1,
+   "jobsNew": 0,
+   "jobsTotal": 0,
+   "failStreak": 1,
+   "backoffUntil": 1797593475.3915899,
+   "lastError": "HTTP Error 403: Forbidden",
+   "lastRun": "2026-12-18T10:31:15+00:00",
+   "backoffH": 1
+  }
+ },
+ "patterns": {
+  "ba": {
+   "maxErgebnisse": 20897,
+   "pageSize": 25
+  },
+  "jobs.de": {
+   "sitemapPages": 1
+  },
+  "jobmensa.de": {
+   "sitemapUrls": 1431
+  }
+ },
+ "runs": 1,
+ "lastRun": "2026-12-18T10:32:07+00:00"
+}

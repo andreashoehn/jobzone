@@ -1,0 +1,2799 @@
+{
+ "meta": {
+  "generated": "2026-12-18",
+  "target_total": 15000,
+  "band": [
+   10000,
+   20000
+  ],
+  "population_basis": "EU+EEA+UK+CH+Balkans+UA+BY+TR+RU(European part ~106M); total 778M",
+  "distribution": "population-weighted quotas; adjust by moving quota_target and re-running scrape passes",
+  "mandatory_fields": [
+   "id",
+   "url",
+   "title",
+   "company",
+   "city",
+   "cat",
+   "type",
+   "remote",
+   "desc",
+   "posted",
+   "source",
+   "scrapedAt"
+  ],
+  "salary_rule": "no salary given -> salNeg:true, UI shows Negotiable",
+  "note": "status seeded=unverified; agent.py verifies robots/HTTP/sitemap/JSON-LD and flips status to ok|blocked|dead"
+ },
+ "countries": {
+  "RU": {
+   "name": "Russia (European part)",
+   "pop_m": 106.0,
+   "quota_target": 2044,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "hh.ru",
+     "url": "https://hh.ru/",
+     "type": "html+api",
+     "priority": 1,
+     "note": "HeadHunter — biggest RU board, has open API",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "superjob.ru",
+     "url": "https://www.superjob.ru/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "trudvsem.ru",
+     "url": "https://trudvsem.ru/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "RU public employment service — has open API",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "zarplata.ru",
+     "url": "https://www.zarplata.ru/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Moskva": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Sankt-Peterburg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Novosibirsk": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Ekaterinburg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Kazan": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Nizhny Novgorod": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Chelyabinsk": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Samara": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "TR": {
+   "name": "Turkey",
+   "pop_m": 85.0,
+   "quota_target": 1639,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "kariyer.net",
+     "url": "https://www.kariyer.net/",
+     "type": "html",
+     "priority": 1,
+     "note": "major TR board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "yenibiris.com",
+     "url": "https://www.yenibiris.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "major TR board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "secretar",
+     "url": "https://www.secretarcv.com/",
+     "type": "html",
+     "priority": 3,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Istanbul": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Ankara": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Izmir": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Bursa": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Antalya": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Adana": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Konya": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Gaziantep": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "DE": {
+   "name": "Germany",
+   "pop_m": 83.6,
+   "quota_target": 1612,
+   "progress": 47,
+   "sources": [
+    {
+     "name": "jobs.de",
+     "url": "https://www.jobs.de/",
+     "type": "html+sitemap",
+     "priority": 1,
+     "note": "robots: Allow /, crawl-delay 10; /api/gmapi disallowed; sitemaps /sitemap.xml + /search/sitemap.xml",
+     "status": "ok",
+     "lastChecked": "2026-12-18",
+     "http": 200,
+     "sitemap": "https://www.jobs.de/sitemap.xml",
+     "jsonld": true,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "interamt.de",
+     "url": "https://www.interamt.de/",
+     "type": "html",
+     "priority": 1,
+     "note": "BA-affiliated job board; robots mostly permissive; search endpoint to discover",
+     "status": "dead",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "jobmensa.de",
+     "url": "https://www.jobmensa.de/",
+     "type": "html+sitemap",
+     "priority": 1,
+     "note": "robots Allow; sitemap sitemaps/jobsearch_jobs.xml.gz",
+     "status": "ok",
+     "lastChecked": "2026-12-18",
+     "http": 200,
+     "sitemap": "https://www.jobmensa.de/sitemap.xml",
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "arbeitsagentur.de",
+     "url": "https://www.arbeitsagentur.de/jobsuche/",
+     "type": "html+api",
+     "priority": 1,
+     "note": "BA Jobsuche (SPA, no robots.txt fallback) — internal JSON API to probe",
+     "status": "ok",
+     "lastChecked": "2026-12-18",
+     "http": 200,
+     "sitemap": "https://www.arbeitsagentur.de/sitemap-portal.xml",
+     "jsonld": true,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "stepstone.de",
+     "url": "https://www.stepstone.de/",
+     "type": "html",
+     "priority": 2,
+     "note": "robots check needed; big board, likely anti-bot",
+     "status": "ok",
+     "lastChecked": "2026-12-18",
+     "http": 200,
+     "sitemap": null,
+     "jsonld": true,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "indeed.de",
+     "url": "https://de.indeed.de/",
+     "type": "html",
+     "priority": 2,
+     "note": "usually anti-bot; verify",
+     "status": "dead",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "jobscout24.de",
+     "url": "https://www.jobscout24.de/",
+     "type": "html",
+     "priority": 3,
+     "note": "verify domain",
+     "status": "dead",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "adzuna",
+     "url": "https://www.adzuna.de",
+     "note": "DE job aggregator API — free developer key at developer.adzuna.com — 1 API call per pass",
+     "priority": 2,
+     "status": "dead",
+     "api": true,
+     "scrape": "no",
+     "rate": "none",
+     "scrape_note": "JSON API via scraper/keys.json",
+     "http": null
+    },
+    {
+     "name": "jooble",
+     "url": "https://jooble.org/jobs-in-berlin",
+     "note": "Global aggregator API — free key at jooble.org/api",
+     "priority": 3,
+     "status": "dead",
+     "api": true,
+     "scrape": "no",
+     "rate": "none",
+     "scrape_note": "JSON API via scraper/keys.json",
+     "http": null
+    }
+   ],
+   "cities": {
+    "Berlin": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Hamburg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Munich": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Cologne": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Frankfurt": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Stuttgart": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Dusseldorf": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Leipzig": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Dresden": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Nuremberg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "FR": {
+   "name": "France",
+   "pop_m": 68.4,
+   "quota_target": 1319,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "france-travail.fr",
+     "url": "https://www.france-travail.fr/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "national public employment service",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "hellowork.com",
+     "url": "https://www.hellowork.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "former APEC, big French board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "welcome.eu",
+     "url": "https://www.welcome.eu/",
+     "type": "html",
+     "priority": 1,
+     "note": "jobs+international profiles",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "indeed.fr",
+     "url": "https://fr.indeed.com/",
+     "type": "html",
+     "priority": 2,
+     "note": "anti-bot likely",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "leboncoin",
+     "url": "https://www.leboncoin.fr/",
+     "type": "html",
+     "priority": 3,
+     "note": "classifieds — offres emploi section",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Paris": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Lyon": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Marseille": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Toulouse": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Nice": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Nantes": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Strasbourg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Montpellier": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Bordeaux": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Lille": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "pop_m": 67.9,
+   "quota_target": 1309,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "reed.co.uk",
+     "url": "https://www.reed.co.uk/",
+     "type": "html",
+     "priority": 1,
+     "note": "big UK board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "totaljobs.com",
+     "url": "https://www.totaljobs.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "big UK board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "cv-library.co.uk",
+     "url": "https://www.cv-library.co.uk/",
+     "type": "html",
+     "priority": 2,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "indeed.co.uk",
+     "url": "https://uk.indeed.com/",
+     "type": "html",
+     "priority": 2,
+     "note": "anti-bot likely",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "London": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Manchester": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Birmingham": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Leeds": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Glasgow": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Liverpool": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Bristol": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Sheffield": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Edinburgh": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Newcastle": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "IT": {
+   "name": "Italy",
+   "pop_m": 58.9,
+   "quota_target": 1136,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "indeed.it",
+     "url": "https://it.indeed.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "anti-bot likely",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "infojobs.it",
+     "url": "https://www.infojobs.it/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "subito.it",
+     "url": "https://www.subito.it/",
+     "type": "html",
+     "priority": 2,
+     "note": "classifieds — Offerte di lavoro section",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "cityrv",
+     "url": "https://www.cityrv.com/",
+     "type": "html",
+     "priority": 3,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Roma": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Milano": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Napoli": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Torino": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Palermo": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Genova": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Bologna": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Firenze": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Bari": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Venezia": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "ES": {
+   "name": "Spain",
+   "pop_m": 48.6,
+   "quota_target": 937,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "indeed.es",
+     "url": "https://es.indeed.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "anti-bot likely",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "infojobs.es",
+     "url": "https://www.infojobs.es/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify domain",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "trabalhe",
+     "url": "https://www.trabalhe.com/",
+     "type": "html",
+     "priority": 3,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Madrid": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Barcelona": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Valencia": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Sevilla": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Zaragoza": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Malaga": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Murcia": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Palma": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Las Palmas": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Bilbao": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "UA": {
+   "name": "Ukraine",
+   "pop_m": 38.0,
+   "quota_target": 733,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "rabota.ua",
+     "url": "https://www.rabota.ua/",
+     "type": "html",
+     "priority": 1,
+     "note": "major UA board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "work.ua",
+     "url": "https://www.work.ua/",
+     "type": "html",
+     "priority": 1,
+     "note": "major UA board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Kyiv": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Kharkiv": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Odesa": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Dnipro": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Lviv": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Zaporizhzhia": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "PL": {
+   "name": "Poland",
+   "pop_m": 36.6,
+   "quota_target": 706,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "pracuj.pl",
+     "url": "https://www.pracuj.pl/",
+     "type": "html",
+     "priority": 1,
+     "note": "major Polish board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "infopraca.pl",
+     "url": "https://www.infopraca.pl/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "thejoboffer.com",
+     "url": "https://www.thejoboffer.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "olx.pl",
+     "url": "https://www.olx.pl/praca/",
+     "type": "html",
+     "priority": 2,
+     "note": "classifieds job section",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Warszawa": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Krakow": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Lodz": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Wroclaw": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Poznan": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Gdansk": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Szczecin": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Bydgoszcz": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Lublin": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Katowice": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "RO": {
+   "name": "Romania",
+   "pop_m": 19.1,
+   "quota_target": 368,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "hjob.ro",
+     "url": "https://www.hjob.ro/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "bestjobs.ro",
+     "url": "https://www.bestjobs.ro/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "ejobs.ro",
+     "url": "https://www.ejobs.ro/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Bucuresti": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Cluj-Napoca": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Timisoara": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Iasi": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Constanta": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Brasov": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Craiova": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Galati": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "NL": {
+   "name": "Netherlands",
+   "pop_m": 18.0,
+   "quota_target": 347,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "werk.nl",
+     "url": "https://www.werk.nl/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "Dutch public employment service (UWV)",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "indeed.nl",
+     "url": "https://nl.indeed.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "anti-bot likely",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "nationalevacaturebank.nl",
+     "url": "https://www.nationalevacaturebank.nl/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Amsterdam": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Rotterdam": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Den Haag": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Utrecht": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Eindhoven": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Groningen": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Tilburg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Almere": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Breda": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Nijmegen": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "BE": {
+   "name": "Belgium",
+   "pop_m": 11.8,
+   "quota_target": 228,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "talent.be",
+     "url": "https://www.talent.be/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "VDAB Flemish public service",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "indeed.be",
+     "url": "https://be.indeed.com/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify domain / anti-bot",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "actiris",
+     "url": "https://www.actiris.be/",
+     "type": "html",
+     "priority": 2,
+     "note": "Brussels public service — verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Brussel": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Antwerpen": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Gent": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Charleroi": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Luik": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Brugge": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Leuven": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Mons": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "CZ": {
+   "name": "Czechia",
+   "pop_m": 10.9,
+   "quota_target": 210,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "prace.cz",
+     "url": "https://www.prace.cz/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify domain",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "platy.cz",
+     "url": "https://www.platy.cz/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify — salary+jobs portal",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Praha": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Brno": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Ostrava": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Plzen": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Liberec": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Olomouc": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "SE": {
+   "name": "Sweden",
+   "pop_m": 10.6,
+   "quota_target": 204,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "arbetsformedlingen.se",
+     "url": "https://arbetsformedlingen.se/platsbanken/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "Platsbanken — public",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "indeed.se",
+     "url": "https://se.indeed.com/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify / anti-bot",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Stockholm": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Goteborg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Malmo": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Uppsala": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Linkoping": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Vasteras": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Orebro": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Lund": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "PT": {
+   "name": "Portugal",
+   "pop_m": 10.4,
+   "quota_target": 201,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "sapo.pt",
+     "url": "https://emprego.sapo.pt/",
+     "type": "html",
+     "priority": 1,
+     "note": "Sapo Emprego — verify URL",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "indeed.pt",
+     "url": "https://pt.indeed.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "anti-bot likely",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "net-empregos.com",
+     "url": "https://www.net-empregos.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Lisboa": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Porto": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Braga": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Coimbra": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Aveiro": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Setubal": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Evora": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Funchal": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "GR": {
+   "name": "Greece",
+   "pop_m": 10.4,
+   "quota_target": 201,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "workonline.gr",
+     "url": "https://www.workonline.gr/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "oaed.gr",
+     "url": "https://www.oaed.gr/",
+     "type": "html+public",
+     "priority": 2,
+     "note": "OAED public — verify job section",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Athina": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Thessaloniki": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Patras": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Heraklion": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Larissa": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Volos": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Ioannina": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Chania": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "HU": {
+   "name": "Hungary",
+   "pop_m": 9.6,
+   "quota_target": 185,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "jobline.hu",
+     "url": "https://jobline.hu/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "profession.hu",
+     "url": "https://profession.hu/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Budapest": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Debrecen": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Szeged": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Miskolc": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Pecs": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Gyor": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Nyiregyhaza": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Szekesfehervar": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "AT": {
+   "name": "Austria",
+   "pop_m": 9.2,
+   "quota_target": 177,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "karriere.at",
+     "url": "https://www.karriere.at/",
+     "type": "html",
+     "priority": 1,
+     "note": "major AT board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "jobs.at",
+     "url": "https://www.jobs.at/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "ams.at",
+     "url": "https://www.ams.at/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "AMS — Austrian public employment service",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Wien": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Graz": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Linz": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Salzburg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Innsbruck": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Klagenfurt": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "BY": {
+   "name": "Belarus",
+   "pop_m": 9.2,
+   "quota_target": 177,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "rabota.by",
+     "url": "https://rabota.by/",
+     "type": "html",
+     "priority": 1,
+     "note": "major BY board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Minsk": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Gomel": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Mogilev": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Vitebsk": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Grodno": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Brest": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "CH": {
+   "name": "Switzerland",
+   "pop_m": 8.9,
+   "quota_target": 172,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "jobs.ch",
+     "url": "https://www.jobs.ch/",
+     "type": "html",
+     "priority": 1,
+     "note": "major CH board",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "jobup.ch",
+     "url": "https://www.jobup.ch/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "raus",
+     "url": "https://www.jobs.rm.ch/",
+     "type": "html",
+     "priority": 3,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Zurich": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Geneve": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Basel": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Lausanne": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Bern": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Winterthur": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Luzern": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "St. Gallen": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "RS": {
+   "name": "Serbia",
+   "pop_m": 6.6,
+   "quota_target": 127,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "startit.rs",
+     "url": "https://www.startit.rs/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "poslovi.infostud.com",
+     "url": "https://poslovi.infostud.com/",
+     "type": "html",
+     "priority": 1,
+     "note": "",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Beograd": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Novi Sad": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Nis": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Kragujevac": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Subotica": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Cacak": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "pop_m": 6.4,
+   "quota_target": 123,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "jobs.bg",
+     "url": "https://jobs.bg/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "rabotata.bg",
+     "url": "https://rabotata.bg/",
+     "type": "html",
+     "priority": 3,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Sofia": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Plovdiv": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Varna": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Burgas": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Ruse": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "DK": {
+   "name": "Denmark",
+   "pop_m": 5.9,
+   "quota_target": 114,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "workindenmark.dk",
+     "url": "https://www.workindenmark.dk/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "official Denmark portal",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "jobnet.dk",
+     "url": "https://jobnet.dk/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Kobenhavn": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Aarhus": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Odense": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Aalborg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Esbjerg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "FI": {
+   "name": "Finland",
+   "pop_m": 5.6,
+   "quota_target": 108,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "duunitori.fi",
+     "url": "https://www.duunitori.fi/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "te-palvelut.fi",
+     "url": "https://te-palvelut.fi/",
+     "type": "html+public",
+     "priority": 2,
+     "note": "new Finnish public service — verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Helsinki": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Espoo": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Tampere": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Vantaa": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Oulu": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Turku": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "NO": {
+   "name": "Norway",
+   "pop_m": 5.5,
+   "quota_target": 106,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "nav.no",
+     "url": "https://www.nav.no/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "NAV public — job section",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "finn.no",
+     "url": "https://www.finn.no/",
+     "type": "html",
+     "priority": 1,
+     "note": "jobs section (jobb) — verify URL",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Oslo": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Bergen": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Trondheim": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Stavanger": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Kristiansand": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "IE": {
+   "name": "Ireland",
+   "pop_m": 5.4,
+   "quota_target": 104,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "jobs.ie",
+     "url": "https://www.jobs.ie/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "Irish public service",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "indeed.ie",
+     "url": "https://ie.indeed.com/",
+     "type": "html",
+     "priority": 2,
+     "note": "anti-bot likely",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "jobsireland.ie",
+     "url": "https://www.jobsireland.ie/",
+     "type": "html",
+     "priority": 2,
+     "note": "EURES national — verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Dublin": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Cork": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Limerick": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Galway": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Waterford": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "SK": {
+   "name": "Slovakia",
+   "pop_m": 5.4,
+   "quota_target": 104,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "zamestnaj.sk",
+     "url": "https://www.zamestnaj.sk/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "profesia.sk",
+     "url": "https://www.proesia.sk/",
+     "type": "html",
+     "priority": 3,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Bratislava": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Kosice": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Presov": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Nitra": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "HR": {
+   "name": "Croatia",
+   "pop_m": 3.9,
+   "quota_target": 75,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "hzz.hr",
+     "url": "https://www.hzz.hr/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "Croatian public employment service",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "mojhr.hr",
+     "url": "https://www.mojhr.hr/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Zagreb": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Split": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Rijeka": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Osijek": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Zadar": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "BA": {
+   "name": "Bosnia-Herzegovina",
+   "pop_m": 3.2,
+   "quota_target": 62,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "zaposli.ba",
+     "url": "https://www.zaposli.ba/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "poslovi.ba",
+     "url": "https://www.poslovi.ba/",
+     "type": "html",
+     "priority": 3,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Sarajevo": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Banja Luka": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Tuzla": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Zenica": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "LT": {
+   "name": "Lithuania",
+   "pop_m": 2.9,
+   "quota_target": 56,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "cvbankas.lt",
+     "url": "https://www.cvbankas.lt/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "cvmarket.lt",
+     "url": "https://www.cvmarket.lt/",
+     "type": "html",
+     "priority": 2,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Vilnius": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Kaunas": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Klaipeda": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Siauliai": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "SI": {
+   "name": "Slovenia",
+   "pop_m": 2.1,
+   "quota_target": 40,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "mojedelo.si",
+     "url": "https://www.mojedelo.si/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
+     "name": "zavod.si",
+     "url": "https://www.ess.si/",
+     "type": "html+public",
+     "priority": 2,
+     "note": "public — verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Ljubljana": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Maribor": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Celje": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Koper": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "LV": {
+   "name": "Latvia",
+   "pop_m": 1.9,
+   "quota_target": 37,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "cvonline.lv",
+     "url": "https://www.cvonline.lv/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Riga": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Daugavpils": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Liepaja": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "EE": {
+   "name": "Estonia",
+   "pop_m": 1.4,
+   "quota_target": 27,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "cvkeskus.ee",
+     "url": "https://www.cvkeskus.ee/",
+     "type": "html",
+     "priority": 1,
+     "note": "verify",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Tallinn": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    },
+    "Tartu": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  },
+  "LU": {
+   "name": "Luxembourg",
+   "pop_m": 0.66,
+   "quota_target": 12,
+   "progress": 0,
+   "sources": [
+    {
+     "name": "adem.lu",
+     "url": "https://www.adem.lu/",
+     "type": "html+public",
+     "priority": 1,
+     "note": "ADEM public",
+     "status": "seed",
+     "lastChecked": null,
+     "http": null,
+     "sitemap": null,
+     "jsonld": false,
+     "failStreak": 0,
+     "backoffUntil": null
+    }
+   ],
+   "cities": {
+    "Luxembourg": {
+     "portals": [],
+     "searchUrls": [],
+     "count": 0
+    }
+   },
+   "lastChecked": "2026-12-18"
+  }
+ }
+}
