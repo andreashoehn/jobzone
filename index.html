@@ -917,12 +917,12 @@ svg.leaflet-image-layer.leaflet-interactive path {
         <option value="any" selected>🌍 Worldwide</option>
         <option value="europe">🌍 Europe</option>
         <option value="country">🌍 Same country</option>
+        <option value="200">📍 ≤ 200 km</option>
         <option value="100">📍 ≤ 100 km</option>
         <option value="25">📍 ≤ 25 km</option>
         <option value="5">📍 ≤ 5 km</option>
       </select>
       <label class="chk"><input type="checkbox" id="jobSavedOnly" data-i18n-ph="jobs.savedOnly"> ⭐ Favorites</label>
-      <label class="chk"><input type="checkbox" id="jobRelocOnly"> 🌍 Reloc OK</label>
     </div>
     <div id="jobFeed" class="grid"></div>
     <div id="jobNote" class="mut" style="margin-top:10px"></div>
@@ -1924,7 +1924,6 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       if(rem==='remote' && !(j.remote==='remote'||j.remote==='hybrid')) return false;
       if(city && j.city!==city) return false;
       if($('#jobSavedOnly').checked && !SAVED.includes(j.id)) return false;
-      if(($('#jobRelocOnly')||{}).checked && !j.reloc) return false;
       const scF = ($('#jobScope')||{}).value || 'any';
       if(scF!=='country' && scF!=='europe' && scF!=='any' && (j.km||0) > (+scF)) return false;
       return true;
@@ -1987,7 +1986,6 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     $('#jobSort').innerHTML = '<option value="new">Newest first</option><option value="sal">Highest salary</option><option value="km">Closest first</option>';
     ['jobSearch','jobCat','jobType','jobRemote','jobCity','jobSort'].forEach(id => $('#'+id).addEventListener('input', renderJobs));
     $('#jobSavedOnly').addEventListener('change', renderJobs);
-    const rel = $('#jobRelocOnly'); if(rel) rel.addEventListener('change', renderJobs);
     const scSel = $('#jobScope'); if(scSel) scSel.addEventListener('change', renderJobs);
   }
 
