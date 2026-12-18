@@ -513,8 +513,25 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   langSel.addEventListener('change', () => { LANG = langSel.value; try{ localStorage.setItem('su_lang', LANG); }catch(e){} ensureUiLang(); });
 
   // ---------- seed jobs ----------
-  const CATS = ['Hospitality','Logistics','Care','Cleaning','Security','Retail','Office','Tech','Trades','Customer service'];
-  const TYPES = ['Full-time','Part-time','Freelance','Agency'];
+  // Dynamic categories and types extracted from actual job feed
+  function extractCategoriesAndTypes(){
+    const jobs = allJobs();
+    const cats = new Set(['All']); // Always include 'All' as first option
+    const types = new Set(['Any type']); // Always include 'Any type' as first option
+    for(const j of jobs){
+      if(j && typeof j === 'object'){
+        const cat = String(j.cat||'other').trim();
+        const typ = String(j.type||'onsite').trim();
+        if(cat && !cats.has(cat)) cats.add(cat);
+        if(typ && !types.has(typ)) types.add(typ);
+      }
+    }
+    return {
+      CATS: Array.from(cats).sort(),
+      TYPES: Array.from(types).sort()
+    };
+  }
+  const {CATS, TYPES} = extractCategoriesAndTypes();
   const seedJobs = []; // dummy seed listings removed 2026-12-18 — feed runs on real scraped data (data/scraped.json)
   const _lsA = k => { try{ const v = JSON.parse(localStorage.getItem(k)||'[]'); return Array.isArray(v)?v:[]; }catch(e){ return []; } };
   const _lsO = k => { try{ const v = JSON.parse(localStorage.getItem(k)||'{}'); return (v && typeof v==='object' && !Array.isArray(v)) ? v : {}; }catch(e){ return {}; } };
