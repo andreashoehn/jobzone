@@ -1,3 +1,4 @@
+window.__bootErr=[];window.addEventListener('error',function(e){window.__bootErr.push(String(e.message)+' @line '+e.lineno+':'+e.colno);});
 // JobZone app bundle — extracted from inline <script> blocks 2026-12-18 (optimisation pass).
 // Order preserved: 1) map+coords  2) job board + i18n  3) local analytics  4) PWA/install+SW
 (function(){

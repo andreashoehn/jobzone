@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v16';
+const V = 'jobzone-v17';
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',
