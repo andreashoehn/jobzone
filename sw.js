@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v27'; // v27: salary filter removed (useless while salary data is sparse); drop v26 caches
+const V = 'jobzone-v28'; // v28: remove 800-job client merge cap — pill total shows full feed; drop v27 caches
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',

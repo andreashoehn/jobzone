@@ -560,7 +560,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
         const seenUrl = new Set(allJobs().map(function(j){ return j.url||''; }).filter(Boolean));
         let added = 0;
         for(const raw of d.jobs){
-          if(added >= 800) break; // client merge cap per fetch — hourly passes add ~100
+          // no merge cap — total must show the whole feed (Andreas, 2026-12-18); feed file itself is capped at 3000 by the agent
           try{
             if(!raw || !raw.id) continue;
             const j = normalizeJob(raw);
