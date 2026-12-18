@@ -1429,7 +1429,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   const CAT_COLORS = {Hospitality:'#e11d48',Logistics:'#0891b2',Care:'#7c3aed',Cleaning:'#059669',Security:'#475569',Retail:'#f59e0b',Office:'#2563eb',Tech:'#9333ea',Trades:'#ea580c','Customer service':'#db2777'};
   const catColor = p => CAT_COLORS[p.cat] || '#64748b';
   const escInitial = p => String(p.title||p.name||'?').trim().charAt(0).toUpperCase();
-  const escSal = p => p.salMin!=null ? ('€'+p.salMin+'–'+p.salMax+' '+p.unit) : '';
+  const escSal = p => (p.salMin>0 && p.salMax>0) ? ('€'+p.salMin+'–'+p.salMax+' '+p.unit) : (p.salNeg ? 'Negotiable' : '');
   function popupHTML(p, km){
     const sal = escSal(p);
     return '<div class="suPop jzCard" data-jid="' + p.id + '">'
@@ -1773,7 +1773,9 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
         id:String(j.id), title:String(j.title||''), company:String(j.company||''),
         cat:String(j.cat||'other'), city:String(j.city||''), km:(typeof j.km==='number')?j.km:null,
         type:String(j.type||'onsite'), remote:String(j.remote||'onsite'),
-        salMin:+j.salMin||0, salMax:+j.salMax||0, unit:String(j.unit||'€'),
+        salMin:(typeof j.salMin==='number'&&j.salMin>0)?j.salMin:null,
+        salMax:(typeof j.salMax==='number'&&j.salMax>0)?j.salMax:null,
+        salNeg:!!j.salNeg, unit:String(j.unit||'€'),
         posted:(typeof j.scrapedAt==='string'&&j.scrapedAt)?Math.max(0,Math.floor((Date.now()-Date.parse(j.scrapedAt))/864e5)):(typeof j.posted==='number'?j.posted:0), applies:+j.applies||0,
         verified:!!j.verified, reloc:!!j.reloc,
         langs:Array.isArray(j.langs)?j.langs:[], desc:String(j.desc||''),
@@ -1815,7 +1817,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   const migrateStates = () => { const f = window.__flow; if(f && f.migrateStates) f.migrateStates(); };
 
   // ---------- feed ----------
-  const fmtSal = j => (j.salNeg || j.salMin == null)
+  const fmtSal = j => (j.salNeg || !(j.salMin > 0) || !(j.salMax > 0))
     ? (typeof t === 'function' ? t('jobs.negotiable') : 'Negotiable')
     : '€' + j.salMin.toLocaleString('en-US') + '–' + j.salMax.toLocaleString('en-US') + ' ' + (j.unit || '');
   const remoteChip = r => r==='remote' ? '<span class="jchip hi">Remote</span>' : r==='hybrid' ? '<span class="jchip hi">Hybrid</span>' : r==='mobile' ? '<span class="jchip">Mobile</span>' : '';
@@ -1841,8 +1843,8 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       if(q && !((j.title+' '+j.company+' '+j.desc+' '+j.cat).toLowerCase().includes(q))) return false;
       if(cat && j.cat!==cat) return false;
       if(type && j.type!==type) return false;
-      if(salF==='range' && j.salMin==null) return false;
-      if(salF==='neg' && !(j.salNeg || j.salMin==null)) return false;
+      if(salF==='range' && !(j.salMin>0)) return false;
+      if(salF==='neg' && (j.salNeg || j.salMin>0)) return false;
       if(rem==='remote' && !(j.remote==='remote'||j.remote==='hybrid')) return false;
       if(city && j.city!==city) return false;
       if($('#jobSavedOnly').checked && !SAVED.includes(j.id)) return false;
