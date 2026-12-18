@@ -1,0 +1,10 @@
+{
+ "meta": {
+  "schema": "jobzone-jobs-v1",
+  "updated": "1970-01-01T00:00:00Z",
+  "version": 1,
+  "sources": [],
+  "note": "Scraped job listings for JobZone, written by scraper/scrape.py. The app merges this on load (data/jobs.json is the generated seed catalog and stays untouched). Git history = versioned backup. Job fields: id,title,company,city,cat,type,remote,salMin,salMax,unit,posted(days ago),applies,verified,reloc,langs[],desc,reqs[],url,source,scrapedAt,km(optional)."
+ },
+ "jobs": []
+}

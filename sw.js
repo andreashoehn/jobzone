@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v1';
+const V = 'jobzone-v2';
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/favicon.svg', '/apple-touch-icon.png', '/android-chrome-512x512.png',
@@ -38,6 +38,20 @@ self.addEventListener('fetch', (e) => {
           return res;
         })
         .catch(() => caches.match('/index.html').then((r) => r || caches.match('/')))
+    );
+    return;
+  }
+
+  if (url.pathname.startsWith('/data/')) {
+    // scraped job feed: network first so scraper updates land; offline -> cache
+    e.respondWith(
+      fetch(req)
+        .then((res) => {
+          const copy = res.clone();
+          caches.open(V).then((c) => c.put(req, copy));
+          return res;
+        })
+        .catch(() => caches.match(req))
     );
     return;
   }

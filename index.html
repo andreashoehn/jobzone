@@ -1972,7 +1972,43 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   const _lsJobs = k => _lsA(k).filter(j => j && typeof j==='object');
   let EXTRA = _lsJobs('su_jobs_extra');
   let REMOTE = _lsJobs('su_jobs_remote');
-  const allJobs = () => seedJobs.concat(EXTRA, REMOTE);
+  let SCRAPED = [];
+  const allJobs = () => seedJobs.concat(EXTRA, REMOTE, SCRAPED);
+  // scraped-jobs feed: /data/scraped.json (git-backed, free) — seed listings in data/jobs.json stay the offline fallback
+  (function(){
+    function normalizeJob(j){
+      return {
+        id:String(j.id), title:String(j.title||''), company:String(j.company||''),
+        cat:String(j.cat||'other'), city:String(j.city||''), km:(typeof j.km==='number')?j.km:null,
+        type:String(j.type||'onsite'), remote:String(j.remote||'onsite'),
+        salMin:+j.salMin||0, salMax:+j.salMax||0, unit:String(j.unit||'€'),
+        posted:(typeof j.posted==='number')?j.posted:0, applies:+j.applies||0,
+        verified:!!j.verified, reloc:!!j.reloc,
+        langs:Array.isArray(j.langs)?j.langs:[], desc:String(j.desc||''),
+        reqs:Array.isArray(j.reqs)?j.reqs:[], stub:false,
+        url:j.url||null, source:String(j.source||''), scrapedAt:j.scrapedAt||null,
+        promoted:false
+      };
+    }
+    fetch('/data/scraped.json', {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+      if(!d || !Array.isArray(d.jobs)) return;
+      const seen = new Set(allJobs().map(function(j){ return j.id; }));
+      const seenUrl = new Set(allJobs().map(function(j){ return j.url||''; }).filter(Boolean));
+      let added = 0;
+      for(const raw of d.jobs){
+        if(added >= 400) break;
+        try{
+          if(!raw || !raw.id) continue;
+          const j = normalizeJob(raw);
+          if(seen.has(j.id)) continue;
+          if(j.url && seenUrl.has(j.url)) continue;
+          seen.add(j.id); if(j.url) seenUrl.add(j.url);
+          SCRAPED.push(j); added++;
+        }catch(e){}
+      }
+      if(added){ try{ renderJobs(); }catch(e){} }
+    }).catch(function(){});
+  })();
   const jobById = id => allJobs().find(j => j.id===id);
   let SAVED = _lsA('su_saved');
   let APPLIED = _lsO('su_applied');
