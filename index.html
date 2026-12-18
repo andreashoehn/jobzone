@@ -214,6 +214,12 @@
           </div>
           <input id="relayUrls" placeholder="Relays — comma-separated wss:// URLs" class="mt-8 w-100% fs-12">
         </div>
+        <div class="card" id="digestCard"><b data-i18n="dg.title">📬 Weekly job digest</b>
+          <div class="mut mt-6" data-i18n="dg.sub">One email per week with all the latest listings — application link & employer contact included.</div>
+          <div class="row mt-8 gap-8 al-center"><input id="dgMail" type="email" placeholder="you@example.com" class="flex-1-1-auto" autocomplete="email"><button id="dgBtn" class="primary w-auto flex-0-0-auto" data-i18n="dg.btn">Subscribe · €2/month</button></div>
+          <div id="dgMsg" class="mut mt-8"></div>
+          <div class="note mt-8" data-i18n="dg.note">€2 per month, cancel anytime. A single weekly summary — no spam, no daily alerts.</div>
+        </div>
         <div class="card"><b data-i18n="me.employer">Employer profile</b>
           <div class="mut mt-6" data-i18n="me.empSub">Shown to candidates on applications you receive.</div>
           <input id="empFirm" placeholder="Company name" class="mt-8 w-100%" data-i18n-ph="me.firmPh">

@@ -1,0 +1,62 @@
+name: Weekly digest
+on:
+  schedule:
+    - cron: '0 6 * * 1'   # Mondays 06:00 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build digest from feed
+        run: |
+          python3 - << 'PY'
+          import json, datetime
+          jobs = json.load(open('data/jobs.json'))
+          if isinstance(jobs, dict): jobs = jobs.get('jobs', [])
+          cutoff = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
+          week = [j for j in jobs if str(j.get('scrapedAt',''))[:10] >= cutoff]
+          week.sort(key=lambda j: str(j.get('scrapedAt','')), reverse=True)
+          rows = []
+          for j in week[:500]:
+              sal = j.get('salary') or j.get('salaryText') or ''
+              link = j.get('applyUrl') or j.get('url') or j.get('link') or ''
+              rows.append(f"<li><b>{j.get('title','?')}</b> — {j.get('company','?')} · {j.get('city','?')}"
+                          + (f" · {sal}" if sal else '')
+                          + (f' · <a href="{link}">apply</a>' if link else '') + "</li>")
+          html = (f"<h2>JobZone — weekly job digest</h2><p>{len(week)} new listings this week (top {min(len(week),500)}):</p>"
+                  f"<ul>{''.join(rows)}</ul><p><a href='https://jobzone.pages.dev'>jobzone.pages.dev</a> · unsubscribe anytime</p>")
+          open('digest.html','w').write(html)
+          print(f"digest built: {len(week)} jobs this week")
+          PY
+      - name: Fetch active subscribers
+        env:
+          RUN_KEY: ${{ secrets.RUN_KEY }}
+        run: |
+          curl -sf -H "x-run-key: $RUN_KEY" https://jobzone.pages.dev/api/subscribe \
+            | python3 -c "import json,sys; subs=[s['email'] for s in json.load(sys.stdin)['subscribers'] if s.get('status')=='active']; open('subs.txt','w').write('\n'.join(subs)); print(len(subs),'active subscribers')" || echo "0 active subscribers (endpoint not ready)"
+      - name: Send emails (if provider configured)
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: |
+          if [ -z "$RESEND_API_KEY" ]; then echo "RESEND_API_KEY not set — digest saved as artifact only"; exit 0; fi
+          [ -s subs.txt ] || { echo "no active subscribers — nothing to send"; exit 0; }
+          python3 - << 'PY'
+          import json, os, urllib.request
+          html = open('digest.html').read()
+          for email in open('subs.txt').read().split():
+              req = urllib.request.Request('https://api.resend.com/emails',
+                  data=json.dumps({"from":"JobZone <digest@jobzone.pages.dev>","to":[email],"subject":"Your weekly job digest","html":html}).encode(),
+                  headers={"Authorization":"Bearer "+os.environ["RESEND_API_KEY"],"Content-Type":"application/json"})
+              try: urllib.request.urlopen(req); print("sent →", email)
+              except Exception as e: print("FAIL →", email, e)
+          PY
+      - name: Upload digest artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-digest
+          path: digest.html

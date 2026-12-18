@@ -470,7 +470,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     'app.stores':'Native app stores are on the roadmap (Google Play & Apple App Store). Until then, this install gives you the same app experience — offline, fullscreen, auto-updating.',
     'st.new':'Received','st.screening':'Screening','st.interview':'Interview','st.offer':'Offer','st.hired':'Hired','st.rejected':'Rejected','st.withdrawn':'Withdrawn',
     'ib.advance':'Move to','ib.hist':'Timeline','ib.closed':'Closed — no further action','apps.withdraw':'Withdraw','rd.match':'Relocation match',
-    'tabs.inbox':'Inbox','ib.headline':'Employer inbox.','ib.sub':'Applications land here — in your job’s language. Review, shortlist, reject, reply.','ib.empty':'No applications received yet — apply to a job, or post one and apply as a demo candidate.','ib.cvTooBig':'file too large to attach (> 800 KB)','ib.short':'✓ Shortlist','ib.rej':'✗ Reject','ib.new':'new','ib.shortlisted':'shortlisted','ib.rejected':'rejected','ib.replyTo':'Reply to candidate…','ib.yours':'✓ your company','me.employer':'Employer profile','me.empSub':'Shown to candidates on applications you receive.','me.firmPh':'Company name','me.mailPh':'Contact email','me.empSave':'Save employer profile','me.empSaved':'✓ saved','me.yourPosted':'Your posted jobs','ap.cv':'CV / resume (optional, max 800 KB)','ap.cvTooBig':'File too large to attach (max 800 KB)'
+    'tabs.inbox':'Inbox','ib.headline':'Employer inbox.','ib.sub':'Applications land here — in your job’s language. Review, shortlist, reject, reply.','ib.empty':'No applications received yet — apply to a job, or post one and apply as a demo candidate.','ib.cvTooBig':'file too large to attach (> 800 KB)','ib.short':'✓ Shortlist','ib.rej':'✗ Reject','ib.new':'new','ib.shortlisted':'shortlisted','ib.rejected':'rejected','ib.replyTo':'Reply to candidate…','ib.yours':'✓ your company','me.employer':'Employer profile','me.empSub':'Shown to candidates on applications you receive.','me.firmPh':'Company name','me.mailPh':'Contact email','me.empSave':'Save employer profile','me.empSaved':'✓ saved','me.yourPosted':'Your posted jobs','dg.title':'📬 Weekly job digest','dg.sub':'One email per week with all the latest listings — application link & employer contact included.','dg.btn':'Subscribe · €2/month','dg.note':'€2 per month, cancel anytime. A single weekly summary — no spam, no daily alerts.','dg.ok':'✓ You\u2019re on the list — check your inbox to activate.','dg.already':'✓ Already subscribed — no action needed.','dg.soon':'Almost live — payment setup in progress, try again soon.','dg.fail':'Something went wrong — please try again.','dg.invalid':'Please enter a valid email address.','ap.cv':'CV / resume (optional, max 800 KB)','ap.cvTooBig':'File too large to attach (max 800 KB)'
   };
   function t(key){
     const en = EN[key] || key;
@@ -1011,6 +1011,25 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     }));
   }
 
+  function initDigest(){
+    const btn = document.getElementById('dgBtn'); if(!btn) return;
+    const msg = document.getElementById('dgMsg');
+    btn.addEventListener('click', async () => {
+      const mail = ((document.getElementById('dgMail')||{}).value||'').trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)){ if(msg) msg.textContent = t('dg.invalid'); return; }
+      btn.disabled = true; if(msg) msg.textContent = '…';
+      try{
+        const r = await fetch('/api/subscribe', {method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({email: mail})});
+        const d = await r.json().catch(()=>({}));
+        if(r.ok && d.ok) { if(msg) msg.textContent = d.status === 'active' ? t('dg.already') : t('dg.ok'); }
+        else if(r.status === 501){ if(msg) msg.textContent = t('dg.soon'); }
+        else if(r.status === 400){ if(msg) msg.textContent = t('dg.invalid'); }
+        else { if(msg) msg.textContent = t('dg.fail'); }
+      }catch(e){ if(msg) msg.textContent = t('dg.fail'); }
+      btn.disabled = false;
+    });
+  }
+
   function initEmployerProfile(){
     const btn = document.getElementById('empSave');
     if(btn) btn.addEventListener('click', () => {
@@ -1028,6 +1047,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   renderApps();
   renderMyPosted();
   renderInbox();
+  initDigest();
   initEmployerProfile();
   window.__JOBS = allJobs;      // map script reads jobs instead of profiles
   window.__openJob = openJob;   // map popup "View job →"
