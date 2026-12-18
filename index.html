@@ -159,6 +159,18 @@ button.tabPost{flex:0 0 auto;padding:8px 15px;font-size:13.5px;border-radius:99p
 .jcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;transition:border-color .15s;overflow:hidden}
 .jcard:hover{border-color:var(--acc)}
 .jcard .jtitle{font-weight:700;font-size:16px}
+/* share + 1-day-featured reward (18 Dec) */
+button.fabShare{display:none}
+.confettiBox{position:fixed;inset:0;pointer-events:none;z-index:2600;overflow:hidden}
+.confettiBox i{position:absolute;top:-14px;width:9px;height:15px;border-radius:2px;animation:confFall linear forwards}
+@keyframes confFall{to{transform:translateY(108vh) rotate(680deg)}}
+@keyframes popIn{0%{transform:scale(.72);opacity:0}70%{transform:scale(1.05)}100%{transform:scale(1);opacity:1}}
+.celebCard{animation:popIn .45s ease-out}
+.jzToast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#111827;color:#fff;padding:9px 14px;border-radius:99px;font-size:13px;font-weight:600;z-index:2601;box-shadow:0 6px 18px rgba(0,0,0,.28);max-width:88vw;text-align:center}
+@media (prefers-reduced-motion:reduce){.confettiBox{display:none}.celebCard{animation:none}}
+@media (max-width:600px){
+  button.fabShare{display:block;position:fixed;left:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:1500;width:auto;margin:0;padding:12px 15px;font-size:14px;font-weight:700;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--txt);box-shadow:0 6px 20px rgba(16,24,40,.20)}
+}
 .jcard .jmeta{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:6px;font-size:12.5px;color:var(--mut)}
 .jcard .jsal{color:var(--ok);font-weight:700}
 .jbk{position:absolute;bottom:8px;right:10px;background:transparent;border:0;cursor:pointer;font-size:17px;color:var(--mut);padding:4px;z-index:2}
@@ -932,6 +944,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
     <div class="tab" data-p="me" data-i18n="tabs.me">Me &amp; account</div>
     <button class="tabApp" id="appBtn" title="Get the JobZone app">📱 App</button>
     <button class="primary tabPost" id="postJobBtn" style="width:auto" data-i18n="jobs.post">+ Post a job</button>
+    <button class="fabShare" id="shareBtn" aria-label="Share JobZone">📤 Share</button>
   </div>
 
   <div class="pane on" id="p-jobs">
@@ -1718,7 +1731,8 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Add to favorites','jobs.unsave':'Remove from favorites',
     'jobs.empty':'No jobs match your filters. Widen the search — or post the job yourself.',
     'jobs.note':'Sandbox build: synthetic listings, applications and employer replies stay in this browser. Nothing is uploaded.',
-    'jobs.featured':'FEATURED','jobs.new':'New','jobs.newTip':'New — posted within the last 72 hours',
+    'jobs.featured':'FEATURED',
+    'sh.appShare':'📤 Share JobZone','sh.copied':'✓ Link copied — thanks for sharing!','sh.congrats':'Congrats!','sh.featDay':'You earned +1 day FEATURED','sh.rewShare':'You shared JobZone. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.rewInstall':'You installed the JobZone app. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.daysLeft':'Featured days left: ','sh.nice':'Nice!','sh.useCredit':'🎉 Use my free FEATURED day — top of feed for 24 h','sh.applied':'⭐ FEATURED applied — top of the feed for 24 h','jobs.new':'New','jobs.newTip':'New — posted within the last 72 hours',
     'ads.slot':'Featured slot','ads.slotSub':'Top of the feed, badge, city targeting. From €29/week (demo pricing).',
     'ads.book':'Book slot','ads.max':'Max 3 labeled ad slots per page. No pop-ups, no interstitials.',
     'jd.about':'About this job','jd.reqs':'Requirements','jd.company':'Employer','jd.langs':'Languages',
@@ -2008,12 +2022,13 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       if(scF!=='country' && scF!=='europe' && scF!=='any' && (j.km||0) > (+scF)) return false;
       return true;
     });
+    const isFeat = j => (j.promoted && (!j.featuredUntil || j.featuredUntil > Date.now())) ? 1 : 0;
     const scv = ($('#jobScope')||{}).value || 'any';
     const elsewhere = scv==='country'||scv==='europe'||scv==='any';
-    if(elsewhere && sort!=='km' && sort!=='sal') list.sort((a,b)=>(b.reloc?1:0)-(a.reloc?1:0)||a.km-b.km);
-    else if(sort==='sal') list.sort((a,b)=>b.salMax-a.salMax);
-    else if(sort==='km') list.sort((a,b)=>a.km-b.km);
-    else list.sort((a,b)=>(b.promoted?1:0)-(a.promoted?1:0)||a.posted-b.posted);
+    if(elsewhere && sort!=='km' && sort!=='sal') list.sort((a,b)=>isFeat(b)-isFeat(a)||(b.reloc?1:0)-(a.reloc?1:0)||a.km-b.km);
+    else if(sort==='sal') list.sort((a,b)=>isFeat(b)-isFeat(a)||b.salMax-a.salMax);
+    else if(sort==='km') list.sort((a,b)=>isFeat(b)-isFeat(a)||a.km-b.km);
+    else list.sort((a,b)=>isFeat(b)-isFeat(a)||a.posted-b.posted);
     $('#jobNote').textContent = t('jobs.note');
     const cards = list.map(jobCardHTML);
     if(cards.length >= 5) cards.splice(4, 0, adSlotHTML(1));   // after 4th card
@@ -2027,7 +2042,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const isFav=SAVED.includes(j.id);
     return `
       <div class="jcard ${j.promoted?'featured':''}" style="position:relative" data-id="${j.id}">
-        ${j.promoted?`<span class="featTag">${t('jobs.featured')}</span>`:''}
+        ${(j.promoted&&(!j.featuredUntil||j.featuredUntil>Date.now()))?`<span class="featTag">${t('jobs.featured')}</span>`:''}
         <button class="jbk ${isFav?'on':''}" data-save="${j.id}" title="${t(isFav?'jobs.unsave':'jobs.save')}" aria-label="${t(isFav?'jobs.unsave':'jobs.save')}">${isFav?'★':'☆'}</button>
         <div class="jtitle">${(j.posted!=null&&j.posted<3&&!j.promoted)?`<span class="newIco" role="img" aria-label="${esc(t('jobs.new'))}" title="${esc(t('jobs.newTip'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></span>`:''}${esc(j.title)}</div>
         ${(j.reloc && PR0.reloc && PR0.reloc!=='none')?`<div class="relocBadge">🎯 ${esc(t('rd.match')||'Relocation match')}</div>`:''}
@@ -2213,6 +2228,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       </div>
       <label style="margin-top:10px">${esc(t('pj.desc'))}<textarea id="pjDesc" rows="4" placeholder="What the job is, hours, team, perks"></textarea></label>
       <label style="margin-top:10px">${esc(t('pj.langs'))}<input id="pjLangs" value="${esc(LANG)}" placeholder="comma-separated: de, en, tr"></label>
+      ${(()=>{ try{ return (+localStorage.getItem('jz_feat_days')||0)>0 ? '<label class="row" style="margin-top:10px;gap:8px;font-weight:600;font-size:13.5px"><input type="checkbox" id="pjFeat" checked style="width:auto;flex:0 0 auto"> '+esc(t('sh.useCredit'))+'</label>' : ''; }catch(e){ return ''; } })()}
       <div class="row" style="margin-top:12px;gap:8px">
         <button class="primary" id="pjPub" style="flex:1">${esc(t('pj.pub'))}</button>
         <button class="ghost" id="pjClose" style="width:auto">${esc(t('pj.close'))}</button>
@@ -2228,6 +2244,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       EXTRA.push({id:'u'+Date.now(), title, company:firm, cat:$('#pjCat').value, city, km:0, type:$('#pjType').value,
         salMin:min, salMax:max||min, unit:$('#pjUnit').value, remote:'onsite', posted:0, applies:0, verified:false, reloc:($('#pjReloc')||{}).checked||false, langs,
         desc, reqs:[]});
+      try{ const _pf = document.getElementById('pjFeat'); if(_pf && _pf.checked){ const _d = +(localStorage.getItem('jz_feat_days')||0); if(_d>0){ const _last = EXTRA[EXTRA.length-1]; if(_last){ _last.promoted = true; _last.featuredUntil = Date.now() + 86400000; localStorage.setItem('jz_feat_days', String(_d-1)); if(window.jzToast) window.jzToast(t('sh.applied')); } } } }catch(e){}
       try{ localStorage.setItem('su_jobs_extra', JSON.stringify(EXTRA)); }catch(e){}
       const R5 = window.__relay;
       if(R5 && R5.logRelay) R5.logRelay('[job] published: ' + title + ' @ ' + firm + (R5.RELAY && R5.RELAY.on ? ' → relay ✓ syncing to other devices' : ' (offline — queued, flushes on reconnect)'));
@@ -2465,17 +2482,19 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       html += '<div style="font-weight:700;margin-bottom:4px">' + t('app.desktop') + '</div>';
       html += '<div class="mut" style="font-size:14px;margin-bottom:12px">' + t('app.desktopNote') + (p === 'android' ? '<br>' + t('app.installOr') : '') + '</div>';
     }
+    html += '<button class="ghost" id="appShareBtn" style="width:100%;margin-bottom:8px">📤 ' + t('sh.appShare') + '</button>';
     html += '<div class="mut" style="font-size:12.5px;border-top:1px solid var(--line);padding-top:10px;margin-bottom:12px">' + t('app.stores') + '</div>';
     html += '<button id="appClose" style="width:100%">' + t('common.close') + '</button>';
     var body = document.getElementById('appBody');
     body.innerHTML = html;
+    var _ab = document.getElementById('appShareBtn'); if(_ab) _ab.addEventListener('click', function(){ try{ window.jzDoShare && window.jzDoShare(); }catch(e){} });
     document.getElementById('appModal').classList.add('on');
     document.getElementById('appClose').onclick = function(){ document.getElementById('appModal').classList.remove('on'); };
     var ib = document.getElementById('appInstallBtn');
     if(ib) ib.onclick = function(){
       if(!deferredPrompt) return;
       deferredPrompt.prompt();
-      deferredPrompt.userChoice.then(function(){ deferredPrompt = null; document.getElementById('appModal').classList.remove('on'); });
+      deferredPrompt.userChoice.then(function(c){ deferredPrompt = null; document.getElementById('appModal').classList.remove('on'); if(c && c.outcome === 'accepted'){ try{ window.__jzGrant && window.__jzGrant('install'); }catch(e){} } });
     };
   }
   var ab = document.getElementById('appBtn');
@@ -2494,6 +2513,73 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   document.getElementById('appModal').addEventListener('click', function(e){ if(e.target === this) this.classList.remove('on'); });
   window.jzOpenAppModal = openAppModal;
   window.jzTrack && window.jzTrack('app_install_open', {platform: platform()});
+})();
+/* ---- share + 1-day-featured reward (18 Dec) ---- */
+(function(){
+  if(window.__jzShareInit) return; window.__jzShareInit = true;
+  var LS_D = 'jz_feat_days', LS_R = 'jz_rewards';
+  function days(){ try{ return Math.max(0, +(localStorage.getItem(LS_D)||0)); }catch(e){ return 0; } }
+  function setDays(n){ try{ localStorage.setItem(LS_D, String(Math.max(0, n|0))); }catch(e){} }
+  function rewards(){ try{ return JSON.parse(localStorage.getItem(LS_R)||'{}'); }catch(e){ return {}; } }
+  function toast(msg){ var d=document.createElement('div'); d.className='jzToast'; d.textContent=msg; document.body.appendChild(d); setTimeout(function(){ try{ d.remove(); }catch(e){} }, 2600); }
+  window.jzToast = toast;
+  function confetti(){
+    if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var box=document.createElement('div'); box.className='confettiBox';
+    var cols=['#e0483e','#f59e0b','#10b981','#3b82f6','#a855f7','#ffffff'];
+    for(var i=0;i<70;i++){ var p=document.createElement('i');
+      p.style.left=(Math.random()*100)+'%'; p.style.background=cols[i%cols.length];
+      p.style.animationDuration=(2.2+Math.random()*1.4)+'s'; p.style.animationDelay=(Math.random()*0.7)+'s';
+      box.appendChild(p); }
+    document.body.appendChild(box); setTimeout(function(){ try{ box.remove(); }catch(e){} }, 4300);
+  }
+  function celebrate(kind){
+    confetti();
+    var m=document.createElement('div'); m.className='modal on';
+    m.innerHTML='<div class="card celebCard" style="text-align:left;max-width:420px;width:100%">'
+      +'<div style="font-size:44px;text-align:center;line-height:1.1">🎉</div>'
+      +'<h3 style="margin:8px 0 4px;text-align:center">'+esc(t('sh.congrats'))+'</h3>'
+      +'<p style="margin:0 0 4px;font-weight:700;text-align:center;color:var(--acc)">'+esc(t('sh.featDay'))+'</p>'
+      +'<p class="mut" style="margin:0 0 10px;text-align:center;font-size:13.5px">'+esc(kind==='install'?t('sh.rewInstall'):t('sh.rewShare'))+'</p>'
+      +'<p class="mut" style="margin:0 0 14px;text-align:center;font-size:12.5px">'+esc(t('sh.daysLeft'))+days()+'</p>'
+      +'<div class="row" style="gap:8px"><button class="primary" id="celOk" style="flex:1">'+esc(t('sh.nice'))+'</button></div></div>';
+    document.body.appendChild(m);
+    m.addEventListener('click', function(e){ if(e.target===m || (e.target.id||'')==='celOk'){ try{ m.remove(); }catch(_){} } });
+  }
+  function grant(kind){
+    var r = rewards(); if(r[kind]) return false;
+    r[kind] = Date.now(); try{ localStorage.setItem(LS_R, JSON.stringify(r)); }catch(e){}
+    setDays(days()+1); celebrate(kind);
+    try{ window.jzTrack && window.jzTrack('share_reward', {kind:kind, days:days()}); }catch(e){}
+    return true;
+  }
+  window.__jzGrant = grant;
+  function doShare(){
+    var url='https://jobzone.pages.dev/';
+    var text='JobZone — free job board: verified employers, transparent salaries, apply in your language.';
+    var shared=false, via='copy';
+    if(navigator.share){
+      navigator.share({title:'JobZone', text:text, url:url}).then(function(){
+        grant('share'); try{ window.jzTrack && window.jzTrack('app_share', {via:'native'}); }catch(_){}
+      }).catch(function(e){
+        if(e && e.name==='AbortError') return;
+        copyFallback();
+      });
+      return;
+    }
+    copyFallback();
+    function copyFallback(){
+      var done=function(){ shared=true; toast(t('sh.copied')); grant('share'); try{ window.jzTrack && window.jzTrack('app_share', {via:'copy'}); }catch(_){} };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text+' '+url).then(done, function(){ toast(url); shared=true; });
+      } else {
+        try{ var ta=document.createElement('textarea'); ta.value=text+' '+url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); done(); }catch(e){ toast(url); shared=true; }
+      }
+    }
+  }
+  window.jzDoShare = doShare;
+  var sb=document.getElementById('shareBtn'); if(sb) sb.addEventListener('click', doShare);
+  window.addEventListener('appinstalled', function(){ grant('install'); });
 })();
 </script>
 </body>
