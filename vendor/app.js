@@ -449,7 +449,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Add to favorites','jobs.unsave':'Remove from favorites',
     'jobs.empty':'No jobs match your filters. Widen the search — or post the job yourself.',
     'jobs.note':'Sandbox build: synthetic listings, applications and employer replies stay in this browser. Nothing is uploaded.',
-    'jobs.featured':'FEATURED','jobs.showMore':'Show more jobs','jobs.showingOf':'Showing',
+    'jobs.featured':'FEATURED','jobs.showingOf':'Showing','jobs.pageNav':'Job pages','jobs.prev':'Previous page','jobs.next':'Next page','jobs.page':'Page',
     'jobs.negotiable':'Negotiable','jobs.salAny':'Any salary','jobs.salRange':'With salary range','jobs.salNegOnly':'Negotiable only',
     'sh.appShare':'📤 Share JobZone','sh.copied':'✓ Link copied — thanks for sharing!','sh.congrats':'Congrats!','sh.featDay':'You earned +1 day FEATURED','sh.rewShare':'You shared JobZone. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.rewInstall':'You installed the JobZone app. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.daysLeft':'Featured days left: ','sh.nice':'Nice!','sh.useCredit':'🎉 Use my free FEATURED day — top of feed for 24 h','sh.applied':'⭐ FEATURED applied — top of the feed for 24 h','jobs.new':'New','jobs.newTip':'New — posted within the last 72 hours',
     'ads.slot':'Featured slot','ads.slotSub':'Top of the feed, badge, city targeting. From €29/week (demo pricing).',
@@ -596,7 +596,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   const __adIO = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) e.target.classList.add('inview'); }); }, {rootMargin:'400px'}) : null;
   function observeAdSlots(root){ if(!__adIO) return; root.querySelectorAll('.ad-slot:not(.inview)').forEach(function(el){ __adIO.observe(el); }); }
 
-  let FEED_LIMIT = 12; let __fSig = null;
+  const PAGE_SIZE = 12; let PAGE = 1; let __fSig = null; let LAST_PAGES = 1;
   function renderJobs(){
     const feed = $('#jobFeed'); if(!feed) return;
     const q = ($('#jobSearch').value||'').toLowerCase().trim();
@@ -623,22 +623,60 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const myC = (PR0.city||'').trim();
     const cityBoost = (a,b) => myC ? ((b.city===myC)?1:0)-((a.city===myC)?1:0) : 0;
     const sig = [q,cat,type,rem,city,sort,scv,salF,myC].join('|');
-    if(sig !== __fSig){ __fSig = sig; FEED_LIMIT = 12; }
+    if(sig !== __fSig){ __fSig = sig; PAGE = 1; }
     if(elsewhere && sort!=='km' && sort!=='sal') list.sort((a,b)=>isFeat(b)-isFeat(a)||cityBoost(a,b)||(b.reloc?1:0)-(a.reloc?1:0)||a.km-b.km);
     else if(sort==='sal') list.sort((a,b)=>isFeat(b)-isFeat(a)||(b.salMax||0)-(a.salMax||0));
     else if(sort==='km') list.sort((a,b)=>isFeat(b)-isFeat(a)||a.km-b.km);
     else list.sort((a,b)=>isFeat(b)-isFeat(a)||cityBoost(a,b)||a.posted-b.posted);
     const total = list.length;
-    const shown = (FEED_LIMIT && total > FEED_LIMIT) ? list.slice(0, FEED_LIMIT) : list;
-    $('#jobNote').textContent = t('jobs.note') + (total > shown.length ? ' · ' + t('jobs.showingOf') + ' ' + shown.length + ' / ' + total : '');
+    const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    if(PAGE > totalPages) PAGE = totalPages;
+    LAST_PAGES = totalPages;
+    const start = (PAGE - 1) * PAGE_SIZE;
+    const shown = list.slice(start, start + PAGE_SIZE);
+    $('#jobNote').textContent = t('jobs.note') + (totalPages > 1 ? ' · ' + t('jobs.showingOf') + ' ' + (start + 1) + '–' + Math.min(start + PAGE_SIZE, total) + ' / ' + total : '');
     const cards = shown.map(jobCardHTML);
     if(cards.length >= 5) cards.splice(4, 0, adSlotHTML(1));   // after 4th card
     if(cards.length >= 10) cards.splice(10, 0, adSlotHTML(2)); // after 9th card
-    if(total > shown.length) cards.push(`<div class="card ta-center p-14"><button id="feedMoreBtn" class="p-10-22 fw-600">${esc(t('jobs.showMore'))} (+${Math.min(12,total-shown.length)})</button></div>`);
+    if(totalPages > 1) cards.push(pagerHTML(PAGE, totalPages));
     feed.innerHTML = cards.length ? cards.join('') : `<div class="card">${esc(t('jobs.empty'))}</div>`; styleify(feed);
     bindJobCards(feed);
     observeAdSlots(feed);
-    const fmb = $('#feedMoreBtn'); if(fmb) fmb.addEventListener('click', ()=>{ FEED_LIMIT += 12; renderJobs(); });
+    feed.querySelectorAll('.pager [data-pg]').forEach(function(b){ b.addEventListener('click', function(){ var n = +b.dataset.pg; if(n >= 1 && n <= LAST_PAGES && n !== PAGE){ PAGE = n; renderJobs(); scrollFeedTop(); } }); });
+    if(!feed.__pagerSwipe){ feed.__pagerSwipe = 1;
+      let __tx = 0, __ty = 0;
+      feed.addEventListener('touchstart', function(e){ var t0 = e.changedTouches[0]; __tx = t0.clientX; __ty = t0.clientY; }, {passive:true});
+      feed.addEventListener('touchend', function(e){ var t1 = e.changedTouches[0]; var dx = t1.clientX - __tx, dy = t1.clientY - __ty;
+        if(Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5){ var n = dx < 0 ? PAGE + 1 : PAGE - 1; if(n >= 1 && n <= LAST_PAGES && n !== PAGE){ PAGE = n; renderJobs(); scrollFeedTop(); } } }, {passive:true});
+    }
+  }
+  function pageWindow(cur, tot){
+    const out = [];
+    if(tot <= 7){ for(let i = 1; i <= tot; i++) out.push(i); return out; }
+    out.push(1);
+    let s = Math.max(2, cur - 1), e = Math.min(tot - 1, cur + 1);
+    if(cur <= 3){ s = 2; e = 4; } else if(cur >= tot - 2){ s = tot - 3; e = tot - 1; }
+    if(s > 2) out.push('…');
+    for(let i = s; i <= e; i++) out.push(i);
+    if(e < tot - 1) out.push('…');
+    out.push(tot);
+    return out;
+  }
+  function pagerHTML(cur, tot){
+    const nums = pageWindow(cur, tot).map(function(p){
+      return p === '…' ? '<span class="pgEll" aria-hidden="true">…</span>'
+        : `<button class="pgBtn${p === cur ? ' on' : ''}" data-pg="${p}" ${p === cur ? 'aria-current="page"' : ''} aria-label="${esc(t('jobs.page') || 'Page')} ${p}">${p}</button>`;
+    }).join('');
+    return `<nav class="card p-10-22 pager" aria-label="${esc(t('jobs.pageNav'))}">
+      <button class="pgBtn nav" data-pg="${cur - 1}" ${cur <= 1 ? 'disabled' : ''} aria-label="${esc(t('jobs.prev'))}">‹</button>
+      ${nums}
+      <button class="pgBtn nav" data-pg="${cur + 1}" ${cur >= tot ? 'disabled' : ''} aria-label="${esc(t('jobs.next'))}">›</button>
+    </nav>`;
+  }
+  function scrollFeedTop(){
+    const feed = $('#jobFeed'); if(!feed) return;
+    const y = feed.getBoundingClientRect().top + window.scrollY - 70;
+    if(window.scrollY > y) window.scrollTo({top: y, behavior: 'smooth'});
   }
   function jobCardHTML(j){
     const PR0=(()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
