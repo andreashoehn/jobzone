@@ -131,9 +131,11 @@ const styleify = root => (root || document).querySelectorAll('[data-style]').for
   // server-side from the CARTO_KEY environment variable.
   const tileUrl = provider => {
     const deployed = location.protocol === 'https:' || location.protocol === 'http:';
-    if(provider==='voyager') return deployed ? '/tiles/rastertiles/voyager/{z}/{x}/{y}.png' : 'https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png';
+    // ?v=2 busts browser/SW/edge caches that may still hold CARTO's
+    // "API KEY REQUIRED" 200-status placeholder tiles from the keyless era.
+    if(provider==='voyager') return deployed ? '/tiles/rastertiles/voyager/{z}/{x}/{y}.png?v=2' : 'https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png';
     if(provider==='osm') return 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
-    if(provider==='light' && deployed) return '/tiles/light_all/{z}/{x}/{y}.png';
+    if(provider==='light' && deployed) return '/tiles/light_all/{z}/{x}/{y}.png?v=2';
     return 'https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png';
   };
   function setTiles(provider){
