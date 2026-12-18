@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updated": "2026-12-18",
+  "adsense": {
+    "enabled": false,
+    "client": "ca-pub-XXXXXXXXXXXXXXXX",
+    "consentMode": true
+  },
+  "journey": {
+    "status": "not_applied",
+    "targetSessions": 5000
+  },
+  "analytics": {
+    "ga4": ""
+  },
+  "stripe": {
+    "featuredWeekLink": "",
+    "blockLink": "",
+    "cityExclusiveLink": ""
+  }
+}

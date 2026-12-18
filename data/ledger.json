@@ -1,13 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "currency": "EUR",
   "rateModel": {
-    "featuredWeek": 29,
+    "featuredWeek": 19,
     "blockWeeks": 4,
-    "blockPrice": 116,
+    "blockPrice": 59,
     "maxSlotsPerPage": 3,
-    "pricingNote": "Demo pricing - not yet live billing"
+    "pricingNote": "Lower than market (featured placements elsewhere run ~EUR 100-400). Stripe checkout links pending -> data/monetization.json",
+    "cityExclusiveWeek": 79
   },
   "slots": [
     {
