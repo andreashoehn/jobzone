@@ -5,44 +5,54 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   digest:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build digest from feed
+        with:
+          fetch-depth: 0
+      - name: Build digest of NEW jobs (vs seen-state branch)
         run: |
+          git fetch origin digest-state 2>/dev/null && git show origin/digest-state:seen.json > seen.json 2>/dev/null || echo '[]' > seen.json
           python3 - << 'PY'
           import json, datetime
           jobs = json.load(open('data/jobs.json'))
           if isinstance(jobs, dict): jobs = jobs.get('jobs', [])
-          cutoff = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
-          week = [j for j in jobs if str(j.get('scrapedAt',''))[:10] >= cutoff]
-          week.sort(key=lambda j: str(j.get('scrapedAt','')), reverse=True)
+          try: seen = set(json.load(open('seen.json')))
+          except Exception: seen = set()
+          new = [j for j in jobs if str(j.get('id')) not in seen]
+          new.sort(key=lambda j: str(j.get('datePosted') or j.get('scrapedAt') or ''), reverse=True)
+          print(f"feed={len(jobs)} seen={len(seen)} new={len(new)}")
           rows = []
-          for j in week[:500]:
-              sal = j.get('salary') or j.get('salaryText') or ''
-              link = j.get('applyUrl') or j.get('url') or j.get('link') or ''
+          for j in new[:500]:
+              sal = ''
+              if j.get('salMin') or j.get('salMax'):
+                  lo, hi, u = j.get('salMin'), j.get('salMax'), (j.get('unit') or '')
+                  u = '€/h' if u == '€/h' else ('€/y' if u in ('€/y', 'year') else '€/mo')
+                  sal = f"{lo}–{hi} {u}" if lo and hi and lo != hi else f"{lo or hi} {u}"
+              link = j.get('externalUrl') or j.get('url') or ''
               rows.append(f"<li><b>{j.get('title','?')}</b> — {j.get('company','?')} · {j.get('city','?')}"
                           + (f" · {sal}" if sal else '')
-                          + (f' · <a href="{link}">apply</a>' if link else '') + "</li>")
-          html = (f"<h2>JobZone — weekly job digest</h2><p>{len(week)} new listings this week (top {min(len(week),500)}):</p>"
-                  f"<ul>{''.join(rows)}</ul><p><a href='https://jobzone.pages.dev'>jobzone.pages.dev</a> · unsubscribe anytime</p>")
-          open('digest.html','w').write(html)
-          print(f"digest built: {len(week)} jobs this week")
+                          + (f' · <a href="{link}">apply / contact</a>' if link else '') + "</li>")
+          html = (f"<h2>JobZone — weekly job digest</h2>"
+                  f"<p>{len(new)} new listing{'s' if len(new)!=1 else ''} this week (showing {min(len(new),500)}):</p>"
+                  f"<ul>{''.join(rows)}</ul>"
+                  f"<p><a href='https://jobzone.pages.dev'>Open jobzone.pages.dev</a> · unsubscribe anytime</p>")
+          open('digest.html', 'w').write(html)
+          merged = list(seen | {str(j.get('id')) for j in jobs})[-8000:]
+          json.dump(merged, open('new_seen.json', 'w'))
+          print("digest.html + new_seen.json written")
           PY
-      - name: Fetch active subscribers
-        env:
-          RUN_KEY: ${{ secrets.RUN_KEY }}
-        run: |
-          curl -sf -H "x-run-key: $RUN_KEY" https://jobzone.pages.dev/api/subscribe \
-            | python3 -c "import json,sys; subs=[s['email'] for s in json.load(sys.stdin)['subscribers'] if s.get('status')=='active']; open('subs.txt','w').write('\n'.join(subs)); print(len(subs),'active subscribers')" || echo "0 active subscribers (endpoint not ready)"
       - name: Send emails (if provider configured)
         env:
+          RUN_KEY: ${{ secrets.RUN_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
         run: |
+          curl -sf -H "x-run-key: $RUN_KEY" https://jobzone.pages.dev/api/subscribe \
+            | python3 -c "import json,sys; subs=[s['email'] for s in json.load(sys.stdin)['subscribers'] if s.get('status')=='active']; open('subs.txt','w').write('\n'.join(subs)); print(len(subs),'active subscribers')" || echo "0 active subscribers"
           if [ -z "$RESEND_API_KEY" ]; then echo "RESEND_API_KEY not set — digest saved as artifact only"; exit 0; fi
           [ -s subs.txt ] || { echo "no active subscribers — nothing to send"; exit 0; }
           python3 - << 'PY'
@@ -55,6 +65,15 @@ jobs:
               try: urllib.request.urlopen(req); print("sent →", email)
               except Exception as e: print("FAIL →", email, e)
           PY
+      - name: Persist seen-state to digest-state branch
+        run: |
+          git config user.name jobzone-bot; git config user.email bot@jobzone.local
+          cp digest.html new_seen.json /tmp/
+          if git rev-parse --verify origin/digest-state >/dev/null 2>&1; then git checkout -q digest-state 2>/dev/null || git checkout -q -b digest-state origin/digest-state; else git checkout -q --orphan digest-state; fi
+          git rm -rf . -q 2>/dev/null || true
+          cp /tmp/digest.html /tmp/new_seen.json .
+          mv new_seen.json seen.json
+          git add -A && git commit -qm "digest state $(date -u +%F)" && git push -q origin digest-state
       - name: Upload digest artifact
         uses: actions/upload-artifact@v4
         with:
