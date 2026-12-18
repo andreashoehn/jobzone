@@ -378,21 +378,78 @@ def scrape_ld_sitemap(sitemap_url, url_filter, source, country, max_fetches, dea
                 jobs.append(j); break
     return jobs, 'ok'
 
-def scrape_jobsde(max_fetches=60, deadline=None, city=PILOT_CITY):
-    """jobs.de: sitemap.xml?page=N (34 pages) → /job/ URLs → JSON-LD."""
-    job_urls, page = [], 1
+def nextdata_to_job(c, url, source, country, city_filter=None):
+    """jobs.de __NEXT_DATA__ → job dict. Verified 2026-12-18 on a live page:
+    props.pageProps.data.jobByPath.content carries title/organization/description(HTML)/
+    location[]/address[]/region[]/published/employmentType[]/schemaOrgSalary/isFeatured.
+    The old JSON-LD path never matched: jobs.de emits Organization ld+json only."""
+    try:
+        city = ''
+        for loc in (c.get('location') or []):
+            if isinstance(loc, dict):
+                city = str(loc.get('locality') or loc.get('addressLocality') or '')
+                if city: break
+        if not city:
+            for a in (c.get('address') or []):
+                city = str(a).split(',')[0].strip()
+                if city: break
+        if not city:
+            for rg in (c.get('region') or []):
+                if isinstance(rg, dict):
+                    city = str(rg.get('label') or '')
+                    if city: break
+        desc = strip_html(str(c.get('description') or ''))
+        if city_filter and city_filter.lower() not in (city + ' ' + str(c.get('title') or '') + ' ' + desc[:300]).lower():
+            return None
+        sal = None
+        so = c.get('schemaOrgSalary') or {}
+        if so.get('minValue') is not None:
+            sal = (so['minValue'], so.get('maxValue'), str(so.get('unitText') or 'YEAR').lower())
+        types = ' '.join(str(t.get('label') or '') for t in (c.get('employmentType') or []) if isinstance(t, dict))
+        remote = 'remote' if (c.get('remoteOptions') or re.search(r'\b(remote|home office|telearbeit|homeoffice)', desc[:600], re.I)) else 'onsite'
+        j = make_job(c.get('title'), c.get('organization'), city, desc, url, source, country,
+                     posted_iso=c.get('published'), sal=sal,
+                     rtype=map_type_text(types or desc[:400]) or 'Full-time', remote=remote,
+                     cat_text=str(c.get('title') or '') + ' ' + types + ' ' + desc[:300],
+                     langs=['de'] if country == 'DE' else [])
+        if j and (c.get('isFeatured') or c.get('isTopJob')): j['promoted'] = True
+        return j
+    except Exception:
+        return None
+
+def scrape_jobsde(max_fetches=60, deadline=None, city=None):
+    """jobs.de: sitemap.xml?page=N → /job/ URLs → __NEXT_DATA__ extractor.
+    Replaces the JSON-LD path (9 passes, 0 jobs — verified dead 2026-12-18).
+    city=None → nationwide: BA already does city rotation, jobs.de fills breadth."""
+    job_urls, page, seen = [], 1, set()
     while page <= 40 and len(job_urls) < max_fetches * 8:
         if deadline and time.time() > deadline: break
         data, st = http_get('https://www.jobs.de/sitemap.xml?page=' + str(page))
         if not data: break
         locs = re.findall(r'<loc>(.*?)</loc>', data)
-        ju = [u for u in locs if '/job/' in u]
-        job_urls += ju
+        ju = [u for u in locs if '/job/' in u and u not in seen]
+        seen.update(ju); job_urls += ju
         state['patterns'].setdefault('jobs.de', {})['sitemapPages'] = page
         page += 1
         if not ju: break
     log('jobs.de: %d job URLs from %d sitemap pages' % (len(job_urls), page - 1))
-    return scrape_ld_sitemap_filtered(job_urls, 'jobs.de', 'DE', max_fetches, deadline, city)
+    jobs, fetched = [], 0
+    for u in job_urls:
+        if fetched >= max_fetches: break
+        if deadline and time.time() > deadline: break
+        data, st = http_get(u)
+        if not data: continue
+        fetched += 1
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', data, re.S)
+        if not m: continue
+        try:
+            content = json.loads(m.group(1))['props']['pageProps']['data']['jobByPath']['content']
+        except Exception:
+            continue
+        j = nextdata_to_job(content, u, 'jobs.de', 'DE', city_filter=city)
+        if j: jobs.append(j)
+    log('jobs.de: kept %d of %d fetched' % (len(jobs), fetched))
+    return jobs, 'ok'
 
 def scrape_ld_sitemap_filtered(job_urls, source, country, max_fetches, deadline, city):
     jobs, fetched, seen = [], 0, set()
