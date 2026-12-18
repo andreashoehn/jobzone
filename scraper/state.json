@@ -1,13 +1,13 @@
 {
  "sources": {
   "DE|jobs.de": {
-   "passes": 2,
+   "passes": 3,
    "jobsNew": 0,
    "jobsTotal": 0,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T10:52:40+00:00"
+   "lastRun": "2026-12-18T11:07:18+00:00"
   },
   "DE|interamt.de": {
    "passes": 1,
@@ -20,31 +20,31 @@
    "backoffH": 1
   },
   "DE|jobmensa.de": {
-   "passes": 2,
+   "passes": 3,
    "jobsNew": 59,
-   "jobsTotal": 59,
+   "jobsTotal": 118,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T10:53:40+00:00"
+   "lastRun": "2026-12-18T11:08:19+00:00"
   },
   "DE|arbeitsagentur.de": {
-   "passes": 2,
-   "jobsNew": 249,
-   "jobsTotal": 308,
+   "passes": 3,
+   "jobsNew": 261,
+   "jobsTotal": 572,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T10:42:39+00:00"
+   "lastRun": "2026-12-18T10:57:18+00:00"
   },
   "DE|stepstone.de": {
-   "passes": 2,
+   "passes": 3,
    "jobsNew": 0,
    "jobsTotal": 0,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T10:42:27+00:00"
+   "lastRun": "2026-12-18T10:57:06+00:00"
   },
   "DE|indeed.de": {
    "passes": 1,
@@ -68,12 +68,12 @@
   },
   "DE|adzuna": {
    "passes": 1,
-   "jobsNew": 0,
-   "jobsTotal": 0,
+   "jobsNew": 49,
+   "jobsTotal": 49,
    "failStreak": 1,
    "backoffUntil": 1797593472.250876,
    "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-18T10:31:12+00:00",
+   "lastRun": "2026-12-18T11:08:21+00:00",
    "backoffH": 1
   },
   "DE|jooble": {
@@ -89,25 +89,29 @@
  },
  "patterns": {
   "ba": {
-   "maxErgebnisse": 20884,
+   "maxErgebnisse": 20881,
    "pageSize": 25
   },
   "jobs.de": {
    "sitemapPages": 1
   },
   "jobmensa.de": {
-   "sitemapUrls": 1431
+   "sitemapUrls": 1429
   }
  },
  "runs": 4,
- "lastRun": "2026-12-18T10:56:52+00:00",
+ "lastRun": "2026-12-18T11:08:21+00:00",
  "adzuna": {
-  "used": 1,
+  "used": 2,
   "cap": 20,
   "calls": [
    {
     "at": "2026-12-18T10:56:34+00:00",
     "what": "(manual verification test — Berlin, learned: cap 50 results/call, 39407 matches)"
+   },
+   {
+    "at": "2026-12-18T11:08:19+00:00",
+    "what": "handwerk"
    }
   ]
  }

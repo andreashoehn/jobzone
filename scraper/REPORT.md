@@ -49,3 +49,25 @@ Sources: `sources.json` · State: `state.json` · Feed: `../data/scraped.json`
 - Adzuna key: register free at https://developer.adzuna.com → put id+key in scraper/keys.json (gitignored).
 - Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
 - Dead sources (verify manually, maybe fix URL): interamt.de, indeed.de, jobscout24.de, adzuna, jooble
+
+## Pass 4 — 2026-12-18T11:08:21+00:00
+
+| step | detail | result |
+|---|---|---|
+| validate | jobs.de (DE) | ok |
+| validate | jobmensa.de (DE) | ok |
+| validate | arbeitsagentur.de (DE) | ok |
+| validate | stepstone.de (DE) | ok |
+| scrape BA | Berlin, 12 pages, 264 kept | ok |
+| scrape jobs.de | 0 kept | ok |
+| scrape jobmensa.de | 59 kept | ok |
+| scrape adzuna | 49 kept | ok (2 calls used, query: handwerk) |
+| merge | +61 new, 311 updated | 369 in feed |
+
+**Feed:** 369 jobs live · by country: {"DE": 369}
+
+**Next steps:**
+- DE feed 369/1612 — run more passes (BA max pages 12; jobs.de/jobmensa 60 fetches each).
+- Adzuna budget: 2/20 calls used (hard limit 25 — overage is BILLABLE; only Andreas may raise the cap).
+- Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
+- Dead sources (verify manually, maybe fix URL): interamt.de, indeed.de, jobscout24.de, jooble
