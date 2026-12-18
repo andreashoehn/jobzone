@@ -5,3 +5,5 @@ data/scraped.json.tmp
 __pycache__/
 *.pyc
 .DS_Store
+scraper/loop.log
+scraper/loop.lock
