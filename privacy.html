@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy — JobZone</title>
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{--bg:#f7f8fa;--line:#dfe3e8;--txt:#1c2028;--mut:#6b7280;--acc:#e0356e}
+body{background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;margin:0}
+.top{padding:14px 18px;border-bottom:1px solid var(--line);background:#fff}
+.brand{font-size:19px;font-weight:800;color:var(--txt);text-decoration:none}
+.brand b{background:linear-gradient(90deg,var(--acc),#f0762a);-webkit-background-clip:text;background-clip:text;color:transparent}
+main{max-width:720px;margin:0 auto;padding:26px 18px 60px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:18px;margin:26px 0 6px}
+.mut{color:var(--mut);font-size:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:14px}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="top"><a class="brand" href="/">Job<b>Zone</b></a></div>
+<main>
+  <h1>Privacy</h1>
+  <p class="mut">Last updated: 18 December 2026 · Applies to jobzone.pages.dev and the JobZone app.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">Your data stays with you</h2>
+    <p>JobZone is built privacy-first. In the current build everything you create — your identity, favorites, applications, posted jobs — is stored <b>only in your browser</b> (local storage). Nothing is uploaded to us, because there is no server holding your profile.</p>
+    <p><b>No account, no email, no password.</b> Your identity is a cryptographic key pair generated on your device. We cannot link it to your real name unless you choose to share it in an application.</p>
+  </div>
+
+  <div class="card">
+    <h2>What leaves your device</h2>
+    <p>Only when you actively use a feature that requires it:</p>
+    <ul>
+      <li><b>Translation:</b> when you translate a job or write an application in your own language, that text is sent to a translation service and returned translated. Use the toggle to control when this happens.</li>
+      <li><b>Relay sync (optional):</b> features that synchronize data between devices send encrypted content via a relay — never your key pair.</li>
+    </ul>
+    <p>We do not run analytics, advertising trackers, fingerprinting or profiling. Usage events (if any) stay on your device.</p>
+  </div>
+
+  <div class="card">
+    <h2>Payments</h2>
+    <p>Featured job slots are paid placements. When payments are enabled, checkout is handled by a payment processor (Stripe) in its own secure environment — JobZone never sees or stores your card details.</p>
+  </div>
+
+  <div class="card">
+    <h2>Your rights</h2>
+    <p>Because your data lives on your device, you can export or delete it at any time by clearing the site data in your browser settings. For anything else, contact us.</p>
+    <p>📧 <a href="mailto:support@jobzone.pages.dev">support@jobzone.pages.dev</a></p>
+  </div>
+</main>
+</body>
+</html>
