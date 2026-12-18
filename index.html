@@ -1698,7 +1698,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   const EN = {
     'tabs.jobs':'Jobs','tabs.apps':'Applications','tabs.me':'Me & account','tabs.map':'Job map',
     'tabs.favs':'⭐ Favorites','favs.head':'Your favorites.','favs.sub':'Jobs you starred — saved in this browser only.','favs.empty':'Nothing here yet — tap ☆ on any job card to add it.',
-    'apps.headline':'Your applications.','apps.sub':'Each message is translated into the employer’s language before it is sent.','apps.empty':'No applications yet — apply from any job card.','apps.follow':'Follow up with the employer…','apps.send':'Send','apps.replied':'Employer replied','me.posted':'My posted jobs','me.unpost':'Remove','me.none':'— no posted jobs yet —','map.headline':'Jobs near you.','map.sub':'Employer postings shown as approximate areas — never exact addresses.',
+    'apps.headline':'Your applications.','apps.sub':'Each message is translated into the employer’s language before it is sent.','apps.empty':'No applications yet — apply from any job card.','apps.follow':'Follow up with the employer…','apps.send':'Send','apps.replied':'Employer replied','me.posted':'My posted jobs','me.unpost':'Remove','me.unposted':'deleted from this device','me.none':'— no posted jobs yet —','map.headline':'Jobs near you.','map.sub':'Employer postings shown as approximate areas — never exact addresses.',
     'jobs.headline':'Find work nearby — or anywhere.','jobs.sub':'Verified employers · transparent salaries · apply in your language.',
     'jobs.post':'+ Post a job','jobs.searchPh':'Search title, company, keyword…','jobs.savedOnly':'Favorites',
     'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Add to favorites','jobs.unsave':'Remove from favorites',
@@ -2258,11 +2258,14 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     box.innerHTML = rows.map(r => '<div class="row" style="justify-content:space-between;gap:8px;margin-top:6px"><span style="min-width:0;overflow-wrap:anywhere">' + esc(r.j.title) + ' · ' + esc(r.j.company) + ' · ' + esc(r.j.city) + r.tag + '</span><button class="ghost unpost" data-id="' + esc(r.j.id) + '" style="width:auto;flex:0 0 auto">' + esc(t('me.unpost')) + '</button></div>').join('');
     box.querySelectorAll('.unpost').forEach(b => b.addEventListener('click', () => {
       const id = b.dataset.id;
+      const job = EXTRA.find(x => x.id === id) || REMOTE.find(x => x.id === id);
       let i = EXTRA.findIndex(x => x.id === b.dataset.id);
-      if(i > -1){ EXTRA.splice(i, 1); try{ localStorage.setItem('su_jobs_extra', JSON.stringify(EXTRA)); }catch(e){} }
+      let removed = i > -1;
+      if(removed){ EXTRA.splice(i, 1); try{ localStorage.setItem('su_jobs_extra', JSON.stringify(EXTRA)); }catch(e){} }
       i = REMOTE.findIndex(x => x.id === id);
-      if(i > -1){ REMOTE.splice(i, 1); try{ localStorage.setItem('su_jobs_remote', JSON.stringify(REMOTE.slice(-200))); }catch(e){} try{ if(window.__refreshMap) window.__refreshMap(); }catch(e){} }
+      if(i > -1){ removed = true; REMOTE.splice(i, 1); try{ localStorage.setItem('su_jobs_remote', JSON.stringify(REMOTE.slice(-200))); }catch(e){} try{ if(window.__refreshMap) window.__refreshMap(); }catch(e){} }
       renderJobs(); renderMyPosted();
+      if(removed){ const bx = document.getElementById('myPostedJobs'); if(bx) bx.insertAdjacentHTML('afterbegin', '<div style="color:var(--ok);font-weight:600;margin:2px 0 6px">✓ "' + esc(job ? job.title : '') + '" ' + esc(t('me.unposted')) + '</div>'); }
     }));
   }
 
