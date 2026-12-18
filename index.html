@@ -35,7 +35,7 @@
 {"@context":"https://schema.org","@type":"Organization","name":"JobZone","url":"https://jobzone.pages.dev/","logo":"https://jobzone.pages.dev/favicon-192x192.png","description":"Free local job board for Europe: verified employers, transparent salaries, automatic translation and a live job map.","email":"support@jobzone.pages.dev"}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is JobZone really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No premium tier, no coins, no paywalled messages. JobZone earns from clearly labeled featured ad slots only — advertisers buy attention, not your wallet."}},{"@type":"Question","name":"Can I apply for jobs in my own language?","acceptedAnswer":{"@type":"Answer","text":"Yes. Write your application in your own language and JobZone translates it automatically into the employer's language. Employer replies come back to you in your language. Over 19 languages are supported."}},{"@type":"Question","name":"Why does every listing show a salary?","acceptedAnswer":{"@type":"Answer","text":"Transparency builds trust. Employers must state a salary range (€/h or €/month) — no salary, no listing."}},{"@type":"Question","name":"What does the verified badge mean?","acceptedAnswer":{"@type":"Answer","text":"The employer passed a verification check. Verified employers show a ✓ badge on their listings."}},{"@type":"Question","name":"What is a featured job slot?","acceptedAnswer":{"@type":"Answer","text":"A paid placement at the top of the city feed with a FEATURED badge. From €29 per week, sold in 4-week blocks (€116). Maximum 3 labeled slots per page — no pop-ups, no interstitials."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"In the current sandbox build, everything — your identity, saved jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password."}},{"@type":"Question","name":"Can I find remote or relocation jobs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Filter by work arrangement (onsite, hybrid, remote) and 'relocation OK only' — listings with relocation support are clearly marked."}},{"@type":"Question","name":"Which countries does JobZone cover?","acceptedAnswer":{"@type":"Answer","text":"60 seed listings across 28 European cities — including Germany, the UK, France, the Netherlands, Belgium, Ireland, Spain, Portugal, Italy, Austria, Czechia, Poland, Denmark, Sweden, Norway, Finland, Greece and Switzerland."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is JobZone really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No premium tier, no coins, no paywalled messages. JobZone earns from clearly labeled featured ad slots only — advertisers buy attention, not your wallet."}},{"@type":"Question","name":"Can I apply for jobs in my own language?","acceptedAnswer":{"@type":"Answer","text":"Yes. Write your application in your own language and JobZone translates it automatically into the employer's language. Employer replies come back to you in your language. Over 19 languages are supported."}},{"@type":"Question","name":"Why does every listing show a salary?","acceptedAnswer":{"@type":"Answer","text":"Transparency builds trust. Employers must state a salary range (€/h or €/month) — no salary, no listing."}},{"@type":"Question","name":"What does the verified badge mean?","acceptedAnswer":{"@type":"Answer","text":"The employer passed a verification check. Verified employers show a ✓ badge on their listings."}},{"@type":"Question","name":"What is a featured job slot?","acceptedAnswer":{"@type":"Answer","text":"A paid placement at the top of the city feed with a FEATURED badge. From €29 per week, sold in 4-week blocks (€116). Maximum 3 labeled slots per page — no pop-ups, no interstitials."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"In the current sandbox build, everything — your identity, favorite jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password."}},{"@type":"Question","name":"Can I find remote or relocation jobs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Filter by work arrangement (onsite, hybrid, remote) and 'relocation OK only' — listings with relocation support are clearly marked."}},{"@type":"Question","name":"Which countries does JobZone cover?","acceptedAnswer":{"@type":"Answer","text":"60 seed listings across 28 European cities — including Germany, the UK, France, the Netherlands, Belgium, Ireland, Spain, Portugal, Italy, Austria, Czechia, Poland, Denmark, Sweden, Norway, Finland, Greece and Switzerland."}}]}
 </script>
 <style>
 :root{--bg:#f7f8fa;--card:#ffffff;--line:#dfe3e8;--txt:#1c2028;--mut:#6b7280;--acc:#e0356e;--acc2:#f0762a;--ok:#0d9e6e;--warn:#d97706}
@@ -131,7 +131,7 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .jcard .jmeta{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:6px;font-size:12.5px;color:var(--mut)}
 .jcard .jsal{color:var(--ok);font-weight:700}
 .jbk{position:absolute;top:10px;right:10px;background:transparent;border:0;cursor:pointer;font-size:17px;color:var(--mut);padding:4px}
-.jbk.on{color:var(--acc)}
+.jbk.on{color:#f0a400}
 .jchip{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:99px;padding:2px 8px;color:var(--mut);margin:2px 2px 0 0}
 .relocBadge{color:#0f766e;font-weight:700;white-space:nowrap}
 .scopeSeg{display:flex;gap:2px;background:#eef2f7;border-radius:10px;padding:3px;flex:0 0 auto}
@@ -894,6 +894,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <section id="v-app" class="screen" style="max-width:1180px">
   <div class="tabs">
     <div class="tab on" data-p="jobs" data-i18n="tabs.jobs">Jobs</div>
+    <div class="tab" data-p="favs" data-i18n="tabs.favs">⭐ Favorites</div>
     <div class="tab" data-p="apps" data-i18n="tabs.apps">Applications</div>
     <div class="tab" data-p="inbox" data-i18n="tabs.inbox">Inbox</div>
     <div class="tab" data-p="map" data-i18n="tabs.map">Job map</div>
@@ -920,13 +921,19 @@ svg.leaflet-image-layer.leaflet-interactive path {
         <option value="25">📍 ≤ 25 km</option>
         <option value="5">📍 ≤ 5 km</option>
       </select>
-      <label class="chk"><input type="checkbox" id="jobSavedOnly" data-i18n-ph="jobs.savedOnly"> Saved</label>
+      <label class="chk"><input type="checkbox" id="jobSavedOnly" data-i18n-ph="jobs.savedOnly"> ⭐ Favorites</label>
       <label class="chk"><input type="checkbox" id="jobRelocOnly"> 🌍 Reloc OK</label>
     </div>
     <div id="jobFeed" class="grid"></div>
     <div id="jobNote" class="mut" style="margin-top:10px"></div>
   </div>
 
+  <div class="pane" id="p-favs">
+    <div class="row" style="margin-bottom:12px">
+      <div style="flex:1"><b style="font-size:18px" data-i18n="favs.head">Your favorites</b> <span class="mut" id="favCount"></span> <span class="mut" data-i18n="favs.sub">Jobs you starred — saved in this browser only.</span></div>
+    </div>
+    <div id="favFeed" class="grid"></div>
+  </div>
   <div class="pane" id="p-apps">
     <div class="row" style="margin-bottom:12px">
       <div style="flex:1"><b style="font-size:18px" data-i18n="apps.headline">Your applications.</b> <span class="mut" data-i18n="apps.sub">Each message is translated into the employer's language before it is sent.</span></div>
@@ -1130,7 +1137,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <details class="seodetails"><summary>Why does every listing show a salary?</summary><div class="ans">Transparency builds trust. Employers must state a salary range (€/h or €/month) — no salary, no listing.</div></details>
   <details class="seodetails"><summary>What does the verified badge mean?</summary><div class="ans">The employer passed a verification check. Verified employers show a ✓ badge on their listings.</div></details>
   <details class="seodetails"><summary>What is a featured job slot?</summary><div class="ans">A paid placement at the top of the city feed with a FEATURED badge. From €29 per week, sold in 4-week blocks (€116). Maximum 3 labeled slots per page — no pop-ups, no interstitials.</div></details>
-  <details class="seodetails"><summary>Where is my data stored?</summary><div class="ans">In the current sandbox build, everything — your identity, saved jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password.</div></details>
+  <details class="seodetails"><summary>Where is my data stored?</summary><div class="ans">In the current sandbox build, everything — your identity, favorite jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password.</div></details>
   <details class="seodetails"><summary>Can I find remote or relocation jobs?</summary><div class="ans">Yes. Filter by work arrangement (onsite, hybrid, remote) and 'relocation OK only' — listings with relocation support are clearly marked.</div></details>
   <details class="seodetails"><summary>Which countries does JobZone cover?</summary><div class="ans">60 seed listings across 28 European cities — including Germany, the UK, France, the Netherlands, Belgium, Ireland, Spain, Portugal, Italy, Austria, Czechia, Poland, Denmark, Sweden, Norway, Finland, Greece and Switzerland.</div></details>
 
@@ -1646,10 +1653,11 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   // ---------- UI strings ----------
   const EN = {
     'tabs.jobs':'Jobs','tabs.apps':'Applications','tabs.me':'Me & account','tabs.map':'Job map',
+    'tabs.favs':'⭐ Favorites','favs.head':'Your favorites.','favs.sub':'Jobs you starred — saved in this browser only.','favs.empty':'Nothing here yet — tap ☆ on any job card to add it.',
     'apps.headline':'Your applications.','apps.sub':'Each message is translated into the employer’s language before it is sent.','apps.empty':'No applications yet — apply from any job card.','apps.follow':'Follow up with the employer…','apps.send':'Send','apps.replied':'Employer replied','me.posted':'My posted jobs','me.unpost':'Remove','me.none':'— no posted jobs yet —','map.headline':'Jobs near you.','map.sub':'Employer postings shown as approximate areas — never exact addresses.',
     'jobs.headline':'Find work nearby — or anywhere.','jobs.sub':'Verified employers · transparent salaries · apply in your language.',
-    'jobs.post':'+ Post a job','jobs.searchPh':'Search title, company, keyword…','jobs.savedOnly':'Saved only',
-    'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Save','jobs.unsave':'Unsave',
+    'jobs.post':'+ Post a job','jobs.searchPh':'Search title, company, keyword…','jobs.savedOnly':'Favorites',
+    'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Add to favorites','jobs.unsave':'Remove from favorites',
     'jobs.empty':'No jobs match your filters. Widen the search — or post the job yourself.',
     'jobs.note':'Sandbox build: synthetic listings, applications and employer replies stay in this browser. Nothing is uploaded.',
     'jobs.featured':'FEATURED','jobs.new':'New','jobs.newTip':'New — posted within the last 72 hours',
@@ -1683,6 +1691,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     if(dirty){ saveTR(); }
     applyI18n();
     renderJobs();
+    renderFavs();
     renderApps();
     renderMyPosted();
     renderInbox();
@@ -1927,11 +1936,17 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     else if(sort==='km') list.sort((a,b)=>a.km-b.km);
     else list.sort((a,b)=>(b.promoted?1:0)-(a.promoted?1:0)||a.posted-b.posted);
     $('#jobNote').textContent = t('jobs.note');
-    feed.innerHTML = list.length ? list.map(j => `
+    feed.innerHTML = list.length ? list.map(jobCardHTML).join('') : `<div class="card">${esc(t('jobs.empty'))}</div>`;
+    bindJobCards(feed);
+  }
+  function jobCardHTML(j){
+    const PR0=(()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
+    const isFav=SAVED.includes(j.id);
+    return `
       <div class="jcard ${j.promoted?'featured':''}" style="position:relative" data-id="${j.id}">
         ${j.promoted?`<span class="featTag">${t('jobs.featured')}</span>`:''}
-        <button class="jbk ${SAVED.includes(j.id)?'on':''}" data-save="${j.id}" title="${t(SAVED.includes(j.id)?'jobs.unsave':'jobs.save')}">🔖</button>
-        <div class="jtitle">${(j.posted!=null&&j.posted<3)?`<span class="newIco" role="img" aria-label="${esc(t('jobs.new'))}" title="${esc(t('jobs.newTip'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></span>`:''}${esc(j.title)}</div>
+        <button class="jbk ${isFav?'on':''}" data-save="${j.id}" title="${t(isFav?'jobs.unsave':'jobs.save')}" aria-label="${t(isFav?'jobs.unsave':'jobs.save')}">${isFav?'★':'☆'}</button>
+        <div class="jtitle">${(j.posted!=null&&j.posted<3&&!j.promoted)?`<span class="newIco" role="img" aria-label="${esc(t('jobs.new'))}" title="${esc(t('jobs.newTip'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></span>`:''}${esc(j.title)}</div>
         ${(j.reloc && PR0.reloc && PR0.reloc!=='none')?`<div class="relocBadge">🎯 ${esc(t('rd.match')||'Relocation match')}</div>`:''}
         <div class="mut" style="font-size:13px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}${j.reloc?' · <span class="relocBadge">🌍 relocation OK</span>':''}</div>
         <div class="jmeta">
@@ -1943,14 +1958,23 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
         </div>
         <div style="margin-top:6px">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.langs.map(l=>`<span class="jchip">${LANGS[l]?LANGS[l].slice(0,7):l}</span>`).join('')}</div>
         ${APPLIED[j.id]?`<div style="margin-top:8px">${stChip(APPLIED[j.id].status||'new')}</div>`:''}
-      </div>`).join('') : `<div class="card">${esc(t('jobs.empty'))}</div>`;
-    feed.querySelectorAll('.jcard').forEach(c => {
+      </div>`;
+  }
+  function bindJobCards(scope){
+    scope.querySelectorAll('.jcard').forEach(c => {
       c.addEventListener('click', e => {
         const sv = e.target.closest('[data-save]');
-        if(sv){ const id=sv.dataset.save; SAVED = SAVED.includes(id) ? SAVED.filter(x=>x!==id) : SAVED.concat([id]); saveSets(); renderJobs(); return; }
+        if(sv){ const id=sv.dataset.save; SAVED = SAVED.includes(id) ? SAVED.filter(x=>x!==id) : SAVED.concat([id]); saveSets(); renderJobs(); renderFavs(); return; }
         openJob(c.dataset.id);
       });
     });
+  }
+  function renderFavs(){
+    const feed = $('#favFeed'); if(!feed) return;
+    const list = allJobs().filter(j => SAVED.includes(j.id));
+    const cnt = $('#favCount'); if(cnt) cnt.textContent = list.length ? '('+list.length+')' : '';
+    feed.innerHTML = list.length ? list.map(jobCardHTML).join('') : `<div class="card">${esc(t('favs.empty'))}</div>`;
+    bindJobCards(feed);
   }
   function fillSelects(){
     const cities = [...new Set(allJobs().map(j=>j.city))];
@@ -2284,6 +2308,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   const appsTab = document.querySelector('.tab[data-p="apps"]'); if(appsTab) appsTab.addEventListener('click', renderApps);
   const inboxTab = document.querySelector('.tab[data-p="inbox"]'); if(inboxTab) inboxTab.addEventListener('click', renderInbox);
   const meTab = document.querySelector('.tab[data-p="me"]'); if(meTab) meTab.addEventListener('click', renderMyPosted);
+  const favsTab = document.querySelector('.tab[data-p="favs"]'); if(favsTab) favsTab.addEventListener('click', renderFavs);
   if(LANG !== 'en') ensureUiLang();
 })();
 </script>
