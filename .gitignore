@@ -8,4 +8,5 @@ __pycache__/
 scraper/loop.log
 scraper/loop.lock
 
+
 .github/workflows/
