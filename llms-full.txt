@@ -2,7 +2,7 @@
 
 > https://jobzone.pages.dev · Free local job board: real listings aggregated from public job boards (Arbeitsagentur, jobmensa, Adzuna), updated daily, free to browse.
 
-Generated 2026-12-18 · 423 live listings · 3 cities · 11 categories.
+Generated 2026-12-18 · 521 live listings · 49 cities · 11 categories.
 
 ## How it works
 - Browse and search live listings; applications happen on the original employer or platform listing.
@@ -10,6 +10,716 @@ Generated 2026-12-18 · 423 live listings · 3 cities · 11 categories.
 - The catalog is refreshed daily by the JobZone data agent; expired listings age out automatically.
 
 ## Job catalog
+
+### [Verzorgende 3 Ig Via Zorgwerk In Noord-Holland, Gooi En Vechtstreek, Hilversum O.A. Ouder En Gezin — Jooble (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-noord-holland-gooi-en-vechtstreek-hilversum-o-a-ouder-en-gezin)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving ✨ Maak elke dag het verschil met jouw zorgzame hart! b Mensenwerk /b vormt het kloppend hart van de zorg en jij speelt daarin een onmisbare rol. Elke werkdag sta je in direct contact met b hulpbehoevenden /b, waarbij je soms hun beste vriend(in) bent en soms hun laatste houvast. Daarom is het tonen van b oprechte aandacht /b essentieel in alles wat je doet. Ben jij een echte b luisteraar /b die graag een praatje maakt en energie haalt uit persoonlijk contact? Met jouw b kenn…
+- Original listing: https://www.adzuna.nl/land/ad/6009628781?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=61FE481FC4C2C279D46B5D9265BB09FF88B2F8F7
+
+### [Verzorgende 3 IG via Zorgwerk in Friesland, Fryslân, Sneek • o.a. Kleinschalig wonen — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-friesland-fryslan-sneek-o-a-kleinschalig-wonen)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving ✨ Zet jij jouw hart in voor zorg met échte aandacht? Als Verzorgende IG speel je een onmisbare rol in het leven van hulpbehoevenden. Met jouw oplettendheid signaleer je veranderingen in de gezondheid van cliënten en weet je wanneer je moet schakelen. Of je nu in een verpleeghuis , ziekenhuis of in de thuiszorg werkt, jij brengt licht en zorg op de plek waar het nodig is. Kies je voor de thuiszorg? Dan rijd je zelfstandig een route door jouw eigen buurt en geef je aandacht wa…
+- Original listing: https://www.adzuna.nl/land/ad/6009625657?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=23A8CF1C8808EC52DE8026326DA74655855F9254
+
+### [Verzorgende 3 IG via Zorgwerk in Utrecht, Utrecht, Driebergen-Rijsenburg • o.a. Psychogeriatrie — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-utrecht-utrecht-driebergen-rijsenburg-o-a-psychogeriatrie)
+- Care · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving Maak elke dag betekenisvol: jouw zorg, hun glimlach! Als Verzorgende IG ben jij onmisbaar in het leven van zorgbehoevenden. Je biedt niet alleen professionele zorg, maar bent vaak ook een luisterend oor , een vertrouwd gezicht en soms zelfs iemands laatste strohalm. Daarnaast voer je zelfstandig diverse verpleegtechnische handelingen uit en straal je daarbij vertrouwen en deskundigheid uit. Of je nu kiest voor een team in een V&V-instelling of ziekenhuis , of liever zelfstan…
+- Original listing: https://www.adzuna.nl/land/ad/6009625651?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=4AD6EC89CBC433A907DC656D2A496F3654EB5DF9
+
+### [Verzorgende 3 IG via Zorgwerk in Limburg, Limburg-Zuid, Valkenburg • o.a. Terminale zorg — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-limburg-limburg-zuid-valkenburg-o-a-terminale-zorg)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving ✨ Maak elke werkdag écht verschil als Verzorgende IG! Mensenwerk vormt het hart van de zorg: elke dag krijg je de kans om in contact te zijn met hulpbehoevenden , soms als hun beste vriend(in) en soms als hun laatste strohalm. Als Verzorgende IG houd je een vinger aan de pols en signaleer je tijdig nieuwe of terugkerende gezondheidsproblemen . Je voert zelfstandig verpleegtechnische handelingen uit en straalt daarbij zelfvertrouwen uit naar cliënten. Werk je in een V&V-inste…
+- Original listing: https://www.adzuna.nl/land/ad/6009625628?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=87A38EC0DA39D6D202405A7F2A5494368DD92A6A
+
+### [Verzorgende 3 IG via Zorgwerk in Noord-Brabant, Midden en West Brabant, Goirle • o.a. Niet aangeboren hersenletsel (NAH) — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-noord-brabant-midden-en-west-brabant-goirle-o-a-niet-aangeboren-hersenletsel-nah)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Vacaturebeschrijving Functieomschrijving Met jouw luisterend oor en warme glimlach maak jij elke dag het verschil in de zorg! Als Verzorgende IG bewaak je nauwlettend de gezondheid van jouw cliënten en signaleer je eventuele zorgen vroegtijdig. Werk je op een V&V-afdeling of in het ziekenhuis, dan doe je dit samen met een betrokken en gezellig zorgteam. Kies je voor de thuiszorg, dan ga je zelfstandig op pad en help je mensen in jouw eigen regio. Organisatieprofiel Bij Zorgwerk verbinden we sin…
+- Original listing: https://www.adzuna.nl/land/ad/6009625561?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=1E660E212D934DA09110000A54FFE0EEEACAFE1C
+
+### [Verzorgende 3 IG via Zorgwerk in Overijssel, IJsselland, Deventer • o.a. Psychogeriatrie — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-overijssel-ijsselland-deventer-o-a-psychogeriatrie)
+- Care · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Jij biedt meer dan zorg alleen—je schenkt aandacht, warmte en een luisterend oor. Ben jij sociaal, empathisch en haal jij energie uit het helpen van anderen? Als Verzorgende IG houd je nauwlettend de gezondheid van cliënten in de gaten en signaleer je tijdig veranderingen. Je voert zelfstandig alle gebruikelijke verpleegtechnische handelingen uit en straalt zelfvertrouwen uit bij alles wat je doet. Of je nu werkt op een V&V-afdeling, in het ziekenhuis of in de thuiszorg —je staat er nooit allee…
+- Original listing: https://www.adzuna.nl/land/ad/6009625530?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=BFEF0D3802CF2D505D32A37E65D214829E8CA339
+
+### [Verzorgende 3 IG via Zorgwerk in Zuid-Holland, Rotterdam-Rijnmond, Ouddorp • o.a. Somatiek — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-zuid-holland-rotterdam-rijnmond-ouddorp-o-a-somatiek)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Vacaturebeschrijving Functieomschrijving ✨ Maak elke dag het verschil in iemands leven als Verzorgende IG! Mensenwerk vormt het hart van de zorg en jij speelt daarin een onmisbare rol. Als Verzorgende IG houd je de gezondheid van cliënten nauwlettend in de gaten en signaleer je tijdig nieuwe of terugkerende gezondheidsproblemen. Je voert zelfstandig verpleegtechnische handelingen uit en straalt daarbij vertrouwen uit. In een V&V-instelling of ziekenhuis werk je samen met betrokken collega’s in …
+- Original listing: https://www.adzuna.nl/land/ad/6009625502?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=0670D5EBFD486EA2644CA093CCD607B40B5E4528
+
+### [Zorgmedewerker met pensioen (flexwerk in Almere) — Medewerkersindezorg.nl (Nederland)](https://jobzone.pages.dev/job/nederland-zorgmedewerker-met-pensioen-flexwerk-in-almere)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Introductie Ben je met pensioen na een carrière in de zorg, maar vind je het nog steeds leuk om af en toe een dienst te draaien? Bij Medewerkersindezorg.nl kun je in Almere flexibel blijven werken als Helpende, Helpende Plus, Verzorgende IG of Verpleegkundige. Geen vaste werkdagen en geen verplicht aantal uren. Jij kijkt welke diensten beschikbaar zijn en bepaalt zelf of je wilt werken. Je hoeft niet meer te werken. Maar als je er zin in hebt, kan het nog steeds. Wat bieden wij jou Een salaris …
+- Original listing: https://www.adzuna.nl/land/ad/6009625442?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=F9ECD71FAC5CA9CEE71A94377732C2F214A29830
+
+### [Verzorgende-IG - Tuunwal & Schuttehof — Aethon (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-ig-tuunwal-schuttehof)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Jouw uitdaging Jouw groei en ontwikkeling staat bij ons centraal. We begrijpen dat de werkvelden waarin we actief zijn continu veranderen en daarom bieden we relevante trainingen en traineeships aan. Zodat je nooit stopt met leren! Als verzorgende IG of Verpleegkundige (niveau 4) ben jij de onmisbare held(in) in de zorgwereld. Niemand begrijpt zo goed als jij hoe het is om een cruciale rol te spelen in de zorg. Jij bent verantwoordelijk voor de ADL-taken, neerkomt op persoonlijke verzorging, me…
+- Original listing: https://www.adzuna.nl/land/ad/6009625377?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=763619E928030045F3E535D961946BC19C52CD09
+
+### [Verzorgende-IG - Laurens Cluster Noord-West — Aethon (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-ig-laurens-cluster-noord-west)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Jouw uitdaging Jouw uitdaging Ben jij klaar om impact te maken in de ouderenzorg? Bij Stichting Laurens in Rotterdam krijg je de kans om je te ontwikkelen in een omgeving waar leren en werken samenkomen. We bieden trainingen en traineeships zodat je blijft groeien in je vakgebied. Als verzorgende IG speel je een centrale rol in de zorg: jij zorgt voor persoonlijke verzorging, medicatiebeheer en mobiliteitsondersteuning. Met een bruto uurloon van € 16,24 en een werkweek van 24 tot 40 uur, ben je…
+- Original listing: https://www.adzuna.nl/land/ad/6009625402?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=0170D0A829FD78190BFB277777C65CCB87B32C9A
+
+### [Verzorgende 3 IG via Zorgwerk in Noord-Brabant, Brabant-Noord, Uden • o.a. Psychogeriatrie — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-noord-brabant-brabant-noord-uden-o-a-psychogeriatrie)
+- Care · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving Maak elke dag het verschil in iemands leven met jouw zorg en aandacht! In de zorg draait alles om mensenwerk – júíst dat maakt jouw rol zó bijzonder. Als Verzorgende IG houd je goed in de gaten hoe het gaat met jouw cliënten. Je herkent veranderingen in de gezondheid en speelt daar tijdig op in. Dankzij jouw oplettendheid en heldere communicatie blijft de zorg optimaal. Daarnaast voer je zelfstandig verpleegtechnische handelingen uit met kennis en vertrouwen. Je kunt kiezen …
+- Original listing: https://www.adzuna.nl/land/ad/6009625251?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=4B34D3A8E04E9F31CC06C8BA5D6FB7EF5F9E7371
+
+### [Verzorgende 3 IG via Zorgwerk in Utrecht, Utrecht, Bilthoven • o.a. Revalidatie — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-utrecht-utrecht-bilthoven-o-a-revalidatie)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Als Verzorgende IG houd je continu een vinger aan de pols van jouw cliënten. Daarnaast beschik je over de kennis en ervaring om verpleegtechnische handelingen zelfstandig uit te voeren. Of je nu werkt in een verzorgingshuis , ziekenhuis of in de thuiszorg – je kunt rekenen op fijne collega’s én veel afwisseling. Organisatieprofiel Zorgwerk bemiddelt sinds 1997 professionals in de zorg , onderwijs , en kinderopvang . Wij staan klaar voor je, 7 dagen per week , voor jouw ondersteuning en groei . …
+- Original listing: https://www.adzuna.nl/land/ad/6009625248?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=FD870907CFBDBB3B9B35E633C60FAD32862A2121
+
+### [Verzorgende 3 IG via Zorgwerk in Zuid-Holland, Rotterdam-Rijnmond, Hoogvliet Rotterdam • o.a. Somatiek — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-zuid-holland-rotterdam-rijnmond-hoogvliet-rotterdam-o-a-somatiek)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pHet mooiste aan werken in de zorg is het menselijk contact: jij bent er als iemand jou het hardst nodig heeft. Als Verzorgende IG bewaak je de gezondheid van cliënten en signaleer je veranderingen in hun toestand. Of je nu werkt in een verpleeghuis, ziekenhuis of in de thuiszorg : je staat er nooit alleen voor. Samen met je collega's vorm je een hecht team, of draag je zelfstandig zorg tijdens een route in jouw regio. Organisatieprofiel Zorgwerk, opgericht in 1997 , is een uitzendbureau voor d…
+- Original listing: https://www.adzuna.nl/land/ad/6009622649?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=940777036EFFC3C6AE915DC522FE0E7080DDF759
+
+### [Vacature: Verzorgende 3 Ig Via Zorgwerk In Gelderland, Gelderland-Midden, Nijkerk O.A. Extramurale — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-vacature-verzorgende-3-ig-via-zorgwerk-in-gelderland-gelderland-midden-nijkerk-o-a-extramurale)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pAls Verzorgende IG houd je de gezondheid van jouw cliënten nauwlettend in de gaten en signaleer je belangrijke veranderingen. Je beheerst daarnaast alle noodzakelijke verpleegtechnische handelingen en biedt jouw zorg met zelfverzekerdheid. Of je nu kiest voor werken in een VV-instelling, ziekenhuis of in de thuiszorgroute door je eigen regio: je komt altijd terecht in een betekenisvolle en afwisselende werkomgeving. Organisatieprofiel Zorgwerk, sinds 1997 toonaangevend in het bemiddelen van ui…
+- Original listing: https://www.adzuna.nl/land/ad/6009621934?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=CC3F26F398FA024FFE5D7DE72E87687F5FE28AA9
+
+### [Vacature: Verzorgende 3 IG via Zorgwerk in Gelderland, Gelderland-Zuid, Culemborg • o.a. 24-uurs zorg — Jooble (Nederland)](https://jobzone.pages.dev/job/nederland-vacature-verzorgende-3-ig-via-zorgwerk-in-gelderland-gelderland-zuid-culemborg-o-a-24-uurs-zorg)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pFunctieomschrijving /ppBen jij klaar om met jouw zorgzame hart écht het verschil te maken in het leven van anderen? /ppMensenwerk is de kern van alles wat we doen in de zorg. /ppElke werkdag krijg je de kans om in contact te komen met hulpbehoevenden , waarbij jij soms hun vertrouwenspersoon bent en soms hun laatste hoop . /ppHet is daarom enorm belangrijk dat je oprechte aandacht toont voor de mensen aan wie je zorg verleent. /ppBen jij iemand die graag luistert en een goed gesprek niet uit d…
+- Original listing: https://www.adzuna.nl/land/ad/6009620755?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=1969CBA675E6F0ECF4912F3A3460E77D6844B8A1
+
+### [Geneesmiddelenonderzoek GL0018-1737-GRQ (Vergoeding tot €4.284,-) — ICON (Nederland)](https://jobzone.pages.dev/job/nederland-geneesmiddelenonderzoek-gl0018-1737-grq-vergoeding-tot-4-284)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pWat ga je doen? /ppICON zoekt deelnemers voor een geneesmiddelenonderzoek naar een nieuw middel voor nierziekten (ADPKD). Voor je deelname ontvang je een vergoeding van €4.284,-. /ppHet geneesmiddelenonderzoek vindt plaats in het onderzoekscentrum van ICON in Groningen. Daar eet, slaap en verblijf je tijdens het onderzoek. Je gezondheid wordt dagelijks goed in de gaten gehouden door artsen en verpleegkundigen. Jouw veiligheid staat altijd op nummer 1. /ppMeedoen aan geneesmiddelenonderzoek lev…
+- Original listing: https://www.adzuna.nl/land/ad/6009620243?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=0DA5594B97DDFE8FAED04893092E001C11957A4D
+
+### [ANIOS Bedrijfsgeneeskunde — Prorences (Nederland)](https://jobzone.pages.dev/job/nederland-anios-bedrijfsgeneeskunde)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- ANIOS Bedrijfsgeneeskundebr/br/24-40 uur per weekbr/br/Zoek jij een medische functie waarin je écht de tijd krijgt voor de mens achter het dossier? Voor een kleinschalige en betrokken organisatie in de regio Tilburg zoeken wij een ANIOS Bedrijfsgeneeskunde. Je komt terecht in een warm team met korte lijnen en persoonlijke begeleiding. Er is veel ruimte om vragen te stellen, ervaring op te doen en jezelf stap voor stap te ontwikkelen binnen het vak. Wat ga je doen?br/br/Werknemers begeleiden die…
+- Original listing: https://www.adzuna.nl/land/ad/6009620039?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=A8A5315765651EFB2ED18C9FE81328A9879EE6A6
+
+### [(ZZP) Bedrijfsarts (8-20uur) - Eindhoven — Prorences (Nederland)](https://jobzone.pages.dev/job/nederland-zzp-bedrijfsarts-8-20uur-eindhoven)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving Over de functie Wij zijn op zoek naar een ZZP Bedrijfsarts voor 8-16 uur per week in de regio Eindhoven . In deze rol voer je spreekuren voor medewerkers van diverse MKB-organisaties . De organisatie faciliteert een professionele spreeklocatie in Eindhoven, waar medewerkers op afspraak bij jou langskomen voor hun consult. Hierdoor kun jij je volledig richten op het leveren van hoogwaardige bedrijfsgeneeskundige zorg in een prettige en efficiënte werkomgeving. Wat ga je doen?…
+- Original listing: https://www.adzuna.nl/land/ad/6009618276?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=27357D3BF17F59A70704D4DC0A3875AC772F803B
+
+### [Geneesmiddelenonderzoek BA0028-0581-GRQ(Vergoeding van €3.833,- tot €6.569,-) — ICON (Nederland)](https://jobzone.pages.dev/job/nederland-geneesmiddelenonderzoek-ba0028-0581-grq-vergoeding-van-3-833-tot-6-569)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Wat ga je doen? Wegens grote belangstelling verzoeken wij u snel te solliciteren als u een goede match bent voor deze functie. ICON zoekt deelnemers voor een geneesmiddelenonderzoek naar een nieuw middel voor de behandeling van parasitaire infecties. Voor je deelname aan het onderzoek ontvang je een vergoeding van €3.833,- tot €6.569,- Het geneesmiddelenonderzoek vindt altijd plaats in het onderzoekscentrum van ICON in Groningen. Daar eet, slaap en verblijf je tijdens het onderzoek. Je gezondhe…
+- Original listing: https://www.adzuna.nl/land/ad/6009616513?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=5020DB1EEA36B8EB17C887A8BA6929BA80261A5D
+
+### [Geneesmiddelenonderzoek BR0078-2753-GRQ (Vergoeding van €6.829,-) — ICON (Nederland)](https://jobzone.pages.dev/job/nederland-geneesmiddelenonderzoek-br0078-2753-grq-vergoeding-van-6-829)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Description: Wat ga je doen? ICON zoekt deelnemers voor een geneesmiddelenonderzoek naar een nieuw middel voor de behandeling van kanker. Bekijk het functieoverzicht hieronder. Als u ervan overtuigd bent dat u over de juiste vaardigheden en ervaring beschikt, solliciteer dan vandaag nog. Voor je deelname aan het onderzoek ontvang je een vergoeding van €6.829,- Het geneesmiddelenonderzoek vindt altijd plaats in het onderzoekscentrum van ICON in Groningen. Daar eet, slaap en verblijf je tijdens h…
+- Original listing: https://www.adzuna.nl/land/ad/6009616803?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=D683749F9F1EEF87794602E14E465DB5AA3B49E9
+
+### [Verzorgende 3 IG via Zorgwerk in Noord-Brabant, Midden en West Brabant, Prinsenbeek • o.a. Somatiek — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-noord-brabant-midden-en-west-brabant-prinsenbeek-o-a-somatiek)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving Zet jouw zorgzame hart in als Verzorgende IG en maak écht het verschil in iemands leven! In jouw rol als Verzorgende IG houd je continu de gezondheidstoestand van je cliënten in de gaten. Je voert zelfstandig verschillende verpleegtechnische handelingen uit en zorgt voor een vertrouwde omgeving voor de cliënt. Of je nu kiest voor een team in een verpleeghuis of zelfstandig werkt in de thuiszorg , je staat er nooit alleen voor. Organisatieprofiel Zorgwerk bemiddelt sinds 1997…
+- Original listing: https://www.adzuna.nl/land/ad/6009616132?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=DBFDCB76282042B5AD53C86DD8EFC4D2DE2076E3
+
+### [Verzorgende 3 IG via Zorgwerk in Noord-Holland, Gooi en Vechtstreek, Huizen • o.a. Psychogeriatrie — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-noord-holland-gooi-en-vechtstreek-huizen-o-a-psychogeriatrie)
+- Care · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving Zorg jij met hart en ziel? Kom het verschil maken als Verzorgende IG! Mensenwerk vormt het hart van de zorg. Als Verzorgende IG bewaak je de gezondheidsstatus van je cliënten en herken je vroegtijdig veranderingen in hun situatie. Ga je aan de slag in een V&V-instelling of ziekenhuis , dan werk je binnen een gezellig en ondersteunend team. Kies je voor de thuiszorg , dan werk je meer zelfstandig en rijd je een route door je eigen regio . Organisatieprofiel Zorgwerk , sinds 1…
+- Original listing: https://www.adzuna.nl/land/ad/6009615436?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=246B5EA58C8790AC1D8B6880AB7A334BF48808B6
+
+### [Verzorgende 3 IG via Zorgwerk in Utrecht, Utrecht, Baarn • o.a. Ouderen — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-utrecht-utrecht-baarn-o-a-ouderen)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- In de zorg draait het om oprechte aandacht , en als Verzorgende IG heb jij elke dag de kans om iets bijzonders te betekenen. Je signaleert veranderingen in gezondheid en schakelt snel en duidelijk met medeprofessionals over het behandelplan . Daarnaast beheers je de verpleegtechnische handelingen die nodig zijn om zorg op topniveau te bieden. Werk je in een V&V-instelling of in het ziekenhuis , dan word je onderdeel van een enthousiast team van collega's. Kies je voor de thuiszorg , dan werk je…
+- Original listing: https://www.adzuna.nl/land/ad/6009615346?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=457A2C9F16778D310E409626BAF6FA186461F950
+
+### [Verzorgende 3 IG via Zorgwerk in Noord-Brabant, Brabant-Noord, Uden • o.a. Revalidatie — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-noord-brabant-brabant-noord-uden-o-a-revalidatie)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving ✨ Maak elke dag betekenisvol door zorg te geven met hart en ziel! ✨ In de zorg draait alles om mensenwerk , waarbij oprechte aandacht het verschil maakt. Als Verzorgende IG sta jij dagelijks in contact met mensen die jouw hulp hard nodig hebben – jij bent soms hun beste vriend(in) , soms hun laatste houvast . Ben jij sociaal, een goede luisteraar en maak je graag een praatje? Je voert uiteraard zelfstandig verschillende verpleegtechnische handelingen uit, passend bij jouw ro…
+- Original listing: https://www.adzuna.nl/land/ad/6009615331?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=C23712127722EE36F9C5DC53551763DC1AF4E5E2
+
+### [Verzorgende 3 IG via Zorgwerk in Gelderland, Gelderland-Midden, Duiven • o.a. Ouderen — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-gelderland-gelderland-midden-duiven-o-a-ouderen)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving Zet jouw hart, handen én glimlach in waar het écht telt – in de zorg! Als Verzorgende IG houd jij de gezondheid van cliënten nauwlettend in de gaten en signaleer je veranderingen in hun situatie. Je kunt aan de slag in een verpleeghuis , ziekenhuis of in de thuiszorg , waar je zelfstandig mensen in jouw regio bezoekt. Waar je ook werkt, je wordt onderdeel van een team vol enthousiaste collega's ! Organisatieprofiel Zorgwerk bemiddelt sinds 1997 professionals in de zorg , ond…
+- Original listing: https://www.adzuna.nl/land/ad/6009615306?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=6D4078D0D19D9E0559F35F66EF0ECCB3C9EB3ABC
+
+### [Groeien in de zorg (flexpool Beverwijk) — Medewerkersindezorg.nl (Nederland)](https://jobzone.pages.dev/job/nederland-groeien-in-de-zorg-flexpool-beverwijk)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Introductie Ben je Helpende, Helpende Plus, Verzorgende IG of Verpleegkundige en wil je zelf bepalen hoe je werkt? Via Medewerkersindezorg.nl werk je bij verschillende zorgorganisaties in Beverwijk en omgeving. Je kiest voor flexibele diensten, een langere opdracht of een vaste baan. Je werkt 0 tot 40 uur per week. Wil je groeien in de zorg? Je krijgt begeleiding van een loopbaancoach en kunt handelingen op onze kosten bijscholen en laten aftekenen. Solliciteer direct en bespreek je wensen met …
+- Original listing: https://www.adzuna.nl/land/ad/6009614735?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=F0F8255FC5C7AF9F2F57FE91D4670FF55668D710
+
+### [Verzorgende-IG - Castella — Aethon (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-ig-castella)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Jouw uitdaging Jouw groei en ontwikkeling staat bij ons centraal. We begrijpen dat de werkvelden waarin we actief zijn continu veranderen en daarom bieden we relevante trainingen en traineeships aan. Zodat je nooit stopt met leren! Als verzorgende IG of Verpleegkundige (niveau 4) ben jij de onmisbare held(in) in de zorgwereld. Niemand begrijpt zo goed als jij hoe het is om een cruciale rol te spelen in de zorg. Jij bent verantwoordelijk voor de ADL-taken, neerkomt op persoonlijke verzorging, me…
+- Original listing: https://www.adzuna.nl/land/ad/6009614717?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=14D02403E856C55B1E66BDC2340B2E8E6D1868CF
+
+### [Verzorgende-IG - Marae — Aethon (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-ig-marae)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Jouw uitdaging Als verzorgende IG of Verpleegkundige (niveau 4) ben jij de onmisbare held(in) in de zorgwereld. Niemand begrijpt zo goed als jij hoe het is om een cruciale rol te spelen in de zorg. Jij bent verantwoordelijk voor de ADL-taken, neerkomt op persoonlijke verzorging, medicatie delen en mobiliteitsondersteuning. Jouw talent Jij bent een ware duizendpoot, moeiteloos schakelend tussen diverse cliënten. Je hebt veel empathie voor de cliënten binnen de ouderenzorg. Daarnaast ben je een m…
+- Original listing: https://www.adzuna.nl/land/ad/6009614704?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=92BB24AAC4AB6BE156256D299FFDFB503FC66407
+
+### [Verzorgende-IG - Laurens Cluster Alexander-Noord — Aethon (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-ig-laurens-cluster-alexander-noord)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Jouw uitdaging Jouw groei en ontwikkeling staat bij ons centraal. We begrijpen dat de werkvelden waarin we actief zijn continu veranderen en daarom bieden we relevante trainingen en traineeships aan. Zodat je nooit stopt met leren! Als verzorgende IG of Verpleegkundige (niveau 4) ben jij de onmisbare held(in) in de zorgwereld. Niemand begrijpt zo goed als jij hoe het is om een cruciale rol te spelen in de zorg. Jij bent verantwoordelijk voor de ADL-taken, neerkomt op persoonlijke verzorging, me…
+- Original listing: https://www.adzuna.nl/land/ad/6009614706?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=5BA27A14C37E5B68F373D58BCC1FC99B8BEEC488
+
+### [ANIOS - VVT - Amsterdam — Prorences (Nederland)](https://jobzone.pages.dev/job/nederland-anios-vvt-amsterdam)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- ANIOS – VVT – Amsterdam br Ben jij een basisarts met een warm hart voor ouderenzorg en wil je écht de tijd nemen voor je cliënten? Voor een modern woonzorgcentrum in Amsterdam ligt een betekenisvolle en inhoudelijk sterke functie voor je klaar waarin aandacht, samenwerking en medische kwaliteit centraal staan. brbr Wat ga je doen als ANIOS? br Als basisarts binnen de VVT werk je in een betrokken team waarin je samen zorg draagt voor ouderen met uiteenlopende zorgvragen en nauw samenwerkt met sp…
+- Original listing: https://www.adzuna.nl/land/ad/6009614649?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=26F6F3A6C11D53396F944EBA0404E616A7A42302
+
+### [Verpleegkundig specialist GGZ — werken bij BuurtzorgT (Nederland)](https://jobzone.pages.dev/job/nederland-verpleegkundig-specialist-ggz)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- h3Aantal uur /h3 pin overleg /p h3Salaris (per maand) /h3 pCAO GGZ schaal 65, inschaling op basis van werkervaring /p h3Plaats /h3 pAssen /p h3Team /h3 pAssen /p h3Sluitingsdatum /h3 h3Meer informatie? /h3 pBel ons gerust op /p pbTeam Assen zoekt een nieuwe collega! (uren in overleg) /b /p pbJouw vakmanschap als verpleegkundig specialist aan de basis van ons nieuwe team in Assen! Wij zijn een gloednieuw, enthousiast team van BuurtzorgT in Assen en staan in de startblokken om specialistische GGZ…
+- Original listing: https://www.adzuna.nl/land/ad/6009613871?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=20CD1AC02B089C361285395571C64DE62C326BBA
+
+### [Lid klachtencommissie (gynaecoloog of neuroloog) — Hagaziekenhuis (Nederland)](https://jobzone.pages.dev/job/nederland-lid-klachtencommissie-gynaecoloog-of-neuroloog)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pHome chevron_right Vacatures chevron_right Lid klachtencommissie (gynaecoloog of neuroloog) /ph3Lid klachtencommissie (gynaecoloog of neuroloog) /h3pDe klachtencommissie is wegens het vertrek van een lid op zoek naar een gynaecoloog of neuroloog (praktiserend of tot voor kort praktiserend met BIG-registratie), die wil optreden als extern lid van de klachtencommissie HagaZiekenhuis. /ppAls lid van de klachtencommissie ben je empathisch en tactvol en ga je vertrouwelijk om met privacygevoelige i…
+- Original listing: https://www.adzuna.nl/land/ad/6009613867?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=1CC92D51759E30767121FDE9AFCC0133DED26BC7
+
+### [Gz-psycholoog Enter regioteam Walcheren — Emergis (Nederland)](https://jobzone.pages.dev/job/nederland-gz-psycholoog-enter-regioteam-walcheren)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pBen jij de gz-psycholoog die we zoeken om onze ambulante dienstverlening aan te vullen? Wij zoeken een gedreven gz-psycholoog die klaar is om cliënten te begeleiden op hun pad naar herstel. Nieuwsgierig? Lees dan snel verder! /ph3Wat ga je doen /h3ullivoeren van individuele behandelgesprekken met cliënten met complexe problematiek; /lilioog hebben voor het netwerk van de cliënt en zorgen voor een veilig behandelklimaat; /liliopstellen en structureel evalueren van behandelplannen; /liliwekelijk…
+- Original listing: https://www.adzuna.nl/land/ad/6009613849?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=0BFD5648DE388951CE21916FF3099BB47AE2389E
+
+### [GZ-psycholoog team Dijk en Waard — BuurtzorgT (Nederland)](https://jobzone.pages.dev/job/nederland-gz-psycholoog-team-dijk-en-waard)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- h3Aantal uur /h3 p16-24 uur /p h3Salaris (per maand) /h3 pFWG 65 €5294 -€6918 /p h3Plaats /h3 pHeerhugowaard /p h3Team /h3 pDijk en Waard /p h3Sluitingsdatum /h3 p18-1-2027 /p h3Meer informatie? /h3 pLinda Bakker via of het team via /p pWil jij de ruimte om je vak uit te oefenen op een manier die past bij jou én bij de cliënt? En werk je graag in een team waar vertrouwen, samenwerking en een gezonde dosis humor centraal staan? /p pBij BuurtzorgT Dijk en Waard zoeken we een GZ-psycholoog voor 2 …
+- Original listing: https://www.adzuna.nl/land/ad/6009613774?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=0B308CF7A62EEDA63F4B4CCB51EF9F36D6DE5B1B
+
+### [Verpleegkundig specialist IHT Leiden — Werkenbijrivierduinen (Nederland)](https://jobzone.pages.dev/job/nederland-verpleegkundig-specialist-iht-leiden)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- h3Welke uitdaging ga je aan? /h3pbKom werken als verpleegkundig specialist op onze afdeling IHT (Intensive Home Treatment) in Leiden en zorg je ervoor dat onze cliënten díe zorg krijgen die het beste bij ze past. Op de afdeling heerst eendynamische sfeer en je krijgt hierbij te maken met uitdagende en acute situaties. /bbr/Als verpleegkundig specialist op de afdeling IHT (Intensive Home Treatment) ken je geen saaie werkdagen, je staat voortdurend klaar voor onze cliënten in (acute) crisis. Je b…
+- Original listing: https://www.adzuna.nl/land/ad/6009613799?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=339430A7C9F9AF13F956B8B5898D9877810B5A15
+
+### [Vacature Psychiater crisisdienst IHT Tilburg | BKV — BKV Jobs (Nederland)](https://jobzone.pages.dev/job/nederland-vacature-psychiater-crisisdienst-iht-tilburg-bkv)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pLocatie:br/Tilburgbr/Uren per week:br/24 uurbr/Dienstverband:br/Interim-opdrachtbr/Werkplek:br/GGZbr/Kenmerk:br/46535 /ppBied acute psychiatrische hulp aan volwassenen in crisissituaties en zet jouw expertise als interim psychiater in binnen de crisisdienst. /ph3Jouw nieuwe baan /h3pTijdens deze zzp-opdracht beoordeel en behandel je volwassenen die in een psychiatrische crisis verkeren. Je voert crisisbeoordelingen uit, maakt risico-inschattingen en biedt kortdurende behandeling. Daarnaast adv…
+- Original listing: https://www.adzuna.nl/land/ad/6009613736?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=4385A2EDA0E4758187321167279B082A6CFA16FC
+
+### [Verpleegkundig Specialist Jeugdpsychiatrie | Regiebehandelaar — Lentis (Nederland)](https://jobzone.pages.dev/job/nederland-verpleegkundig-specialist-jeugdpsychiatrie-regiebehandelaar)
+- Care · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pLentis zoekt voor Jonx in Delfzijl een verpleegkundig specialist die kinderen en jongeren van 0 tot en met 18 jaar en hun gezinnen diagnosticeert en behandelt. Je werkt in een multidisciplinair team volgens matched care en treedt op als regiebehandelaar, met verantwoordelijkheid voor complexe behandeltrajecten en zorg op maat. /ppJe coördineert de zorg, verricht medisch-psychiatrisch onderzoek, begeleidt medicamenteuze behandelingen en geeft psycho-educatie. /p J-18808-Ljbffr
+- Original listing: https://www.adzuna.nl/land/ad/6009613675?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=CE87E8D3ED526028DD694A9449F9FE1073DA5CAA
+
+### [Word Verpleegkundig Specialist GGZ in Uden — Will Werk (Nederland)](https://jobzone.pages.dev/job/nederland-word-verpleegkundig-specialist-ggz-in-uden)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- h3Over de functie /h3pJe bent regiebehandelaar voor een deel van de caseload en voert diagnostiek uit, behandelt cliënten en schrijft medicatie voor binnen je deskundigheidsgebied. De ene dag voer je behandelgesprekken bij cliënten thuis, de andere dag overleg je met collega's over complexe casuïstiek of stem je af met netwerkpartners. Daarnaast neem je deel aan de 24-uurs crisisdienst en werk je nauw samen met psychiaters, GZ-psychologen en SPV's. Je staat midden in een betrokken team met kort…
+- Original listing: https://www.adzuna.nl/land/ad/6009613519?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=87F5419585BF3C2B28BA206F259EC6DFC1184BAA
+
+### [Verpleegkundig Specialist GGZ — Maandag (Nederland)](https://jobzone.pages.dev/job/nederland-verpleegkundig-specialist-ggz-2)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- h3Over de functie /h3pAls verpleegkundig specialist GGZ speel je een centrale rol in de zorg voor jongeren met complexe psychische uitdagingen. Je treedt op als regiebehandelaar en zorgt voor structuur, continuïteit en een duidelijke koers binnen het behandeltraject. Met jouw deskundigheid verricht je diagnostisch onderzoek en werk je samen met de jongere, diens omgeving en het multidisciplinaire team aan een behandelplan dat aansluit bij de persoonlijke behoeften. Daarnaast volg je medicatiepr…
+- Original listing: https://www.adzuna.nl/land/ad/6009613455?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=A18CF5EE9AB20244616A061C78E30DDB4E73747F
+
+### [Vacature ANIOS Psychiatrie Regio Dordrecht, Zuid-Holland — TMI (Nederland)](https://jobzone.pages.dev/job/nederland-vacature-anios-psychiatrie-regio-dordrecht-zuid-holland)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pWil jij ervaring opdoen binnen de acute psychiatrie en bijdragen aan zorg voor volwassenen in een kwetsbare situatie? Voor een opdracht van zes maanden zoeken wij een ANIOS Psychiatrie. Je werkt 24 tot 36 uur per week op basis van detachering en kunt op korte termijn starten. Zet jouw medische kennis in waar die direct verschil maakt. /p h3Wat ga je doen? /h3 pJe behandelt klinische cliënten en werkt onder verantwoordelijkheid van een psychiater. Samen met het multidisciplinaire team kijk je b…
+- Original listing: https://www.adzuna.nl/land/ad/6009613369?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=2F2055576B132B93A571261FF542502BF8716395
+
+### [Psychiater (zzp) — De Regiebehandelaars (Nederland)](https://jobzone.pages.dev/job/nederland-psychiater-zzp)
+- Retail · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pOegstgeest, Netherlands | Geplaatst op /p pBen jij een ervaren psychiater die graag een bijdrage levert aan de kwaliteit van herstelgerichte zorg voor cliënten met ernstige psychiatrische aandoeningen (EPA)? Voor een specialistische GGZ-organisatie in Oegstgeest zoeken wij een zelfstandig psychiater die senior psychiatrische expertise biedt binnen een klinische behandelsetting. /p pBinnen deze opdracht richt je je op complexe casuïstiek, psychiatrische consultatie, behandelinhoudelijk beleid e…
+- Original listing: https://www.adzuna.nl/land/ad/6009613413?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=B0E27D8B8D236FF25452CCBAC144F1577846B9EF
+
+### [Vacature Psychiater klinisch herstel | zzp Oegstgeest | BKV — BKV Jobs (Nederland)](https://jobzone.pages.dev/job/nederland-vacature-psychiater-klinisch-herstel-zzp-oegstgeest-bkv)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- pLocatie:br/Oegstgeestbr/Uren per week:br/16-24 uurbr/Dienstverband:br/Interim-opdrachtbr/Werkplek:br/GGZbr/Kenmerk:br/46524 /p pJe biedt psychiatrische consultatie bij complexe casuïstiek en superviseert artsen op een klinische herstelafdeling in Oegstgeest. Het regiebehandelaarschap is apart belegd. /p h3Jouw nieuwe baan /h3 pIn deze zzp-opdracht adviseer je het multidisciplinaire behandelteam over diagnostiek en behandeling van cliënten met ernstige psychiatrische aandoeningen (EPA). Je denk…
+- Original listing: https://www.adzuna.nl/land/ad/6009613318?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=9BDC6EFA266F43407394143A6F0E293911BCD3B2
+
+### [Verpleegkundig Specialist GGZ — zorgjob.nl (Nederland)](https://jobzone.pages.dev/job/nederland-verpleegkundig-specialist-ggz-3)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- h3Team Assen zoekt een nieuwe collega! (uren in overleg) /h3 pbJouw vakmanschap als verpleegkundig specialist aan de basis van ons nieuwe team in Assen! Wij zijn een gloednieuw, enthousiast team van deze organisatie in Assen en staan in de startblokken om specialistische GGZ-zorg dicht bij de cliënt te brengen. Krijg jij er energie van om te pionieren, mee te denken over onze koers en samen het verschil te maken? Dan pas jij perfect bij ons! /b /p h3Je baan /h3 pJe bent als verpleegkundig speci…
+- Original listing: https://www.adzuna.nl/land/ad/6009613056?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=BEDC9F6F87E405FDDC36FA5067C2E9A8C1D87E65
+
+### [Verzorgende 3 IG via Zorgwerk in Zuid-Holland, Rotterdam-Rijnmond, Rotterdam • o.a. Revalidatie — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-zuid-holland-rotterdam-rijnmond-rotterdam-o-a-revalidatie)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving ✨ Maak dagelijks het verschil met jouw zorgzame hart en stralende glimlach! ✨ Zorg verlenen is méér dan een baan – het is echt mensenwerk . Als Verzorgende IG houd je de gezondheidstoestand van cliënten nauwlettend in de gaten en herken je veranderingen of terugkerende problemen op tijd. Je communiceert helder met andere zorgprofessionals over de situatie en het vervolgtraject van de zorg. Je voert zelfstandig verpleegtechnische handelingen uit en weet vertrouwen uit te stra…
+- Original listing: https://www.adzuna.nl/land/ad/6009612642?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=F8EFB4BD9DB0801FF782311130FE11C4380F1C56
+
+### [Verzorgende 3 IG via Zorgwerk in Zuid-Holland, Rotterdam-Rijnmond, Vlaardingen • o.a. Ouderen — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-zuid-holland-rotterdam-rijnmond-vlaardingen-o-a-ouderen)
+- Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Als Verzorgende IG krijg je dagelijks de kans om betekenisvol contact te maken met mensen die jouw hulp hard nodig hebben. In jouw rol houd je continu een alerte blik op de gezondheid van cliënten. Daarnaast voer je zelfstandig verpleegtechnische handelingen uit en zorg je voor vertrouwen bij de cliënt. Of je nu werkt in een verpleeghuis , het ziekenhuis of thuiszorg , je komt terecht in een team met fijne collega’s of bezoekt zelfstandig cliënten in jouw regio. Organisatieprofiel Zorgwerk is d…
+- Original listing: https://www.adzuna.nl/land/ad/6009612532?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=CE0CBBE68713CC53334998060771A84C0D5DE238
+
+### [Verzorgende 3 IG via Zorgwerk in Zuid-Holland, Rotterdam-Rijnmond, Rotterdam • o.a. Restaurant/Catering — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-zuid-holland-rotterdam-rijnmond-rotterdam-o-a-restaurant-catering)
+- Hospitality · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving ✨ Maak elke dag het verschil als betrokken Verzorgende IG! ✨ Mensenwerk vormt het hart van de zorg en jij speelt daarin een onmisbare rol. Als Verzorgende IG houd je de gezondheid van cliënten nauwlettend in de gaten en signaleer je tijdig veranderingen. Je voert zelfstandig verpleegtechnische handelingen uit en straalt daarbij vertrouwen uit. Werk je in een V&V-instelling of ziekenhuis, dan maak je deel uit van een betrokken team. Kies je voor de thuiszorg , dan ga je zelfs…
+- Original listing: https://www.adzuna.nl/land/ad/6009612553?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=C86E2EA57355481B17D331DF287F192F3A543536
+
+### [Verzorgende 3 IG via Zorgwerk in Gelderland, Gelderland-Midden, Westervoort • o.a. Psychogeriatrie — Zorgwerk (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-gelderland-gelderland-midden-westervoort-o-a-psychogeriatrie)
+- Care · Full-time · Negotiable · On-site · source: Adzuna · posted today
+- Functieomschrijving Maak iedere dag het verschil met jouw zorg en aandacht! In de zorg draait alles om mensenwerk – jouw inzet en oprechte betrokkenheid maken het verschil. Als Verzorgende IG houd je de gezondheid van je cliënten nauwlettend in de gaten en signaleer je mogelijke risico’s of veranderingen. Je voert zelfstandig verpleegtechnische handelingen uit en straalt daarbij vertrouwen en professionaliteit uit. Of je nu kiest voor een team in een zorginstelling of liever zelfstandig werkt i…
+- Original listing: https://www.adzuna.nl/land/ad/6009612425?se=OLFBo9768RGAI_3gMjwOcg&utm_medium=api&utm_source=3fc05b79&v=EB7B8B9AFCD5F7B95B36D0BBA76AB3FB4D9CEF2A
+
+### [RN Nursery Level II PRN Nights — HonorHealth (US)](https://jobzone.pages.dev/job/us-rn-nursery-level-ii-prn-nights)
+- Care · Full-time · 114305.54 $/mo · On-site · source: Adzuna · posted today
+- Primary City/State: Sonoran Crossing Medical Center - 33400 N 32nd Ave Phoenix, AZ 85085 Category: Skilled Nursing Shift: Night Department: Nursery Level II-3C&xa;&xa; 1 Year's of Nursery Level II Experience Required &xa; Great care starts with great people. (Like you.) At HonorHealth, you’ll find something special. From humble beginnings in 1927 to one of Arizona’s largest nonprofit healthcare systems, our culture is built on warmth and neighborly kindness. Behind every smile is a highly skill…
+- Original listing: https://www.adzuna.com/details/6009622334?utm_medium=api&utm_source=3fc05b79
+
+### [Licensed Vocational Nurse (LVN) - Pediatric Days/ Nights — MedCare Pediatric (Houston)](https://jobzone.pages.dev/job/houston-licensed-vocational-nurse-lvn-pediatric-days-nights)
+- Care · Part-time · 45760–54080 $/mo · On-site · source: Adzuna · posted today
+- Pediatric Private Duty Nurse (LVN) – Full-Time & Part-Time Home Health $22–$26 an hour At MedCare Pediatric , we are dedicated to transforming lives through compassionate, patient-centered care. As a trusted provider of pediatric home health services, we bring skilled nursing care directly into the homes of our pediatric patients, ensuring they receive the support they need in the environment where they feel most comfortable. Our mission is to deliver exceptional nursing care through integrity,…
+- Original listing: https://www.adzuna.com/details/6009622092?utm_medium=api&utm_source=3fc05b79
+
+### [Physical Therapist (PT) — PACS Group (US)](https://jobzone.pages.dev/job/us-physical-therapist-pt)
+- Care · Full-time · 93600–114400 $/mo · On-site · source: Adzuna · posted today
+- Physical Therapist (PT) – Full-Time $45–$55/hour Piedmont, SC About Us Looking for a place where you can focus on patient care without the hustle and bustle of a larger facility? Our 88-bed skilled nursing and rehabilitation facility in Piedmont, SC offers a close-knit, family-like environment where residents and staff are known by name. Conveniently located just 20 minutes from Greenville, we're proud of the relationships we've built and the supportive culture we've created. If you're passiona…
+- Original listing: https://www.adzuna.com/details/6009622041?utm_medium=api&utm_source=3fc05b79
+
+### [Travel - Registered Nurse (RN) - Tele — Mercyhealth Hospital–Freeport (Freeport)](https://jobzone.pages.dev/job/freeport-travel-registered-nurse-rn-tele)
+- Care · Full-time · 127660 $/mo · On-site · source: Adzuna · posted today
+- Registered Nurse – Telemetry Schedule Full-time Night shift: 7pm-7:30am with weekend rotation. Assignment Details 3, 12-hour shifts per week. Requirements Minimum 2 years of experience. Licensed as an RN in Illinois. BLS/BCLS certification. ACLS certification. NIHSS certification. Responsibilities Utilizes the nursing process and collaborates with interdisciplinary team members in caring for patients. Administers prescribed medications and treatments in accordance with established nursing techn…
+- Original listing: https://www.adzuna.com/details/6009621876?utm_medium=api&utm_source=3fc05b79
+
+### [Travel - Registered Nurse (RN) - Float Pool — Ohio State University Hospital (Grandview)](https://jobzone.pages.dev/job/grandview-travel-registered-nurse-rn-float-pool)
+- Care · Full-time · 128960 $/mo · On-site · source: Adzuna · posted today
+- Registered Nurse – PCU Float Schedule Night 3x12-Hour (19:00 - 07:30) Assignment Details 36 hours per week. Contract options of 13-26 weeks available. Requirements 1 year of nursing experience required BLS, ACLS, and NIH certifications required Experience with IV start and telemetry required EPIC experience required May be required to float to other units within the facility Responsibilities Provide high-quality nursing care to patients in a progressive care unit Monitor and manage patient stat…
+- Original listing: https://www.adzuna.com/details/6009621851?utm_medium=api&utm_source=3fc05b79
+
+### [Operating Room Nurse, General- Full-Time, Days — University of Chicago (Chicago)](https://jobzone.pages.dev/job/chicago-operating-room-nurse-general-full-time-days)
+- Care · Full-time · 105132.11 $/mo · On-site · source: Adzuna · posted today
+- Description Be a part of a world-class academic healthcare system, UChicago Medicine , as an Operating Room Nurse on our GeneralTeam located in our CCD Operating Room. At UChicago Medicine, we bring the world’s most innovative approaches to patients with all conditions, from common to complex. You will have the ability to work with physicians that are constantly pushing the bounds of possibility forward, conducting groundbreaking research and providing lifesaving, personalized patient care. Thi…
+- Original listing: https://www.adzuna.com/land/ad/6009620841?se=bDE2yd368RGjks5RnmX__g&utm_medium=api&utm_source=3fc05b79&v=611F207FBD4411CC1226B9D2498DB8B3411E3D1A
+
+### [Nurse Technician — Lifepoint Health (Fort Worth)](https://jobzone.pages.dev/job/fort-worth-nurse-technician)
+- Care · Full-time · 23263.28 $/mo · On-site · source: Adzuna · posted today
+- Description Your experience matters Texas Rehabilitation Hospital of Fort Worth is part of Lifepoint Health , a diversified healthcare delivery network with facilities coast to coast. We are driven by a profound commitment to prioritize your well-being so you can provide exceptional care to others. As Nurse, Aide joining our team, you’re embracing a vital mission dedicated to making communities healthier ® . Join us on this meaningful journey where your skills, compassion and dedication will ma…
+- Original listing: https://www.adzuna.com/details/6009620687?utm_medium=api&utm_source=3fc05b79
+
+### [Acute Dialysis Nurse — Concerto Renal Services (Lexington)](https://jobzone.pages.dev/job/lexington-acute-dialysis-nurse)
+- Care · Full-time · 44174.83 $/mo · On-site · source: Adzuna · posted today
+- Job Description Why Work at Concerto? What is in it for you? \n \n Three (3) day work week \n Competitive pay \n Nurse to patient’s ratio \n Clinical/Corporate Career Advancement \n Medical, dental, vision, short- and long-term disability benefits \n Pet Insurance \n 401k match of 50% up to 6% of salary \n PTO \n Paid Holidays \n Discounts through Nectar \n Employer Paid Employee Assistance Program \n \n \n Who Are We? \n Concerto Renal Services is an industry leader in sub-acute hemodialysis w…
+- Original listing: https://www.adzuna.com/land/ad/6009620383?se=bDE2yd368RGjks5RnmX__g&utm_medium=api&utm_source=3fc05b79&v=BCCE505D313E271A33C7C8878D94C49C02DD2491
+
+### [Registered Nurse (RN)- Emergency Department, Main Campus, 72 Hours, Nights — MetroHealth (Kirtland Hills)](https://jobzone.pages.dev/job/kirtland-hills-registered-nurse-rn-emergency-department-main-campus-72-hours-nights)
+- Care · Full-time · 112044.12 $/mo · On-site · source: Adzuna · posted today
+- Job Description Location: MetroHealth Main Campus- Glick\n \n \nBi-weekly Hours: 72.00\n \n \nShift: 7p-7a; Rotating weekends, Rotating holidays\n \n \n \n \n \nFor nearly two centuries, the MetroHealth System's mission has been focused on delivering high-quality patient-centered care to all communities in Northeast Ohio. Today, through our state-of-the-art Level One Trauma Center, cutting-edge specialty care units, and dedicated caregivers, the system is working at the forefront of medicine to…
+- Original listing: https://www.adzuna.com/land/ad/6009620385?se=bDE2yd368RGjks5RnmX__g&utm_medium=api&utm_source=3fc05b79&v=06882DD19F109A023574482F6943838FC1EC883E
+
+### [Occupational Therapist, OT, Home Health Visits — BAYADA Home Health Care (Briarwood Beach)](https://jobzone.pages.dev/job/briarwood-beach-occupational-therapist-ot-home-health-visits)
+- Care · Part-time · 254617.67 $/mo · On-site · source: Adzuna · posted today
+- Job Description Job Description \n \n BAYADA Home Health Care is currently seeking an experienced Occupational Therapist, OT, for a part time opportunity performing home health visits . This office services adult and geriatric patients on a per visit basis in homes throughout Medina County. \n As a home care Occupational Therapist, you will be an integral member of a multi-disciplinary health care team that provides rehabilitative care and skilled nursing to clients, affording them the opportun…
+- Original listing: https://www.adzuna.com/land/ad/6009620185?se=bDE2yd368RGjks5RnmX__g&utm_medium=api&utm_source=3fc05b79&v=18EFAEDF5478F963DD0EC88F73F64799A1E0C5FC
+
+### [CT Technologist-CT — MetroHealth (Strongsville)](https://jobzone.pages.dev/job/strongsville-ct-technologist-ct)
+- Care · Full-time · 208567.95 $/mo · On-site · source: Adzuna · posted today
+- Job Description \n \n Location: METROHEALTH MEDICAL CENTER \n Biweekly Hours: 80 \n Shift: Evenings \n Schedule: 4x10hr shifts \n Start/End Time: 1p-11:30p \n Weekends: Every 3rd Sunday \n Call: Rotating \n \n \n Up to $15,000 Sign On Bonus External applicants only \n \n WILL CROSS TRAIN \n \n \nFor nearly two centuries, the MetroHealth System's mission has been focused on delivering high-quality patient-centered care to all communities in Northeast Ohio. Today, through our state-of-the-art Le…
+- Original listing: https://www.adzuna.com/land/ad/6009620149?se=bDE2yd368RGjks5RnmX__g&utm_medium=api&utm_source=3fc05b79&v=1352151EDDBC243EF54612CDAAEF1E901A9CA3CB
+
+### [Registered Nurse-Parma IP — MetroHealth (Northfield Center)](https://jobzone.pages.dev/job/northfield-center-registered-nurse-parma-ip)
+- Care · Full-time · 151598.56 $/mo · On-site · source: Adzuna · posted today
+- Job Description Location: MetroHealth Parma Health Center \n \n Bi-weekly Hours: 72.00 \n \n Shift: 7a-7p/7p-7a; Rotating weekends, Rotating holidays \n \n Up to $10,000 sign on bonus for RNs with qualifying experience \n \n \nFor nearly two centuries, the MetroHealth System's mission has been focused on delivering high-quality patient-centered care to all communities in Northeast Ohio. Today, through our state-of-the-art Level One Trauma Center, cutting-edge specialty care units, and dedicated…
+- Original listing: https://www.adzuna.com/land/ad/6009620101?se=bDE2yd368RGjks5RnmX__g&utm_medium=api&utm_source=3fc05b79&v=0D7FBA169F6551A5FF67E7BECC45572A6BBF8AF8
+
+### [Certified Nursing Assistant, CNA - Nights - PRN — ScionHealth (US)](https://jobzone.pages.dev/job/us-certified-nursing-assistant-cna-nights-prn)
+- Care · Full-time · 48676.22 $/mo · On-site · source: Adzuna · posted today
+- Kindred Hospital Indianapolis North is a 45-bed long-term acute care hospital offering the same in depth care you would receive in a traditional hospital, but for an extended recovery period. We partner with your physician and offer 24-hour clinical care seven days a week so you can start your journey to wellness. We are located within American National University community. Job Summary Assists professional nursing personnel in providing patient care in assigned area. Assists patients with acti…
+- Original listing: https://www.adzuna.com/details/6009619899?utm_medium=api&utm_source=3fc05b79
+
+### [Nurse Manager, Med Surg — UpLevel Search (Brockton)](https://jobzone.pages.dev/job/brockton-nurse-manager-med-surg)
+- Care · Full-time · 113500–164500 $/mo · On-site · source: Adzuna · posted today
+- Nurse Manager, Medical Surgical Location: Southeastern Massachusetts | Full-Time The Opportunity We are looking for a Nurse Manager to lead a Medical Surgical unit at our community hospital campus south of Boston. This seat reports to the Senior Director and Associate Chief Nursing Officer and carries full day-to-day leadership of the unit: clinical practice, operations, staffing and people. Compensation is competitive and negotiable based on experience. We have two openings. The Role Lead the …
+- Original listing: https://www.adzuna.com/details/6009619725?utm_medium=api&utm_source=3fc05b79
+
+### [CNA - Long Term Care (LTC) - CNA — Pioneers Medical Center (Meeker)](https://jobzone.pages.dev/job/meeker-cna-long-term-care-ltc-cna)
+- Care · Full-time · 58188 $/mo · On-site · source: Adzuna · posted today
+- Job Description for Long-Term Care Certified Nursing Assistant (CNA) Job Title: Long-Term Care Certified Nursing Assistant (CNA) Reports To: Nurse Manager/Director of Nursing Job Summary: A Long-Term Care Certified Nursing Assistant (CNA) plays a critical role in providing daily care to elderly or disabled residents in a long-term care facility. The CNA works under the supervision of registered nurses (RNs) or licensed practical nurses (LPNs) and is responsible for assisting with personal care,…
+- Original listing: https://www.adzuna.com/details/6009619656?utm_medium=api&utm_source=3fc05b79
+
+### [Staff RN - Med Surg Peds / Intermediate — OhioHealth (Mansfield)](https://jobzone.pages.dev/job/mansfield-staff-rn-med-surg-peds-intermediate)
+- Care · Full-time · 180136.98 $/mo · On-site · source: Adzuna · posted today
+- Job Description We are more than a health system. We are a belief system. We believe wellness and sickness are both part of a lifelong partnership, and that everyone could use an expert guide. We work hard, care deeply and reach further to help people uncover their own power to be healthy. We inspire hope. We learn, grow, and achieve more – in our careers and in our communities. Job Description Summary\n Mansfield Hospital \n Full time (36 hrs/wk), Night shift (7p-7a), Every other weekend \n *E…
+- Original listing: https://www.adzuna.com/land/ad/6009619550?se=bDE2yd368RGjks5RnmX__g&utm_medium=api&utm_source=3fc05b79&v=1B9A87BC12341CFD99BD5909147C44674A402ABC
+
+### [Divisional Director of Clinical Services — Vivo Healthcare (Jacksonville)](https://jobzone.pages.dev/job/jacksonville-divisional-director-of-clinical-services)
+- Care · Full-time · 228742.03 $/mo · On-site · source: Adzuna · posted today
+- Vivo Healthcare - About Us Vivo Healthcare operates a growing group of skilled nursing facilities across Florida. Our focus is quality care, regulatory excellence, and teams that feel supported. We're looking for an experienced clinical leader to guide nursing operations across a division of our facilities. The Role The Divisional Director of Clinical Services reports to the Chief Nursing Officer. You'll provide clinical leadership, oversight, and support to Directors of Nursing, Regional Direc…
+- Original listing: https://www.adzuna.com/details/6009619564?utm_medium=api&utm_source=3fc05b79
+
+### [Charge Nurse | $46.00-$51.00 | GDCP (Prison) | 32 hours a week | Day shift (83535) — Centurion Health (Jackson)](https://jobzone.pages.dev/job/jackson-charge-nurse-46-00-51-00-gdcp-prison-32-hours-a-week-day-shift-83535)
+- Care · Full-time · 95680–106080 $/mo · On-site · source: Adzuna · posted today
+- Description Employer : Centurion Health Location: Georgia Diagnostic & Classification Prison (GDCP) | Jackson, GA Position: RN Charge Nurse | Day shift Schedule: 7:00 AM - 4:30 PM | 8-hour shift | 32 hours a week | rotating weekends Compensation: $46.00 – $51.00/hr. $1.00 weekend diff About Centurion Health Centurion Health partners with the Georgia Department of Corrections to deliver high-quality, patient-centered healthcare to individuals in custody. Our teams operate in structured, well-su…
+- Original listing: https://www.adzuna.com/details/6009619498?utm_medium=api&utm_source=3fc05b79
+
+### [Assistant Director of Nursing — Autumn Hill Rehabilitation and Healthcare Center (Framingham So)](https://jobzone.pages.dev/job/framingham-so-assistant-director-of-nursing)
+- Care · Full-time · 95000–120000 $/mo · On-site · source: Adzuna · posted today
+- Autumn Hill Rehabilitation and Healthcare Center - Join our team at Autumn Hill Rehabilitation and Healthcare Center as Assistant Director of Nursing. Proudly supported by Marquis Health Consulting Services Full-time, days (Monday - Friday, 9:00AM- 5:00PM) Range: $95,000.00 - $120,000.00 annually At Autumn Hill Rehabilitation and Healthcare Center, we believe that exceptional nursing leadership is at the heart of exceptional resident care. Guided by our core values of Passion, Respect, and Exce…
+- Original listing: https://www.adzuna.com/details/6009619510?utm_medium=api&utm_source=3fc05b79
+
+### [Divisional Director of Clinical Services — Vivo Healthcare (Orlando)](https://jobzone.pages.dev/job/orlando-divisional-director-of-clinical-services)
+- Care · Full-time · 225578.97 $/mo · On-site · source: Adzuna · posted today
+- Vivo Healthcare - About Us Vivo Healthcare operates a growing group of skilled nursing facilities across Florida. Our focus is quality care, regulatory excellence, and teams that feel supported. We're looking for an experienced clinical leader to guide nursing operations across a division of our facilities. The Role The Divisional Director of Clinical Services reports to the Chief Nursing Officer. You'll provide clinical leadership, oversight, and support to Directors of Nursing, Regional Direc…
+- Original listing: https://www.adzuna.com/details/6009619483?utm_medium=api&utm_source=3fc05b79
+
+### [Weekend CNA — Francis Place Rehab and Healthcare Center (Eureka)](https://jobzone.pages.dev/job/eureka-weekend-cna)
+- Care · Full-time · 45760–47840 $/mo · On-site · source: Adzuna · posted today
+- Francis Place Rehab and Healthcare Center - Weekend Certified Nursing Assistant Francis Place Rehab and Healthcare Center is a skilled nursing facility committed to providing compassionate resident care and clinical excellence. We are currently hiring dedicated and compassionate Certified Nursing Assistants (CNAs) who are passionate about resident care and want to make a real difference as part of a supportive, energetic healthcare team! Love Where You Work! *Under new management* New CNA Gradu…
+- Original listing: https://www.adzuna.com/details/6009619491?utm_medium=api&utm_source=3fc05b79
+
+### [Certified Occupational Therapy Assistant (COTA) – PRN — Rose City Nursing and Rehab (Meadia Heights)](https://jobzone.pages.dev/job/meadia-heights-certified-occupational-therapy-assistant-cota-prn)
+- Other · Full-time · 121656.03 $/mo · On-site · source: Adzuna · posted today
+- Rose City Nursing and Rehab - Certified Occupational Therapy Assistant (COTA) – PRN Rose City Nursing and Rehab | Lancaster, PA Position Type: PRN (As Needed) Rose City Nursing and Rehab is seeking a dedicated and compassionate Certified Occupational Therapy Assistant (COTA) to join our rehabilitation team on a PRN basis. This flexible opportunity is ideal for a skilled clinician who is passionate about helping residents improve their independence, function, and quality of life while delivering…
+- Original listing: https://www.adzuna.com/details/6009619395?utm_medium=api&utm_source=3fc05b79
+
+### [Assistant Nurse Manager- Correctional Medicine Nights — MetroHealth (Sheffield)](https://jobzone.pages.dev/job/sheffield-assistant-nurse-manager-correctional-medicine-nights)
+- Care · Full-time · 52238.94 $/mo · On-site · source: Adzuna · posted today
+- Job Description Location: County Correctional Biweekly Hours: 80.00 Shift: 7p-7:30a, 8- hour shifts only, variable start time \n The MetroHealth System is redefining health care by going beyond medical treatment to improve the foundations of community health and well-being: affordable housing, a cleaner environment, economic opportunity and access to fresh food, convenient transportation, legal help and other services. The system strives to become as good at preventing disease as it is at treat…
+- Original listing: https://www.adzuna.com/land/ad/6009619442?se=bDE2yd368RGjks5RnmX__g&utm_medium=api&utm_source=3fc05b79&v=EBC24D12CAE9D13BDDFD0675E55327E686796EEB
+
+### [Registered Nurse- Ortho/Spine Physical Rehab 6N OBC — MetroHealth (Kirtland)](https://jobzone.pages.dev/job/kirtland-registered-nurse-ortho-spine-physical-rehab-6n-obc)
+- Care · Full-time · 69168.08 $/mo · On-site · source: Adzuna · posted today
+- Job Description Location: MetroHealth Rehabilitation Institute- Old Brooklyn \n \n Bi-weekly Hours: 72.00 \n \n Shift: 7p-7a; rotating weekends, rotating holidays \n \n Up to $10,000 sign on bonus for RNs with qualifying experience \n \n \n $5,000 sign on bonus for New Grad RNs\n \n \nFor nearly two centuries, MetroHealth's mission has been focused on delivering high-quality patient-centered care to all communities in Northeast Ohio. Today, The MetroHealth Rehabilitation Institute is at the for…
+- Original listing: https://www.adzuna.com/land/ad/6009619405?se=bDE2yd368RGjks5RnmX__g&utm_medium=api&utm_source=3fc05b79&v=E640F81738FC326C0E4CA81DB70807643B1FB760
+
+### [Physical Therapy Assistant San Antonio TX — Continuum Rehab Group (Windcrest)](https://jobzone.pages.dev/job/windcrest-physical-therapy-assistant-san-antonio-tx)
+- Care · Full-time · 70720–81120 $/mo · On-site · source: Adzuna · posted today
+- Continuum Rehab Group - Continuum Rehab Group is seeking a Physical Therapy Assistant to join our in-house therapy team serving Skilled Nursing/Long Term Care Facilities in San Antonio, TX. At Continuum Rehab Group, you'll find more than a job—you'll find a team that values compassion, integrity, professional growth, and the difference you make every day. We're committed to creating a supportive, family-like culture where clinicians can thrive while making a meaningful impact in the lives of th…
+- Original listing: https://www.adzuna.com/details/6009619415?utm_medium=api&utm_source=3fc05b79
+
+### [Med Tech — Bay Breeze Rehabilitation (Gulf Breeze)](https://jobzone.pages.dev/job/gulf-breeze-med-tech)
+- Care · Full-time · 39143.34 $/mo · On-site · source: Adzuna · posted today
+- Bay Breeze Rehabilitation - CMA - Certified Medication Aide Top pay and benefits! Who we are As a faith-based organization, our mission is simple but powerful: to care for the caregiver so they can in turn care for our residents. We offer top pay and benefits in a positive work environment. The Opportunity We are seeking a dedicated and compassionate Certified Medication Aide (CMA) to join our team. What You Will Do Provide direct patient care under the supervision of a Registered Nurse or Lice…
+- Original listing: https://www.adzuna.com/details/6009619316?utm_medium=api&utm_source=3fc05b79
+
+### [Hospice RN Case Manager — Cherish Hospice (Warsaw)](https://jobzone.pages.dev/job/warsaw-hospice-rn-case-manager)
+- Care · Full-time · 40407.72 $/mo · On-site · source: Adzuna · posted today
+- Cherish Hospice - Join Our Mission: From Curing to Caring Registered Nurse (RN) Case Manager | Northern Indiana Why Choose Cherish Hospice: Comprehensive health, dental, and vision insurance 401(k) retirement plan for your future Flexible scheduling that honors work-life balance (Monday-Friday, weekends as needed) Generous paid time off and full mileage reimbursement Work environment focused on employee care and compliance excellence Where Care Always Matters At Cherish Hospice , care always ma…
+- Original listing: https://www.adzuna.com/details/6009619337?utm_medium=api&utm_source=3fc05b79
+
+### [RN Assistant Director of Nursing (ADON) / MDS Coordinator — Prestige Care Center of Nebraska City (Nebraska City)](https://jobzone.pages.dev/job/nebraska-city-rn-assistant-director-of-nursing-adon-mds-coordinator)
+- Care · Full-time · 85615.05 $/mo · On-site · source: Adzuna · posted today
+- Prestige Care Center of Nebraska City - Registered Nurse (RN) Assistant Director of Nursing (ADON) / MDS Coordinator Prestige Care Center of Nebraska City – Nebraska City, NE Are you an experienced Registered Nurse (RN) with a passion for clinical leadership, resident care, and regulatory compliance? Prestige Care Center of Nebraska City is seeking a dedicated and knowledgeable RN Assistant Director of Nursing (ADON) / MDS Coordinator to join our skilled nursing and rehabilitation team. This du…
+- Original listing: https://www.adzuna.com/details/6009619342?utm_medium=api&utm_source=3fc05b79
+
+### [CNA 1st shift 6:45AM to 3:15PM — Arbor Lake Health & Rehab (Auburn)](https://jobzone.pages.dev/job/auburn-cna-1st-shift-6-45am-to-3-15pm)
+- Care · Full-time · 40533.51 $/mo · On-site · source: Adzuna · posted today
+- Arbor Lake Health & Rehab - Job Summary We are seeking a Certified Nursing Assistant (CNA) to provide respectful, hands-on support to patients across care settings. You will assist with daily activities, observe changes in condition, and communicate clearly with patients, families, and the care team. Consistent, attentive care helps patients maintain comfort, dignity, and safety while supporting informed care decisions. Responsibilities Assist with bathing, dressing, grooming, meals, mobility, …
+- Original listing: https://www.adzuna.com/details/6009619305?utm_medium=api&utm_source=3fc05b79
+
+### [Maintenance Assistant/Transportation Driver — Prestige Care Center of Nebraska City (Nebraska City)](https://jobzone.pages.dev/job/nebraska-city-maintenance-assistant-transportation-driver)
+- Care · Full-time · 33280–45760 $/mo · On-site · source: Adzuna · posted today
+- Prestige Care Center of Nebraska City - Maintenance Assistant/Transportation Driver Prestige Care Center of Nebraska City – Nebraska City, NE Full-Time Pay: $16–$22 per hour, based on experience Prestige Care Center of Nebraska City is seeking a dependable and motivated Maintenance Assistant/Transportation Driver to join our team! This position is responsible for assisting with the daily maintenance of the facility while providing safe and reliable transportation for our residents to medical ap…
+- Original listing: https://www.adzuna.com/details/6009619324?utm_medium=api&utm_source=3fc05b79
+
+### [Nursing Staffing and Scheduling Coordinator — Fulton Commons Care Center (East Meadow)](https://jobzone.pages.dev/job/east-meadow-nursing-staffing-and-scheduling-coordinator)
+- Care · Full-time · 66300 $/mo · On-site · source: Adzuna · posted today
+- Fulton Commons Care Center - Nursing Staffing and Scheduling Coordinator Fulton Commons Care Center | East Meadow, NY Salary: $66,300.00 annually Schedule: Full-Time | Monday - Friday 9a-5p About the Position Fulton Commons Care Center is seeking a highly organized and detail-oriented Nursing Staffing and Scheduling Coordinator to oversee nursing department scheduling and staffing coordination. Reporting directly to the Director of Nursing (DON), this individual will help ensure schedules are a…
+- Original listing: https://www.adzuna.com/details/6009619348?utm_medium=api&utm_source=3fc05b79
+
+### [Assistant Director of Nursing (ADON) — Aspen Hills/ Buttonwood (Pemberton)](https://jobzone.pages.dev/job/pemberton-assistant-director-of-nursing-adon)
+- Care · Full-time · 100000–110000 $/mo · On-site · source: Adzuna · posted today
+- Aspen Hills/ Buttonwood - Aspen Hills Healthcare & Rehabilitation in Pemberton NJ is seeking an Assistant Director of Nursing (ADON) to join our team of professionals. Qualifications: Current RN New Jersey license required. Long-term care experience preferred. Nursing supervisory experience preferred. Strong leadership and communication skills. Knowledge of nursing home regulations and clinical standards. We are looking for an experienced and motivated Assistant Director of Nursing (ADON) to jo…
+- Original listing: https://www.adzuna.com/details/6009619357?utm_medium=api&utm_source=3fc05b79
+
+### [Hospice LPN — Cherish Hospice (Warsaw)](https://jobzone.pages.dev/job/warsaw-hospice-lpn)
+- Care · Full-time · 58614.02 $/mo · On-site · source: Adzuna · posted today
+- Cherish Hospice - Join Our Mission: From Curing to Caring Licensed Practical Nurse (LPN) | Northern Indiana Why Choose Cherish Hospice • Comprehensive health, dental, and vision insurance • 401(k) retirement plan for your future • Flexible scheduling that honors work-life balance (Monday–Friday) • Generous paid time off and full mileage reimbursement • Work environment focused on employee care and compliance excellence Where Care Always Matters At Cherish Hospice, care always matters. We focus …
+- Original listing: https://www.adzuna.com/details/6009619289?utm_medium=api&utm_source=3fc05b79
+
+### [Wound Nurse — Emerald Nursing & Rehab Lancaster (State House)](https://jobzone.pages.dev/job/state-house-wound-nurse)
+- Care · Part-time · 66838.72 $/mo · On-site · source: Adzuna · posted today
+- Emerald Nursing & Rehab Lancaster - Wound Care Nurse RN Job Title : Wound Care Nurse RN Location: Lincoln, NE Department: Nursing Reports to: Nurse Manager/DON Position Type: Part Time, 8am-4:30pm, Monday, Wednesday and Fridays Job Summary: We are seeking a compassionate and skilled Wound Care Nurse to join our dedicated team at Emerald Nursing & Rehab Lancaster . The Wound Care Nurse will play a critical role in assessing, planning, and implementing comprehensive wound care for our residents. …
+- Original listing: https://www.adzuna.com/details/6009619352?utm_medium=api&utm_source=3fc05b79
+
+### [Physical Therapist Assistant (PTA) – PRN — Premier at Perry Village (New Bloomfield)](https://jobzone.pages.dev/job/new-bloomfield-physical-therapist-assistant-pta-prn)
+- Care · Full-time · 68404.18 $/mo · On-site · source: Adzuna · posted today
+- Premier at Perry Village - Physical Therapist Assistant (PTA) – PRN Premier at Perry Village | New Bloomfield, PA Position Type: PRN (As Needed) Premier at Perry Village is seeking a dedicated and compassionate Physical Therapist Assistant (PTA) to join our rehabilitation team on a PRN basis. This flexible opportunity is ideal for a skilled clinician who is passionate about helping residents regain strength, mobility, and independence while delivering exceptional care in a skilled nursing and r…
+- Original listing: https://www.adzuna.com/details/6009619233?utm_medium=api&utm_source=3fc05b79
+
+### [Housekeeping/Laundry Aide — Prestige Care of Fairfield (Fairfield)](https://jobzone.pages.dev/job/fairfield-housekeeping-laundry-aide)
+- Care · Part-time · 27040–45760 $/mo · On-site · source: Adzuna · posted today
+- Prestige Care of Fairfield - Housekeeping/Laundry Aide Prestige Care Center of Fairfield – Fairfield, IA $13–$22 per hour, Part-Time Prestige Care Center of Fairfield is seeking a dependable and detail-oriented Housekeeping/Laundry Aide to join our team! The ideal candidate takes pride in maintaining a clean, safe, and comfortable environment for our residents, staff, and visitors. Housekeeping/Laundry Aide Responsibilities: Clean and sanitize resident rooms, bathrooms, common areas, offices, a…
+- Original listing: https://www.adzuna.com/details/6009619225?utm_medium=api&utm_source=3fc05b79
+
+### [LPN/RN MDS Coordinator — The Palace Healthcare and Rehabilitation Center (Red Boiling Springs)](https://jobzone.pages.dev/job/red-boiling-springs-lpn-rn-mds-coordinator)
+- Care · Full-time · 61778.76 $/mo · On-site · source: Adzuna · posted today
+- The Palace Healthcare and Rehabilitation Center - The Palace Healthcare and Rehabilitation is seeking an LPN or RN for our MDS Coordinator position! This position is on-site. We’re seeking an MDS Coordinator to join our incredibly supportive and dedicated team! Here at The Palace, we truly value our staff and are committed to helping each individual succeed and grow in their career. Our collaborative team environment is built on mutual respect, care, and a shared mission to create a positive, n…
+- Original listing: https://www.adzuna.com/details/6009619196?utm_medium=api&utm_source=3fc05b79
+
+### [LPN/RN Unit Manager Assisted Living — Elwood Health and Living (Elwood)](https://jobzone.pages.dev/job/elwood-lpn-rn-unit-manager-assisted-living)
+- Care · Full-time · 48718.02 $/mo · On-site · source: Adzuna · posted today
+- Elwood Health and Living - ASSISTED LIVING UNIT MANAGER Elwood Health & Living, Elwood, IN • Full-Time • Reports to Director of Nursing Ready to lead a team and truly get to know your residents? Join Elwood Health & Living in Elwood, IN, a Sterling Healthcare community offering short-term rehabilitation, skilled nursing, long-term care, and assisted living. As our Assisted Living Unit Manager, you'll lead care and daily operations for the unit and serve as residents' primary clinical point of c…
+- Original listing: https://www.adzuna.com/details/6009619215?utm_medium=api&utm_source=3fc05b79
+
+### [Unit Manager RN/LPN — Aviata at Tallahassee (Tallahassee)](https://jobzone.pages.dev/job/tallahassee-unit-manager-rn-lpn)
+- Other · Full-time · 133211.34 $/mo · On-site · source: Adzuna · posted today
+- Aviata at Tallahassee - Unit Manager (RN or LPN) Aviata at Tallahassee Address: 3101 Ginger Dr, Tallahassee, FL 32308 Aviata at Tallahassee is searching for a Unit Manager to join our community that is patient & family focused, team builder, and excited about the opportunity to assist in building a culture. If you are a Unit Manager that is team-oriented, driven, and excited about the opportunity to build a culture, then we have the perfect opportunity for you! Benefits Pay rate: Competitive pa…
+- Original listing: https://www.adzuna.com/details/6009619165?utm_medium=api&utm_source=3fc05b79
+
+### [RN Nurse Educator — Perimeter Rehabilitation Suites by Harborview (Tuxedo)](https://jobzone.pages.dev/job/tuxedo-rn-nurse-educator)
+- Care · Full-time · 25607.35 $/mo · On-site · source: Adzuna · posted today
+- Perimeter Rehabilitation Suites by Harborview - RN/LPN Staff Development Coordinator Top Pay and Benefits Who we are As a faith-based organization, our mission is simple but powerful: to care for the caregiver so they can in turn care for our residents. We offer top pay and benefits in a positive work environment. The Opportunity We are seeking a dedicated and skilled RN/LPN Staff Development Coordinator to lead education and training efforts within our facility. In this critical role, you will…
+- Original listing: https://www.adzuna.com/details/6009619246?utm_medium=api&utm_source=3fc05b79
+
+### [Medical Records, LPN — Wellington Parc Nursing and Rehabilitation (Philpot)](https://jobzone.pages.dev/job/philpot-medical-records-lpn)
+- Care · Full-time · 63590.59 $/mo · On-site · source: Adzuna · posted today
+- Wellington Parc Nursing and Rehabilitation - Medical Records, LPN Wellington Parc Nursing & Rehab is looking for a Medical Records LPN to join our team's mission and believe in our core values! Our mission: Through the hearts of our Care Team Members, we provide excellent healthcare to those we serve. Our Core Values L - Listening E - Empathy A - Accountability D - Decisiveness This is how we create a culture to LEAD with Love. Position Overview: The Medical Records Coordinator creates and main…
+- Original listing: https://www.adzuna.com/details/6009619189?utm_medium=api&utm_source=3fc05b79
+
+### [License Practical Nurse — Westgate Health & Rehab (Haverhill)](https://jobzone.pages.dev/job/haverhill-license-practical-nurse)
+- Care · Full-time · 61026.3 $/mo · On-site · source: Adzuna · posted today
+- Westgate Health & Rehab - OVERVIEW: Responsible for the overall operation and optimal quality of care for the residents on the assigned unit. Follows all health, sanitary and infection control policies and maintains established standards of practice set forth by the facility's administration and the Nursing Policies and Procedures. As an LPN you will be responsible for providing residents assistance with ADLs and in the administration of their medications while overseeing staff. Adhering to the…
+- Original listing: https://www.adzuna.com/details/6009619232?utm_medium=api&utm_source=3fc05b79
+
+### [Travel CNA for North Dakota (Housing Provided) — Delta Staffing LTC (Bismarck)](https://jobzone.pages.dev/job/bismarck-travel-cna-for-north-dakota-housing-provided)
+- Care · Full-time · 43680–49920 $/mo · On-site · source: Adzuna · posted today
+- Delta Staffing LTC - Travel CNA for North Dakota (Housing walking distance) Company: Delta Staffing LTC, a leading provider of healthcare staffing solutions Location: Minot, North Dakota Job Type: Full-time, 13-week contract Job Summary: Delta Staffing LTC is seeking a dedicated and compassionate Travel CNA to join our team in North Dakota. As a Travel CNA, you will have the opportunity to work in a variety of nursing home facilities and long-term care centers, providing high-quality patient ca…
+- Original listing: https://www.adzuna.com/details/6009619237?utm_medium=api&utm_source=3fc05b79
+
+### [Travel LPN (Free Housing) — Delta Staffing LTC (US)](https://jobzone.pages.dev/job/us-travel-lpn-free-housing)
+- Care · Full-time · 76960–83200 $/mo · On-site · source: Adzuna · posted today
+- Delta Staffing LTC - Travel LPN (Housing Provided) - Wisconsin | Full Time Job Summary: We are seeking a dedicated and compassionate Travel LPN to join our team at a skilled nursing facility in Wisconsin. As a Travel LPN with Delta Staffing, you will have the opportunity to work in a dynamic healthcare environment while enjoying free on-site housing and competitive pay. Our client is seeking a licensed professional nurse who is eager to make a positive impact on the lives of their patients. Res…
+- Original listing: https://www.adzuna.com/details/6009619257?utm_medium=api&utm_source=3fc05b79
+
+### [Director of Nursing (DON) — River Grove Health and Rehabilitation (Loudon)](https://jobzone.pages.dev/job/loudon-director-of-nursing-don)
+- Care · Full-time · 110104.61 $/mo · On-site · source: Adzuna · posted today
+- River Grove Health and Rehabilitation - River Grove Health and Rehabilitation is seeking a Director of Nursing! At River Grove, we believe exceptional resident care starts with an exceptional team. We take pride in creating a supportive, collaborative environment where employees feel valued, appreciated, and empowered to do their best work every day. Our team brings passion and heart to everything they do, creating a place where both residents and staff can thrive. If you're an RN looking for a…
+- Original listing: https://www.adzuna.com/details/6009619161?utm_medium=api&utm_source=3fc05b79
+
+### [CNA Certified Nursing Assistant — The Estates of Spanish Lake (Moline Acres)](https://jobzone.pages.dev/job/moline-acres-cna-certified-nursing-assistant)
+- Care · Part-time · 34320–41600 $/mo · On-site · source: Adzuna · posted today
+- The Estates of Spanish Lake - Now Hiring Certified Nursing Assistant (CNA)! UP to $20 an hour based on experience & shift Full-time & Part-time positions available! Shift differential: $2 shift diff for nights and weekends Day & Night shifts available PTO Health/Dental/Vision Insurance Supportive Leadership Weekly Staff Appreciation The Estates of Perryville is a Skilled Nursing Facility with a focus on Behavioral Health Care looking for Certified Nursing Assistants (CNAs) to provide excellent …
+- Original listing: https://www.adzuna.com/details/6009619112?utm_medium=api&utm_source=3fc05b79
+
+### [Licensed Practical Nurse (LPN) – Long-Term Care LTC | All Shifts | Fishkill, NY — White Glove Placement New York (Fishkill)](https://jobzone.pages.dev/job/fishkill-licensed-practical-nurse-lpn-long-term-care-ltc-all-shifts-fishkill-ny)
+- Care · Part-time · 70720 $/mo · On-site · source: Adzuna · posted today
+- White Glove Placement New York - Looking for your next nursing opportunity? Join a dedicated care team with this exciting LPN assignment in Fishkill, NY! This opportunity offers full-time and part-time scheduling across all shifts, providing flexibility while delivering essential nursing care to residents in multiple residential homes. Assignment Details Profession: Licensed Practical Nurse (LPN) Specialty: Long-Term Care (LTC) Location: Fishkill, NY Shift: All Shifts Available Schedule: Full-T…
+- Original listing: https://www.adzuna.com/details/6009619104?utm_medium=api&utm_source=3fc05b79
+
+### [RN Supervisor — Autumn Care of Nash (Nashville)](https://jobzone.pages.dev/job/nashville-rn-supervisor)
+- Care · Full-time · 72118.35 $/mo · On-site · source: Adzuna · posted today
+- Autumn Care of Nash - Are you a compassionate Registered Nurse looking to make a real difference? Join our dedicated team in a skilled nursing facility where every day is an opportunity to provide comfort, dignity and exceptional care to those who need it most. We’ve been recognized by Newsweek and Plant-A Insights Group as one of America’s Most Admired Workplaces for 2026! As an employee recently said, “I feel I have a lot of support. I feel like part of the team.” Advantages: Flexible Pay Opt…
+- Original listing: https://www.adzuna.com/details/6009619135?utm_medium=api&utm_source=3fc05b79
+
+### [Team Lead Position RN or LPN — Lafayette Center (Franconia)](https://jobzone.pages.dev/job/franconia-team-lead-position-rn-or-lpn)
+- Care · Full-time · 77643.63 $/mo · On-site · source: Adzuna · posted today
+- Lafayette Center - Magnolia Centers - Team Lead Position RN or LPN Are you a dedicated and compassionate nurse looking for a new challenge? Do you have a passion for leading and mentoring others? We are seeking a highly skilled Team Lead Position RN or LPN to join our team at Lafayette Center - Magnolia Centers! About the Role: As a Team Lead Position RN or LPN, you will play a crucial role in our facility's daily operations. You will be responsible for leading and mentoring a team of nurses, p…
+- Original listing: https://www.adzuna.com/details/6009619130?utm_medium=api&utm_source=3fc05b79
+
+### [Caregiver for Veterans — Upscale Home Care (Payson)](https://jobzone.pages.dev/job/payson-caregiver-for-veterans)
+- Care · Full-time · 35360–38480 $/mo · On-site · source: Adzuna · posted today
+- Upscale Home Care - Caregiver for Veterans Payson, AZ Job Summary: Upscale Home Care is seeking a compassionate and dedicated Caregiver for Veterans to join our team in Payson, AZ. As a Caregiver , you will provide high-quality care to our veterans, enabling them to thrive in the comfort of their own homes. If you share our passion for empowering seniors and are committed to delivering exceptional care, we encourage you to apply for this rewarding opportunity. Responsibilities: • Provide compas…
+- Original listing: https://www.adzuna.com/details/6009619080?utm_medium=api&utm_source=3fc05b79
+
+### [Grundreiniger (w/m/d) in Berlin — degewo Gebäudeservice GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-grundreiniger-w-m-d-in-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Grundreiniger (w/m/d) in Berlin — degewo Gebäudeservice GmbH, Berlin. Beruf: Gebäudereiniger/in. Full-time in Berlin. Einstieg: 2026-11-30. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004089490-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004089490-S
+
+### [SCHLOSSER/IN (M/W/D) in Vollzeit für Berlin — HandsNOW Personalservice UG (haftungsbeschränkt) (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-schlosser-in-m-w-d-in-vollzeit-fuer-berlin)
+- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- SCHLOSSER/IN (M/W/D) in Vollzeit für Berlin — HandsNOW Personalservice UG (haftungsbeschränkt), Berlin. Beruf: Betriebsschlosser/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208882460-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208882460-S
+
+### [Reinigungskraft (m/w/d) 12589 Berlin — RUWE GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-reinigungskraft-m-w-d-12589-berlin)
+- Cleaning · Part-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Reinigungskraft (m/w/d) 12589 Berlin — RUWE GmbH, Berlin. Beruf: Gebäudereiniger/in. Part-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004173353-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004173353-S
+
+### [Reinigungskraft m/w/d - Berlin-Treptow — Götz-Gebäudemanagement Nord GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-reinigungskraft-m-w-d-berlin-treptow)
+- Cleaning · Part-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Reinigungskraft m/w/d - Berlin-Treptow — Götz-Gebäudemanagement Nord GmbH, Berlin. Beruf: Helfer/in - Reinigung. Part-time in Berlin. Einstieg: 2026-12-18. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004180409-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004180409-S
+
+### [Löter (m/w/d) in Berlin — H 2 Personalmanagement GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-loeter-m-w-d-in-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Löter (m/w/d) in Berlin — H 2 Personalmanagement GmbH, Berlin. Beruf: Löter/in. Full-time in Berlin. Einstieg: 2026-12-10. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 14751-272A1188-S).
+- Original listing: https://bewerbung.jobs/463914a6-faed-41cc-a85d-42cd8cb09412?source=00119ac8-3a27-4400-916b-5fea8eefc2a6
+
+### [Kaufmännischer Sachbearbeiter - Berlin (m/w/d) — Vonovia Recruiting DE (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-kaufmaennischer-sachbearbeiter-berlin-m-w-d)
+- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Kaufmännischer Sachbearbeiter - Berlin (m/w/d) — Vonovia Recruiting DE, Berlin. Beruf: Logistiker/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-c6f9bd56-8a77-4e77--S).
+- Original listing: https://www.heyjobs.co/de-de/jobs/c6f9bd56-8a77-4e77-a4de-3491bd518734?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse
+
+### [Aushilfe als Hauswart in Berlin (w/m/d) — Unternehmensgruppe Sahle Wohnen (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-aushilfe-als-hauswart-in-berlin-w-m-d)
+- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Aushilfe als Hauswart in Berlin (w/m/d) — Unternehmensgruppe Sahle Wohnen, Berlin. Beruf: Busfahrer/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-eb381459-f59b-4488--S).
+- Original listing: https://www.heyjobs.co/de-de/jobs/eb381459-f59b-4488-95bc-50332625feb5?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse
+
+### [Elektroniker m/w/d in Berlin — Randstad Deutschland GmbH & Co KG Berlin Lichtenberg (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-elektroniker-m-w-d-in-berlin)
+- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Elektroniker m/w/d in Berlin — Randstad Deutschland GmbH & Co KG Berlin Lichtenberg, Berlin. Beruf: Elektroniker/in - Betriebstechnik. Full-time in Berlin. Einstieg: 2027-01-01. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1207440690-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207440690-S
+
+### [Fahrausweisprüfer / Fahrkartenkontrolleur (m/w/d) in Berlin — KÖTTER SE & Co. KG Security - NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-fahrausweispruefer-fahrkartenkontrolleur-m-w-d-in-berlin)
+- Security · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Fahrausweisprüfer / Fahrkartenkontrolleur (m/w/d) in Berlin — KÖTTER SE & Co. KG Security - NL Berlin, Berlin. Beruf: Sicherheitsmitarbeiter/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12957-AA-294700-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/12957-AA-294700-S
+
+### [LÜFTUNGSMONTEUR/IN (M/W/D) in Vollzeit für Berlin — HandsNOW Personalservice UG (haftungsbeschränkt) (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-lueftungsmonteur-in-m-w-d-in-vollzeit-fuer-berlin)
+- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- LÜFTUNGSMONTEUR/IN (M/W/D) in Vollzeit für Berlin — HandsNOW Personalservice UG (haftungsbeschränkt), Berlin. Beruf: Zentralheizungs- und Lüftungsbauer/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1209079142-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209079142-S
+
+### [Industriemechaniker (m/w/d) – Instandhaltung in Berlin — IMS Personal GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-industriemechaniker-m-w-d-instandhaltung-in-berlin)
+- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Industriemechaniker (m/w/d) – Instandhaltung in Berlin — IMS Personal GmbH, Berlin. Beruf: Industriemechaniker/in. Full-time in Berlin. Einstieg: 2026-12-16. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004165221-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004165221-S
+
+### [Erzieher (m/w/d) Springerteam Berlin — Volkssolidarität Berlin e.V. (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-erzieher-m-w-d-springerteam-berlin)
+- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Erzieher (m/w/d) Springerteam Berlin — Volkssolidarität Berlin e.V., Berlin. Beruf: Erzieher/in. Full-time in Berlin. Einstieg: 2027-01-11. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004139533-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004139533-S
+
+### [Hausmeister (w/m/d) Berlin — Apleona Group (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-hausmeister-w-m-d-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Hausmeister (w/m/d) Berlin — Apleona Group, Berlin. Beruf: Hausmeister/in. Full-time in Berlin. Einstieg: 2026-12-07. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-55e9a31b-9522-4ad4--S).
+- Original listing: https://www.heyjobs.co/de-de/jobs/55e9a31b-9522-4ad4-9a2c-9720805484fc?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse
+
+### [Pflegefachkraft (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-pflegefachkraft-m-w-d-in-berlin)
+- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Pflegefachkraft (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Gesundheits- und Krankenpfleger/in. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208104800-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208104800-S
+
+### [Filialleitung (m/w/d) - Großraum Berlin — dennree GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-filialleitung-m-w-d-grossraum-berlin)
+- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Filialleitung (m/w/d) - Großraum Berlin — dennree GmbH, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-1rd5oxkxze0-S).
+- Original listing: https://jobs4us.de/jobad/filialleitung-grossraum-berlin_1rd5oxkxze0
+
+### [Marktleitung (m/w/d) - Berlin-Bizetstraße — dennree GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-marktleitung-m-w-d-berlin-bizetstrasse)
+- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Marktleitung (m/w/d) - Berlin-Bizetstraße — dennree GmbH, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-29pa6oe0fik-S).
+- Original listing: https://jobs4us.de/jobad/marktleitung-berlinbizetstrasse_29pa6oe0fik
+
+### [Filialleiter (m/w/d) Berlin — TJX Deutschland Ltd. & Co. KG (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-filialleiter-m-w-d-berlin)
+- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Filialleiter (m/w/d) Berlin — TJX Deutschland Ltd. & Co. KG, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-10. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004137891-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004137891-S
+
+### [Reinigungskraft (m/w/d) 10117 Berlin — RUWE GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-reinigungskraft-m-w-d-10117-berlin)
+- Cleaning · Part-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Reinigungskraft (m/w/d) 10117 Berlin — RUWE GmbH, Berlin. Beruf: Gebäudereiniger/in. Part-time in Berlin. Einstieg: 2027-01-15. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 16871-0069012471-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/16871-0069012471-S
+
+### [Reinigungskraft (m/w/d) 13053 Berlin — RUWE GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-reinigungskraft-m-w-d-13053-berlin)
+- Cleaning · Part-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Reinigungskraft (m/w/d) 13053 Berlin — RUWE GmbH, Berlin. Beruf: Gebäudereiniger/in. Part-time in Berlin. Einstieg: 2027-01-15. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004173421-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004173421-S
+
+### [Verkäufer (m/w/d) Berlin Friedrichstraße — Unternehmensgruppe Dr. Eckert GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-verkaeufer-m-w-d-berlin-friedrichstrasse)
+- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Verkäufer (m/w/d) Berlin Friedrichstraße — Unternehmensgruppe Dr. Eckert GmbH, Berlin. Beruf: Verkäufer/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-1jn54b27fhw-S).
+- Original listing: https://jobs4us.de/jobad/verkaeufer-berlin-friedrichstrasse_1jn54b27fhw
+
+### [Verkäufer (m/w/d) Berlin Baumschulenweg — Unternehmensgruppe Dr. Eckert GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-verkaeufer-m-w-d-berlin-baumschulenweg)
+- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Verkäufer (m/w/d) Berlin Baumschulenweg — Unternehmensgruppe Dr. Eckert GmbH, Berlin. Beruf: Verkäufer/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-neoiydd007-S).
+- Original listing: https://jobs4us.de/jobad/verkaeufer-berlin-baumschulenweg_neoiydd007
+
+### [Housekeeping Assistant (m/w/d) in Berlin — Estrel Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-housekeeping-assistant-m-w-d-in-berlin)
+- Cleaning · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Housekeeping Assistant (m/w/d) in Berlin — Estrel Berlin, Berlin. Beruf: Helfer/in - Hotel. Full-time in Berlin. Einstieg: 2026-12-15. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12518-0URZC2-K90-S).
+- Original listing: https://www.hogapage.de/jobs/mitarbeiter-housekeeping-in-berlin/0URZC2-K90/?hp_source=api-arbeitsamt&utm_medium=API&utm_source=arbeitsamt
+
+### [Geländebetreuungsarbeiterin / Geländebetreuungsarbeiter (m/w/d), Berlin — Bundeswehr Standort (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-gelaendebetreuungsarbeiterin-gelaendebetreuungsarbeiter-m-w-d-berlin)
+- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Geländebetreuungsarbeiterin / Geländebetreuungsarbeiter (m/w/d), Berlin — Bundeswehr Standort, Berlin. Beruf: Fahrer/in - Personenbeförderung. Full-time in Berlin. Einstieg: 2027-03-01. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 13270-2026-00010292-1-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/13270-2026-00010292-1-S
+
+### [Filialleiter (m/w/d) Berlin — Unternehmensgruppe Dr. Eckert GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-filialleiter-m-w-d-berlin-2)
+- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Filialleiter (m/w/d) Berlin — Unternehmensgruppe Dr. Eckert GmbH, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-ye0kecz5va-S).
+- Original listing: https://jobs4us.de/jobad/filialleiter-berlin_ye0kecz5va
+
+### [Vertragsmanager (m/w/d), Berlin — Implenia Deutschland (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-vertragsmanager-m-w-d-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Vertragsmanager (m/w/d), Berlin — Implenia Deutschland, Berlin. Beruf: Controller/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehaltsangabe: JAHRESGEHALT. Quelle: Bundesagentur für Arbeit (Ref. 19192-250729-51589583-S).
+- Original listing: https://baugpt.com/jobs/vertragsmanager-m-w-d-berlin-4lxz5jqs-alt?utm_source=agenturfuerarbeit&utm_medium=jobboard&utm_campaign=afa_jobs_xml
+
+### [Filialleiter (m/w/d) Berlin — Eckert (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-filialleiter-m-w-d-berlin-3)
+- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Filialleiter (m/w/d) Berlin — Eckert, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-8ede1eff-de51-4403--S).
+- Original listing: https://www.heyjobs.co/de-de/jobs/8ede1eff-de51-4403-8831-00e4597f8dae?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse
+
+### [Ergotherapeut (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-ergotherapeut-m-w-d-in-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Ergotherapeut (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Ergotherapeut/in. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208115364-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208115364-S
+
+### [Physiotherapeut (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-physiotherapeut-m-w-d-in-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Physiotherapeut (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Physiotherapeut/in. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208122580-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208122580-S
+
+### [Lüftungsmonteur (m/w/d) für Berlin — OPPM GmbH Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-lueftungsmonteur-m-w-d-fuer-berlin)
+- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Lüftungsmonteur (m/w/d) für Berlin — OPPM GmbH Berlin, Berlin. Beruf: Zentralheizungs- und Lüftungsbauer/in. Full-time in Berlin. Einstieg: 2026-10-13. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1003845504-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003845504-S
+
+### [Bautischler (m/w/d) Berlin — Stewe Personalservice GmbH & Co. KG - Niederlassung Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-bautischler-m-w-d-berlin)
+- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Bautischler (m/w/d) Berlin — Stewe Personalservice GmbH & Co. KG - Niederlassung Berlin, Berlin. Beruf: Tischler/in. Full-time in Berlin. Einstieg: 2026-12-01. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 14751-11A31607-S).
+- Original listing: https://bewerbung.jobs/bc6b89d2-3dcb-4a31-8ee9-b953b2507b21?source=00119ac8-3a27-4400-916b-5fea8eefc2a6
+
+### [Tischler (m/w/d) Berlin — Stewe Personalservice GmbH & Co. KG - Niederlassung Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-tischler-m-w-d-berlin)
+- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Tischler (m/w/d) Berlin — Stewe Personalservice GmbH & Co. KG - Niederlassung Berlin, Berlin. Beruf: Tischler/in. Full-time in Berlin. Einstieg: 2026-12-01. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 14751-11A31237-S).
+- Original listing: https://bewerbung.jobs/df6c20af-0f82-42f6-b769-f5cab6dc439d?source=00119ac8-3a27-4400-916b-5fea8eefc2a6
+
+### [Domainspezialist (w/m/d) - Berlin — Bundespolizeipräsidium (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-domainspezialist-w-m-d-berlin)
+- Tech · Full-time · Negotiable · Remote · source: Arbeitsagentur · posted today
+- Domainspezialist (w/m/d) - Berlin — Bundespolizeipräsidium, Berlin. Beruf: Informatiker/in. Full-time in Berlin. Einstieg: 2027-03-01. Gehaltsangabe: JAHRESGEHALT. Remote-Option möglich. Quelle: Bundesagentur für Arbeit (Ref. 16729-2026-856-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/16729-2026-856-S
+
+### [Lagermitarbeiter (m/w/d) im Möbellager, Berlin — rentitNOW GmbH - Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-lagermitarbeiter-m-w-d-im-moebellager-berlin)
+- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Lagermitarbeiter (m/w/d) im Möbellager, Berlin — rentitNOW GmbH - Berlin, Berlin. Beruf: Lager- und Transportarbeiter/in. Full-time in Berlin. Einstieg: 2026-12-14. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12811-2397725-S).
+- Original listing: https://www.finest-jobs.com/stellenanzeige/Lagermitarbeiter-D-Im-Moebellager-1338069?cp=BA
+
+### [Fahrer (m/w/d) in Berlin — REWE Group (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-fahrer-m-w-d-in-berlin)
+- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Fahrer (m/w/d) in Berlin — REWE Group, Berlin. Beruf: Auslieferungsfahrer/in (nicht Verkaufsfahrer/in). Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12608-1476614-62674-1-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1476614-62674-1-S
+
+### [Buchhalter (m/w/d), Berlin — PKF Fasselt Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-buchhalter-m-w-d-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Buchhalter (m/w/d), Berlin — PKF Fasselt Berlin, Berlin. Beruf: Buchhalter/in. Full-time in Berlin. Einstieg: 2026-11-24. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12811-2291082-S).
+- Original listing: https://www.finest-jobs.com/stellenanzeige/Buchhalter-D-681792?cp=BA
+
+### [Steuerberater (m/w/d), Berlin — PKF Fasselt Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-steuerberater-m-w-d-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Steuerberater (m/w/d), Berlin — PKF Fasselt Berlin, Berlin. Beruf: Steuerberater/in. Full-time in Berlin. Einstieg: 2026-11-24. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12811-2291080-S).
+- Original listing: https://www.finest-jobs.com/stellenanzeige/Steuerberater-D-646225?cp=BA
+
+### [Altenpfleger (m/w/d) in Berlin — Unique Personalservice GmbH NL Berlin Mitte (O) (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-altenpfleger-m-w-d-in-berlin)
+- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Altenpfleger (m/w/d) in Berlin — Unique Personalservice GmbH NL Berlin Mitte (O), Berlin. Beruf: Altenpfleger/in. Full-time in Berlin. Einstieg: 2026-10-04. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12913-2e110c93755ab925-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/12913-2e110c93755ab925-S
+
+### [Servicetechniker (m/w/d) --- Berlin — SECUSTAFF GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-servicetechniker-m-w-d-berlin)
+- Customer service · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Servicetechniker (m/w/d) --- Berlin — SECUSTAFF GmbH, Berlin. Beruf: First-Level-Supporter/in. Full-time in Berlin. Einstieg: 2026-12-16. Gehaltsangabe: JAHRESGEHALT. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004166345-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004166345-S
+
+### [Heilerziehungspfleger (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-heilerziehungspfleger-m-w-d-in-berlin)
+- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Heilerziehungspfleger (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Heilerziehungspfleger/in. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208113972-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208113972-S
+
+### [Tierpfleger\*in im Zoo Berlin (m/w/d) — Zoologischer Garten Berlin AG (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-tierpfleger-in-im-zoo-berlin-m-w-d)
+- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Tierpfleger\*in im Zoo Berlin (m/w/d) — Zoologischer Garten Berlin AG, Berlin. Beruf: Tierpfleger/in - Zoo. Full-time in Berlin. Einstieg: 2026-12-10. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208978666-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208978666-S
+
+### [Sterilisationsassistent (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-sterilisationsassistent-m-w-d-in-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Sterilisationsassistent (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Fachkraft - Medizinprodukteaufbereitung. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208122965-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208122965-S
+
+### [Personaleinsatzplaner (m/w/d) in Berlin — SECURITAS Holding GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-personaleinsatzplaner-m-w-d-in-berlin)
+- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Personaleinsatzplaner (m/w/d) in Berlin — SECURITAS Holding GmbH, Berlin. Beruf: Personaldisponent/in. Full-time in Berlin. Einstieg: 2027-01-01. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12734-989350368-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/12734-989350368-S
+
+### [Systemadministratorin/ Systemadministrator (w/m/d) - Berlin — Bundespolizeipräsidium (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-systemadministratorin-systemadministrator-w-m-d-berlin)
+- Tech · Full-time · Negotiable · Remote · source: Arbeitsagentur · posted today
+- Systemadministratorin/ Systemadministrator (w/m/d) - Berlin — Bundespolizeipräsidium, Berlin. Beruf: Informatiker/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehaltsangabe: JAHRESGEHALT. Remote-Option möglich. Quelle: Bundesagentur für Arbeit (Ref. 16729-2026-838-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/16729-2026-838-S
+
+### [Spüler (m/w/d), IntercityHotel Berlin Hauptbahnhof — IntercityHotel Berlin Hauptbahnhof (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-spueler-m-w-d-intercityhotel-berlin-hauptbahnhof)
+- Hospitality · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Spüler (m/w/d), IntercityHotel Berlin Hauptbahnhof — IntercityHotel Berlin Hauptbahnhof, Berlin. Beruf: Spuler/in - Textiltechnik. Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12811-2399589-S).
+- Original listing: https://www.finest-jobs.com/stellenanzeige/Spueler-D-1350582?cp=BA
+
+### [Sekteninfo Berlin (m/w/d) — Senatsverwaltung für Bildung, Jugend und Familie (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-sekteninfo-berlin-m-w-d)
+- Office · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
+- Sekteninfo Berlin (m/w/d) — Senatsverwaltung für Bildung, Jugend und Familie, Berlin. Beruf: Lehrkraft für besondere Aufgaben - Hochschulen. Full-time in Berlin. Einstieg: 2027-09-01. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14795-70592_126807-S).
+- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/14795-70592_126807-S
 
 ### [Immobilien- und Besichtigungsagent (m/w/d) — Edkon Immobilien GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-immobilien-und-besichtigungsagent-m-w-d)
 - Tech · Full-time · 21 €/h · On-site · source: jobmensa · posted today
@@ -831,7 +1541,7 @@ Generated 2026-12-18 · 423 live listings · 3 cities · 11 categories.
 - Sicherheitsmitarbeiter (m/w/d) Berlin div. Stellen — KÖTTER SE & Co. KG Security - NL Berlin, Berlin. Beruf: Sicherheitsmitarbeiter/in. Full-time in Berlin. Einstieg: 2026-12-09. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208933125-S).
 - Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208933125-S
 
-### [Buchhalter (m/w/d) Berlin — Scutum Group Germany GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-buchhalter-m-w-d-berlin)
+### [Buchhalter (m/w/d) Berlin — Scutum Group Germany GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-buchhalter-m-w-d-berlin-2)
 - Other · Full-time · Negotiable · Remote · source: Arbeitsagentur · posted today
 - Buchhalter (m/w/d) Berlin — Scutum Group Germany GmbH, Berlin. Beruf: Buchhalter/in. Full-time in Berlin. Einstieg: 2026-12-04. Gehalt: Verhandlungsbasis. Remote-Option möglich. Quelle: Bundesagentur für Arbeit (Ref. 10001-1003956353-S).
 - Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003956353-S
@@ -1101,11 +1811,6 @@ Generated 2026-12-18 · 423 live listings · 3 cities · 11 categories.
 - Servicekraft (w/m/d) Krankenhaus Berlin — Apleona Group, Berlin. Beruf: Helfer/in - Reinigung. Part-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-978eb59b-e4f4-4e76--S).
 - Original listing: https://www.heyjobs.co/de-de/jobs/978eb59b-e4f4-4e76-aec8-dfd511d1bc43?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse
 
-### [Grundreiniger (w/m/d) in Berlin — degewo Gebäudeservice GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-grundreiniger-w-m-d-in-berlin)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Grundreiniger (w/m/d) in Berlin — degewo Gebäudeservice GmbH, Berlin. Beruf: Gebäudereiniger/in. Full-time in Berlin. Einstieg: 2026-12-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10001-1003682849-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003682849-S
-
 ### [Koch (m/w/d) für Kitas - Springertätigkeit in Berlin — Volkssolidarität Berlin e.V. (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-koch-m-w-d-fuer-kitas-springertaetigkeit-in-berlin)
 - Care · Part-time · Negotiable · On-site · source: Arbeitsagentur · posted today
 - Koch (m/w/d) für Kitas - Springertätigkeit in Berlin — Volkssolidarität Berlin e.V., Berlin. Beruf: Koch/Köchin. Part-time in Berlin. Einstieg: 2027-01-01. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004111398-S).
@@ -1325,211 +2030,6 @@ Generated 2026-12-18 · 423 live listings · 3 cities · 11 categories.
 - Office · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
 - Empfangsmitarbeiter (m/w/d) in Berlin — Adecco Personaldienstleistung GmbH, Berlin. Beruf: Empfangskraft. Full-time in Berlin. Einstieg: 2026-11-30. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12632-a35f3cfb_JB5284621-S).
 - Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/12632-a35f3cfb_JB5284621-S
-
-### [SCHLOSSER/IN (M/W/D) in Vollzeit für Berlin — HandsNOW Personalservice UG (haftungsbeschränkt) (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-schlosser-in-m-w-d-in-vollzeit-fuer-berlin)
-- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- SCHLOSSER/IN (M/W/D) in Vollzeit für Berlin — HandsNOW Personalservice UG (haftungsbeschränkt), Berlin. Beruf: Betriebsschlosser/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208882460-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208882460-S
-
-### [Reinigungskraft (m/w/d) 12589 Berlin — RUWE GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-reinigungskraft-m-w-d-12589-berlin)
-- Cleaning · Part-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Reinigungskraft (m/w/d) 12589 Berlin — RUWE GmbH, Berlin. Beruf: Gebäudereiniger/in. Part-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004173353-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004173353-S
-
-### [Reinigungskraft m/w/d - Berlin-Treptow — Götz-Gebäudemanagement Nord GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-reinigungskraft-m-w-d-berlin-treptow)
-- Cleaning · Part-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Reinigungskraft m/w/d - Berlin-Treptow — Götz-Gebäudemanagement Nord GmbH, Berlin. Beruf: Helfer/in - Reinigung. Part-time in Berlin. Einstieg: 2026-12-18. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004180409-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004180409-S
-
-### [Löter (m/w/d) in Berlin — H 2 Personalmanagement GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-loeter-m-w-d-in-berlin)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Löter (m/w/d) in Berlin — H 2 Personalmanagement GmbH, Berlin. Beruf: Löter/in. Full-time in Berlin. Einstieg: 2026-12-10. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 14751-272A1188-S).
-- Original listing: https://bewerbung.jobs/463914a6-faed-41cc-a85d-42cd8cb09412?source=00119ac8-3a27-4400-916b-5fea8eefc2a6
-
-### [Kaufmännischer Sachbearbeiter - Berlin (m/w/d) — Vonovia Recruiting DE (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-kaufmaennischer-sachbearbeiter-berlin-m-w-d)
-- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Kaufmännischer Sachbearbeiter - Berlin (m/w/d) — Vonovia Recruiting DE, Berlin. Beruf: Logistiker/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-c6f9bd56-8a77-4e77--S).
-- Original listing: https://www.heyjobs.co/de-de/jobs/c6f9bd56-8a77-4e77-a4de-3491bd518734?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse
-
-### [Aushilfe als Hauswart in Berlin (w/m/d) — Unternehmensgruppe Sahle Wohnen (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-aushilfe-als-hauswart-in-berlin-w-m-d)
-- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Aushilfe als Hauswart in Berlin (w/m/d) — Unternehmensgruppe Sahle Wohnen, Berlin. Beruf: Busfahrer/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-eb381459-f59b-4488--S).
-- Original listing: https://www.heyjobs.co/de-de/jobs/eb381459-f59b-4488-95bc-50332625feb5?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse
-
-### [Elektroniker m/w/d in Berlin — Randstad Deutschland GmbH & Co KG Berlin Lichtenberg (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-elektroniker-m-w-d-in-berlin)
-- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Elektroniker m/w/d in Berlin — Randstad Deutschland GmbH & Co KG Berlin Lichtenberg, Berlin. Beruf: Elektroniker/in - Betriebstechnik. Full-time in Berlin. Einstieg: 2027-01-01. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1207440690-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207440690-S
-
-### [Fahrausweisprüfer / Fahrkartenkontrolleur (m/w/d) in Berlin — KÖTTER SE & Co. KG Security - NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-fahrausweispruefer-fahrkartenkontrolleur-m-w-d-in-berlin)
-- Security · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Fahrausweisprüfer / Fahrkartenkontrolleur (m/w/d) in Berlin — KÖTTER SE & Co. KG Security - NL Berlin, Berlin. Beruf: Sicherheitsmitarbeiter/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12957-AA-294700-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/12957-AA-294700-S
-
-### [LÜFTUNGSMONTEUR/IN (M/W/D) in Vollzeit für Berlin — HandsNOW Personalservice UG (haftungsbeschränkt) (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-lueftungsmonteur-in-m-w-d-in-vollzeit-fuer-berlin)
-- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- LÜFTUNGSMONTEUR/IN (M/W/D) in Vollzeit für Berlin — HandsNOW Personalservice UG (haftungsbeschränkt), Berlin. Beruf: Zentralheizungs- und Lüftungsbauer/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1209079142-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209079142-S
-
-### [Industriemechaniker (m/w/d) – Instandhaltung in Berlin — IMS Personal GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-industriemechaniker-m-w-d-instandhaltung-in-berlin)
-- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Industriemechaniker (m/w/d) – Instandhaltung in Berlin — IMS Personal GmbH, Berlin. Beruf: Industriemechaniker/in. Full-time in Berlin. Einstieg: 2026-12-16. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004165221-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004165221-S
-
-### [Erzieher (m/w/d) Springerteam Berlin — Volkssolidarität Berlin e.V. (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-erzieher-m-w-d-springerteam-berlin)
-- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Erzieher (m/w/d) Springerteam Berlin — Volkssolidarität Berlin e.V., Berlin. Beruf: Erzieher/in. Full-time in Berlin. Einstieg: 2027-01-11. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004139533-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004139533-S
-
-### [Hausmeister (w/m/d) Berlin — Apleona Group (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-hausmeister-w-m-d-berlin)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Hausmeister (w/m/d) Berlin — Apleona Group, Berlin. Beruf: Hausmeister/in. Full-time in Berlin. Einstieg: 2026-12-07. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-55e9a31b-9522-4ad4--S).
-- Original listing: https://www.heyjobs.co/de-de/jobs/55e9a31b-9522-4ad4-9a2c-9720805484fc?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse
-
-### [Pflegefachkraft (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-pflegefachkraft-m-w-d-in-berlin)
-- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Pflegefachkraft (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Gesundheits- und Krankenpfleger/in. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208104800-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208104800-S
-
-### [Filialleitung (m/w/d) - Großraum Berlin — dennree GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-filialleitung-m-w-d-grossraum-berlin)
-- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Filialleitung (m/w/d) - Großraum Berlin — dennree GmbH, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-1rd5oxkxze0-S).
-- Original listing: https://jobs4us.de/jobad/filialleitung-grossraum-berlin_1rd5oxkxze0
-
-### [Marktleitung (m/w/d) - Berlin-Bizetstraße — dennree GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-marktleitung-m-w-d-berlin-bizetstrasse)
-- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Marktleitung (m/w/d) - Berlin-Bizetstraße — dennree GmbH, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-29pa6oe0fik-S).
-- Original listing: https://jobs4us.de/jobad/marktleitung-berlinbizetstrasse_29pa6oe0fik
-
-### [Filialleiter (m/w/d) Berlin — TJX Deutschland Ltd. & Co. KG (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-filialleiter-m-w-d-berlin)
-- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Filialleiter (m/w/d) Berlin — TJX Deutschland Ltd. & Co. KG, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-10. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004137891-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004137891-S
-
-### [Reinigungskraft (m/w/d) 10117 Berlin — RUWE GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-reinigungskraft-m-w-d-10117-berlin)
-- Cleaning · Part-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Reinigungskraft (m/w/d) 10117 Berlin — RUWE GmbH, Berlin. Beruf: Gebäudereiniger/in. Part-time in Berlin. Einstieg: 2027-01-15. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 16871-0069012471-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/16871-0069012471-S
-
-### [Reinigungskraft (m/w/d) 13053 Berlin — RUWE GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-reinigungskraft-m-w-d-13053-berlin)
-- Cleaning · Part-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Reinigungskraft (m/w/d) 13053 Berlin — RUWE GmbH, Berlin. Beruf: Gebäudereiniger/in. Part-time in Berlin. Einstieg: 2027-01-15. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004173421-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004173421-S
-
-### [Housekeeping Assistant (m/w/d) in Berlin — Estrel Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-housekeeping-assistant-m-w-d-in-berlin)
-- Cleaning · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Housekeeping Assistant (m/w/d) in Berlin — Estrel Berlin, Berlin. Beruf: Helfer/in - Hotel. Full-time in Berlin. Einstieg: 2026-12-15. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12518-0URZC2-K90-S).
-- Original listing: https://www.hogapage.de/jobs/mitarbeiter-housekeeping-in-berlin/0URZC2-K90/?hp_source=api-arbeitsamt&utm_medium=API&utm_source=arbeitsamt
-
-### [Geländebetreuungsarbeiterin / Geländebetreuungsarbeiter (m/w/d), Berlin — Bundeswehr Standort (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-gelaendebetreuungsarbeiterin-gelaendebetreuungsarbeiter-m-w-d-berlin)
-- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Geländebetreuungsarbeiterin / Geländebetreuungsarbeiter (m/w/d), Berlin — Bundeswehr Standort, Berlin. Beruf: Fahrer/in - Personenbeförderung. Full-time in Berlin. Einstieg: 2027-03-01. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 13270-2026-00010292-1-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/13270-2026-00010292-1-S
-
-### [Filialleiter (m/w/d) Berlin — Unternehmensgruppe Dr. Eckert GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-filialleiter-m-w-d-berlin-2)
-- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Filialleiter (m/w/d) Berlin — Unternehmensgruppe Dr. Eckert GmbH, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-ye0kecz5va-S).
-- Original listing: https://jobs4us.de/jobad/filialleiter-berlin_ye0kecz5va
-
-### [Vertragsmanager (m/w/d), Berlin — Implenia Deutschland (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-vertragsmanager-m-w-d-berlin)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Vertragsmanager (m/w/d), Berlin — Implenia Deutschland, Berlin. Beruf: Controller/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehaltsangabe: JAHRESGEHALT. Quelle: Bundesagentur für Arbeit (Ref. 19192-250729-51589583-S).
-- Original listing: https://baugpt.com/jobs/vertragsmanager-m-w-d-berlin-4lxz5jqs-alt?utm_source=agenturfuerarbeit&utm_medium=jobboard&utm_campaign=afa_jobs_xml
-
-### [Filialleiter (m/w/d) Berlin — Eckert (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-filialleiter-m-w-d-berlin-3)
-- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Filialleiter (m/w/d) Berlin — Eckert, Berlin. Beruf: Filialleiter/in, Verkaufsstellenleiter/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-8ede1eff-de51-4403--S).
-- Original listing: https://www.heyjobs.co/de-de/jobs/8ede1eff-de51-4403-8831-00e4597f8dae?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse
-
-### [Ergotherapeut (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-ergotherapeut-m-w-d-in-berlin)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Ergotherapeut (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Ergotherapeut/in. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208115364-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208115364-S
-
-### [Physiotherapeut (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-physiotherapeut-m-w-d-in-berlin)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Physiotherapeut (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Physiotherapeut/in. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208122580-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208122580-S
-
-### [Lüftungsmonteur (m/w/d) für Berlin — OPPM GmbH Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-lueftungsmonteur-m-w-d-fuer-berlin)
-- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Lüftungsmonteur (m/w/d) für Berlin — OPPM GmbH Berlin, Berlin. Beruf: Zentralheizungs- und Lüftungsbauer/in. Full-time in Berlin. Einstieg: 2026-10-13. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1003845504-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003845504-S
-
-### [Bautischler (m/w/d) Berlin — Stewe Personalservice GmbH & Co. KG - Niederlassung Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-bautischler-m-w-d-berlin)
-- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Bautischler (m/w/d) Berlin — Stewe Personalservice GmbH & Co. KG - Niederlassung Berlin, Berlin. Beruf: Tischler/in. Full-time in Berlin. Einstieg: 2026-12-01. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 14751-11A31607-S).
-- Original listing: https://bewerbung.jobs/bc6b89d2-3dcb-4a31-8ee9-b953b2507b21?source=00119ac8-3a27-4400-916b-5fea8eefc2a6
-
-### [Tischler (m/w/d) Berlin — Stewe Personalservice GmbH & Co. KG - Niederlassung Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-tischler-m-w-d-berlin)
-- Trades · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Tischler (m/w/d) Berlin — Stewe Personalservice GmbH & Co. KG - Niederlassung Berlin, Berlin. Beruf: Tischler/in. Full-time in Berlin. Einstieg: 2026-12-01. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 14751-11A31237-S).
-- Original listing: https://bewerbung.jobs/df6c20af-0f82-42f6-b769-f5cab6dc439d?source=00119ac8-3a27-4400-916b-5fea8eefc2a6
-
-### [Domainspezialist (w/m/d) - Berlin — Bundespolizeipräsidium (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-domainspezialist-w-m-d-berlin)
-- Tech · Full-time · Negotiable · Remote · source: Arbeitsagentur · posted today
-- Domainspezialist (w/m/d) - Berlin — Bundespolizeipräsidium, Berlin. Beruf: Informatiker/in. Full-time in Berlin. Einstieg: 2027-03-01. Gehaltsangabe: JAHRESGEHALT. Remote-Option möglich. Quelle: Bundesagentur für Arbeit (Ref. 16729-2026-856-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/16729-2026-856-S
-
-### [Lagermitarbeiter (m/w/d) im Möbellager, Berlin — rentitNOW GmbH - Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-lagermitarbeiter-m-w-d-im-moebellager-berlin)
-- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Lagermitarbeiter (m/w/d) im Möbellager, Berlin — rentitNOW GmbH - Berlin, Berlin. Beruf: Lager- und Transportarbeiter/in. Full-time in Berlin. Einstieg: 2026-12-14. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12811-2397725-S).
-- Original listing: https://www.finest-jobs.com/stellenanzeige/Lagermitarbeiter-D-Im-Moebellager-1338069?cp=BA
-
-### [Fahrer (m/w/d) in Berlin — REWE Group (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-fahrer-m-w-d-in-berlin)
-- Logistics · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Fahrer (m/w/d) in Berlin — REWE Group, Berlin. Beruf: Auslieferungsfahrer/in (nicht Verkaufsfahrer/in). Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12608-1476614-62674-1-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1476614-62674-1-S
-
-### [Buchhalter (m/w/d), Berlin — PKF Fasselt Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-buchhalter-m-w-d-berlin-2)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Buchhalter (m/w/d), Berlin — PKF Fasselt Berlin, Berlin. Beruf: Buchhalter/in. Full-time in Berlin. Einstieg: 2026-11-24. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12811-2291082-S).
-- Original listing: https://www.finest-jobs.com/stellenanzeige/Buchhalter-D-681792?cp=BA
-
-### [Steuerberater (m/w/d), Berlin — PKF Fasselt Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-steuerberater-m-w-d-berlin)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Steuerberater (m/w/d), Berlin — PKF Fasselt Berlin, Berlin. Beruf: Steuerberater/in. Full-time in Berlin. Einstieg: 2026-11-24. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12811-2291080-S).
-- Original listing: https://www.finest-jobs.com/stellenanzeige/Steuerberater-D-646225?cp=BA
-
-### [Altenpfleger (m/w/d) in Berlin — Unique Personalservice GmbH NL Berlin Mitte (O) (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-altenpfleger-m-w-d-in-berlin)
-- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Altenpfleger (m/w/d) in Berlin — Unique Personalservice GmbH NL Berlin Mitte (O), Berlin. Beruf: Altenpfleger/in. Full-time in Berlin. Einstieg: 2026-10-04. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12913-2e110c93755ab925-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/12913-2e110c93755ab925-S
-
-### [Servicetechniker (m/w/d) --- Berlin — SECUSTAFF GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-servicetechniker-m-w-d-berlin)
-- Customer service · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Servicetechniker (m/w/d) --- Berlin — SECUSTAFF GmbH, Berlin. Beruf: First-Level-Supporter/in. Full-time in Berlin. Einstieg: 2026-12-16. Gehaltsangabe: JAHRESGEHALT. Quelle: Bundesagentur für Arbeit (Ref. 10001-1004166345-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004166345-S
-
-### [Heilerziehungspfleger (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-heilerziehungspfleger-m-w-d-in-berlin)
-- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Heilerziehungspfleger (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Heilerziehungspfleger/in. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208113972-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208113972-S
-
-### [Tierpfleger\*in im Zoo Berlin (m/w/d) — Zoologischer Garten Berlin AG (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-tierpfleger-in-im-zoo-berlin-m-w-d)
-- Care · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Tierpfleger\*in im Zoo Berlin (m/w/d) — Zoologischer Garten Berlin AG, Berlin. Beruf: Tierpfleger/in - Zoo. Full-time in Berlin. Einstieg: 2026-12-10. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208978666-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208978666-S
-
-### [Sterilisationsassistent (m/w/d) in Berlin — Promedis24 GmbH NL Berlin (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-sterilisationsassistent-m-w-d-in-berlin)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Sterilisationsassistent (m/w/d) in Berlin — Promedis24 GmbH NL Berlin, Berlin. Beruf: Fachkraft - Medizinprodukteaufbereitung. Full-time in Berlin. Einstieg: 2027-01-15. Gehaltsangabe: STUNDENLOHN. Quelle: Bundesagentur für Arbeit (Ref. 10000-1208122965-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208122965-S
-
-### [Personaleinsatzplaner (m/w/d) in Berlin — SECURITAS Holding GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-personaleinsatzplaner-m-w-d-in-berlin)
-- Other · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Personaleinsatzplaner (m/w/d) in Berlin — SECURITAS Holding GmbH, Berlin. Beruf: Personaldisponent/in. Full-time in Berlin. Einstieg: 2027-01-01. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12734-989350368-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/12734-989350368-S
-
-### [Systemadministratorin/ Systemadministrator (w/m/d) - Berlin — Bundespolizeipräsidium (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-systemadministratorin-systemadministrator-w-m-d-berlin)
-- Tech · Full-time · Negotiable · Remote · source: Arbeitsagentur · posted today
-- Systemadministratorin/ Systemadministrator (w/m/d) - Berlin — Bundespolizeipräsidium, Berlin. Beruf: Informatiker/in. Full-time in Berlin. Einstieg: 2026-12-18. Gehaltsangabe: JAHRESGEHALT. Remote-Option möglich. Quelle: Bundesagentur für Arbeit (Ref. 16729-2026-838-S).
-- Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/16729-2026-838-S
-
-### [Spüler (m/w/d), IntercityHotel Berlin Hauptbahnhof — IntercityHotel Berlin Hauptbahnhof (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-spueler-m-w-d-intercityhotel-berlin-hauptbahnhof)
-- Hospitality · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Spüler (m/w/d), IntercityHotel Berlin Hauptbahnhof — IntercityHotel Berlin Hauptbahnhof, Berlin. Beruf: Spuler/in - Textiltechnik. Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12811-2399589-S).
-- Original listing: https://www.finest-jobs.com/stellenanzeige/Spueler-D-1350582?cp=BA
 
 ### [Helfer (m/w/d) im 2-Schichtsystem — PerZukunft Arbeitsvermittlung GmbH & Co. KG (Berlin, Deutschland, Berlin)](https://jobzone.pages.dev/job/berlin-helfer-m-w-d-im-2-schichtsystem)
 - Logistics · Full-time · 47548 €/mo · On-site · source: Adzuna · posted today
@@ -2101,16 +2601,6 @@ Generated 2026-12-18 · 423 live listings · 3 cities · 11 categories.
 - Unterhaltreiniger m/w/d in Berlin🧼 — Socco Xperts GmbH NL Magdeburg, Berlin. Beruf: Helfer/in - Reinigung. Part-time in Berlin. Einstieg: 2026-07-31. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 10001-1003470833-S).
 - Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003470833-S
 
-### [Verkäufer (m/w/d) Berlin Friedrichstraße — Unternehmensgruppe Dr. Eckert GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-verkaeufer-m-w-d-berlin-friedrichstrasse)
-- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Verkäufer (m/w/d) Berlin Friedrichstraße — Unternehmensgruppe Dr. Eckert GmbH, Berlin. Beruf: Verkäufer/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-1jn54b27fhw-S).
-- Original listing: https://jobs4us.de/jobad/verkaeufer-berlin-friedrichstrasse_1jn54b27fhw
-
-### [Verkäufer (m/w/d) Berlin Baumschulenweg — Unternehmensgruppe Dr. Eckert GmbH (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-verkaeufer-m-w-d-berlin-baumschulenweg)
-- Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
-- Verkäufer (m/w/d) Berlin Baumschulenweg — Unternehmensgruppe Dr. Eckert GmbH, Berlin. Beruf: Verkäufer/in. Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 14927-neoiydd007-S).
-- Original listing: https://jobs4us.de/jobad/verkaeufer-berlin-baumschulenweg_neoiydd007
-
 ### [Marktleiter (m/w/d) - Berlin-Köpenick — Netto ApS & Co. KG (Berlin, Berlin)](https://jobzone.pages.dev/job/berlin-marktleiter-m-w-d-berlin-koepenick)
 - Retail · Full-time · Negotiable · On-site · source: Arbeitsagentur · posted today
 - Marktleiter (m/w/d) - Berlin-Köpenick — Netto ApS & Co. KG, Berlin. Beruf: Verkaufsaufsicht. Full-time in Berlin. Einstieg: 2026-12-17. Gehalt: Verhandlungsbasis. Quelle: Bundesagentur für Arbeit (Ref. 12951-ae8e3a58-6923-4998--S).
@@ -2127,22 +2617,68 @@ Generated 2026-12-18 · 423 live listings · 3 cities · 11 categories.
 - Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002425787-S
 
 ## Categories
-- [Care jobs](https://jobzone.pages.dev/c/care) — 58 positions
+- [Care jobs](https://jobzone.pages.dev/c/care) — 112 positions
 - [Cleaning jobs](https://jobzone.pages.dev/c/cleaning) — 23 positions
 - [Customer service jobs](https://jobzone.pages.dev/c/customer-service) — 2 positions
-- [Hospitality jobs](https://jobzone.pages.dev/c/hospitality) — 15 positions
+- [Hospitality jobs](https://jobzone.pages.dev/c/hospitality) — 16 positions
 - [Logistics jobs](https://jobzone.pages.dev/c/logistics) — 36 positions
-- [Office jobs](https://jobzone.pages.dev/c/office) — 18 positions
-- [Retail jobs](https://jobzone.pages.dev/c/retail) — 44 positions
+- [Office jobs](https://jobzone.pages.dev/c/office) — 19 positions
+- [Retail jobs](https://jobzone.pages.dev/c/retail) — 45 positions
 - [Security jobs](https://jobzone.pages.dev/c/security) — 12 positions
 - [Tech jobs](https://jobzone.pages.dev/c/tech) — 38 positions
 - [Trades jobs](https://jobzone.pages.dev/c/trades) — 66 positions
-- [Other jobs](https://jobzone.pages.dev/c/other) — 111 positions
+- [Other jobs](https://jobzone.pages.dev/c/other) — 152 positions
 
 ## Cities
-- [Jobs in Berlin](https://jobzone.pages.dev/city/berlin) · 421 positions
+- [Jobs in Auburn](https://jobzone.pages.dev/city/auburn) · 1 positions
+- [Jobs in Berlin](https://jobzone.pages.dev/city/berlin) · 422 positions
 - [Jobs in Bielefeld](https://jobzone.pages.dev/city/bielefeld) · 1 positions
+- [Jobs in Bismarck](https://jobzone.pages.dev/city/bismarck) · 1 positions
+- [Jobs in Briarwood Beach](https://jobzone.pages.dev/city/briarwood-beach) · 1 positions
+- [Jobs in Brockton](https://jobzone.pages.dev/city/brockton) · 1 positions
+- [Jobs in Chicago](https://jobzone.pages.dev/city/chicago) · 1 positions
+- [Jobs in East Meadow](https://jobzone.pages.dev/city/east-meadow) · 1 positions
+- [Jobs in Elwood](https://jobzone.pages.dev/city/elwood) · 1 positions
+- [Jobs in Eureka](https://jobzone.pages.dev/city/eureka) · 1 positions
+- [Jobs in Fairfield](https://jobzone.pages.dev/city/fairfield) · 1 positions
+- [Jobs in Fishkill](https://jobzone.pages.dev/city/fishkill) · 1 positions
+- [Jobs in Fort Worth](https://jobzone.pages.dev/city/fort-worth) · 1 positions
+- [Jobs in Framingham So](https://jobzone.pages.dev/city/framingham-so) · 1 positions
+- [Jobs in Franconia](https://jobzone.pages.dev/city/franconia) · 1 positions
+- [Jobs in Freeport](https://jobzone.pages.dev/city/freeport) · 1 positions
+- [Jobs in Grandview](https://jobzone.pages.dev/city/grandview) · 1 positions
+- [Jobs in Gulf Breeze](https://jobzone.pages.dev/city/gulf-breeze) · 1 positions
+- [Jobs in Haverhill](https://jobzone.pages.dev/city/haverhill) · 1 positions
+- [Jobs in Houston](https://jobzone.pages.dev/city/houston) · 1 positions
+- [Jobs in Jackson](https://jobzone.pages.dev/city/jackson) · 1 positions
+- [Jobs in Jacksonville](https://jobzone.pages.dev/city/jacksonville) · 1 positions
+- [Jobs in Kirtland](https://jobzone.pages.dev/city/kirtland) · 1 positions
+- [Jobs in Kirtland Hills](https://jobzone.pages.dev/city/kirtland-hills) · 1 positions
+- [Jobs in Lexington](https://jobzone.pages.dev/city/lexington) · 1 positions
+- [Jobs in Loudon](https://jobzone.pages.dev/city/loudon) · 1 positions
+- [Jobs in Mansfield](https://jobzone.pages.dev/city/mansfield) · 1 positions
+- [Jobs in Meadia Heights](https://jobzone.pages.dev/city/meadia-heights) · 1 positions
+- [Jobs in Meeker](https://jobzone.pages.dev/city/meeker) · 1 positions
+- [Jobs in Moline Acres](https://jobzone.pages.dev/city/moline-acres) · 1 positions
+- [Jobs in Nashville](https://jobzone.pages.dev/city/nashville) · 1 positions
+- [Jobs in Nebraska City](https://jobzone.pages.dev/city/nebraska-city) · 2 positions
+- [Jobs in Nederland](https://jobzone.pages.dev/city/nederland) · 47 positions
+- [Jobs in New Bloomfield](https://jobzone.pages.dev/city/new-bloomfield) · 1 positions
+- [Jobs in Northfield Center](https://jobzone.pages.dev/city/northfield-center) · 1 positions
+- [Jobs in Orlando](https://jobzone.pages.dev/city/orlando) · 1 positions
+- [Jobs in Payson](https://jobzone.pages.dev/city/payson) · 1 positions
+- [Jobs in Pemberton](https://jobzone.pages.dev/city/pemberton) · 1 positions
+- [Jobs in Philpot](https://jobzone.pages.dev/city/philpot) · 1 positions
+- [Jobs in Red Boiling Springs](https://jobzone.pages.dev/city/red-boiling-springs) · 1 positions
 - [Jobs in Schönefeld](https://jobzone.pages.dev/city/schoenefeld) · 1 positions
+- [Jobs in Sheffield](https://jobzone.pages.dev/city/sheffield) · 1 positions
+- [Jobs in State House](https://jobzone.pages.dev/city/state-house) · 1 positions
+- [Jobs in Strongsville](https://jobzone.pages.dev/city/strongsville) · 1 positions
+- [Jobs in Tallahassee](https://jobzone.pages.dev/city/tallahassee) · 1 positions
+- [Jobs in Tuxedo](https://jobzone.pages.dev/city/tuxedo) · 1 positions
+- [Jobs in US](https://jobzone.pages.dev/city/us) · 4 positions
+- [Jobs in Warsaw](https://jobzone.pages.dev/city/warsaw) · 2 positions
+- [Jobs in Windcrest](https://jobzone.pages.dev/city/windcrest) · 1 positions
 
 ## Machine-readable
 - [data/jobs.json](https://jobzone.pages.dev/data/jobs.json) — the live catalog as JSON

@@ -1,13 +1,13 @@
 {
  "sources": {
   "DE|jobs.de": {
-   "passes": 7,
+   "passes": 9,
    "jobsNew": 0,
    "jobsTotal": 0,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T12:23:06+00:00"
+   "lastRun": "2026-12-18T12:29:12+00:00"
   },
   "DE|interamt.de": {
    "passes": 1,
@@ -20,22 +20,22 @@
    "backoffH": 1
   },
   "DE|jobmensa.de": {
-   "passes": 7,
+   "passes": 9,
    "jobsNew": 59,
    "jobsTotal": 295,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T12:23:07+00:00"
+   "lastRun": "2026-12-18T12:29:13+00:00"
   },
   "DE|arbeitsagentur.de": {
-   "passes": 7,
+   "passes": 8,
    "jobsNew": 266,
    "jobsTotal": 1405,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T12:22:13+00:00"
+   "lastRun": "2026-12-18T12:28:00+00:00"
   },
   "DE|stepstone.de": {
    "passes": 3,
@@ -68,12 +68,12 @@
   },
   "DE|adzuna": {
    "passes": 1,
-   "jobsNew": 149,
-   "jobsTotal": 149,
+   "jobsNew": 196,
+   "jobsTotal": 199,
    "failStreak": 1,
    "backoffUntil": 1797593472.250876,
    "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-18T12:23:16+00:00",
+   "lastRun": "2026-12-18T12:29:21+00:00",
    "backoffH": 1
   },
   "DE|jooble": {
@@ -89,7 +89,7 @@
  },
  "patterns": {
   "ba": {
-   "maxErgebnisse": 20905,
+   "maxErgebnisse": 8548,
    "pageSize": 25
   },
   "jobs.de": {
@@ -99,10 +99,10 @@
    "sitemapUrls": 1430
   }
  },
- "runs": 11,
- "lastRun": "2026-12-18T12:23:16+00:00",
+ "runs": 13,
+ "lastRun": "2026-12-18T12:29:21+00:00",
  "adzuna": {
-  "used": 5,
+  "used": 6,
   "cap": 20,
   "calls": [
    {
@@ -125,12 +125,17 @@
     "at": "2026-12-18T12:23:07+00:00",
     "what": "nurse care",
     "cc": "us"
+   },
+   {
+    "at": "2026-12-18T12:29:13+00:00",
+    "what": "verpleegkundige",
+    "cc": "nl"
    }
   ]
  },
  "rotations": {
   "ba": {
-   "i": 1
+   "i": 3
   }
  }
 }
