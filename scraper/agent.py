@@ -455,7 +455,7 @@ def scrape_jobsde(max_fetches=60, deadline=None, city=None):
         st_pat['page'] = st_pat['pages']; st_pat['offset'] = 0
     log('jobs.de: %d fresh URLs (page %d, offset %d, %d pages scanned)' % (len(fresh), st_pat.get('page', 0), st_pat.get('offset', 0), scanned))
     jobs, fetched = [], 0
-    for u in job_urls:
+    for u in fresh:
         if fetched >= max_fetches: break
         if deadline and time.time() > deadline: break
         data, st = http_get(u)
