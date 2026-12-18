@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "jobzone-bot"
           git config user.email "jobzone-bot@users.noreply.github.com"
-          git pull --rebase origin main
-          git add data scraper/state.json || true
+          git add -A
           git diff --cached --quiet || git commit -m "chore: manual test pass results"
+          git pull --rebase origin main
           git push
