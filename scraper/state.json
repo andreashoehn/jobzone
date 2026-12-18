@@ -1,13 +1,13 @@
 {
  "sources": {
   "DE|jobs.de": {
-   "passes": 1,
+   "passes": 2,
    "jobsNew": 0,
    "jobsTotal": 0,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T10:32:07+00:00"
+   "lastRun": "2026-12-18T10:52:40+00:00"
   },
   "DE|interamt.de": {
    "passes": 1,
@@ -20,31 +20,31 @@
    "backoffH": 1
   },
   "DE|jobmensa.de": {
-   "passes": 1,
-   "jobsNew": 0,
-   "jobsTotal": 0,
+   "passes": 2,
+   "jobsNew": 59,
+   "jobsTotal": 59,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T10:32:07+00:00"
+   "lastRun": "2026-12-18T10:53:40+00:00"
   },
   "DE|arbeitsagentur.de": {
-   "passes": 1,
-   "jobsNew": 47,
-   "jobsTotal": 48,
+   "passes": 2,
+   "jobsNew": 249,
+   "jobsTotal": 308,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T10:31:17+00:00"
+   "lastRun": "2026-12-18T10:42:39+00:00"
   },
   "DE|stepstone.de": {
-   "passes": 1,
+   "passes": 2,
    "jobsNew": 0,
    "jobsTotal": 0,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T10:30:58+00:00"
+   "lastRun": "2026-12-18T10:42:27+00:00"
   },
   "DE|indeed.de": {
    "passes": 1,
@@ -89,7 +89,7 @@
  },
  "patterns": {
   "ba": {
-   "maxErgebnisse": 20897,
+   "maxErgebnisse": 20884,
    "pageSize": 25
   },
   "jobs.de": {
@@ -99,6 +99,6 @@
    "sitemapUrls": 1431
   }
  },
- "runs": 1,
- "lastRun": "2026-12-18T10:32:07+00:00"
+ "runs": 3,
+ "lastRun": "2026-12-18T10:53:40+00:00"
 }
