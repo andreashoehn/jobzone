@@ -1,13 +1,13 @@
 {
  "sources": {
   "DE|jobs.de": {
-   "passes": 11,
-   "jobsNew": 60,
-   "jobsTotal": 66,
+   "passes": 12,
+   "jobsNew": 120,
+   "jobsTotal": 126,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T13:57:16+00:00"
+   "lastRun": "2026-12-18T19:06:47+00:00"
   },
   "DE|interamt.de": {
    "passes": 1,
@@ -20,22 +20,22 @@
    "backoffH": 1
   },
   "DE|jobmensa.de": {
-   "passes": 11,
-   "jobsNew": 59,
-   "jobsTotal": 354,
+   "passes": 12,
+   "jobsNew": 60,
+   "jobsTotal": 413,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T13:58:17+00:00"
+   "lastRun": "2026-12-18T19:07:48+00:00"
   },
   "DE|arbeitsagentur.de": {
-   "passes": 10,
-   "jobsNew": 268,
-   "jobsTotal": 1407,
+   "passes": 11,
+   "jobsNew": 511,
+   "jobsTotal": 1665,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T13:47:16+00:00"
+   "lastRun": "2026-12-18T18:56:37+00:00"
   },
   "DE|stepstone.de": {
    "passes": 3,
@@ -68,12 +68,12 @@
   },
   "DE|adzuna": {
    "passes": 1,
-   "jobsNew": 245,
-   "jobsTotal": 248,
+   "jobsNew": 295,
+   "jobsTotal": 298,
    "failStreak": 1,
    "backoffUntil": 1797593472.250876,
    "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-18T13:58:18+00:00",
+   "lastRun": "2026-12-18T19:07:50+00:00",
    "backoffH": 1
   },
   "DE|jooble": {
@@ -89,61 +89,39 @@
  },
  "patterns": {
   "ba": {
-   "maxErgebnisse": 550,
+   "maxErgebnisse": 7174,
    "pageSize": 25
   },
   "jobs.de": {
    "sitemapPages": 1,
    "pages": 34,
-   "page": 34,
-   "offset": 272
+   "page": 33,
+   "offset": 24
   },
   "jobmensa.de": {
-   "sitemapUrls": 1434
+   "sitemapUrls": 1439
   }
  },
- "runs": 17,
- "lastRun": "2026-12-18T13:58:18+00:00",
+ "runs": 19,
+ "lastRun": "2026-12-18T19:07:50+00:00",
  "adzuna": {
-  "used": 7,
+  "used": 1,
   "cap": 20,
   "calls": [
    {
-    "at": "2026-12-18T10:56:34+00:00",
-    "what": "(manual verification test — Berlin, learned: cap 50 results/call, 39407 matches)"
-   },
-   {
-    "at": "2026-12-18T11:08:19+00:00",
-    "what": "handwerk"
-   },
-   {
-    "at": "2026-12-18T11:47:08+00:00",
-    "what": "lager logistik"
-   },
-   {
-    "at": "2026-12-18T12:20:04+00:00",
-    "what": "kueche gastronomie"
-   },
-   {
-    "at": "2026-12-18T12:23:07+00:00",
-    "what": "nurse care",
-    "cc": "us"
-   },
-   {
-    "at": "2026-12-18T12:29:13+00:00",
-    "what": "verpleegkundige",
-    "cc": "nl"
-   },
-   {
-    "at": "2026-12-18T13:58:17+00:00",
-    "what": "infermiere",
-    "cc": "it"
+    "at": "2026-12-18T19:07:48+00:00",
+    "what": "pflegerin pflege",
+    "cc": "de"
    }
-  ]
+  ],
+  "day": "2026-12-18"
  },
  "rotations": {
   "ba": {
-   "i": 5
+   "i": 6
+  },
+  "adz_de": {
+   "i": 1
   }
  }
 }
