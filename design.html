@@ -6,18 +6,18 @@
 <title>JobZone · FEATURED marker — diagonal band design options</title>
 <meta name="robots" content="noindex">
 <style>
-:root{--bg:#f7f8fa;--card:#ffffff;--line:#dfe3e8;--txt:#1c2028;--mut:#6b7280;--acc:#e0356e;--acc2:#f0762a;--ok:#0d9e6e}
+:root{--bg:#f5f4f0;--card:#ffffff;--line:#d8dee4;--txt:#171c20;--mut:#6f6b64;--acc:#17546f;--acc2:#5d94b8;--ok:#0e8a63}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;margin:0;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1080px;margin:0 auto;padding:30px 18px 70px}
 h1{font-size:27px;margin:0 0 6px}
-h1 b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 b{background:var(--acc);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:var(--mut);margin:0 0 26px;font-size:15px;max-width:760px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 @media(max-width:840px){.grid{grid-template-columns:1fr}}
 .opt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;box-shadow:0 1px 3px rgba(16,24,40,.08)}
 .opthead{display:flex;align-items:center;gap:10px}
-.letter{width:30px;height:30px;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;flex:none}
+.letter{width:30px;height:30px;border-radius:99px;background:var(--acc);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;flex:none}
 .letter.cur{background:#9aa1ac}
 .optname{font-weight:700;font-size:16px}
 .optdesc{color:var(--mut);font-size:13px;margin:6px 0 12px;min-height:38px}
@@ -38,9 +38,9 @@ h1 b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background
 .jbk.below{top:64px;right:8px}
 .jbk.deep{top:78px;right:8px}
 /* ---- current pill ---- */
-.featTag{position:absolute;top:10px;right:10px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-size:10px;font-weight:800;letter-spacing:1.2px;padding:3px 9px;border-radius:999px;z-index:3}
+.featTag{position:absolute;top:10px;right:10px;background:var(--acc);color:#fff;font-size:10px;font-weight:800;letter-spacing:1.2px;padding:3px 9px;border-radius:999px;z-index:3}
 /* ---- diagonal bands (shared geometry: crosses the top-right corner) ---- */
-.band{position:absolute;top:16px;right:-44px;width:160px;transform:rotate(45deg);text-align:center;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-size:10.5px;font-weight:800;letter-spacing:1.5px;padding:5px 0;box-shadow:0 2px 6px rgba(30,15,5,.28);z-index:2}
+.band{position:absolute;top:16px;right:-44px;width:160px;transform:rotate(45deg);text-align:center;background:var(--acc);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:1.5px;padding:5px 0;box-shadow:0 2px 6px rgba(30,15,5,.28);z-index:2}
 .band.b{opacity:.55;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);box-shadow:0 1px 4px rgba(30,15,5,.15)}
 .band.c{width:172px;top:11px;right:-51px;padding:8px 0;font-size:12px;letter-spacing:2.2px;opacity:.85}
 .band.d{width:232px;top:25px;right:-67px;opacity:.7;font-size:10px;letter-spacing:1.3px}

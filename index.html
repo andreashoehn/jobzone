@@ -18,7 +18,7 @@
 <meta name="twitter:image" content="https://jobzone.pages.dev/android-chrome-512x512.png">
 <meta property="og:image:alt" content="JobZone — jobs near you, in your language">
 <meta name="application-name" content="JobZone">
-<meta name="theme-color" content="#f7f8fa">
+<meta name="theme-color" content="#f5f4f0">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="alternate icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -44,12 +44,12 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is JobZone really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No premium tier, no coins, no paywalled messages. JobZone earns from clearly labeled featured ad slots only — advertisers buy attention, not your wallet."}},{"@type":"Question","name":"Can I apply for jobs in my own language?","acceptedAnswer":{"@type":"Answer","text":"Yes. Write your application in your own language and JobZone translates it automatically into the employer's language. Employer replies come back to you in your language. Over 19 languages are supported."}},{"@type":"Question","name":"Why does every listing show a salary?","acceptedAnswer":{"@type":"Answer","text":"Transparency builds trust. Employers must state a salary range (€/h or €/month) — no salary, no listing."}},{"@type":"Question","name":"What does the verified badge mean?","acceptedAnswer":{"@type":"Answer","text":"The employer passed a verification check. Verified employers show a ✓ badge on their listings."}},{"@type":"Question","name":"What is a featured job slot?","acceptedAnswer":{"@type":"Answer","text":"A paid placement at the top of the city feed with a FEATURED badge. From €29 per week, sold in 4-week blocks (€116). Maximum 3 labeled slots per page — no pop-ups, no interstitials."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"In the current sandbox build, everything — your identity, favorite jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password."}},{"@type":"Question","name":"Can I find remote or relocation jobs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set your location scope to Worldwide or Europe to search across borders, and tell your profile you are open to relocate — JobZone then highlights employers that accept relocation applications."}},{"@type":"Question","name":"Which countries does JobZone cover?","acceptedAnswer":{"@type":"Answer","text":"60 seed listings across 28 European cities — including Germany, the UK, France, the Netherlands, Belgium, Ireland, Spain, Portugal, Italy, Austria, Czechia, Poland, Denmark, Sweden, Norway, Finland, Greece and Switzerland."}}]}
 </script>
 <style>
-:root{--bg:#f7f8fa;--card:#ffffff;--line:#dfe3e8;--txt:#1c2028;--mut:#6b7280;--acc:#e0356e;--acc2:#f0762a;--ok:#0d9e6e;--warn:#d97706}
+:root{--bg:#f5f4f0;--card:#ffffff;--line:#d8dee4;--txt:#171c20;--mut:#6f6b64;--acc:#17546f;--acc2:#5d94b8;--ok:#0e8a63;--warn:#a16207}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
 .top{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);box-shadow:0 1px 2px rgba(16,24,40,.06);z-index:5}
 .brand{font-weight:800;font-size:19px;letter-spacing:.3px}
-.brand b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand b{background:var(--acc);-webkit-background-clip:text;background-clip:text;color:transparent}
 .top .sp{flex:1}
 .pill{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw}
 .hdRelay{cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;background:transparent;max-width:none}
@@ -60,11 +60,11 @@ main{max-width:1180px;margin:0 auto;padding:22px 16px 90px}
 .screen{display:none;max-width:640px;margin:0 auto}
 .screen.on{display:block}
 h1{font-size:34px;line-height:1.15;margin:18px 0 10px;font-weight:800}
-.accent{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.accent{background:var(--acc);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:var(--mut);font-size:17px;margin-bottom:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 1px 3px rgba(16,24,40,.08)}
 button{font:inherit;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--txt);padding:10px 16px;cursor:pointer;box-shadow:0 1px 2px rgba(16,24,40,.05)}
-button.primary{background:linear-gradient(90deg,var(--acc),var(--acc2));border:0;color:#fff;font-weight:700;width:100%;padding:13px}
+button.primary{background:var(--acc);border:0;color:#fff;font-weight:700;width:100%;padding:13px}
 button:disabled{opacity:.45;cursor:not-allowed}
 button.ghost{background:transparent}
 input,select{font:inherit;background:#fff;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:10px;width:100%}
@@ -78,11 +78,11 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .fbar #jobSearch{flex:1 1 150px;min-width:140px;padding-left:13px}
 .fbar .chk{margin:0;font-size:12.5px;gap:6px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;white-space:nowrap;transition:border-color .15s,background .15s,color .15s}
 .fbar .chk:hover{border-color:var(--acc)}
-.fbar .chk:has(input:checked){border-color:var(--acc);background:rgba(224,53,110,.07);color:var(--acc);font-weight:600}
+.fbar .chk:has(input:checked){border-color:var(--acc);background:rgba(23,84,111,.09);color:var(--acc);font-weight:600}
 .fbar .chk input{width:13px;height:13px;padding:0;margin:0;accent-color:var(--acc)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
 .chip{border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px;cursor:pointer;user-select:none;background:#fff}
-.chip.sel{background:linear-gradient(90deg,var(--acc),var(--acc2));border-color:transparent;color:#fff;font-weight:600}
+.chip.sel{background:var(--acc);border-color:transparent;color:#fff;font-weight:600}
 .row{display:flex;gap:10px;align-items:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
 .av{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:#fff;flex:0 0 auto}
@@ -99,13 +99,13 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .mut{color:var(--mut);font-size:13.5px}
 .intent{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:99px;padding:2px 8px;color:var(--mut);margin:2px 2px 0 0}
 .vbadge{color:var(--ok);font-weight:700}
-.jcard.featured{border-color:var(--acc2);box-shadow:0 1px 10px rgba(240,118,42,.16)}
-.featTag{position:absolute;top:16px;right:-44px;width:160px;transform:rotate(45deg);text-align:center;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-size:10.5px;font-weight:800;letter-spacing:1.5px;padding:5px 0;opacity:.55;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);box-shadow:0 1px 4px rgba(30,15,5,.15);z-index:2;pointer-events:none}
+.jcard.featured{border-color:var(--acc2);background:#f3f8fb;box-shadow:0 1px 8px rgba(10,44,61,.10)}
+.featTag{position:absolute;top:16px;right:-44px;width:160px;transform:rotate(45deg);text-align:center;background:var(--acc);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:1.5px;padding:5px 0;opacity:.92;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);box-shadow:0 1px 4px rgba(30,15,5,.15);z-index:2;pointer-events:none}
 .newIco{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:rgba(13,158,110,.13);margin-right:7px;vertical-align:-3px}
 .newIco svg{width:9px;height:9px;fill:var(--ok);display:block}
 .tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;-webkit-overflow-scrolling:touch}
 .tab{border:1px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer;font-size:14.5px;background:#fff;white-space:nowrap}
-.tab.on{background:linear-gradient(90deg,var(--acc),var(--acc2));border-color:transparent;color:#fff;font-weight:600}
+.tab.on{background:var(--acc);border-color:transparent;color:#fff;font-weight:600}
 button.tabApp{margin-left:auto;flex:0 0 auto;padding:8px 13px;font-size:13px;border-radius:99px;white-space:nowrap;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:600}
 button.tabPost{flex:0 0 auto;padding:8px 15px;font-size:13.5px;border-radius:99px;white-space:nowrap}
 .pane{display:none}.pane.on{display:block}
@@ -118,7 +118,7 @@ button.tabPost{flex:0 0 auto;padding:8px 15px;font-size:13.5px;border-radius:99p
   .tab{padding:7px 12px;font-size:13.5px;flex:0 0 auto}
   .grid{grid-template-columns:1fr}
   button.primary{padding:14px;font-size:16px}
-  button.tabPost{position:fixed;left:auto;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));margin:0;z-index:1500;padding:13px 18px;font-size:14.5px;border-radius:99px;box-shadow:0 6px 20px rgba(224,53,110,.45)}
+  button.tabPost{position:fixed;left:auto;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));margin:0;z-index:1500;padding:13px 18px;font-size:14.5px;border-radius:99px;box-shadow:0 6px 20px rgba(10,44,61,.40)}
   main{padding-bottom:100px}
   input,select,textarea{font-size:16px}
   .fbar input,.fbar select{font-size:16px;padding:8px 12px}
@@ -147,7 +147,7 @@ button.tabPost{flex:0 0 auto;padding:8px 15px;font-size:13.5px;border-radius:99p
   .adbar-mobile{display:flex;align-items:center;gap:10px;position:sticky;bottom:0;z-index:7;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -2px 8px rgba(16,24,40,.08);font-size:12.5px}
   .adbar-mobile.dismissed{display:none}
   .adbar-mobile .bar-body{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .adbar-mobile .bar-cta{flex:none;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:700;font-size:12px;padding:7px 12px;border-radius:999px;text-decoration:none;cursor:pointer}
+  .adbar-mobile .bar-cta{flex:none;background:var(--acc);color:#fff;font-weight:700;font-size:12px;padding:7px 12px;border-radius:999px;text-decoration:none;cursor:pointer}
   .adbar-mobile .bar-x{flex:none;border:0;background:transparent;color:var(--mut);font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
 }
 .report{color:var(--mut);font-size:12px;cursor:pointer;text-decoration:underline}
@@ -191,7 +191,7 @@ button.fabShare{display:none}
 .trDone{color:var(--ok);border-color:var(--ok)}
 .steps{counter-reset:s}
 .step{display:flex;gap:12px;margin-bottom:12px}
-.step b.n{width:26px;height:26px;border-radius:50%;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;flex:0 0 auto}
+.step b.n{width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;flex:0 0 auto}
 .kv{font:12.5px/1.6 ui-monospace,monospace;color:var(--mut);word-break:break-all;background:#f2f4f7;border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0}
 .kv .hl{color:var(--txt)}
 .foot{color:var(--mut);font-size:12.5px;text-align:center;margin-top:26px}
@@ -215,7 +215,7 @@ button.fabShare{display:none}
 .seodetails[open] summary::before{content:'−'}
 .seodetails .ans{padding:0 16px 14px;color:var(--mut)}
 .seofeat{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.featTag2{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.6px;color:#fff;background:linear-gradient(90deg,var(--acc),var(--acc2));border-radius:99px;padding:2px 10px;margin-bottom:8px}
+.featTag2{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.6px;color:#fff;background:var(--acc);border-radius:99px;padding:2px 10px;margin-bottom:8px}
 .seofoot{color:var(--mut);font-size:12.5px;text-align:center;margin:44px 0 12px;line-height:2}
 .seofoot a{color:var(--mut);text-decoration:none}
 .seofoot a:hover{color:var(--acc)}
@@ -1251,7 +1251,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 .mapFilterPanel{position:absolute;top:46px;left:10px;z-index:1000;width:240px;background:rgba(255,255,255,.97);border-radius:12px;padding:12px 14px;box-shadow:0 6px 20px rgba(0,0,0,.22);color:#17181d}
 .mapFilterPanel input{background:#fff;color:#17181d;border:1px solid #ccd;border-radius:6px;padding:5px 7px;width:100%;font-size:13px}
 .mapFilterPanel .chip{background:#eef0f4;color:#333;border:1px solid #d8dae2;cursor:pointer;border-radius:999px;padding:4px 10px;font-size:12px;display:inline-block;margin:2px 3px 0 0}
-.mapFilterPanel .chip.sel{background:#ff2d6f;color:#fff;border-color:#ff2d6f}
+.mapFilterPanel .chip.sel{background:#17546f;color:#fff;border-color:#17546f}
 .mapLocateBtn{position:absolute;right:12px;bottom:12px;z-index:1000;width:34px;height:34px;border-radius:50%;border:none;background:rgba(255,255,255,.95);box-shadow:0 2px 8px rgba(0,0,0,.22);cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center}
 .mapLocateBtn:hover{background:#fff}
 .mapTileBox{position:absolute;right:10px;top:10px;z-index:1000;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(0,0,0,.05);border-radius:8px;padding:2px 6px;box-shadow:0 2px 8px rgba(0,0,0,.14)}
@@ -1265,7 +1265,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 .avWrap.st-active{border-color:#f59e0b}
 .avWrap img{width:100%;height:100%;object-fit:cover;display:block}
 .avCheck{position:absolute;right:1px;bottom:1px;width:15px;height:15px;border-radius:50%;background:#16a34a;color:#fff;font-size:10px;line-height:15px;text-align:center;border:2px solid #f2f4f7}
-.cluster{width:36px;height:36px;border-radius:50%;background:#ff2d6f;color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.4);border:2px solid #fff;cursor:pointer}
+.cluster{width:36px;height:36px;border-radius:50%;background:#17546f;color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.4);border:2px solid #fff;cursor:pointer}
 .mePin{width:16px;height:16px;border-radius:50%;background:#3b82f6;border:3px solid #fff;animation:mePulse 1.8s infinite}
 @keyframes mePulse{0%,100%{box-shadow:0 0 0 5px rgba(59,130,246,.45)}50%{box-shadow:0 0 0 12px rgba(59,130,246,0)}}
 .suPop{color:#17181d;min-width:180px}
@@ -1289,7 +1289,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 
 @media (prefers-reduced-motion: reduce){.jzMore,.jzHint{transition:none}}
 .suPop .mut{color:#667}
-.suPop .intent{display:inline-block;background:#ffe4ec;color:#be1857;border:1px solid #ffc4d4;border-radius:999px;padding:2px 9px;font-size:11.5px;margin:2px 2px 0 0}
+.suPop .intent{display:inline-block;background:#e9f0f5;color:#17546f;border:1px solid #c9d6df;border-radius:999px;padding:2px 9px;font-size:11.5px;margin:2px 2px 0 0}
 .leaflet-popup-content-wrapper{border-radius:12px}
 .jAvatar{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:22px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .avWrap .jAvatar{width:100%;height:100%;font-size:18px;box-shadow:none;border-radius:50%}
@@ -2174,10 +2174,10 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
         const open={'50km':'within 50 km','country':'within country','abroad':'abroad'}[pr.reloc]||pr.reloc;
         let out=j.reloc
           ? `<div style="margin-top:8px" class="relocBadge">🌍 Match: you are open to relocate (${esc(open)}) — this employer offers relocation.</div>`
-          : `<div style="margin-top:8px;color:#b45309;font-size:12.5px">⚠ You are open to relocate (${esc(open)}), but this employer does not advertise relocation support — ask directly.</div>`;
+          : `<div style="margin-top:8px;color:#a16207;font-size:12.5px">⚠ You are open to relocate (${esc(open)}), but this employer does not advertise relocation support — ask directly.</div>`;
         if(pr.visa) out += j.reloc
           ? `<div style="margin-top:4px;color:var(--ok);font-size:12.5px">✓ You need visa sponsorship — this employer accepts applications from abroad.</div>`
-          : `<div style="margin-top:4px;color:#b45309;font-size:12.5px">⚠ You need visa sponsorship and this employer does not flag abroad applicants.</div>`;
+          : `<div style="margin-top:4px;color:#a16207;font-size:12.5px">⚠ You need visa sponsorship and this employer does not flag abroad applicants.</div>`;
         return out;})()}
       ${APPLIED[j.id]?'<div style="margin-top:10px">'+stChip(APPLIED[j.id].status||'new')+'</div>':''}
       <div class="jdsec"><h4>${esc(t('jd.about'))}</h4>
