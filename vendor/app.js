@@ -516,8 +516,8 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   // Dynamic categories and types extracted from actual job feed
   function extractCategoriesAndTypes(){
     const jobs = allJobs();
-    const cats = new Set(['All']); // Always include 'All' as first option
-    const types = new Set(['Any type']); // Always include 'Any type' as first option
+    const cats = new Set(); // fillSelects() prepends the empty 'All categories' option — a literal 'All' here would become a phantom category that filters to zero jobs
+    const types = new Set(); // same: fillSelects() prepends 'Any type'
     for(const j of jobs){
       if(j && typeof j === 'object'){
         const cat = String(j.cat||'other').trim();
@@ -531,7 +531,26 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       TYPES: Array.from(types).sort()
     };
   }
-  const {CATS, TYPES} = extractCategoriesAndTypes();
+  /* GUARD (fix 2026-12-18, regression from 5b97975): do NOT call extractCategoriesAndTypes()
+     eagerly here — it calls allJobs(), a const defined BELOW this point. An eager call throws a
+     TDZ ReferenceError at script-eval time and kills the entire app: empty filter selects, empty
+     feed, no live count. CATS/TYPES are filled by refreshDynSelects() once data loads. */
+  let CATS = [], TYPES = [];
+  // Re-extract dynamic categories/types after real job data loads and refill the two selects
+  // in place (preserving the user's current choice when still valid). Options-only refresh —
+  // fillSelects()'s input listeners live on the <select> elements and survive.
+  function refreshDynSelects(){
+    const r = extractCategoriesAndTypes(); CATS = r.CATS; TYPES = r.TYPES;
+    const refill = (sel, opts, first) => {
+      if(!sel) return; const keep = sel.value; sel.innerHTML = '';
+      if(first != null){ const o = document.createElement('option'); o.value=''; o.textContent=first; sel.appendChild(o); }
+      opts.forEach(v => { const o = document.createElement('option'); o.value=v; o.textContent=v; sel.appendChild(o); });
+      if(keep && Array.prototype.some.call(sel.options, o => o.value===keep)) sel.value = keep;
+    };
+    const catFirst = (typeof t==='function' && t('jobs.catAll')!=='jobs.catAll') ? t('jobs.catAll') : 'All categories';
+    refill(document.getElementById('jobCat'), CATS, catFirst);
+    refill(document.getElementById('jobType'), TYPES, 'Any type');
+  }
   const seedJobs = []; // dummy seed listings removed 2026-12-18 — feed runs on real scraped data (data/scraped.json)
   const _lsA = k => { try{ const v = JSON.parse(localStorage.getItem(k)||'[]'); return Array.isArray(v)?v:[]; }catch(e){ return []; } };
   const _lsO = k => { try{ const v = JSON.parse(localStorage.getItem(k)||'{}'); return (v && typeof v==='object' && !Array.isArray(v)) ? v : {}; }catch(e){ return {}; } };
@@ -594,6 +613,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
         }catch(e){}
       }
       if(added){ try{ renderJobs(); }catch(e){} }
+      try{ refreshDynSelects(); }catch(e){}
       try{ updateLiveCount(); }catch(e){}
     }).catch(function(){});
   })();
