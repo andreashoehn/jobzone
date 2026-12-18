@@ -1,7 +1,8 @@
-window.__bootErr=[];window.addEventListener('error',function(e){window.__bootErr.push(String(e.message)+' @line '+e.lineno+':'+e.colno);});
-window.__bootErr2=[];
 // JobZone app bundle — extracted from inline <script> blocks 2026-12-18 (optimisation pass).
 // Order preserved: 1) map+coords  2) job board + i18n  3) local analytics  4) PWA/install+SW
+// Shared helper — script top level on purpose: both the map IIFE and the jobs IIFE call it
+const styleify = root => (root || document).querySelectorAll('[data-style]').forEach(el => { el.style.cssText = el.getAttribute('data-style'); el.removeAttribute('data-style'); });
+
 (function(){
   const CITY_COORDS = {
     // Germany
@@ -162,7 +163,6 @@ window.__bootErr2=[];
   }
   function statusLabel(st){ return st==='online' ? 'online now' : st==='active' ? 'active recently' : 'offline'; }
   const CAT_COLORS = {Hospitality:'#e11d48',Logistics:'#0891b2',Care:'#7c3aed',Cleaning:'#059669',Security:'#475569',Retail:'#f59e0b',Office:'#2563eb',Tech:'#9333ea',Trades:'#ea580c','Customer service':'#db2777'};
-  const styleify = root => (root || document).querySelectorAll('[data-style]').forEach(el => { el.style.cssText = el.getAttribute('data-style'); el.removeAttribute('data-style'); });
   const catColor = p => CAT_COLORS[p.cat] || '#64748b';
   const escInitial = p => String(p.title||p.name||'?').trim().charAt(0).toUpperCase();
   const escSal = p => (p.salMin>0 && p.salMax>0) ? ('€'+p.salMin+'–'+p.salMax+' '+p.unit) : (p.salNeg ? 'Negotiable' : '');
@@ -976,13 +976,12 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   }
 
   // ---------- boot ----------
-  const bootStep=(fn,name)=>{ try{ fn(); }catch(e){ window.__bootErr2.push(name+': '+e.message+' | '+String(e.stack).split('\n').slice(0,4).join(' / ')); } };
-  bootStep(fillSelects,'fillSelects');
-  bootStep(renderJobs,'renderJobs');
-  bootStep(renderApps,'renderApps');
-  bootStep(renderMyPosted,'renderMyPosted');
-  bootStep(renderInbox,'renderInbox');
-  bootStep(initEmployerProfile,'initEmployerProfile');
+  fillSelects();
+  renderJobs();
+  renderApps();
+  renderMyPosted();
+  renderInbox();
+  initEmployerProfile();
   window.__JOBS = allJobs;      // map script reads jobs instead of profiles
   window.__openJob = openJob;   // map popup "View job →"
   // bridge: the relay module (type=module) delivers remote events here
