@@ -87,6 +87,8 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .vbadge{color:var(--ok);font-weight:700}
 .jcard.featured{border-color:var(--acc2);box-shadow:0 1px 10px rgba(240,118,42,.16)}
 .featTag{position:absolute;top:10px;right:10px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-size:10px;font-weight:800;letter-spacing:1.2px;padding:3px 9px;border-radius:999px}
+.newIco{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:rgba(13,158,110,.13);margin-right:7px;vertical-align:-3px}
+.newIco svg{width:9px;height:9px;fill:var(--ok);display:block}
 .tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;-webkit-overflow-scrolling:touch}
 .tab{border:1px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer;font-size:14.5px;background:#fff;white-space:nowrap}
 .tab.on{background:linear-gradient(90deg,var(--acc),var(--acc2));border-color:transparent;color:#fff;font-weight:600}
@@ -1641,7 +1643,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Save','jobs.unsave':'Unsave',
     'jobs.empty':'No jobs match your filters. Widen the search — or post the job yourself.',
     'jobs.note':'Sandbox build: synthetic listings, applications and employer replies stay in this browser. Nothing is uploaded.',
-    'jobs.featured':'FEATURED',
+    'jobs.featured':'FEATURED','jobs.new':'New','jobs.newTip':'New — posted within the last 72 hours',
     'ads.slot':'Featured slot','ads.slotSub':'Top of the feed, badge, city targeting. From €29/week (demo pricing).',
     'ads.book':'Book slot','ads.max':'Max 3 labeled ad slots per page. No pop-ups, no interstitials.',
     'jd.about':'About this job','jd.reqs':'Requirements','jd.company':'Employer','jd.langs':'Languages',
@@ -1920,7 +1922,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       <div class="jcard ${j.promoted?'featured':''}" style="position:relative" data-id="${j.id}">
         ${j.promoted?`<span class="featTag">${t('jobs.featured')}</span>`:''}
         <button class="jbk ${SAVED.includes(j.id)?'on':''}" data-save="${j.id}" title="${t(SAVED.includes(j.id)?'jobs.unsave':'jobs.save')}">🔖</button>
-        <div class="jtitle">${esc(j.title)}</div>
+        <div class="jtitle">${(j.posted!=null&&j.posted<3)?`<span class="newIco" role="img" aria-label="${esc(t('jobs.new'))}" title="${esc(t('jobs.newTip'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></span>`:''}${esc(j.title)}</div>
         ${(j.reloc && PR0.reloc && PR0.reloc!=='none')?`<div class="relocBadge">🎯 ${esc(t('rd.match')||'Relocation match')}</div>`:''}
         <div class="mut" style="font-size:13px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}${j.reloc?' · <span class="relocBadge">🌍 relocation OK</span>':''}</div>
         <div class="jmeta">
