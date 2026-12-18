@@ -2482,10 +2482,10 @@ async function selfTest(){
     if(!(sig instanceof Uint8Array) || sig.byteLength !== 64 || !(ID.bytes instanceof Uint8Array) || ID.bytes.byteLength !== 32)
       throw new Error('identity or signature length guard tripped');
     const ok = await schnorrVerify(sig, challenge, ID.bytes);
-    $('#selfTest').innerHTML = 'Identity check (real BIP-340 Schnorr): ' + (ok ? '<span class="vbadge">✓ PASS</span>' : '<span class="c-var(--acc)">>✗ FAIL</span>');
+    $('#selfTest').innerHTML = 'Identity check (real BIP-340 Schnorr): ' + (ok ? '<span class="vbadge">✓ PASS</span>' : '<span class="c-var(--acc)">✗ FAIL</span>');
     logRelay('[self] signed challenge, verified locally — ' + hexOf(sig).slice(0,24) + '…');
   }catch(e){
-    $('#selfTest').innerHTML = 'Identity check: <span class="c-var(--acc)">>✗ ERROR — ' + esc(String((e && e.message) || e)) + '</span>';
+    $('#selfTest').innerHTML = 'Identity check: <span class="c-var(--acc)">✗ ERROR — ' + esc(String((e && e.message) || e)) + '</span>';
     logRelay('[self] identity check error (contained): ' + esc(String((e && e.message) || e)), false);
   }
 }
@@ -2612,7 +2612,7 @@ $('#logoutBtn') && ($('#logoutBtn').onclick = () => {
 $('#importBtn') && ($('#importBtn').onclick = () => {
   const v = ($('#importKey') || {}).value ? $('#importKey').value.trim().toLowerCase() : '';
   const msg = $('#importMsg');
-  if(!/^[0-9a-f]{64}$/.test(v)){ msg.innerHTML = '<span class="c-var(--acc)">>✗ that is not a valid 64-character secret key</span>'; logRelay('[session] import rejected — malformed key', false); return; }
+  if(!/^[0-9a-f]{64}$/.test(v)){ msg.innerHTML = '<span class="c-var(--acc)">✗ that is not a valid 64-character secret key</span>'; logRelay('[session] import rejected — malformed key', false); return; }
   localStorage.setItem('su_id', v);
   loadID();
   msg.innerHTML = '<span class="vbadge">✓ identity restored — ' + hexOf(ID.bytes).slice(0, 16) + '…</span>';
@@ -2627,7 +2627,7 @@ function renderMe(){
   const pr = JSON.parse(localStorage.getItem('su_profile')||'null'); if(!pr) return '<div class="mut">no profile</div>';
   const chips = (pr.intents||[]).map(x=>`<span class="intent">${esc(x)}</span>`).join('');
   const rel = pr.reloc && pr.reloc!=='none' ? `<div class="relocBadge mt-6">🌍 ${esc(RELOC_LABEL[pr.reloc]||pr.reloc)}${pr.visa?' · needs visa sponsorship':''}</div>` : '';
-  return `<b>${esc(pr.name||'—')}</b> · ${esc(pr.city||'?')}${pr.who?`<div class="mut mt-2">${esc(pr.who)} · ${esc(pr.want||'')}</div>`:''}${chips?`<div class="mt-6">>${chips}</div>`:''}${rel}`;
+  return `<b>${esc(pr.name||'—')}</b> · ${esc(pr.city||'?')}${pr.who?`<div class="mut mt-2">${esc(pr.who)} · ${esc(pr.want||'')}</div>`:''}${chips?`<div class="mt-6">${chips}</div>`:''}${rel}`;
 }
 
 $('#enterBtn').onclick = () => { show(); $('#v-signup').classList.add('on'); };

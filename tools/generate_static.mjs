@@ -211,8 +211,8 @@ ${crumb([['Home', BASE + '/'], [`Jobs in ${j.city}`, cityUrl[j.city]], [j.title,
 <div class="badges"><span class="badge">${esc(catName(j.cat))}</span><span class="badge">${esc(j.type)}</span>${j.remote === 'remote' ? '<span class="badge">Remote</span>' : ''}</div>
 <p class="mut">by <b>${esc(j.company)}</b> \u00b7 ${esc(j.district ? `${j.district}, ` : '')}${esc(j.city)}, ${esc(j.country)}</p>
 ${meta}
-<div class="card"><h2 style="margin-top:0">About this job</h2><p>${esc(j.desc)}</p></div>
-${j.reqs && j.reqs.length ? `<div class="card"><h2 style="margin-top:0">Requirements</h2><ul>${j.reqs.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : ''}
+<div class="card"><h2 class="mt-0">About this job</h2><p>${esc(j.desc)}</p></div>
+${j.reqs && j.reqs.length ? `<div class="card"><h2 class="mt-0">Requirements</h2><ul>${j.reqs.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : ''}
 <p><a class="cta" href="${esc(j.url)}" rel="noopener nofollow" target="_blank">\u2197 Apply on ${esc(sourceLabel(j))} (original listing)</a><a class="cta ghost" href="${BASE}/">\ud83d\uddfa See all jobs on the map</a></p>
 ${moreCity.length ? `<h2>More jobs in ${esc(j.city)}</h2>${moreCity.map(row).join('')}` : ''}
 ${moreCat.length ? `<h2>More ${esc(catName(j.cat))} jobs</h2>${moreCat.map(row).join('')}

@@ -54,7 +54,7 @@
   <div class="brand">💼 <b>JobZone</b></div>
   <div class="sp"></div>
   <button class="pill hdRelay" id="hdrRelay" type="button" title="Relay status — tap to see details in Me &amp; account"><span class="hddot" id="hdrRelayDot"></span><span id="hdrRelayTxt">Relay · off</span></button>
-  <span class="pill liveCount d-none-fs-12-wh-nowrap" id="hdCount"> title="Live listings online"><span class="lcFull"></span><span class="lcShort"></span></span>
+  <span class="pill liveCount d-none fs-12 wh-nowrap" id="hdCount" title="Live listings online"><span class="lcFull"></span><span class="lcShort"></span></span>
   <div class="pill" id="idPill">not signed in</div>
   <select id="langSel" class="langSel" title="Interface language"></select>
 </header>
@@ -66,7 +66,7 @@
   <p class="sub">JobZone is a free job board: verified employers, transparent salaries, automatic translation so you can apply in your own language, and a live map of jobs around you.</p>
   <div class="card">
     <button id="enterBtn" class="primary">Get started — it's free</button>
-    <div class="row mt-12-gap-8">><span class="pill">✓ Free to use</span><span class="pill">🌐 Translate &amp; apply</span><span class="pill">📍 Live job map</span></div>
+    <div class="row mt-12 gap-8"><span class="pill">✓ Free to use</span><span class="pill">🌐 Translate &amp; apply</span><span class="pill">📍 Live job map</span></div>
   </div>
   <div class="note">Sandbox build — listings and applications stay in this browser. Nothing is uploaded.</div>
 </section>
@@ -78,13 +78,13 @@
   <div class="card">
     <label>I am a…</label>
     <div class="chips" id="who"><button type="button" class="chip" data-v="Job seeker">Job seeker</button><button type="button" class="chip" data-v="Employer">Employer</button></div>
-    <label class="mt-12">>Work arrangement</label>
+    <label class="mt-12">Work arrangement</label>
     <div class="chips" id="want"><button type="button" class="chip" data-v="Full-time">Full-time</button><button type="button" class="chip" data-v="Part-time">Part-time</button><button type="button" class="chip" data-v="Freelance">Freelance</button><button type="button" class="chip" data-v="Anything">Anything</button></div>
-    <label class="mt-12">>What can you do? (multi-select)</label>
+    <label class="mt-12">What can you do? (multi-select)</label>
     <div class="chips" id="intent"><button type="button" class="chip" data-v="Trades">Trades</button><button type="button" class="chip" data-v="Hospitality">Hospitality</button><button type="button" class="chip" data-v="Retail">Retail</button><button type="button" class="chip" data-v="Office">Office</button><button type="button" class="chip" data-v="Tech">Tech</button><button type="button" class="chip" data-v="Care">Care</button></div>
-    <div class="row mt-14">><label class="flex-1">>Display name <input id="dname" placeholder="e.g. Alex"></label></div>
-    <label class="mt-12">>City <input id="dcity" placeholder="e.g. Berlin" value="Berlin"></label>
-    <button id="signupBtn" class="primary mt-14"> disabled>Continue — create my identity</button>
+    <div class="row mt-14"><label class="flex-1">Display name <input id="dname" placeholder="e.g. Alex"></label></div>
+    <label class="mt-12">City <input id="dcity" placeholder="e.g. Berlin" value="Berlin"></label>
+    <button id="signupBtn" class="primary mt-14" disabled>Continue — create my identity</button>
   </div>
 </section>
 
@@ -98,7 +98,7 @@
 </section>
 
 <!-- MAIN APP -->
-<section id="v-app" class="screen mxw-1180">>
+<section id="v-app" class="screen mxw-1180">
   <div class="tabs">
     <div class="tab on" data-p="jobs" data-i18n="tabs.jobs">Jobs</div>
     <div class="tab" data-p="favs" data-i18n="tabs.favs">⭐ Favorites</div>
@@ -107,13 +107,13 @@
     <div class="tab" data-p="map" data-i18n="tabs.map">Job map</div>
     <div class="tab" data-p="me" data-i18n="tabs.me">Me &amp; account</div>
     <button class="tabApp" id="appBtn" title="Get the JobZone app">📱 App</button>
-    <button class="primary tabPost w-auto" id="postJobBtn"> data-i18n="jobs.post">+ Post a job</button>
+    <button class="primary tabPost w-auto" id="postJobBtn" data-i18n="jobs.post">+ Post a job</button>
     <button class="fabShare" id="shareBtn" aria-label="Share JobZone">📤 Share</button>
   </div>
 
   <div class="pane on" id="p-jobs">
-    <div class="row mb-12">>
-      <div class="flex-1">><b class="fs-18"> data-i18n="jobs.headline">Find work nearby — or anywhere.</b> <span class="mut" data-i18n="jobs.sub">Verified employers · transparent salaries · apply in your language.</span></div>
+    <div class="row mb-12">
+      <div class="flex-1"><b class="fs-18" data-i18n="jobs.headline">Find work nearby — or anywhere.</b> <span class="mut" data-i18n="jobs.sub">Verified employers · transparent salaries · apply in your language.</span></div>
     </div>
     <div class="fbar">
       <input id="jobSearch" placeholder="Search title, company, keyword…" data-i18n-ph="jobs.searchPh">
@@ -137,44 +137,44 @@
     <div class="feed-wrap">
       <div id="jobFeed" class="grid"></div>
       <aside class="rail-sponsored" aria-label="Sponsored jobs">
-        <div class="card p-12-14">>
+        <div class="card p-12-14">
           <div class="adlabel">SPONSORED SLOT</div>
-          <b class="fs-14">>Your ad here</b>
-          <div class="mut fs-12.5-mt-2">>Reach job seekers in Berlin. Max 3 labeled slots per page — no pop-ups.</div>
-          <div class="fs-12-mt-6-fw-700">><a href="/for-employers.html" class="c-var(--acc)">>Reserve a slot →</a></div>
+          <b class="fs-14">Your ad here</b>
+          <div class="mut fs-12.5 mt-2">Reach job seekers in Berlin. Max 3 labeled slots per page — no pop-ups.</div>
+          <div class="fs-12 mt-6 fw-700"><a href="/for-employers.html" class="c-var(--acc)">Reserve a slot →</a></div>
         </div>
       </aside>
     </div>
-    <div id="jobNote" class="mut mt-10">></div>
+    <div id="jobNote" class="mut mt-10"></div>
   </div>
 
   <div class="pane" id="p-favs">
-    <div class="row mb-12">>
-      <div class="flex-1">><b class="fs-18"> data-i18n="favs.head">Your favorites</b> <span class="mut" id="favCount"></span> <span class="mut" data-i18n="favs.sub">Jobs you starred — saved in this browser only.</span></div>
+    <div class="row mb-12">
+      <div class="flex-1"><b class="fs-18" data-i18n="favs.head">Your favorites</b> <span class="mut" id="favCount"></span> <span class="mut" data-i18n="favs.sub">Jobs you starred — saved in this browser only.</span></div>
     </div>
     <div id="favFeed" class="grid"></div>
   </div>
   <div class="pane" id="p-apps">
-    <div class="row mb-12">>
-      <div class="flex-1">><b class="fs-18"> data-i18n="apps.headline">Your applications.</b> <span class="mut" data-i18n="apps.sub">Each message is translated into the employer's language before it is sent.</span></div>
+    <div class="row mb-12">
+      <div class="flex-1"><b class="fs-18" data-i18n="apps.headline">Your applications.</b> <span class="mut" data-i18n="apps.sub">Each message is translated into the employer's language before it is sent.</span></div>
     </div>
     <div id="appsList"></div>
   </div>
 
   <div class="pane" id="p-inbox">
-    <div class="row mb-12">>
-      <div class="flex-1">><b data-i18n="ib.headline" class="fs-18">>Employer inbox.</b> <span class="mut" data-i18n="ib.sub">Applications land here — in your job's language. Review, shortlist, reject, reply.</span></div>
+    <div class="row mb-12">
+      <div class="flex-1"><b data-i18n="ib.headline" class="fs-18">Employer inbox.</b> <span class="mut" data-i18n="ib.sub">Applications land here — in your job's language. Review, shortlist, reject, reply.</span></div>
     </div>
     <div id="inboxList"></div>
   </div>
 
   
   <div class="pane" id="p-map">
-    <div class="row mb-12">>
-      <div class="flex-1">><b class="fs-18"> data-i18n="map.headline">Jobs near you.</b> <span class="mut" data-i18n="map.sub">Employer postings shown as approximate areas — never exact addresses.</span></div>
+    <div class="row mb-12">
+      <div class="flex-1"><b class="fs-18" data-i18n="map.headline">Jobs near you.</b> <span class="mut" data-i18n="map.sub">Employer postings shown as approximate areas — never exact addresses.</span></div>
     </div>
     <div class="mapWrap">
-      <div id="leafletMap" class="h-520-br-14-ov-hidden-bd-1-solid-var(--line)-bg-hf2f4f7">></div>
+      <div id="leafletMap" class="h-520 br-14 ov-hidden bd-1-solid-var(--line) bg-hf2f4f7"></div>
       <div class="mapSearchBar">
         <div class="scopeSeg" id="mapScope" role="group" aria-label="Search scope">
           <button type="button" data-s="nearby" class="on" title="Jobs near your position">📍 Nearby</button>
@@ -184,7 +184,7 @@
         <input id="mapSearch" placeholder="Search by city — e.g. Berlin" autocomplete="off">
         <button id="mapFilterBtn" title="Quick filters">⚙</button>
       </div>
-      <div id="mapFilterPanel" class="mapFilterPanel d-none">></div>
+      <div id="mapFilterPanel" class="mapFilterPanel d-none"></div>
       <button id="mapLocateBtn" class="mapLocateBtn" title="Locate me">📍</button>
       <div class="mapTileBox"><select id="tileProvider" title="Map tile provider">
         <option value="voyager" selected>CARTO Voyager (proxied)</option>
@@ -193,50 +193,50 @@
       </select></div>
       <div id="posBubble">Your approximate position — employers see the area, never your address</div>
     </div>
-    <div class="mut mt-10">>Tiles: CARTO Voyager through a server-side proxy (<code>/tiles/*</code> Pages Function) — the API key never reaches the browser; it lives in the Cloudflare env var <code>CARTO_KEY</code>. OSM's tile server requires a valid referer and rate limits — blocked from file:// pages. Attribution per the <a href="https://operations.osmfoundation.org/policies/tiles/" target="_blank" class="c-var(--acc)">>OSM tile usage policy</a> (ODbL).</div>
-    <div id="mapNote" class="mut mt-6">></div>
+    <div class="mut mt-10">Tiles: CARTO Voyager through a server-side proxy (<code>/tiles/*</code> Pages Function) — the API key never reaches the browser; it lives in the Cloudflare env var <code>CARTO_KEY</code>. OSM's tile server requires a valid referer and rate limits — blocked from file:// pages. Attribution per the <a href="https://operations.osmfoundation.org/policies/tiles/" target="_blank" class="c-var(--acc)">OSM tile usage policy</a> (ODbL).</div>
+    <div id="mapNote" class="mut mt-6"></div>
   </div>
 <div class="pane" id="p-me">
-    <div class="grid gr-1fr-300">>
+    <div class="grid gr-1fr-300">
       <div>
-        <div class="card"><b>My profile</b><div id="meBox" class="mt-10">></div>
-          <div class="row mt-12">><button id="editProfBtn" class="ghost">Edit profile</button></div>
+        <div class="card"><b>My profile</b><div id="meBox" class="mt-10"></div>
+          <div class="row mt-12"><button id="editProfBtn" class="ghost">Edit profile</button></div>
         </div>
         <div class="card"><b>My photos</b>
           <div class="mut">Upload up to 3 photos — each is compressed to a small thumbnail and stored only in this browser. Nothing is uploaded anywhere in Phase 0.</div>
-          <label for="photoFile" class="d-inline-block-mt-8-bg-hfff-bd-1-solid-var(--line)-br-10-p-9-14-cu-pointer">>+ Add photos<input id="photoFile" type="file" accept="image/*" multiple class="d-none">></label>
-          <div id="myPhotoBox" class="mt-10">></div>
+          <label for="photoFile" class="d-inline-block mt-8 bg-hfff bd-1-solid-var(--line) br-10 p-9-14 cu-pointer">+ Add photos<input id="photoFile" type="file" accept="image/*" multiple class="d-none"></label>
+          <div id="myPhotoBox" class="mt-10"></div>
         </div>
-        <div class="card" id="relayCard"><b>🔗 Relay sync <span class="fs-10.5-c-var(--mut)">>beta</span></b>
-          <div class="mut fs-12.5-mt-4">>Connect to a Nostr relay to publish jobs and receive applications — from any device. Jobs &amp; applications are publicly visible on the relay; contact details only if you type them in.</div>
-          <div class="row mt-8-al-center-gap-8">>
-            <span id="relayDot" class="w-10-h-10-br-50%-bg-h8a8a96-flex-0-0-auto">></span>
-            <span id="relayState" class="mut fs-12.5">>Off</span>
-            <button class="ghost w-auto-ml-auto" id="relayBtn">>Connect</button>
+        <div class="card" id="relayCard"><b>🔗 Relay sync <span class="fs-10.5 c-var(--mut)">beta</span></b>
+          <div class="mut fs-12.5 mt-4">Connect to a Nostr relay to publish jobs and receive applications — from any device. Jobs &amp; applications are publicly visible on the relay; contact details only if you type them in.</div>
+          <div class="row mt-8 al-center gap-8">
+            <span id="relayDot" class="w-10 h-10 br-50% bg-h8a8a96 flex-0-0-auto"></span>
+            <span id="relayState" class="mut fs-12.5">Off</span>
+            <button class="ghost w-auto ml-auto" id="relayBtn">Connect</button>
           </div>
-          <input id="relayUrls" placeholder="Relays — comma-separated wss:// URLs" class="mt-8-w-100%-fs-12">>
+          <input id="relayUrls" placeholder="Relays — comma-separated wss:// URLs" class="mt-8 w-100% fs-12">
         </div>
         <div class="card"><b data-i18n="me.employer">Employer profile</b>
-          <div class="mut mt-6"> data-i18n="me.empSub">Shown to candidates on applications you receive.</div>
-          <input id="empFirm" placeholder="Company name" class="mt-8-w-100%"> data-i18n-ph="me.firmPh">
-          <input id="empMail" placeholder="Contact email" class="mt-8-w-100%"> data-i18n-ph="me.mailPh">
-          <div class="row mt-10">><button id="empSave" class="primary w-auto"> data-i18n="me.empSave">Save employer profile</button><span id="empMsg" class="mut"></span></div>
+          <div class="mut mt-6" data-i18n="me.empSub">Shown to candidates on applications you receive.</div>
+          <input id="empFirm" placeholder="Company name" class="mt-8 w-100%" data-i18n-ph="me.firmPh">
+          <input id="empMail" placeholder="Contact email" class="mt-8 w-100%" data-i18n-ph="me.mailPh">
+          <div class="row mt-10"><button id="empSave" class="primary w-auto" data-i18n="me.empSave">Save employer profile</button><span id="empMsg" class="mut"></span></div>
         </div>
-        <div class="card"><b data-i18n="me.posted">My posted jobs</b><div id="myPostedJobs" class="mut mt-8">>—</div></div>
+        <div class="card"><b data-i18n="me.posted">My posted jobs</b><div id="myPostedJobs" class="mut mt-8">—</div></div>
         <div class="card"><b>My identity</b>
           <div class="kv" id="pkBox"></div>
           <div class="note">Secret key backup — shown once. Without it, your identity is gone. No recovery, no reset, no data center holding it.</div>
-          <div class="kv d-none" id="nsecBox">></div>
-          <div class="row mt-10">><button id="showNsec">Reveal backup (demo)</button><button id="copyNsec" class="ghost">Copy</button><button id="dlNsec" class="ghost">Download</button></div>
-          <div id="selfTest" class="mt-10"> class="mut"></div>
-          <div class="mut mt-14">><b>Re-login on another device</b> — paste the secret key you backed up.</div>
-          <input id="importKey" placeholder="paste 64-char hex secret key…" class="mt-6"> autocomplete="off" spellcheck="false">
-          <div class="row mt-8">><button id="importBtn">Restore identity</button><button id="logoutBtn" class="ghost">Log out</button></div>
-          <div id="importMsg" class="mut mt-8">></div>
+          <div class="kv d-none" id="nsecBox"></div>
+          <div class="row mt-10"><button id="showNsec">Reveal backup (demo)</button><button id="copyNsec" class="ghost">Copy</button><button id="dlNsec" class="ghost">Download</button></div>
+          <div id="selfTest"  class="mt-10 mut" ></div>
+          <div class="mut mt-14"><b>Re-login on another device</b> — paste the secret key you backed up.</div>
+          <input id="importKey" placeholder="paste 64-char hex secret key…" class="mt-6" autocomplete="off" spellcheck="false">
+          <div class="row mt-8"><button id="importBtn">Restore identity</button><button id="logoutBtn" class="ghost">Log out</button></div>
+          <div id="importMsg" class="mut mt-8"></div>
         </div>
         <div class="card"><b>Relay log — local simulation</b>
           <div class="relaylog" id="relayLog"></div>
-          <div class="mut mt-8">>Signed identity events and local uploads are logged here. Everything stays in this browser — no servers, no accounts.</div>
+          <div class="mut mt-8">Signed identity events and local uploads are logged here. Everything stays in this browser — no servers, no accounts.</div>
         </div>
       </div>
       <div>
@@ -250,43 +250,43 @@
 </section>
 
 <!-- JOB DETAIL MODAL -->
-<div class="modal" id="jobModal"><div class="card ta-left-mxw-640-w-100%-ma-86vh-ov-auto">>
+<div class="modal" id="jobModal"><div class="card ta-left mxw-640 w-100% ma-86vh ov-auto">
   <div id="jdBody"></div>
 </div></div>
 
 <!-- APPLY MODAL -->
-<div class="modal" id="applyModal"><div class="card ta-left-mxw-520-w-100%">>
+<div class="modal" id="applyModal"><div class="card ta-left mxw-520 w-100%">
   <div id="amBody"></div>
 </div></div>
 
 <!-- POST JOB MODAL -->
-<div class="modal" id="postModal"><div class="card ta-left-mxw-560-w-100%-ma-86vh-ov-auto">>
+<div class="modal" id="postModal"><div class="card ta-left mxw-560 w-100% ma-86vh ov-auto">
   <div id="pjBody"></div>
 </div></div>
 
 <!-- APP INSTALL MODAL -->
-<div class="modal" id="appModal"><div class="card ta-left-mxw-480-w-100%-ma-86vh-ov-auto">>
+<div class="modal" id="appModal"><div class="card ta-left mxw-480 w-100% ma-86vh ov-auto">
   <div id="appBody"></div>
 </div></div>
 
 <!-- EDIT PROFILE MODAL (jobzone) -->
-<div class="modal" id="editModal"><div class="card ta-left-mxw-460-w-100%">>
-  <h2 class="m-0-0-4">>Edit profile</h2>
-  <p class="mut mb-10">>Shown on your applications and posted jobs.</p>
+<div class="modal" id="editModal"><div class="card ta-left mxw-460 w-100%">
+  <h2 class="m-0-0-4">Edit profile</h2>
+  <p class="mut mb-10">Shown on your applications and posted jobs.</p>
   <label>Display name <input id="edname" placeholder="e.g. Alex"></label>
-  <label class="mt-10">>City <input id="edcity" placeholder="e.g. Berlin"></label>
-  <label class="mt-10">>I am a…</label>
+  <label class="mt-10">City <input id="edcity" placeholder="e.g. Berlin"></label>
+  <label class="mt-10">I am a…</label>
   <div class="chips" id="ewho"><button type="button" class="chip" data-v="Job seeker">Job seeker</button><button type="button" class="chip" data-v="Employer">Employer</button></div>
-  <label class="mt-10">>Work arrangement</label>
+  <label class="mt-10">Work arrangement</label>
   <div class="chips" id="ewant"><button type="button" class="chip" data-v="Full-time">Full-time</button><button type="button" class="chip" data-v="Part-time">Part-time</button><button type="button" class="chip" data-v="Freelance">Freelance</button><button type="button" class="chip" data-v="Agency">Agency</button></div>
-  <label class="mt-10">>What can you do? (multi-select)</label>
+  <label class="mt-10">What can you do? (multi-select)</label>
   <div class="chips" id="eintent"><button type="button" class="chip" data-v="Trades">Trades</button><button type="button" class="chip" data-v="Hospitality">Hospitality</button><button type="button" class="chip" data-v="Care">Care</button><button type="button" class="chip" data-v="Cleaning">Cleaning</button><button type="button" class="chip" data-v="Security">Security</button><button type="button" class="chip" data-v="Retail">Retail</button><button type="button" class="chip" data-v="Office">Office</button><button type="button" class="chip" data-v="Tech">Tech</button><button type="button" class="chip" data-v="Customer service">Customer service</button></div>
   <div class="relocRow">
     <label>Open to relocate</label>
     <div class="chips" id="ereloc"><button type="button" class="chip" data-v="none">Not open</button><button type="button" class="chip" data-v="50km">Within 50 km</button><button type="button" class="chip" data-v="country">Within country</button><button type="button" class="chip" data-v="abroad">Abroad</button></div>
-    <div class="VisaRow"><input type="checkbox" id="ervis"><label for="ervis" class="fw-400-m-0">>I need visa sponsorship</label></div>
+    <div class="VisaRow"><input type="checkbox" id="ervis"><label for="ervis" class="fw-400 m-0">I need visa sponsorship</label></div>
   </div>
-  <div class="row mt-14">><button id="editSave" class="primary flex-1">>Save</button><button id="editCancel" class="ghost">Cancel</button></div>
+  <div class="row mt-14"><button id="editSave" class="primary flex-1">Save</button><button id="editCancel" class="ghost">Cancel</button></div>
 </div></div>
 
 <!-- STATIC SEO CONTENT — crawlable without JavaScript -->
@@ -342,7 +342,7 @@
 
   <h2>Live job feed</h2>
   <p>The feed runs on real listings, aggregated daily from the Federal Employment Agency, jobmensa and Adzuna — <b>360+ open positions in Berlin</b>, refreshed automatically. No synthetic demo jobs, no fake employers.</p>
-  <p class="mt-10">><a href="https://jobzone.pages.dev/" class="c-var(--acc)">>Open the live job feed — searchable and mapped →</a></p>
+  <p class="mt-10"><a href="https://jobzone.pages.dev/" class="c-var(--acc)">Open the live job feed — searchable and mapped →</a></p>
 
   <h2>Frequently asked questions</h2>
   <details class="seodetails"><summary>Is JobZone really free?</summary><div class="ans">Yes. No premium tier, no coins, no paywalled messages. JobZone earns from clearly labeled featured ad slots only — advertisers buy attention, not your wallet.</div></details>
@@ -357,13 +357,13 @@
   <h2>For employers &amp; advertisers</h2>
   <div class="card">
     <b>Your brand in front of job seekers who actually apply.</b>
-    <p class="mut mt-6">>Featured slots put your job at the top of the city feed with a FEATURED badge — from €29/week, 4-week blocks at €116, city targeting, max 3 labeled slots per page. No pop-ups, no interstitials, no autoplay. Few, relevant, labeled.</p>
-    <p class="mt-8">><a href="/for-employers.html" class="c-var(--acc)-fw-700">>See advertising &amp; pricing →</a></p>
+    <p class="mut mt-6">Featured slots put your job at the top of the city feed with a FEATURED badge — from €29/week, 4-week blocks at €116, city targeting, max 3 labeled slots per page. No pop-ups, no interstitials, no autoplay. Few, relevant, labeled.</p>
+    <p class="mt-8"><a href="/for-employers.html" class="c-var(--acc) fw-700">See advertising &amp; pricing →</a></p>
   </div>
 
   <h2>For search engines &amp; AI agents</h2>
-  <div class="card"><p class="mut m-0">>All content is crawlable without JavaScript. Machine-readable versions of everything:</p>
-    <p class="mt-8">><a class="seopill" href="/llms.txt">llms.txt</a> <a class="seopill" href="/llms-full.txt">llms-full.txt</a> <a class="seopill" href="/data/jobs.json">data/jobs.json</a> <a class="seopill" href="/sitemap.xml">sitemap.xml</a></p>
+  <div class="card"><p class="mut m-0">All content is crawlable without JavaScript. Machine-readable versions of everything:</p>
+    <p class="mt-8"><a class="seopill" href="/llms.txt">llms.txt</a> <a class="seopill" href="/llms-full.txt">llms-full.txt</a> <a class="seopill" href="/data/jobs.json">data/jobs.json</a> <a class="seopill" href="/sitemap.xml">sitemap.xml</a></p>
   </div>
 </section>
 <div class="seofoot">
