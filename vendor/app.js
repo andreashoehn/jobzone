@@ -2,6 +2,8 @@
 // Order preserved: 1) map+coords  2) job board + i18n  3) local analytics  4) PWA/install+SW
 // Shared helper — script top level on purpose: both the map IIFE and the jobs IIFE call it
 const styleify = root => (root || document).querySelectorAll('[data-style]').forEach(el => { el.style.cssText = el.getAttribute('data-style'); el.removeAttribute('data-style'); });
+// Error beacon — best-effort runtime error report to /api/error (throttled client-side, size-capped server-side)
+(function(){ let last = 0; window.addEventListener('error', function(e){ try{ if(!e || !e.message) return; const now = Date.now(); if(now - last < 2000) return; last = now; fetch('/api/error', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ m:String(e.message).slice(0,200), s:String(e.filename||'').slice(0,120), l:e.lineno||0, u:location.pathname.slice(0,80) }), keepalive:true }).catch(function(){}); }catch(_){} }); })();
 
 (function(){
   const CITY_COORDS = {
@@ -528,7 +530,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       const f = pill.querySelector('.lcFull'), s = pill.querySelector('.lcShort');
       if(f) f.textContent = '🟢 ' + num + ' ads online' + (n > 0 ? ' · +' + n + ' today' : '');
       if(s) s.textContent = '🟢 ' + num + (n > 0 ? ' · +' + n : '');
-      pill.style.display = '';
+      pill.classList.remove('d-none'); pill.style.display = '';
     }catch(e){}
   }
   // scraped-jobs feed: /data/scraped.json (git-backed, free) — seed listings in data/jobs.json stay the offline fallback
@@ -682,9 +684,9 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const PR0=(()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
     const isFav=SAVED.includes(j.id);
     return `
-      <div class="jcard ${j.promoted?'featured':''}" data-id="${j.id}">
+      <div class="jcard ${j.promoted?'featured':''}" data-id="${esc(j.id)}">
         ${(j.promoted&&(!j.featuredUntil||j.featuredUntil>Date.now()))?`<span class="featTag">${t('jobs.featured')}</span>`:''}
-        <button class="jbk ${isFav?'on':''}" data-save="${j.id}" title="${t(isFav?'jobs.unsave':'jobs.save')}" aria-label="${t(isFav?'jobs.unsave':'jobs.save')}">${isFav?'★':'☆'}</button>
+        <button class="jbk ${isFav?'on':''}" data-save="${esc(j.id)}" title="${t(isFav?'jobs.unsave':'jobs.save')}" aria-label="${t(isFav?'jobs.unsave':'jobs.save')}">${isFav?'★':'☆'}</button>
         <div class="jtitle">${(j.posted!=null&&j.posted<3&&!j.promoted)?`<span class="newIco" role="img" aria-label="${esc(t('jobs.new'))}" title="${esc(t('jobs.newTip'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></span>`:''}${esc(j.title)}</div>
         ${(j.reloc && PR0.reloc && PR0.reloc!=='none')?`<div class="relocBadge">🎯 ${esc(t('rd.match')||'Relocation match')}</div>`:''}
         <div class="mut fs-13">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}${j.source?` · via ${esc(j.source)}`:''}</div>
@@ -1094,7 +1096,8 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
 (function(){
   var t = window.jzT || function(k){ return k; };
   if('serviceWorker' in navigator){
-    window.addEventListener('load', function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); });
+    function showUpdateToast(){ try{ var d=document.createElement('div'); d.setAttribute('role','status'); d.style.cssText='position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#1c1e21;color:#fff;padding:10px 14px;border-radius:12px;font-size:13px;z-index:9999;box-shadow:0 6px 18px rgba(0,0,0,.35);display:flex;align-items:center;gap:10px;white-space:nowrap'; d.appendChild(document.createTextNode('New version available')); var b=document.createElement('button'); b.textContent='Reload'; b.style.cssText='background:#0d9e6e;color:#fff;border:0;border-radius:8px;padding:5px 12px;font-weight:700;cursor:pointer'; b.addEventListener('click',function(){ location.reload(); }); d.appendChild(b); document.body.appendChild(d); setTimeout(function(){ d.remove(); }, 15000); }catch(e){} }
+    window.addEventListener('load', function(){ if(!navigator.serviceWorker) return; navigator.serviceWorker.register('/sw.js').then(function(reg){ reg.addEventListener('updatefound', function(){ var nw = reg.installing; if(!nw) return; nw.addEventListener('statechange', function(){ if(nw.state === 'installed' && navigator.serviceWorker.controller) showUpdateToast(); }); }); }).catch(function(){}); });
   }
   var deferredPrompt = null;
   window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferredPrompt = e; });
