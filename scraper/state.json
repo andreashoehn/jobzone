@@ -100,5 +100,15 @@
   }
  },
  "runs": 3,
- "lastRun": "2026-12-18T10:53:40+00:00"
+ "lastRun": "2026-12-18T10:53:40+00:00",
+ "adzuna": {
+  "used": 1,
+  "cap": 20,
+  "calls": [
+   {
+    "at": "2026-12-18T10:56:34+00:00",
+    "what": "(manual verification test \u2014 Berlin, learned: cap 50 results/call, 39407 matches)"
+   }
+  ]
+ }
 }

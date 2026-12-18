@@ -405,18 +405,43 @@ def scrape_jobmensa(max_fetches=60, deadline=None, city=PILOT_CITY):
     return scrape_ld_sitemap_filtered(locs, 'jobmensa.de', 'DE', max_fetches, deadline, city)
 
 # ---------- key-based APIs (optional, from keys.json — never committed) ----------
+# Adzuna HARD BUDGET (Andreas, 18 Dec 2026): 25 API calls TOTAL — overage costs money.
+# Policy: 1 call per pass, soft cap 20 (5 reserved for manual checks), query rotation
+# across Berlin segments (API clamps results_per_page at 50 — verified), counter bumped
+# BEFORE the request so a crash can never overspend. Usage in state.json['adzuna'] + report.
+ADZUNA_SOFT_CAP = 20
+ADZUNA_ROTATION = ['pflegerin pflege', 'handwerk', 'lager logistik', 'kueche gastronomie',
+                   'it software entwicklung', 'vertrieb sales', 'buero verwaltung',
+                   'elektro', 'erzieher education', 'friseur beauty']
+
+def _adz_first(v):
+    """Adzuna returns display_name as list or string depending on field — be robust."""
+    if isinstance(v, list): return str(v[0]).strip() if v else ''
+    return str(v or '').strip()
+
 def scrape_adzuna(deadline=None):
     k = keys.get('adzuna') or {}
     if not k.get('id') or not k.get('key'): return [], 'keys-missing'
-    url = ('https://api.adzuna.com/v1/api/jobs/de/search/1?app_id=' + str(k['id'])
-           + '&app_key=' + str(k['key']) + '&results_per_page=50&sort_by=date&max_days_old=30')
+    a = state.setdefault('adzuna', {'used': 0, 'cap': ADZUNA_SOFT_CAP, 'calls': []})
+    if int(a.get('used', 0)) >= int(a.get('cap', ADZUNA_SOFT_CAP)):
+        return [], 'budget-exhausted (%d/%d calls; hard limit 25 — overage billable)' % (a.get('used', 0), a.get('cap', ADZUNA_SOFT_CAP))
+    what = ADZUNA_ROTATION[len(a.get('calls') or []) % len(ADZUNA_ROTATION)]
+    # bump counter BEFORE the request — never risk an overspend
+    a['used'] = int(a.get('used', 0)) + 1
+    a.setdefault('calls', []).append({'at': now_iso(), 'what': what})
+    save_state()
+    params = {'app_id': k['id'], 'app_key': k['key'], 'results_per_page': 50,
+              'sort_by': 'date', 'max_days_old': 30, 'where': PILOT_CITY, 'what': what}
+    url = 'https://api.adzuna.com/v1/api/jobs/de/search/1?' + urllib.parse.urlencode(params)
     data, st = http_get(url)
     if not data: return [], 'fetch failed: ' + str(st)
     try: j = json.loads(data)
     except Exception: return [], 'bad json'
     jobs = []
     for r in (j.get('results') or []):
-        loc = collapse(str(((r.get('location') or {}).get('display_name')) or ''))
+        loc = collapse(_adz_first((r.get('location') or {}).get('display_name') if isinstance(r.get('location'), dict) else r.get('location')))
+        comp = r.get('company') or {}
+        company = _adz_first(comp.get('display_name', '') if isinstance(comp, dict) else comp)
         desc = strip_html(str(r.get('description') or ''))
         sal = None
         try:
@@ -424,13 +449,12 @@ def scrape_adzuna(deadline=None):
             if lo > 0 and hi > 0:
                 sal = (lo, hi, '€/y' if str(r.get('salary_interval') or '').lower().startswith('year') else '€/mo')
         except Exception: pass
-        jobs.append(make_job(r.get('title'), (r.get('company') or {}).get('display_name', ''),
-                             loc, desc, r.get('redirect_url'), 'adzuna', 'DE',
+        jobs.append(make_job(r.get('title'), company, loc, desc, r.get('redirect_url'), 'adzuna', 'DE',
                              posted_iso=r.get('created'), sal=sal,
                              rtype=map_type_text(desc[:400]),
                              remote='remote' if re.search(r'\b(remote|home office)', desc[:600], re.I) else 'onsite',
                              cat_text=str(r.get('title') or '') + ' ' + desc[:300], langs=['de']))
-    return [x for x in jobs if x], 'ok'
+    return [x for x in jobs if x], 'ok (%d calls used, query: %s)' % (a['used'], what)
 
 def scrape_jooble(deadline=None):
     k = keys.get('jooble') or {}
@@ -669,6 +693,9 @@ def do_pass(args):
                           % (per_cc.get('DE', 0), quota))
     if not (keys.get('adzuna') or {}).get('key'):
         next_steps.append('Adzuna key: register free at https://developer.adzuna.com → put id+key in scraper/keys.json (gitignored).')
+    else:
+        _a = state.get('adzuna') or {}
+        next_steps.append('Adzuna budget: %d/%d calls used (hard limit 25 — overage is BILLABLE; only Andreas may raise the cap).' % (_a.get('used', 0), _a.get('cap', ADZUNA_SOFT_CAP)))
     if not (keys.get('jooble') or {}).get('key'):
         next_steps.append('Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).')
     dead = [s['name'] for cc, s in iter_sources(pilot_only=False) if s.get('status') == 'dead']
