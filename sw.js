@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v25'; // v25: fix live-count pill (d-none !important never removed); drop v24 caches
+const V = 'jobzone-v26'; // v26: salary collapses to single value when min==max (€13.9 €/h, not €13.9–13.9); drop v25 caches
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',

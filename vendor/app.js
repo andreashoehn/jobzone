@@ -167,7 +167,7 @@ const styleify = root => (root || document).querySelectorAll('[data-style]').for
   const CAT_COLORS = {Hospitality:'#e11d48',Logistics:'#0891b2',Care:'#7c3aed',Cleaning:'#059669',Security:'#475569',Retail:'#f59e0b',Office:'#2563eb',Tech:'#9333ea',Trades:'#ea580c','Customer service':'#db2777'};
   const catColor = p => CAT_COLORS[p.cat] || '#64748b';
   const escInitial = p => String(p.title||p.name||'?').trim().charAt(0).toUpperCase();
-  const escSal = p => (p.salMin>0 && p.salMax>0) ? ('€'+p.salMin+'–'+p.salMax+' '+p.unit) : (p.salNeg ? 'Negotiable' : '');
+  const escSal = p => (p.salMin>0 && p.salMax>0) ? ((p.salMin===p.salMax) ? ('€'+p.salMin+' '+p.unit) : ('€'+p.salMin+'–'+p.salMax+' '+p.unit)) : (p.salNeg ? 'Negotiable' : '');
   function popupHTML(p, km){
     const sal = escSal(p);
     return '<div class="suPop jzCard" data-jid="' + p.id + '">'
@@ -593,7 +593,9 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   // ---------- feed ----------
   const fmtSal = j => (j.salNeg || !(j.salMin > 0) || !(j.salMax > 0))
     ? (typeof t === 'function' ? t('jobs.negotiable') : 'Negotiable')
-    : '€' + j.salMin.toLocaleString('en-US') + '–' + j.salMax.toLocaleString('en-US') + ' ' + (j.unit || '');
+    : (j.salMin === j.salMax
+        ? '€' + j.salMin.toLocaleString('en-US') + ' ' + (j.unit || '')
+        : '€' + j.salMin.toLocaleString('en-US') + '–' + j.salMax.toLocaleString('en-US') + ' ' + (j.unit || ''));
   const remoteChip = r => r==='remote' ? '<span class="jchip hi">Remote</span>' : r==='hybrid' ? '<span class="jchip hi">Hybrid</span>' : r==='mobile' ? '<span class="jchip">Mobile</span>' : '';
   /* ---- Ad slots (mobile-first, ZH pattern): static containers in the feed flow,
      never overlays. Mobile cap = 3/page: 2 in-feed slots + 1 sticky bottom bar.
