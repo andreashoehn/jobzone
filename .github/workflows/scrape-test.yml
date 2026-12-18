@@ -1,5 +1,7 @@
-name: Manual scrape test
+name: Scrape
 on:
+  schedule:
+    - cron: '13 * * * *'  # hourly at :13 (offset from top of hour; GitHub may delay under load)
   workflow_dispatch:
     inputs:
       smoke:
@@ -8,9 +10,13 @@ on:
         default: true
 permissions:
   contents: write
+concurrency:
+  group: scrape-pass
+  cancel-in-progress: false
 jobs:
   pass:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,16 +25,18 @@ jobs:
       - name: Run one pass
         run: |
           cd scraper
-          if [ "${{ inputs.smoke }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python agent.py --pass --no-git
+          elif [ "${{ inputs.smoke }}" = "true" ]; then
             python agent.py --pass --smoke --no-git
           else
-            python agent.py --pass --limit-hosts 3 --no-git
+            python agent.py --pass --no-git
           fi
       - name: Commit results
         run: |
           git config user.name "jobzone-bot"
           git config user.email "jobzone-bot@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "chore: manual test pass results"
+          git diff --cached --quiet || git commit -m "chore: scrape pass results"
           git pull --rebase origin main
           git push
