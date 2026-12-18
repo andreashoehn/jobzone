@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v22'; // v22: drop cached CARTO error tiles (cache names are per-version)
+const V = 'jobzone-v23'; // v23: version pill in header; drop v22 caches
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',

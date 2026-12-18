@@ -514,25 +514,27 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   let REMOTE = _lsJobs('su_jobs_remote');
   let SCRAPED = [];
   const allJobs = () => seedJobs.concat(EXTRA, REMOTE, SCRAPED);
-  // live banner counter — current online listings + added today; clamped, never negative
+  // live banner counter — total listings + new in the last hour; clamped, never negative.
+  // 2026-12-18 (Andreas: hourly scraping): window = 60 min from scrapedAt, refreshed every minute.
   function updateLiveCount(){
     try{
       const jobs = allJobs();
       const total = Math.max(0, jobs.length);
       if(!total) return; // nothing loaded yet — stay hidden rather than show 0
-      const todayStr = new Date().toISOString().slice(0,10);
+      const cutoff = Date.now() - 3600e3;
       let n = 0;
-      for(const j of jobs){ if(typeof j.scrapedAt === 'string' && j.scrapedAt.slice(0,10) === todayStr) n++; }
+      for(const j of jobs){ if(typeof j.scrapedAt === 'string'){ const t = Date.parse(j.scrapedAt); if(!isNaN(t) && t >= cutoff) n++; } }
       n = Math.max(0, n);
       const num = total.toLocaleString('en-US');
       const pill = document.getElementById('hdCount');
       if(!pill) return;
       const f = pill.querySelector('.lcFull'), s = pill.querySelector('.lcShort');
-      if(f) f.textContent = '🟢 ' + num + ' ads online' + (n > 0 ? ' · +' + n + ' today' : '');
-      if(s) s.textContent = '🟢 ' + num + (n > 0 ? ' · +' + n : '');
+      if(f) f.textContent = '🟢 ' + num + ' ads online' + (n > 0 ? ' · +' + n + ' new in the last hour' : '');
+      if(s) s.textContent = '🟢 ' + num + (n > 0 ? ' · +' + n + '/h' : '');
       pill.style.display = '';
     }catch(e){}
   }
+  try{ setInterval(updateLiveCount, 60e3); }catch(e){}
   // scraped-jobs feed: /data/scraped.json (git-backed, free) — seed listings in data/jobs.json stay the offline fallback
   (function(){
     function normalizeJob(j){
@@ -551,25 +553,29 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
         promoted:false
       };
     }
-    fetch('/data/scraped.json', {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
-      if(!d || !Array.isArray(d.jobs)) return;
-      const seen = new Set(allJobs().map(function(j){ return j.id; }));
-      const seenUrl = new Set(allJobs().map(function(j){ return j.url||''; }).filter(Boolean));
-      let added = 0;
-      for(const raw of d.jobs){
-        if(added >= 800) break; // client render cap — keep above scraper MAX_FEED (500)
-        try{
-          if(!raw || !raw.id) continue;
-          const j = normalizeJob(raw);
-          if(seen.has(j.id)) continue;
-          if(j.url && seenUrl.has(j.url)) continue;
-          seen.add(j.id); if(j.url) seenUrl.add(j.url);
-          SCRAPED.push(j); added++;
-        }catch(e){}
-      }
-      if(added){ try{ renderJobs(); }catch(e){} }
-      try{ updateLiveCount(); }catch(e){}
-    }).catch(function(){});
+    function loadScraped(){
+      fetch('/data/scraped.json', {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+        if(!d || !Array.isArray(d.jobs)) return;
+        const seen = new Set(allJobs().map(function(j){ return j.id; }));
+        const seenUrl = new Set(allJobs().map(function(j){ return j.url||''; }).filter(Boolean));
+        let added = 0;
+        for(const raw of d.jobs){
+          if(added >= 800) break; // client merge cap per fetch — hourly passes add ~100
+          try{
+            if(!raw || !raw.id) continue;
+            const j = normalizeJob(raw);
+            if(seen.has(j.id)) continue;
+            if(j.url && seenUrl.has(j.url)) continue;
+            seen.add(j.id); if(j.url) seenUrl.add(j.url);
+            SCRAPED.push(j); added++;
+          }catch(e){}
+        }
+        if(added){ try{ renderJobs(); }catch(e){} }
+        try{ updateLiveCount(); }catch(e){}
+      }).catch(function(){});
+    }
+    loadScraped();
+    try{ setInterval(loadScraped, 5*60e3); }catch(e){} // pick up hourly scraper passes without reload
   })();
   const jobById = id => allJobs().find(j => j.id===id);
   let SAVED = _lsA('su_saved');
@@ -1097,6 +1103,8 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   var t = window.jzT || function(k){ return k; };
   if('serviceWorker' in navigator){
     window.addEventListener('load', function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); });
+    // version pill beside the relay pill — bump with every release
+    try{ var vp = document.getElementById('verPill'); if(vp) vp.textContent = 'v23'; }catch(e){}
   }
   var deferredPrompt = null;
   window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferredPrompt = e; });

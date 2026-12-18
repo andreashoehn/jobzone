@@ -34,8 +34,15 @@ FEED_PATH = os.path.join(ROOT, 'data', 'scraped.json')
 UA = 'JobZone/1.0 (+https://jobzone.pages.dev; job-board aggregator; contact 4k.film@gmail.com)'
 PILOT_CITY = 'Berlin'
 # 2026-12-18: city + country expansion (Andreas: "spread out to the next cities, next countries")
+# 2026-12-18 (Andreas: hourly, spread over Europe): full German city rotation —
+# BA serves the biggest job market key-free; 21 cities ≈ 1 day of passes.
 BA_CITIES = ['Berlin', 'München', 'Köln', 'Hamburg', 'Frankfurt am Main', 'Stuttgart',
-             'Düsseldorf', 'Leipzig', 'Dortmund', 'Essen']
+             'Düsseldorf', 'Leipzig', 'Dortmund', 'Essen',
+             'Bremen', 'Dresden', 'Hannover', 'Nürnberg', 'Duisburg',
+             'Bochum', 'Wuppertal', 'Bielefeld', 'Bonn', 'Münster',
+             'Karlsruhe', 'Augsburg', 'Wiesbaden', 'Rostock', 'Chemnitz',
+             'Kiel', 'Halle', 'Magdeburg', 'Freiburg', 'Krefeld',
+             'Mainz', 'Erfurt', 'Saarbrücken', 'Regensburg', 'Ingolstadt']
 
 def _rotate(key, options):
     """Round-robin through options, persisted in state.json['rotations']."""
@@ -324,7 +331,8 @@ def ba_item_to_job(it):
     locs = it.get('stellenlokationen') or [{}]
     addr = (locs[0] or {}).get('adresse') or {}
     ort = str(addr.get('ort') or ''); region = str(addr.get('region') or '')
-    if not re.search('berlin', (ort + ' ' + region).lower()): return None
+    # 2026-12-18: was Berlin-only — now accepts any city (BA_CITIES rotation feeds the query)
+    if not (ort or region): return None
     sal = parse_salary_text(str(it.get('verguetungsangabe') or ''))
     remote = 'remote' if it.get('homeofficemoeglich') else 'onsite'
     if it.get('arbeitszeitVollzeit'): rtype = 'Full-time'
@@ -526,21 +534,19 @@ ADZUNA_PL_QUERIES = ['pielęgniarka opieka', 'magazyn logistyka', 'kucharz kuchn
                    'kierowca dostawa', 'obsluga klienta']
 # (country code, queries, currency symbol, langs) — rotation order matters
 ADZUNA_COUNTRIES = [
+    # 2026-12-18 (Andreas: "spread over Europe"): Europe-only rotation; us/ca/au dropped.
     ('de', ADZUNA_DE_QUERIES, '€', ['de']),
     ('at', ADZUNA_DE_QUERIES, '€', ['de']),
     ('fr', ADZUNA_FR_QUERIES, '€', ['fr']),
     ('gb', ADZUNA_EN_QUERIES, '£', ['en']),
-    ('us', ADZUNA_EN_QUERIES, '$', ['en']),
     ('nl', ADZUNA_NL_QUERIES, '€', ['nl']),
     ('it', ADZUNA_IT_QUERIES, '€', ['it']),
     ('pl', ADZUNA_PL_QUERIES, 'PLN', ['pl']),
-    ('ca', ADZUNA_EN_QUERIES, 'CAD', ['en']),
-    ('au', ADZUNA_EN_QUERIES, 'AUD', ['en']),
     ('lu', ADZUNA_FR_QUERIES, '€', ['fr', 'de']),
     ('be', ADZUNA_FR_QUERIES, '€', ['fr', 'nl']),
     ('ie', ADZUNA_EN_QUERIES, '€', ['en']),
-    ('in', ADZUNA_EN_QUERIES, 'INR', ['en']),
-    ('br', ADZUNA_EN_QUERIES, 'BRL', ['en']),
+    ('es', ADZUNA_FR_QUERIES, '€', ['es']),
+    ('pt', ADZUNA_FR_QUERIES, '€', ['pt']),
 ]
 
 def _adz_first(v):
@@ -551,10 +557,16 @@ def _adz_first(v):
 def scrape_adzuna(deadline=None):
     k = keys.get('adzuna') or {}
     if not k.get('id') or not k.get('key'): return [], 'keys-missing'
-    a = state.setdefault('adzuna', {'used': 0, 'cap': ADZUNA_SOFT_CAP, 'calls': []})
+    a = state.setdefault('adzuna', {'used': 0, 'cap': ADZUNA_SOFT_CAP, 'calls': [], 'day': ''})
+    # 2026-12-18 (Andreas: hourly, 90-110 new/pass): budget is now per DAY.
+    # Daily reset keeps hourly loops inside the 25-call hard cap (1-2 calls/day).
+    today = datetime.date.today().isoformat()
+    if a.get('day') != today:
+        a['day'] = today; a['used'] = 0; a['calls'] = []
+        log('adzuna: daily budget reset (%s)' % today)
     if int(a.get('used', 0)) >= int(a.get('cap', ADZUNA_SOFT_CAP)):
-        return [], 'budget-exhausted (%d/%d calls; hard limit 25 — overage billable)' % (a.get('used', 0), a.get('cap', ADZUNA_SOFT_CAP))
-    n = len(a.get('calls') or [])
+        return [], 'budget-exhausted today (%d/%d calls; hard limit 25 — overage billable)' % (a.get('used', 0), a.get('cap', ADZUNA_SOFT_CAP))
+    n = int(a.get('used', 0))
     cc, queries, cur, langs = ADZUNA_COUNTRIES[n % len(ADZUNA_COUNTRIES)]
     what = queries[(n // len(ADZUNA_COUNTRIES)) % len(queries)]
     # bump counter BEFORE the request — never risk an overspend
