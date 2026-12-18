@@ -54,6 +54,8 @@
   <button class="pill hdRelay" id="hdrRelay" type="button" title="Relay status — tap to see details in Me &amp; account"><span class="hddot" id="hdrRelayDot"></span><span id="hdrRelayTxt">Relay · off</span></button>
   <span class="pill liveCount d-none fs-12 wh-nowrap" id="hdCount" title="Live listings online"><span class="lcFull"></span><span class="lcShort"></span></span>
   <div class="pill" id="idPill">not signed in</div>
+  <!-- TEMP debug aid: SW version pill (active → deployed if they differ). Remove with the handler in vendor/app.js + sw.js when done. -->
+  <span class="pill fs-12 wh-nowrap" id="swVer" title="Service worker version" style="opacity:.7;font-family:ui-monospace,SFMono-Regular,Menlo,monospace">v–</span>
   <select id="langSel" class="langSel" title="Interface language"></select>
 </header>
 <main>

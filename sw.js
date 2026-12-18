@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v25';
+const V = 'jobzone-v26';
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',
@@ -15,6 +15,12 @@ self.addEventListener('install', (e) => {
       .then((c) => Promise.allSettled(PRE.map((p) => c.add(p))))
       .then(() => self.skipWaiting())
   );
+});
+
+/* TEMP debug aid: reports this SW's version to the header pill (#swVer) so a stale
+   deploy / stale SW is visible at a glance. Remove together with the pill when done. */
+self.addEventListener('message', (e) => {
+  if (e.data === 'jz-sw-version' && e.ports && e.ports[0]) e.ports[0].postMessage({ v: V });
 });
 
 self.addEventListener('activate', (e) => {

@@ -1134,7 +1134,31 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   var t = window.jzT || function(k){ return k; };
   if('serviceWorker' in navigator){
     function showUpdateToast(){ try{ var d=document.createElement('div'); d.setAttribute('role','status'); d.style.cssText='position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#1c1e21;color:#fff;padding:10px 14px;border-radius:12px;font-size:13px;z-index:9999;box-shadow:0 6px 18px rgba(0,0,0,.35);display:flex;align-items:center;gap:10px;white-space:nowrap'; d.appendChild(document.createTextNode('New version available')); var b=document.createElement('button'); b.textContent='Reload'; b.style.cssText='background:#0d9e6e;color:#fff;border:0;border-radius:8px;padding:5px 12px;font-weight:700;cursor:pointer'; b.addEventListener('click',function(){ location.reload(); }); d.appendChild(b); document.body.appendChild(d); setTimeout(function(){ d.remove(); }, 15000); }catch(e){ try{ fetch('/api/error', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({m:'SW update toast failed',s:location.pathname,l:Date.now(),u:''}), keepalive:true}).catch(function(){});}catch(_){}} }
-    window.addEventListener('load', function(){ if(!navigator.serviceWorker) return; navigator.serviceWorker.register('/sw.js').then(function(reg){ reg.addEventListener('updatefound', function(){ var nw = reg.installing; if(!nw) return; nw.addEventListener('statechange', function(){ if(nw.state === 'installed' && navigator.serviceWorker.controller) showUpdateToast(); }); }); }).catch(function(){}); });
+    /* TEMP debug aid: fills #swVer with the ACTIVE SW version; shows "vActive→vDeployed" if the deployed sw.js is newer (stale SW). Remove with the pill in index.html + message handler in sw.js. */
+    function showSwVer(reg){
+      var el = document.getElementById('swVer'); if(!el) return;
+      function fmt(v){ return v ? String(v).replace('jobzone-v','v') : ''; }
+      function render(act, dep){
+        if(act && dep && act !== dep){ el.textContent = fmt(act)+'→'+fmt(dep); el.title = 'Active '+act+', deployed '+dep+' — reload to update'; }
+        else if(act || dep){ el.textContent = fmt(act||dep); el.title = act ? 'Active service worker version' : 'Deployed version (activates on next load)'; }
+        else el.textContent = 'v?';
+      }
+      fetch('/sw.js',{cache:'no-store'}).then(function(r){ return r.text(); }).catch(function(){ return ''; }).then(function(t){
+        var dep = (String(t).match(/jobzone-v\d+/)||[''])[0];
+        var w = reg && reg.active;
+        if(w && w.postMessage){
+          try{
+            var ch = new MessageChannel();
+            ch.port1.onmessage = function(ev){ render((ev.data && ev.data.v) || '', dep); };
+            w.postMessage('jz-sw-version', [ch.port2]);
+            setTimeout(function(){ if(el.textContent === 'v–') render('', dep); }, 1500);
+            return;
+          }catch(e){}
+        }
+        render('', dep);
+      });
+    }
+    window.addEventListener('load', function(){ if(!navigator.serviceWorker) return; navigator.serviceWorker.register('/sw.js').then(function(reg){ showSwVer(reg); reg.addEventListener('updatefound', function(){ var nw = reg.installing; if(!nw) return; nw.addEventListener('statechange', function(){ if(nw.state === 'installed' && navigator.serviceWorker.controller) showUpdateToast(); }); }); }).catch(function(){}); });
   }
   var deferredPrompt = null;
   window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferredPrompt = e; });
