@@ -296,3 +296,26 @@ Sources: `sources.json` · State: `state.json` · Feed: `../data/scraped.json`
 - Adzuna key: register free at https://developer.adzuna.com → put id+key in scraper/keys.json (gitignored).
 - Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
 - Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
+
+## Pass 22 — 2026-12-18T23:51:08+00:00
+
+| step | detail | result |
+|---|---|---|
+| validate | jobs.de (DE) | ok |
+| validate | jobmensa.de (DE) | ok |
+| validate | arbeitsagentur.de (DE) | ok |
+| scrape BA | Dortmund, 12 pages, 232 kept | ok |
+| scrape jobs.de | 60 kept | ok |
+| scrape jobmensa.de | 59 kept | ok |
+| scrape adzuna | 0 kept | keys-missing |
+| merge | +283 new, 68 updated | 1619 in feed |
+
+**Feed:** 1619 jobs live · by country: {"DE": 1423, "de": 50, "it": 49, "nl": 47, "us": 50}
+
+**Warnings:**
+- Adzuna key missing → scraper/keys.json
+
+**Next steps:**
+- Adzuna key: register free at https://developer.adzuna.com → put id+key in scraper/keys.json (gitignored).
+- Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
+- Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
