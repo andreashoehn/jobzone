@@ -81,12 +81,12 @@ console.log(`scraped jobs loaded: ${jobs.length} (of ${raw.length} raw)`);
 const slugUsed = new Set();
 function uniqueSlug(base) { let s = base, n = 2; while (slugUsed.has(s)) { s = `${base}-${n++}`; } slugUsed.add(s); return s; }
 const jobUrl = {};
-jobs.forEach(j => { j._slug = uniqueSlug(slug(j.city + ' ' + j.title)); jobUrl[j.id] = `${BASE}/job/${j._slug}.html`; });
+jobs.forEach(j => { j._slug = uniqueSlug(slug(j.city + ' ' + j.title)); jobUrl[j.id] = `${BASE}/job/${j._slug}`; });
 const cities = [...new Set(jobs.map(j => j.city))].sort();
 const cats = [...new Set(jobs.map(j => j.cat))].sort();
 const cityUrl = {}, catUrl = {};
-cities.forEach(c => cityUrl[c] = `${BASE}/city/${citySlug(c)}.html`);
-cats.forEach(c => catUrl[c] = `${BASE}/c/${slug(catName(c))}.html`);
+cities.forEach(c => cityUrl[c] = `${BASE}/city/${citySlug(c)}`);
+cats.forEach(c => catUrl[c] = `${BASE}/c/${slug(catName(c))}`);
 
 const jobsIn = (city, cat) => jobs.filter(j => (!city || j.city === city) && (!cat || j.cat === cat));
 const salText = j => j.salMin ? (j.salMin === j.salMax ? `${j.salMin} ${j.unit}` : `${j.salMin}\u2013${j.salMax} ${j.unit}`) : 'Negotiable';
@@ -152,7 +152,7 @@ ${jsonldTags}
 <style>${CSS}</style>
 </head>
 <body>
-<div class="top"><a class="brand" href="${BASE}/">\ud83d\udcbc <b>JobZone</b></a><nav><a href="${BASE}/#jobs">Jobs</a><a href="${BASE}/cities.html">Cities</a><a href="${BASE}/for-employers.html">For employers</a><a href="${BASE}/llms.txt">For agents</a></nav></div>
+<div class="top"><a class="brand" href="${BASE}/">\ud83d\udcbc <b>JobZone</b></a><nav><a href="${BASE}/#jobs">Jobs</a><a href="${BASE}/cities">Cities</a><a href="${BASE}/for-employers">For employers</a><a href="${BASE}/llms.txt">For agents</a></nav></div>
 <div class="wrap">
 ${body}
 <footer class="foot">JobZone \u00b7 free job board \u00b7 <a href="${BASE}/">app</a> \u00b7 <a href="${BASE}/sitemap.xml">sitemap</a> \u00b7 <a href="${BASE}/llms.txt">llms.txt</a><br>Listings are aggregated from public job sources \u2014 applications go to the original employer or platform. Updated daily.</footer>
@@ -235,7 +235,7 @@ ${crumb([['Home', BASE + '/'], [`Jobs in ${c}`, url]])}
 <h2>All ${esc(c)} jobs</h2>
 ${js.map(j => `<a class="jobrow" href="${jobUrl[j.id]}"><b>${esc(j.title)}</b><span class="sub">${esc(j.company)} \u00b7 ${esc(catName(j.cat))} \u00b7 ${esc(j.type)} \u00b7 ${esc(salText(j))} \u00b7 ${esc(remoteText(j))} \u00b7 ${esc(postedAgo(j))}</span></a>`).join('')}
 ${others.length ? `<h2>Other cities</h2>
-<div class="pills">${others.map(o => `<a class="pill" href="${cityUrl[o]}"><b>${esc(o)}</b> \u00b7 ${jobsIn(o, null).length}</a>`).join('')}<a class="pill" href="${BASE}/cities.html">All cities \u2192</a></div>` : ''}
+<div class="pills">${others.map(o => `<a class="pill" href="${cityUrl[o]}"><b>${esc(o)}</b> \u00b7 ${jobsIn(o, null).length}</a>`).join('')}<a class="pill" href="${BASE}/cities">All cities \u2192</a></div>` : ''}
 `;
   fs.writeFileSync(path.join(ROOT, 'city', citySlug(c) + '.html'), chrome(`Jobs in ${c} \u2014 ${js.length} open positions | JobZone`, `${js.length} live jobs in ${c}: trades, care, retail, tech and more. Updated daily, free to browse.`, body, url, [ld]));
 }
@@ -265,7 +265,7 @@ console.log(`category pages: ${cats.length}`);
 
 /* ---------- cities index ---------- */
 {
-  const url = `${BASE}/cities.html`;
+  const url = `${BASE}/cities`;
   const body = `
 ${crumb([['Home', BASE + '/'], ['All cities', url]])}
 <h1>Jobs by city</h1>
@@ -280,7 +280,7 @@ fs.writeFileSync(path.join(ROOT, 'data', 'jobs.json'), JSON.stringify({ generate
 
 /* ---------- sitemap.xml ---------- */
 {
-  const urls = ['/', '/for-employers.html', '/cities.html', ...jobs.map(j => `/job/${j._slug}.html`), ...cities.map(c => `/city/${citySlug(c)}.html`), ...cats.map(c => `/c/${slug(catName(c))}.html`)]
+  const urls = ['/', '/for-employers', '/cities', ...jobs.map(j => `/job/${j._slug}`), ...cities.map(c => `/city/${citySlug(c)}`), ...cats.map(c => `/c/${slug(catName(c))}`)]
     .map(u => `  <url>\n    <loc>${BASE}${u === '/' ? '/' : u}</loc>\n    <lastmod>${todayISO}</lastmod>\n    <changefreq>${u === '/' ? 'daily' : 'weekly'}</changefreq>\n  </url>`).join('\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
 }
@@ -293,8 +293,33 @@ fs.writeFileSync(path.join(ROOT, 'data', 'jobs.json'), JSON.stringify({ generate
   }
   out += `\n## Categories\n` + cats.map(c => `- [${catName(c)} jobs](${catUrl[c]}) \u2014 ${jobsIn(null, c).length} positions`).join('\n');
   out += `\n\n## Cities\n` + cities.map(c => `- [Jobs in ${c}](${cityUrl[c]}) \u00b7 ${jobsIn(c, null).length} positions`).join('\n');
-  out += `\n\n## Machine-readable\n- [data/jobs.json](${BASE}/data/jobs.json) \u2014 the live catalog as JSON\n- [data/scraped.json](${BASE}/data/scraped.json) \u2014 raw scraper output\n- [sitemap.xml](${BASE}/sitemap.xml)\n- JSON-LD JobPosting on every /job/*.html page\n\n## Advertising\nFeatured slots: \u20ac29/week (4-week block \u20ac116), top of feed, FEATURED badge, city targeting. See [for-employers.html](${BASE}/for-employers.html).\n`;
+  out += `\n\n## Machine-readable\n- [data/jobs.json](${BASE}/data/jobs.json) \u2014 the live catalog as JSON\n- [data/scraped.json](${BASE}/data/scraped.json) \u2014 raw scraper output\n- [sitemap.xml](${BASE}/sitemap.xml)\n- JSON-LD JobPosting on every /job/* page\n\n## Advertising\nFeatured slots: \u20ac29/week (4-week block \u20ac116), top of feed, FEATURED badge, city targeting. See [for-employers](${BASE}/for-employers).\n`;
   fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), out);
+}
+
+/* ---------- inject live SEO pills into hand-written index.html ---------- */
+{
+  const idxPath = path.join(ROOT, 'index.html');
+  if (fs.existsSync(idxPath)) {
+    let idx = fs.readFileSync(idxPath, 'utf8');
+    const inject = (text, marker, inner) => {
+      const re = new RegExp(`(<!--GEN:${marker}-->)[\\s\\S]*?(<!--GEN:${marker}-->)`);
+      return re.test(idx) ? idx.replace(re, `$1${inner}$2`) : idx;
+    };
+    const byCity = new Map();
+    jobs.forEach(j => byCity.set(j.city, (byCity.get(j.city) || 0) + 1));
+    const cityPills = [...byCity.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
+      .map(([c, n]) => `<a class="seopill" href="/city/${citySlug(c)}">${esc(c)} <b>${n}</b></a>`).join('\n    ')
+      + `\n    <a class="seopill" href="/cities">All cities \u2192</a>`;
+    const byCat = new Map();
+    jobs.forEach(j => { const k = catName(j.cat); byCat.set(k, (byCat.get(k) || 0) + 1); });
+    const catPills = [...byCat.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10)
+      .map(([k, n]) => `<a class="seopill" href="/c/${slug(k)}">${esc(k)} <b>${n}</b></a>`).join('\n    ');
+    idx = inject(idx, 'CITYPILLS', cityPills);
+    idx = inject(idx, 'CATPILLS', catPills);
+    fs.writeFileSync(idxPath, idx);
+    console.log('index.html: SEO pills injected (cities: ' + byCity.size + ', cats: ' + byCat.size + ')');
+  }
 }
 
 console.log('done: data/jobs.json, job/, city/, c/, cities.html, sitemap.xml, llms-full.txt');

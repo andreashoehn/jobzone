@@ -1,4 +1,13 @@
-# Static vendor bundles (Leaflet, crypto/relay module): long cache, revalidate weekly
+# Security headers on every page
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(self), payment=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://api.mymemory.translated.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tile.openstreetmap.org https://basemaps.cartocdn.com; font-src 'self' data:; connect-src 'self' https://api.mymemory.translated.net https://nominatim.openstreetmap.org; worker-src 'self'; manifest-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'
+
+# Static vendor bundles (Leaflet): long cache, revalidate weekly
 /vendor/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=604800
 

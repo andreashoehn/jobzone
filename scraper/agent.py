@@ -597,6 +597,9 @@ def git_push():
     pass pushes them. Credentials never appear in logs or URLs."""
     try:
         env = dict(os.environ, GIT_TERMINAL_PROMPT='0')
+        # stay in sync first: if a pass pushed while we worked, rebase ours on top
+        subprocess.run(['git', 'pull', '--rebase', 'origin', 'main'], cwd=ROOT,
+                       capture_output=True, text=True, timeout=120, env=env)
         r = subprocess.run(['git', 'push', 'origin', 'main'], cwd=ROOT, capture_output=True,
                            text=True, timeout=120, env=env)
         if r.returncode == 0:
