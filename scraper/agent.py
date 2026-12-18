@@ -33,7 +33,7 @@ FEED_PATH = os.path.join(ROOT, 'data', 'scraped.json')
 
 UA = 'JobZone/1.0 (+https://jobzone.pages.dev; job-board aggregator; contact 4k.film@gmail.com)'
 PILOT_CITY = 'Berlin'
-MAX_FEED = 500
+MAX_FEED = 3000
 KEEP_DAYS = 30
 MAX_AGE_DAYS = 180
 HOST_DELAY = 1.0
