@@ -682,7 +682,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const PR0=(()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
     const isFav=SAVED.includes(j.id);
     return `
-      <div class="jcard ${j.promoted?'featured':''} pos-relative" data-id="${j.id}">
+      <div class="jcard ${j.promoted?'featured':''}" data-id="${j.id}">
         ${(j.promoted&&(!j.featuredUntil||j.featuredUntil>Date.now()))?`<span class="featTag">${t('jobs.featured')}</span>`:''}
         <button class="jbk ${isFav?'on':''}" data-save="${j.id}" title="${t(isFav?'jobs.unsave':'jobs.save')}" aria-label="${t(isFav?'jobs.unsave':'jobs.save')}">${isFav?'★':'☆'}</button>
         <div class="jtitle">${(j.posted!=null&&j.posted<3&&!j.promoted)?`<span class="newIco" role="img" aria-label="${esc(t('jobs.new'))}" title="${esc(t('jobs.newTip'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></span>`:''}${esc(j.title)}</div>
