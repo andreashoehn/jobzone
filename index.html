@@ -41,7 +41,7 @@
 {"@context":"https://schema.org","@type":"Organization","name":"JobZone","url":"https://jobzone.pages.dev/","logo":"https://jobzone.pages.dev/favicon-192x192.png","description":"Free local job board for Europe: verified employers, transparent salaries, automatic translation and a live job map.","email":"support@jobzone.pages.dev"}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is JobZone really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No premium tier, no coins, no paywalled messages. JobZone earns from clearly labeled featured ad slots only — advertisers buy attention, not your wallet."}},{"@type":"Question","name":"Can I apply for jobs in my own language?","acceptedAnswer":{"@type":"Answer","text":"Yes. Write your application in your own language and JobZone translates it automatically into the employer's language. Employer replies come back to you in your language. Over 19 languages are supported."}},{"@type":"Question","name":"Why does every listing show a salary?","acceptedAnswer":{"@type":"Answer","text":"Transparency builds trust. Employers must state a salary range (€/h or €/month) — no salary, no listing."}},{"@type":"Question","name":"What does the verified badge mean?","acceptedAnswer":{"@type":"Answer","text":"The employer passed a verification check. Verified employers show a ✓ badge on their listings."}},{"@type":"Question","name":"What is a featured job slot?","acceptedAnswer":{"@type":"Answer","text":"A paid placement at the top of the city feed with a FEATURED badge. From €29 per week, sold in 4-week blocks (€116). Maximum 3 labeled slots per page — no pop-ups, no interstitials."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"In the current sandbox build, everything — your identity, favorite jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password."}},{"@type":"Question","name":"Can I find remote or relocation jobs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set your location scope to Worldwide or Europe to search across borders, and tell your profile you are open to relocate — JobZone then highlights employers that accept relocation applications."}},{"@type":"Question","name":"Which countries does JobZone cover?","acceptedAnswer":{"@type":"Answer","text":"60 seed listings across 28 European cities — including Germany, the UK, France, the Netherlands, Belgium, Ireland, Spain, Portugal, Italy, Austria, Czechia, Poland, Denmark, Sweden, Norway, Finland, Greece and Switzerland."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is JobZone really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No premium tier, no coins, no paywalled messages. JobZone earns from clearly labeled featured ad slots only — advertisers buy attention, not your wallet."}},{"@type":"Question","name":"Can I apply for jobs in my own language?","acceptedAnswer":{"@type":"Answer","text":"Yes. Write your application in your own language and JobZone translates it automatically into the employer's language. Employer replies come back to you in your language. Over 19 languages are supported."}},{"@type":"Question","name":"Why does every listing show a salary?","acceptedAnswer":{"@type":"Answer","text":"Transparency builds trust. Employers must state a salary range (€/h or €/month) — no salary, no listing."}},{"@type":"Question","name":"What does the verified badge mean?","acceptedAnswer":{"@type":"Answer","text":"The employer passed a verification check. Verified employers show a ✓ badge on their listings."}},{"@type":"Question","name":"What is a featured job slot?","acceptedAnswer":{"@type":"Answer","text":"A paid placement at the top of the city feed with a FEATURED badge. From €29 per week, sold in 4-week blocks (€116). Maximum 3 labeled slots per page — no pop-ups, no interstitials."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"In the current sandbox build, everything — your identity, favorite jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password."}},{"@type":"Question","name":"Can I find remote or relocation jobs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set your location scope to Worldwide or Europe to search across borders, and tell your profile you are open to relocate — JobZone then highlights employers that accept relocation applications."}},{"@type":"Question","name":"Which countries does JobZone cover?","acceptedAnswer":{"@type":"Answer","text":"Listings are aggregated daily from public job boards — the Federal Employment Agency (arbeitsagentur.de), jobmensa and Adzuna — and currently cover Berlin and the Berlin region, with more European cities rolling out. Every listing links back to its original source so you can apply there directly."}}]}
 </script>
 <style>
 :root{--bg:#f5f4f0;--card:#ffffff;--line:#d8dee4;--txt:#171c20;--mut:#6f6b64;--acc:#17546f;--acc2:#5d94b8;--ok:#0e8a63;--warn:#a16207}
@@ -974,18 +974,11 @@ svg.leaflet-image-layer.leaflet-interactive path {
       <div id="jobFeed" class="grid"></div>
       <aside class="rail-sponsored" aria-label="Sponsored jobs">
         <div class="card" style="padding:12px 14px">
-          <div class="adlabel">SPONSORED</div>
-          <b style="font-size:14px">Warehouse Team Lead</b>
-          <div class="mut" style="font-size:12.5px;margin-top:2px">HansaLogistik · Hamburg · €2,800–3,300/mo</div>
-          <div style="font-size:12px;margin-top:6px;cursor:pointer;color:var(--acc);font-weight:700" onclick="alert('Demo slot — sponsored rail goes live with the first campaign (Phase 1).')">View job →</div>
+          <div class="adlabel">SPONSORED SLOT</div>
+          <b style="font-size:14px">Your ad here</b>
+          <div class="mut" style="font-size:12.5px;margin-top:2px">Reach job seekers in Berlin. Max 3 labeled slots per page — no pop-ups.</div>
+          <div style="font-size:12px;margin-top:6px;font-weight:700"><a href="/for-employers.html" style="color:var(--acc)">Reserve a slot →</a></div>
         </div>
-        <div class="card" style="padding:12px 14px">
-          <div class="adlabel">SPONSORED</div>
-          <b style="font-size:14px">IT Support Technician</b>
-          <div class="mut" style="font-size:12.5px;margin-top:2px">TechCo · Frankfurt · €3,100–3,600/mo</div>
-          <div style="font-size:12px;margin-top:6px;cursor:pointer;color:var(--acc);font-weight:700" onclick="alert('Demo slot — sponsored rail goes live with the first campaign (Phase 1).')">View job →</div>
-        </div>
-        <div class="mut" style="font-size:11.5px;margin-top:8px">Sponsored listings from verified employers. Max 3 labeled ad slots per page.</div>
       </aside>
     </div>
     <div id="jobNote" class="mut" style="margin-top:10px"></div>
@@ -1191,13 +1184,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
     <a class="seopill" href="/cities.html">All 28 cities →</a>
   </div>
 
-  <h2>Featured jobs</h2>
-  <div class="seofeat">
-    <div class="card"><span class="featTag2">FEATURED</span><br><a href="/job/hamburg-warehouse-team-lead.html" style="font-weight:700">Warehouse Team Lead</a><br><span class="mut">HansaLogistik · Hamburg · €2,800–3,300/mo · Full-time</span></div>
-    <div class="card"><span class="featTag2">FEATURED</span><br><a href="/job/frankfurt-it-support-technician.html" style="font-weight:700">IT Support Technician</a><br><span class="mut">TechCo · Frankfurt · €3,100–3,600/mo · Hybrid</span></div>
-    <div class="card"><span class="featTag2">FEATURED</span><br><a href="/job/duesseldorf-forklift-driver.html" style="font-weight:700">Forklift Driver</a><br><span class="mut">LogiNord · Düsseldorf · €16–18/h · Agency</span></div>
-  </div>
-  <p style="margin-top:10px"><a href="https://jobzone.pages.dev/" style="color:var(--acc)">Open the live job feed — 60 listings, searchable and mapped →</a></p>
+  <h2>Live job feed</h2>
+  <p>The feed runs on real listings, aggregated daily from the Federal Employment Agency, jobmensa and Adzuna — <b>360+ open positions in Berlin</b>, refreshed automatically. No synthetic demo jobs, no fake employers.</p>
+  <p style="margin-top:10px"><a href="https://jobzone.pages.dev/" style="color:var(--acc)">Open the live job feed — searchable and mapped →</a></p>
 
   <h2>Frequently asked questions</h2>
   <details class="seodetails"><summary>Is JobZone really free?</summary><div class="ans">Yes. No premium tier, no coins, no paywalled messages. JobZone earns from clearly labeled featured ad slots only — advertisers buy attention, not your wallet.</div></details>
@@ -1207,7 +1196,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <details class="seodetails"><summary>What is a featured job slot?</summary><div class="ans">A paid placement at the top of the city feed with a FEATURED badge. From €29 per week, sold in 4-week blocks (€116). Maximum 3 labeled slots per page — no pop-ups, no interstitials.</div></details>
   <details class="seodetails"><summary>Where is my data stored?</summary><div class="ans">In the current sandbox build, everything — your identity, favorite jobs and applications — stays in your browser's local storage. Nothing is uploaded. Your identity is a key pair generated in your browser: no email, no password.</div></details>
   <details class="seodetails"><summary>Can I find remote or relocation jobs?</summary><div class="ans">Yes. Set your location scope to Worldwide or Europe to search across borders, and tell your profile you are open to relocate — JobZone then highlights employers that accept relocation applications.</div></details>
-  <details class="seodetails"><summary>Which countries does JobZone cover?</summary><div class="ans">60 seed listings across 28 European cities — including Germany, the UK, France, the Netherlands, Belgium, Ireland, Spain, Portugal, Italy, Austria, Czechia, Poland, Denmark, Sweden, Norway, Finland, Greece and Switzerland.</div></details>
+  <details class="seodetails"><summary>Which countries does JobZone cover?</summary><div class="ans">Listings are aggregated daily from public job boards — the Federal Employment Agency (arbeitsagentur.de), jobmensa and Adzuna — and currently cover Berlin and the Berlin region, with more European cities rolling out. Every listing links back to its original source so you can apply there directly.</div></details>
 
   <h2>For employers &amp; advertisers</h2>
   <div class="card">
@@ -1226,12 +1215,6 @@ svg.leaflet-image-layer.leaflet-interactive path {
   © 2026 JobZone · Sandbox build — listings and applications stay in this browser · <a href="https://jobzone.pages.dev/">jobzone.pages.dev</a>
 </div>
 </main>
-<div class="adbar-mobile" id="adBarMobile" role="complementary" aria-label="Sponsored">
-  <span class="adlabel" style="margin:0;flex:none">AD</span>
-  <span class="bar-body"><b>Warehouse Team Lead</b> · HansaLogistik, Hamburg — €2,800–3,300/mo</span>
-  <span class="bar-cta" onclick="alert('Demo slot — this is the mobile leaderboard. Real campaigns wire into the ad network in Phase 1.')">View</span>
-  <button class="bar-x" aria-label="Dismiss this ad" onclick="dismissAdBar()">×</button>
-</div>
 <div class="sandwich">Free means free. We make money from advertisers — not you. No premium tier. No coins. No paywalled messages.</div>
 <!-- Leaflet 1.9.4 (min) extracted to /vendor/leaflet.js — preloaded in <head>, executed on first map open -->
 <script type="module" src="/vendor/nostr.js"></script>
@@ -1787,188 +1770,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   // ---------- seed jobs ----------
   const CATS = ['Hospitality','Logistics','Care','Cleaning','Security','Retail','Office','Tech','Trades','Customer service'];
   const TYPES = ['Full-time','Part-time','Freelance','Agency'];
-  const seedJobs = [
-    {id:'j1', title:'Weekend Barback', company:'Café Amarillo', cat:'Hospitality', city:'Berlin', km:1, type:'Part-time', salMin:16, salMax:19, unit:'€/h', remote:'onsite', posted:1, applies:8, verified:true, langs:['en','es'],
-     desc:'Busy latin café next to Boxhaggstraße. Pouring, glass washing, restocking, 6–8 evening shifts per week. Tips included, food included, crew is international and chill.',
-     reqs:['18+','Reliable on weekends','Basic German or English','No experience needed — we train']},
-    {id:'j2', title:'Delivery Rider (moped)', company:'SwiftParcel', cat:'Logistics', city:'Berlin', km:3, type:'Freelance', salMin:18, salMax:24, unit:'€/h', remote:'mobile', posted:2, applies:21, verified:false, langs:['de','tr','en'],
-     desc:'Last-mile parcel deliveries in Berlin districts. App-based dispatch, own moped or bike. Pay per delivered parcel plus hourly guarantee on slow days.',
-     reqs:['Valid driver licence / moped','Smartphone + data plan','Own transport','German A2+ for addresses']},
-    {id:'j3', title:'Night Care Assistant', company:'CareBridge', cat:'Care', city:'Berlin', km:2, type:'Full-time', salMin:17, salMax:21, unit:'€/h', remote:'onsite', posted:3, applies:12, verified:true, langs:['de','pl','uk'],
-     desc:'Night shifts in a shared apartment for elderly residents. Companionship, light meals, medication reminders, shift handover. Training in dementia care provided.',
-     reqs:['Care experience or willingness to learn','Clean criminal record (EU standard)','Patience + basic German','EU work permit or residence permit']},
-    {id:'j4', title:'Hotel Cleaner', company:'Hotel Prenzlauer', cat:'Cleaning', city:'Berlin', km:1, type:'Full-time', salMin:3000, salMax:3400, unit:'€/mo', remote:'onsite', posted:1, applies:15, verified:true, langs:['de','en','bg'],
-     desc:'Daily room turnover for a 60-room boutique hotel. Linen, bathrooms, vacuuming. Free breakfast, clean uniform provided, fixed schedule Mon–Fri.',
-     reqs:['Attention to detail','Physically fit','Guest-facing attitude a plus','No agency fees — direct contract']},
-    {id:'j5', title:'Warehouse Picker', company:'LogiNord', cat:'Logistics', city:'Hamburg', km:165, type:'Agency', salMin:15, salMax:17, unit:'€/h', remote:'onsite', posted:2, applies:9, verified:false, reloc:true, langs:['pl','de','en'],
-     desc:'Picking, packing and labelling for an e-commerce fulfilment centre. Agency contract, possible take-over after 6 months. Free shuttle from Altona.',
-     reqs:['18+','Valid work permit in DE','Scan-scanner handling','Staying on your feet for shifts']},
-    {id:'j6', title:'Retail Associate', company:'ModeKiez', cat:'Retail', city:'Berlin', km:1, type:'Part-time', salMin:16.5, salMax:16.5, unit:'€/h', remote:'onsite', posted:4, applies:6, verified:true, langs:['en','de','tr'],
-     desc:'Streetwear store in Neukölln. Serving customers, folding, window dressing. Evenings and Saturdays. Styling eye is a plus, not a requirement.',
-     reqs:['Friendly, direct communication','Evening availability','English OK, German welcome']},
-    {id:'j7', title:'Receptionist', company:'Clinic Neukölln', cat:'Office', city:'Berlin', km:4, type:'Full-time', salMin:2900, salMax:3300, unit:'€/mo', remote:'hybrid', posted:5, applies:11, verified:true, langs:['de','tr','ar'],
-     desc:'Front desk at a private physio clinic. Greeting patients, phone routing, appointment scheduling with an online calendar. Hybrid: 3 days desk, 2 days remote admin.',
-     reqs:['B2 German (spoken)','Basic MS Office / calendar tools','Polite phone manner','1 year front-desk experience']},
-    {id:'j8', title:'Junior Web Developer', company:'StartupKiez', cat:'Tech', city:'Berlin', km:2, type:'Full-time', salMin:2400, salMax:3000, unit:'€/mo', remote:'remote', posted:2, applies:34, verified:true, langs:['en','de'],
-     desc:'Small product team, React + Node stack, weekly in-person syncs in Kreuzberg. You ship real features from week one with code review from seniors.',
-     reqs:['JS/TS basics, portfolio or GitHub','English working proficiency','Self-starter, async communication','Berlin or remote within EU']},
-    {id:'j9', title:'Electrician (journeyman)', company:'VoltBau', cat:'Trades', city:'Berlin', km:6, type:'Freelance', salMin:3200, salMax:3900, unit:'€/mo', remote:'onsite', posted:3, applies:4, verified:true, reloc:true, langs:['de','tr','ru','sr'],
-     desc:'Commercial fit-outs: lighting, sockets, panels, maintenance contracts. Tool set required, own transport a plus. Steady pipeline from property companies.',
-     reqs:['Gesellenbrief or EU equivalent','Valid DE work permit','Own tools','Safety certification (DGUV)']},
-    {id:'j10', title:'Customer Support (EN/DE)', company:'TechCo', cat:'Customer service', city:'Berlin', km:3, type:'Full-time', salMin:2700, salMax:3200, unit:'€/mo', remote:'remote', posted:1, applies:27, verified:true, langs:['en','de','pl','uk'],
-     desc:'Remote support for a SaaS product: chat, email, occasional phone. Full remote, quiet hours rota, equipment provided, quarterly bonus.',
-     reqs:['Native-level English','Second EU language B2+','1+ years support experience','Stable internet setup']},
-    {id:'j11', title:'Security Guard', company:'SafeNight', cat:'Security', city:'Berlin', km:2, type:'Full-time', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:6, applies:7, verified:false, langs:['de','en','ru'],
-     desc:'Event and retail security. Patrols, access control, incident reports. Night and weekend shifts, 5-day weeks possible.',
-     reqs:['31/Sicherheitsbewacher certificate (training offered)','18+','Alertness, clean record','German B1']},
-    {id:'j12', title:'Kitchen Porter', company:'Trattoria Roma', cat:'Hospitality', city:'Berlin', km:1, type:'Part-time', salMin:15.5, salMax:17, unit:'€/h', remote:'onsite', posted:2, applies:5, verified:true, reloc:true, langs:['it','de','en'],
-     desc:'Classic trattoria kitchen. Dishwashing, prep support, waste rotation. Pasta makes the difference here — team dinners included.',
-     reqs:['Reliability under pressure','Kitchen basics','Italian a big plus, not required']},
-    {id:'j13', title:'Translator DE↔EN (freelance)', company:'LinguaWorks', cat:'Tech', city:'Berlin', km:5, type:'Freelance', salMin:1800, salMax:2600, unit:'€/mo', remote:'remote', posted:1, applies:19, verified:true, langs:['de','en','fr','ru'],
-     desc:'Ongoing localization work for app interfaces and marketing copy. Project-based volume with a monthly floor. CAT tools preferred but not required.',
-     reqs:['Native DE + fluent EN','Deadline discipline','Portfolio of 2 samples','Availability 10–20 h/week']},
-    {id:'j14', title:'Housekeeping Assistant', company:'GreenLeaf Hotels', cat:'Cleaning', city:'Berlin', km:3, type:'Full-time', salMin:3050, salMax:3350, unit:'€/mo', remote:'onsite', posted:4, applies:13, verified:true, reloc:true, langs:['en','de','ro','bg'],
-     desc:'Sustainable hotel group, eco-certified cleaning products. Rooms, public areas, laundry. Rota system with predictable weekends off.',
-     reqs:['Detail-oriented','Experience with hotel linen standards','EU work permit','Team player']},
-    {id:'j15', title:'Warehouse Team Lead', company:'HansaLogistik', cat:'Logistics', city:'Hamburg', km:0, type:'Full-time', salMin:2800, salMax:3300, unit:'€/mo', remote:'onsite', posted:1, applies:6, verified:true, langs:['de','pl','en'], promoted:true,
-     desc:'Lead a 12-person picking team in an e-commerce hub near the port. Shift planning, quality checks, forklift coordination. Team bonus on throughput.',
-     reqs:['2+ years warehouse experience','Forklift licence (RTW)','German B1','Team leadership experience']},
-    {id:'j16', title:'Night Shift Baker', company:'Bäckerei Mond', cat:'Hospitality', city:'Munich', km:2, type:'Full-time', salMin:18, salMax:20, unit:'€/h', remote:'onsite', posted:2, applies:9, verified:true, reloc:true, langs:['de','tr','en'],
-     desc:'Bread and pretzel production from 22:00 to 06:00 for a bakery chain with 8 locations. Warm meals, travel allowance, shift bonus.',
-     reqs:['Bakery experience or eager learner','Early shift availability','German A2+','Food hygiene certificate (HACCP)']},
-    {id:'j17', title:'Delivery Driver (van)', company:'ParcelPlus', cat:'Logistics', city:'Cologne', km:5, type:'Full-time', salMin:16.5, salMax:18.5, unit:'€/h', remote:'mobile', posted:3, applies:14, verified:false, langs:['tr','de','en'],
-     desc:'Daily van routes through Cologne city districts. Loading plan by app, 20–30 stops per shift, weekly pay, company van provided.',
-     reqs:['Category B licence','German A2+ for addresses','Smartphone','Own reliability, no agency fees']},
-    {id:'j18', title:'Care Worker (day shifts)', company:'CareBridge', cat:'Care', city:'Leipzig', km:3, type:'Part-time', salMin:17, salMax:19, unit:'€/h', remote:'onsite', posted:4, applies:8, verified:true, langs:['de','ru','uk'],
-     desc:'Daytime companionship and light housekeeping for seniors in their own apartments. Flexible 4–6 hour shifts, 2–3 days per week.',
-     reqs:['Clean criminal record (EU standard)','Patience + basic German','Willingness to take short training','EU work permit']},
-    {id:'j19', title:'IT Support Technician', company:'TechCo', cat:'Tech', city:'Frankfurt', km:7, type:'Full-time', salMin:3100, salMax:3600, unit:'€/mo', remote:'hybrid', posted:1, applies:17, verified:true, reloc:true, langs:['de','en','it'], promoted:true,
-     desc:'First-level support for a fintech office: hardware, accounts, onboarding laptops. Hybrid 3/2, on-call rotation 1 week in 6, free parking.',
-     reqs:['German B2 + English B2','1+ years IT support','MS 365 / Intune basics','Customer-friendly attitude']},
-    {id:'j20', title:'Retail Cashier (evenings)', company:'ModeKiez', cat:'Retail', city:'Stuttgart', km:1, type:'Part-time', salMin:15.5, salMax:16, unit:'€/h', remote:'onsite', posted:5, applies:4, verified:true, langs:['de','en','ro'],
-     desc:'Evening and Saturday shifts at a fashion store. Register, window dressing, stock checks. Free store clothing after probation.',
-     reqs:['Reliability','Evening availability','English welcome, German B1','18+']},
-    {id:'j21', title:'Forklift Driver', company:'LogiNord', cat:'Logistics', city:'Düsseldorf', km:9, type:'Agency', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:2, applies:11, verified:false, reloc:true, langs:['pl','de','uk'], promoted:true,
-     desc:'Counterbalance and reach-truck operation for a building-materials depot. Early shifts possible, agency contract with take-over chance after 3 months.',
-     reqs:['Forklift licence (TSC)','18+','Valid work permit in DE','Physical stamina']},
-    {id:'j22', title:'Hotel Front Desk (EN/DE)', company:'Hotel Prenzlauer', cat:'Hospitality', city:'Hanover', km:4, type:'Full-time', salMin:2900, salMax:3200, unit:'€/mo', remote:'onsite', posted:6, applies:7, verified:true, reloc:true, langs:['de','en','ar'],
-     desc:'Check-in/out, reservations, guest requests at a 90-room hotel near the fairground. Shift system Mon–Sat, dinner discount, city-tax included.',
-     reqs:['German B2 + English B1','1 year front-desk or reception experience','PMS software (Fidelio a plus)','Willingness for night shifts']},
-    {id:'j101', title:'Barista (mornings)', company:'Thameside Bakery', cat:'Hospitality', city:'London', km:575, type:'Part-time', salMin:14, salMax:16, unit:'€/h', remote:'onsite', posted:2, applies:9, verified:true, langs:['en', 'fr'],
-     desc:'Cosy bakery near Tower Bridge. Espresso, pastries, cash desk. Early shifts, tips, free breakfast.',
-     reqs:['2+ yrs espresso machine or fast training', 'Morning shifts only', 'Customer-friendly']},
-    {id:'j102', title:'Warehouse Operative', company:'Dock2Go', cat:'Logistics', city:'London', km:575, type:'Full-time', salMin:15, salMax:17, unit:'€/h', remote:'onsite', posted:1, applies:21, verified:false, langs:['en', 'pl'],
-     desc:'Picker/packer role in East London fulfilment centre. Scanning, palletising, van loading. Weekly pay.',
-     reqs:['Able to lift 20 kg', 'Shift work (early/late)', 'No experience needed']},
-    {id:'j103', title:'Live-in Care Worker', company:'CareBridge EU', cat:'Care', city:'London', km:575, type:'Full-time', salMin:1800, salMax:2200, unit:'€/mo', remote:'onsite', posted:3, applies:6, verified:true, langs:['en', 'pl', 'uk'], reloc:true,
-     desc:'24/7 live-in care for an elderly couple in Hackney. Company flat, meals, pension contributions, visa sponsorship available.',
-     reqs:['Care experience or willingness to train', 'Clean criminal record (EU)', 'Reliable transport to shops']},
-    {id:'j104', title:'Hotel Receptionist', company:"King's Cross Inn", cat:'Hospitality', city:'London', km:575, type:'Full-time', salMin:15, salMax:16, unit:'€/h', remote:'onsite', posted:5, applies:14, verified:false, langs:['en', 'es', 'ar'],
-     desc:'Front desk at a 120-room inn. Check-in/out, phone, breakfast service. Night shifts included in rota.',
-     reqs:['English fluency', 'Comfort with booking software', 'Evening/night availability']},
-    {id:'j105', title:'Garçon de café', company:'Café Marais', cat:'Hospitality', city:'Paris', km:680, type:'Part-time', salMin:13, salMax:15, unit:'€/h', remote:'onsite', posted:2, applies:8, verified:false, langs:['fr', 'en'],
-     desc:'Terrace service in the Marais. Espresso, croissants, midday rush. Strong tips, team of 6.',
-     reqs:['Basic French', 'Standing shifts (4h blocks)', 'Weekend mornings']},
-    {id:'j106', title:'Coursier à vélo', company:'PedalFast', cat:'Logistics', city:'Paris', km:680, type:'Freelance', salMin:16, salMax:20, unit:'€/h', remote:'mobile', posted:1, applies:17, verified:false, langs:['fr', 'en', 'ar'],
-     desc:'City-centre parcel runs in Paris. App dispatch, own bike or e-bike (rental offered). Pay per drop + guaranteed minimum.',
-     reqs:['Smartphone', 'Valid ID', 'Ability to navigate Paris']},
-    {id:'j107', title:'Auxiliaire de vie', company:'Santé Pro', cat:'Care', city:'Paris', km:680, type:'Full-time', salMin:1700, salMax:2000, unit:'€/mo', remote:'onsite', posted:4, applies:3, verified:true, langs:['fr', 'ro'], reloc:true,
-     desc:'Home visits for elderly clients in the 11th arrondissement. Meals, hygiene, companionship. Full contract, paid holidays.',
-     reqs:['Care experience', 'French B1', 'EU residence permit']},
-    {id:'j108', title:'Steward', company:'Canal Boat Co.', cat:'Hospitality', city:'Amsterdam', km:580, type:'Part-time', salMin:14, salMax:16, unit:'€/h', remote:'onsite', posted:2, applies:11, verified:false, langs:['en', 'nl', 'de'],
-     desc:'Cleaning and guest support on canal boats. Flexible evening shifts, free lunch, crew housing possible.',
-     reqs:['Docker-style basics optional', 'English or Dutch', 'Punctual']},
-    {id:'j109', title:'Logistics Assistant', company:'PortShift', cat:'Logistics', city:'Amsterdam', km:580, type:'Full-time', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:1, applies:15, verified:false, langs:['nl', 'en'],
-     desc:'Container handling support at Rijnmond yard. Forklift training provided. Day shifts Mon–Fri.',
-     reqs:['Forklift cert is a plus', '20+ yrs', 'Safety awareness']},
-    {id:'j110', title:'Commis de cuisine', company:'Brasserie des Arts', cat:'Hospitality', city:'Brussels', km:630, type:'Full-time', salMin:14, salMax:16, unit:'€/h', remote:'onsite', posted:3, applies:9, verified:false, langs:['fr', 'nl', 'en'],
-     desc:'Brasserie kitchen near Grand Place. Prep, plating, service aux plats. Free family meal, tips shared.',
-     reqs:['Kitchen basics', 'French or Dutch', '5-day shifts']},
-    {id:'j111', title:'Security Officer', company:'EU District Security', cat:'Security', city:'Brussels', km:630, type:'Full-time', salMin:15, salMax:17, unit:'€/h', remote:'onsite', posted:6, applies:7, verified:false, langs:['en', 'fr'],
-     desc:'Static guard duty near European Quarter offices. Patrolls, access control, incident reports. Uniform provided.',
-     reqs:['18+', 'Clean record', 'EU work permit']},
-    {id:'j112', title:'Line Cook', company:'The Harp Kitchen', cat:'Hospitality', city:'Dublin', km:1250, type:'Full-time', salMin:15, salMax:16, unit:'€/h', remote:'onsite', posted:2, applies:12, verified:true, langs:['en'], reloc:true,
-     desc:'Busy kitchen in Temple Bar. Grill + pass. Accommodation available for relocators, signing bonus.',
-     reqs:['1+ yr line cook', 'Food hygiene cert', 'Relocation ready']},
-    {id:'j113', title:'Camarero/a', company:'Taberna Sol', cat:'Hospitality', city:'Madrid', km:1450, type:'Full-time', salMin:12, salMax:14, unit:'€/h', remote:'onsite', posted:1, applies:19, verified:true, langs:['es', 'en', 'it'], reloc:true,
-     desc:'Tapas bar in Malasaña. Service, counter, dishwashing rotation. Housing stipend for out-of-EU hires.',
-     reqs:['Spanish B1', 'Customer friendly', 'Housing help available']},
-    {id:'j114', title:'Limpiador/a industrial', company:'CleanPro Madrid', cat:'Cleaning', city:'Madrid', km:1450, type:'Part-time', salMin:11, salMax:13, unit:'€/h', remote:'onsite', posted:4, applies:5, verified:false, langs:['es'],
-     desc:'Night cleaning of an office block in Chamberí. Machines provided. Early finish, no weekends.',
-     reqs:['No experience needed', 'Evening shifts', 'Able to walk route']},
-    {id:'j115', title:'Vendedor/a de tienda', company:'Mercado Llibre', cat:'Retail', city:'Barcelona', km:1000, type:'Full-time', salMin:12, salMax:14, unit:'€/h', remote:'onsite', posted:2, applies:16, verified:false, langs:['es', 'ca', 'en'],
-     desc:'Shop assistant in a market hall on La Rambla. Stock, serving tourists, cash register.',
-     reqs:['Spanish or Catalan', 'Weekend availability', 'Tourist-minded']},
-    {id:'j116', title:'Chef de partie (junior)', company:'Restaurant Garrotxa', cat:'Hospitality', city:'Barcelona', km:1000, type:'Full-time', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:3, applies:8, verified:true, langs:['ca', 'es', 'en'], reloc:true,
-     desc:'Catalan cuisine kitchen, tasting-menu format. Prep to station cook. Relocation support and shared flat.',
-     reqs:['2+ yrs kitchen', 'English ok', 'Relocation ready']},
-    {id:'j117', title:'Camareiro/a hoteleiro', company:'Hotel Alfama', cat:'Hospitality', city:'Lisbon', km:1900, type:'Full-time', salMin:1100, salMax:1300, unit:'€/mo', remote:'onsite', posted:5, applies:4, verified:true, langs:['pt', 'es', 'en'], reloc:true,
-     desc:'Room attendant at a boutique hotel near São Jorge castle. Linens, cleaning, guest requests. Housing provided.',
-     reqs:['Cleaning basics', 'English or Spanish', 'Relocation ready']},
-    {id:'j118', title:'Addetto sala', company:'Trattoria Centrale', cat:'Hospitality', city:'Rome', km:1160, type:'Part-time', salMin:12, salMax:14, unit:'€/h', remote:'onsite', posted:1, applies:22, verified:false, langs:['it', 'en'],
-     desc:'Waiter at a family trattoria near Piazza Navona. Orders, service, wine list. Tips + pasta lunch.',
-     reqs:['Italian or good English', 'Evening shifts', 'No smoking indoors']},
-    {id:'j119', title:'Magazziniere', company:'Logistica Roma', cat:'Logistics', city:'Rome', km:1160, type:'Full-time', salMin:13, salMax:15, unit:'€/h', remote:'onsite', posted:2, applies:13, verified:false, langs:['it'],
-     desc:'Warehouse work at EUR district. Loading dock, picking, forklift (trained in-house).',
-     reqs:['No experience needed', 'Shift work', 'EU work permit']},
-    {id:'j120', title:'Operaio edile', company:'Costruzioni Milano', cat:'Trades', city:'Milan', km:660, type:'Full-time', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:1, applies:10, verified:true, langs:['it', 'ro', 'de'], reloc:true,
-     desc:'Site helper on residential renovation. Material handling, mixing, basic finishing. Accommodation for seasonal workers.',
-     reqs:['Physical fitness', 'EU work permit', 'Relocation housing']},
-    {id:'j121', title:'Barista', company:'Espresso Duomo', cat:'Hospitality', city:'Milan', km:660, type:'Full-time', salMin:13, salMax:15, unit:'€/h', remote:'onsite', posted:3, applies:18, verified:false, langs:['it', 'en'],
-     desc:'Espresso bar near the Duomo. 7am–3pm shifts, high volume, live tips.',
-     reqs:['1+ yr machine time', 'Italian', 'Early mornings']},
-    {id:'j122', title:'Küchenhilfe', company:'Gasthaus Steinhof', cat:'Hospitality', city:'Vienna', km:515, type:'Full-time', salMin:14, salMax:16, unit:'€/h', remote:'onsite', posted:2, applies:14, verified:false, langs:['de', 'tr'], reloc:true,
-     desc:'Kitchen assistant in a traditional Beisl. Prep, washing, deliveries. Free meals, live-in option for crew.',
-     reqs:['German B1', 'Shift work', 'Team player']},
-    {id:'j123', title:'Lagerist', company:'WienLog', cat:'Logistics', city:'Vienna', km:515, type:'Full-time', salMin:15, salMax:16, unit:'€/h', remote:'onsite', posted:1, applies:9, verified:false, langs:['de'],
-     desc:'Warehouse picker in Donau City. Scanners, packing, dispatch. Day shifts.',
-     reqs:['German B1', 'Able to lift 15 kg', 'EU work permit']},
-    {id:'j124', title:'Obsluha', company:'Restaurace Vltava', cat:'Hospitality', city:'Prague', km:280, type:'Part-time', salMin:13, salMax:16, unit:'€/h', remote:'onsite', posted:2, applies:25, verified:false, langs:['en', 'cs'],
-     desc:'River-view restaurant server. Evenings + weekends, tourist crowds, tips are good.',
-     reqs:['Basic English', 'Flexible evenings', 'No Czech needed']},
-    {id:'j125', title:'Pakowacz', company:'PackCenter', cat:'Logistics', city:'Warsaw', km:540, type:'Full-time', salMin:14, salMax:16, unit:'€/h', remote:'onsite', posted:3, applies:11, verified:false, langs:['pl', 'en'],
-     desc:'Packing line for e-commerce. Station work, palletising, bonus per line.',
-     reqs:['No experience needed', 'Night shifts ok', 'EU work permit']},
-    {id:'j126', title:'Butiksassistent', company:'Nørrebro Retail', cat:'Retail', city:'Copenhagen', km:350, type:'Part-time', salMin:13, salMax:15, unit:'€/h', remote:'onsite', posted:1, applies:6, verified:false, langs:['da', 'en'],
-     desc:'Boutique sales in Nørrebro. Folding, serving customers, window dressing. Staff discount.',
-     reqs:['Danish or English', 'Weekend availability', 'Fashion interest']},
-    {id:'j127', title:'Städstjänst', company:'RenSthlm', cat:'Cleaning', city:'Stockholm', km:790, type:'Full-time', salMin:15, salMax:17, unit:'€/h', remote:'onsite', posted:2, applies:8, verified:false, langs:['sv', 'en'],
-     desc:'Commercial cleaning contracts in central Stockholm. Mornings, equipment provided, union rates.',
-     reqs:['No experience needed', 'Early shifts', 'Swedish B2 or English']},
-    {id:'j128', title:'Konsernvakt', company:'Oslo Sikkerhet', cat:'Security', city:'Oslo', km:660, type:'Full-time', salMin:17, salMax:19, unit:'€/h', remote:'onsite', posted:4, applies:3, verified:false, langs:['en'],
-     desc:'Night security at a logistics hub. Patrols, CCTV monitoring, incident logging. Heated break room.',
-     reqs:['18+', 'Clean record', 'EU/EEA work permit']},
-    {id:'j129', title:'Sihteeri', company:'Helsinki Office Hub', cat:'Office', city:'Helsinki', km:840, type:'Full-time', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:1, applies:7, verified:false, langs:['en', 'fi'],
-     desc:'Front office at a co-working hub. Member check-in, meetings, events. Modern building, free coffee.',
-     reqs:['English fluency', '1+ yr reception', 'Lift up to 10 kg']},
-    {id:'j130', title:'Barista', company:'Kafeneion Plaka', cat:'Hospitality', city:'Athens', km:2050, type:'Part-time', salMin:11, salMax:13, unit:'€/h', remote:'onsite', posted:2, applies:15, verified:true, langs:['el', 'en'], reloc:true,
-     desc:'Traditional café in Plaka. Greek coffee, souvlaki counter, tourists all day. Seasonal housing possible.',
-     reqs:['English or Greek', 'Outdoor shifts', 'Relocation help']},
-    {id:'j131', title:'Detailhandelsangestellter', company:'Coop City', cat:'Retail', city:'Zurich', km:490, type:'Full-time', salMin:17, salMax:19, unit:'€/h', remote:'onsite', posted:3, applies:9, verified:false, langs:['de', 'fr'],
-     desc:'Shop assistant in a city-centre supermarket. Checkout, stocking, fresh counter.',
-     reqs:['Swiss work permit', 'German B1', 'Evening shifts']},
-    {id:'j132', title:'Restaurantfachmann', company:'Hofbräu Stubn', cat:'Hospitality', city:'Munich', km:390, type:'Full-time', salMin:14, salMax:16, unit:'€/h', remote:'onsite', posted:1, applies:16, verified:false, langs:['de', 'en'],
-     desc:'Beer hall service. Tray carrying, table clearing, keg handling. Tips + free beer allowance.',
-     reqs:['German B1', 'Standing shifts', 'Weekend availability']},
-    {id:'j133', title:'IT-Support Junior', company:'MainTech', cat:'Tech', city:'Frankfurt', km:430, type:'Full-time', salMin:2800, salMax:3200, unit:'€/mo', remote:'hybrid', posted:2, applies:20, verified:true, langs:['en', 'de'],
-     desc:'First-level support: tickets, remote fixes, hardware. 2 days home office. Training budget included.',
-     reqs:['A2+ English', 'Basic networking', 'Willingness to learn']},
-    {id:'j134', title:'Reinigungskraft', company:'KölnSauber', cat:'Cleaning', city:'Cologne', km:290, type:'Part-time', salMin:13, salMax:15, unit:'€/h', remote:'onsite', posted:1, applies:4, verified:false, langs:['de', 'tr'],
-     desc:'Office cleaning after hours in the city. Reliable route, products provided, evening shifts only.',
-     reqs:['No experience needed', '2–3 evenings/week', 'Able to lift 10 kg']},
-    {id:'j135', title:'Buchhalter Junior', company:'Kanzlei Nord', cat:'Office', city:'Leipzig', km:100, type:'Full-time', salMin:2400, salMax:2800, unit:'€/mo', remote:'onsite', posted:2, applies:13, verified:false, langs:['de'],
-     desc:'Junior bookkeeping: invoices, bank reconciliation, monthly closing support. Small friendly firm.',
-     reqs:['German B2', 'Accounting basics', 'Exact, detail-minded']},
-    {id:'j136', title:'Hafenlogistiker', company:'Elbe Terminal', cat:'Logistics', city:'Hamburg', km:165, type:'Full-time', salMin:16, salMax:18, unit:'€/h', remote:'onsite', posted:1, applies:18, verified:false, langs:['de', 'en'],
-     desc:'Yard operations at the port. Container checks, gate control, planning support. Port pass assistance.',
-     reqs:['German B1', 'Shift work', 'EU work permit']},
-    {id:'j137', title:'Produktionshelfer', company:'Swabian Parts', cat:'Trades', city:'Stuttgart', km:400, type:'Full-time', salMin:15, salMax:17, unit:'€/h', remote:'onsite', posted:2, applies:9, verified:false, langs:['de', 'tr'],
-     desc:'Assembly line in a Tier-1 supplier. Machine tending, quality checks, bonus scheme.',
-     reqs:['No experience needed', '2-shift rotation', 'Safety-conscious']},
-    {id:'j138', title:'Call Center Agent', company:'Rhineland Connect', cat:'Customer service', city:'Düsseldorf', km:250, type:'Full-time', salMin:15, salMax:17, unit:'€/h', remote:'remote', posted:1, applies:24, verified:false, langs:['en', 'tr', 'de'],
-     desc:'Multilingual inbound support for a logistics client. 5 days/week, equipment provided, bonus per resolved ticket.',
-     reqs:['B2 English + one more', 'Stable internet', 'Headset setup at home']},
-  ];
+  const seedJobs = []; // dummy seed listings removed 2026-12-18 — feed runs on real scraped data (data/scraped.json)
   const _lsA = k => { try{ const v = JSON.parse(localStorage.getItem(k)||'[]'); return Array.isArray(v)?v:[]; }catch(e){ return []; } };
   const _lsO = k => { try{ const v = JSON.parse(localStorage.getItem(k)||'{}'); return (v && typeof v==='object' && !Array.isArray(v)) ? v : {}; }catch(e){ return {}; } };
   const _lsJobs = k => _lsA(k).filter(j => j && typeof j==='object');
@@ -1984,7 +1786,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
         cat:String(j.cat||'other'), city:String(j.city||''), km:(typeof j.km==='number')?j.km:null,
         type:String(j.type||'onsite'), remote:String(j.remote||'onsite'),
         salMin:+j.salMin||0, salMax:+j.salMax||0, unit:String(j.unit||'€'),
-        posted:(typeof j.posted==='number')?j.posted:0, applies:+j.applies||0,
+        posted:(typeof j.scrapedAt==='string'&&j.scrapedAt)?Math.max(0,Math.floor((Date.now()-Date.parse(j.scrapedAt))/864e5)):(typeof j.posted==='number'?j.posted:0), applies:+j.applies||0,
         verified:!!j.verified, reloc:!!j.reloc,
         langs:Array.isArray(j.langs)?j.langs:[], desc:String(j.desc||''),
         reqs:Array.isArray(j.reqs)?j.reqs:[], stub:false,
@@ -2033,16 +1835,10 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
      never overlays. Mobile cap = 3/page: 2 in-feed slots + 1 sticky bottom bar.
      Desktop (≥1024px) adds a right rail; rails are hidden on mobile.
      Real networks (GPT/prebid) plug into observeAdSlots() later. ---- */
-  const AD_DEMOS = [
-    {t:'Warehouse Team Lead', c:'HansaLogistik · Hamburg · €2,800–3,300/mo', d:'Night shifts, company canteen, weekly bonus.'},
-    {t:'IT Support Technician', c:'TechCo · Frankfurt · €3,100–3,600/mo', d:'Hybrid 3/2, laptop + phone, English-speaking team.'}
-  ];
-  function adSlotHTML(n){ const a = AD_DEMOS[(n-1)%AD_DEMOS.length];
-    return '<div class="ad-slot" data-slot="feed-'+n+'" role="complementary" aria-label="Sponsored job"><div class="spons">SPONSORED</div><b>'+esc(a.t)+'</b><div class="mut">'+esc(a.c)+'</div><div class="mut" style="margin-top:2px">'+esc(a.d)+'</div><span class="cta" onclick="alert(\'Demo slot — this is where a sponsored job ad renders. Campaigns wire into the ad network in Phase 1.\')">View job →</span></div>'; }
+  const AD_DEMOS = []; // demo ad content removed 2026-12-18 — slots stay wired for real campaigns
+  function adSlotHTML(n){ return ''; } // no campaign connected yet; infrastructure kept (observeAdSlots etc.)
   const __adIO = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) e.target.classList.add('inview'); }); }, {rootMargin:'400px'}) : null;
   function observeAdSlots(root){ if(!__adIO) return; root.querySelectorAll('.ad-slot:not(.inview)').forEach(function(el){ __adIO.observe(el); }); }
-  function dismissAdBar(){ var b=document.getElementById('adBarMobile'); if(b){ b.classList.add('dismissed'); try{ sessionStorage.setItem('adbar_x','1'); }catch(e){} } }
-  try{ if(sessionStorage.getItem('adbar_x')==='1'){ var __ab=document.getElementById('adBarMobile'); if(__ab) __ab.classList.add('dismissed'); } }catch(e){}
 
   let FEED_LIMIT = 12; let __fSig = null;
   function renderJobs(){
@@ -2098,13 +1894,12 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
         <button class="jbk ${isFav?'on':''}" data-save="${j.id}" title="${t(isFav?'jobs.unsave':'jobs.save')}" aria-label="${t(isFav?'jobs.unsave':'jobs.save')}">${isFav?'★':'☆'}</button>
         <div class="jtitle">${(j.posted!=null&&j.posted<3&&!j.promoted)?`<span class="newIco" role="img" aria-label="${esc(t('jobs.new'))}" title="${esc(t('jobs.newTip'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></span>`:''}${esc(j.title)}</div>
         ${(j.reloc && PR0.reloc && PR0.reloc!=='none')?`<div class="relocBadge">🎯 ${esc(t('rd.match')||'Relocation match')}</div>`:''}
-        <div class="mut" style="font-size:13px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}</div>
+        <div class="mut" style="font-size:13px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}${j.source?` · via ${esc(j.source)}`:''}</div>
         <div class="jmeta">
           <span class="jsal">${fmtSal(j)}</span>
           <span>${esc(j.city)}${(j.km == null) ? '' : ' · ' + j.km + ' km'}</span>
           <span>${esc(j.type)}</span>
           <span>${j.posted}d ago</span>
-          <span>${j.applies} applicants</span>
         </div>
         <div style="margin-top:6px">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.langs.map(l=>`<span class="jchip">${LANGS[l]?LANGS[l].slice(0,7):l}</span>`).join('')}</div>
         ${APPLIED[j.id]?`<div style="margin-top:8px">${stChip(APPLIED[j.id].status||'new')}</div>`:''}
@@ -2160,14 +1955,14 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       <div class="row" style="justify-content:space-between;align-items:flex-start;gap:10px">
         <div>
           <div style="font-size:20px;font-weight:800">${esc(j.title)}</div>
-          <div class="mut" style="margin-top:2px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified employer</span>':''}</div>
+          <div class="mut" style="margin-top:2px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified employer</span>':''}${j.source?` · via ${esc(j.source)}`:''}</div>
         </div>
         <button class="ghost" id="jdClose" style="width:auto" title="${esc(t('jd.close'))}">✕</button>
       </div>
       <div class="jmeta" style="margin-top:8px">
         <span class="jsal" style="font-size:16px">${fmtSal(j)}</span>
         <span>${esc(j.city)}${(j.km == null) ? '' : ' · ~' + j.km + ' km'}</span><span>${esc(j.type)}</span>
-        <span>posted ${j.posted} d ago</span><span>${j.applies} applicants</span>
+        <span>posted ${j.posted} d ago</span>${j.applies>0?`<span>${j.applies} applicants</span>`:''}
       </div>
       <div style="margin-top:6px">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span></div>
       ${(()=>{const pr=JSON.parse(localStorage.getItem('su_profile')||'null')||{};if(!pr.reloc||pr.reloc==='none')return '';
@@ -2189,12 +1984,12 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       <div class="row" style="margin-top:14px;gap:8px;flex-wrap:wrap">
         <select id="jdTrSel" style="flex:1;min-width:150px">${Object.keys(LANGS).filter(k=>k!=='en').map(k=>`<option value="${k}" ${k===(LANG!=='en'?LANG:'de')?'selected':''}>${esc(t('jd.trTo'))}: ${esc(LANGS[k])}</option>`).join('')}</select>
         <button class="ghost" id="jdTrBtn" style="width:auto" title="${esc(t('jd.tr'))}">${esc(t('jd.tr'))}</button>
-        <button class="primary" id="jdApply" style="width:auto;flex:1">${APPLIED[j.id]?esc(t('jobs.applied')):esc(t('jd.applyNow'))}</button>
+        ${j.url?`<a class="primary" style="width:auto;flex:1;text-align:center;text-decoration:none" href="${esc(j.url)}" target="_blank" rel="noopener">Apply on ${esc(j.source||'original listing')} \u2197</a>`:`<button class="primary" id="jdApply" style="width:auto;flex:1">${APPLIED[j.id]?esc(t('jobs.applied')):esc(t('jd.applyNow'))}</button>`}
         <button class="ghost" id="jdMap" style="width:auto">${esc(t('jd.showOnMap'))}</button>
       </div>
       <div id="jdTrMsg" class="mut" style="margin-top:8px;font-size:12.5px"></div>`;
     $('#jdClose').onclick = () => $('#jobModal').classList.remove('on');
-    $('#jdApply').onclick = () => { $('#jobModal').classList.remove('on'); openApply(j.id); };
+    if($('#jdApply')) $('#jdApply').onclick = () => { $('#jobModal').classList.remove('on'); openApply(j.id); };
     $('#jdMap').onclick = () => {
       $('#jobModal').classList.remove('on');
       switchTab('map');

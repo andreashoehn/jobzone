@@ -328,7 +328,11 @@ def ba_item_to_job(it):
     if remote == 'remote': parts.append('Remote-Option möglich.')
     parts.append('Quelle: Bundesagentur für Arbeit' + (' (Ref. ' + str(it.get('referenznummer')) + ')' if it.get('referenznummer') else '') + '.')
     desc = ' '.join(p for p in parts if p)
-    return make_job(title, company, ort or region, desc, str(it.get('externeURL') or ''),
+    refnr = str(it.get('referenznummer') or '')
+    ext = str(it.get('externeURL') or '')
+    # BA-portal jobs without an external link: deep link to the BA jobdetail page
+    url = ext if ext else ('https://www.arbeitsagentur.de/jobsuche/jobdetail/' + refnr if refnr else '')
+    return make_job(title, company, ort or region, desc, url,
                     'arbeitsagentur.de', 'DE',
                     posted_iso=it.get('datumErsteVeroeffentlichung'), sal=sal,
                     rtype=rtype, remote=remote,
