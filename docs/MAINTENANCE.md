@@ -64,6 +64,8 @@ Security posture (audited 2026-12-18): no secrets in git history (all revisions 
 - `tools/generate_static.mjs` — standalone static generator (used by CI/agent flows).
 - Root HTML: `index.html` (SPA shell, ~66 KB after the 2026-12-18 script extraction), `cities.html`, `for-employers.html`, `privacy.html`. Favicons/icons at root (referenced by manifest + `_headers` cache rules).
 - `vendor/app.js` — all client logic (map, job board + i18n, analytics, PWA), extracted from inline `<script>` blocks 2026-12-18. Edit here, not in index.html. Cached 7d like other vendor bundles.
+- `dashboard/app.js` — owner-dashboard logic, extracted 2026-12-18 (CSP pass). `dashboard/index.html` must stay script-tag-only.
+- **CSP rule (18 Dec 2026):** `script-src` has no `'unsafe-inline'`. New interactive markup must use `data-*` attributes + the delegated `click` listeners in `vendor/app.js` / `vendor/nostr.js` — never `onclick=`. JSON-LD (`application/ld+json`) is CSP-exempt. `style-src` still allows `'unsafe-inline'` until markup `style=` attributes are classed (open item).
 
 ## 6. House rules
 
@@ -75,6 +77,6 @@ Security posture (audited 2026-12-18): no secrets in git history (all revisions 
 ## 7. Deploy checklist
 
 1. `node tools/generate_static.mjs` — regenerate feed + static pages; confirm counts match `data/scraped.json`.
-2. Bump `const V` in `sw.js` (e.g. `jobzone-v11`) whenever the app shell changes, so clients drop stale caches. `/sw.js` and `/manifest.webmanifest` ship `Cache-Control: no-cache` (see `_headers`) — do not remove.
+2. Bump `const V` in `sw.js` (currently `jobzone-v11`) whenever the app shell changes, so clients drop stale caches. `/sw.js` and `/manifest.webmanifest` ship `Cache-Control: no-cache` (see `_headers`) — do not remove.
 3. `python3 -m http.server` + open `/` and confirm the job board renders and `/vendor/app.js` returns 200 (it is the only script that builds the feed UI).
 4. Commit data + code separately where possible; the loop auto-commits `data:` only.
