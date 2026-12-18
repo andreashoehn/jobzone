@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v23'; // v23: version pill in header; drop v22 caches
+const V = 'jobzone-v24'; // v24: no public data-sharing surface (llms.txt/llms-full.txt removed); drop v23 caches
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',

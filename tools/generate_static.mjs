@@ -9,7 +9,6 @@
  *   c/<slug>.html     - category landing pages
  *   cities.html       - index of cities
  *   sitemap.xml       - all indexable pages
- *   llms-full.txt     - full markdown catalog for AI agents
  * Re-run after every scraper pass:  node tools/generate_static.mjs
  *
  * No dummy/seed content. The catalog is whatever the scraper collected.
@@ -152,10 +151,10 @@ ${jsonldTags}
 <style>${CSS}</style>
 </head>
 <body>
-<div class="top"><a class="brand" href="${BASE}/">\ud83d\udcbc <b>JobZone</b></a><nav><a href="${BASE}/#jobs">Jobs</a><a href="${BASE}/cities">Cities</a><a href="${BASE}/for-employers">For employers</a><a href="${BASE}/llms.txt">For agents</a></nav></div>
+<div class="top"><a class="brand" href="${BASE}/">\ud83d\udcbc <b>JobZone</b></a><nav><a href="${BASE}/#jobs">Jobs</a><a href="${BASE}/cities">Cities</a><a href="${BASE}/for-employers">For employers</a></nav></div>
 <div class="wrap">
 ${body}
-<footer class="foot">JobZone \u00b7 free job board \u00b7 <a href="${BASE}/">app</a> \u00b7 <a href="${BASE}/sitemap.xml">sitemap</a> \u00b7 <a href="${BASE}/llms.txt">llms.txt</a><br>Listings are aggregated from public job sources \u2014 applications go to the original employer or platform. Updated daily.</footer>
+<footer class="foot">JobZone \u00b7 free job board \u00b7 <a href="${BASE}/">app</a> \u00b7 <a href="${BASE}/sitemap.xml">sitemap</a><br>Listings are aggregated from public job sources \u2014 applications go to the original employer or platform. Updated daily.</footer>
 </div>
 </body>
 </html>\n`;
@@ -285,18 +284,6 @@ fs.writeFileSync(path.join(ROOT, 'data', 'jobs.json'), JSON.stringify({ generate
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
 }
 
-/* ---------- llms-full.txt ---------- */
-{
-  let out = `# JobZone \u2014 full site content\n\n> ${BASE} \u00b7 Free local job board: real listings aggregated from public job boards (Arbeitsagentur, jobmensa, Adzuna), updated daily, free to browse.\n\nGenerated ${todayISO} \u00b7 ${jobs.length} live listings \u00b7 ${cities.length} cities \u00b7 ${cats.length} categories.\n\n## How it works\n- Browse and search live listings; applications happen on the original employer or platform listing.\n- JobZone itself is free; revenue comes only from clearly labeled featured ad slots (from \u20ac19/week, max 3 labeled slots per page, no pop-ups).\n- The catalog is refreshed daily by the JobZone data agent; expired listings age out automatically.\n\n## Job catalog\n`;
-  for (const j of jobs) {
-    out += `\n### [${j.title} \u2014 ${j.company} (${j.district ? j.district + ', ' : ''}${j.city})](${jobUrl[j.id]})\n- ${catName(j.cat)} \u00b7 ${j.type} \u00b7 ${salText(j)} \u00b7 ${remoteText(j)} \u00b7 source: ${sourceLabel(j)} \u00b7 posted ${postedAgo(j)}\n- ${j.desc}\n${j.reqs && j.reqs.length ? `- Requirements: ${j.reqs.join('; ')}\n` : ''}- Original listing: ${j.url}\n`;
-  }
-  out += `\n## Categories\n` + cats.map(c => `- [${catName(c)} jobs](${catUrl[c]}) \u2014 ${jobsIn(null, c).length} positions`).join('\n');
-  out += `\n\n## Cities\n` + cities.map(c => `- [Jobs in ${c}](${cityUrl[c]}) \u00b7 ${jobsIn(c, null).length} positions`).join('\n');
-  out += `\n\n## Machine-readable\n- [data/jobs.json](${BASE}/data/jobs.json) \u2014 the live catalog as JSON\n- [data/scraped.json](${BASE}/data/scraped.json) \u2014 raw scraper output\n- [sitemap.xml](${BASE}/sitemap.xml)\n- JSON-LD JobPosting on every /job/* page\n\n## Advertising\nFeatured slots: \u20ac19/week (4-week block \u20ac59), top of feed, FEATURED badge, city targeting. See [for-employers](${BASE}/for-employers).\n`;
-  fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), out);
-}
-
 /* ---------- inject live SEO pills into hand-written index.html ---------- */
 {
   const idxPath = path.join(ROOT, 'index.html');
@@ -322,4 +309,4 @@ fs.writeFileSync(path.join(ROOT, 'data', 'jobs.json'), JSON.stringify({ generate
   }
 }
 
-console.log('done: data/jobs.json, job/, city/, c/, cities.html, sitemap.xml, llms-full.txt');
+console.log('done: data/jobs.json, job/, city/, c/, cities.html, sitemap.xml');

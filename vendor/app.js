@@ -1104,7 +1104,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   if('serviceWorker' in navigator){
     window.addEventListener('load', function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); });
     // version pill beside the relay pill — bump with every release
-    try{ var vp = document.getElementById('verPill'); if(vp) vp.textContent = 'v23'; }catch(e){}
+    try{ var vp = document.getElementById('verPill'); if(vp) vp.textContent = 'v24'; }catch(e){}
   }
   var deferredPrompt = null;
   window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferredPrompt = e; });
