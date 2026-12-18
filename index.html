@@ -903,6 +903,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <div class="card">
     <button id="enterBtn" class="primary">Get started — it's free</button>
     <div class="row" style="margin-top:12px;gap:8px"><span class="pill">✓ Free to use</span><span class="pill">🌐 Translate &amp; apply</span><span class="pill">📍 Live job map</span></div>
+    <div class="row" style="margin-top:10px;gap:8px"><span class="pill liveCount" style="display:none"></span></div>
   </div>
   <div class="note">Sandbox build — listings and applications stay in this browser. Nothing is uploaded.</div>
 </section>
@@ -949,7 +950,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 
   <div class="pane on" id="p-jobs">
     <div class="row" style="margin-bottom:12px">
-      <div style="flex:1"><b style="font-size:18px" data-i18n="jobs.headline">Find work nearby — or anywhere.</b> <span class="mut" data-i18n="jobs.sub">Verified employers · transparent salaries · apply in your language.</span></div>
+      <div style="flex:1"><b style="font-size:18px" data-i18n="jobs.headline">Find work nearby — or anywhere.</b> <span class="mut" data-i18n="jobs.sub">Verified employers · transparent salaries · apply in your language.</span><br><span class="pill liveCount" style="display:none;margin-top:6px"></span></div>
     </div>
     <div class="fbar">
       <input id="jobSearch" placeholder="Search title, company, keyword…" data-i18n-ph="jobs.searchPh">
@@ -1766,6 +1767,20 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   let REMOTE = _lsJobs('su_jobs_remote');
   let SCRAPED = [];
   const allJobs = () => seedJobs.concat(EXTRA, REMOTE, SCRAPED);
+  // live banner counter — current online listings + added today; clamped, never negative
+  function updateLiveCount(){
+    try{
+      const jobs = allJobs();
+      const total = Math.max(0, jobs.length);
+      if(!total) return; // nothing loaded yet — stay hidden rather than show 0
+      const todayStr = new Date().toISOString().slice(0,10);
+      let n = 0;
+      for(const j of jobs){ if(typeof j.scrapedAt === 'string' && j.scrapedAt.slice(0,10) === todayStr) n++; }
+      n = Math.max(0, n);
+      const txt = '🟢 ' + total.toLocaleString('en-US') + ' ads online' + (n > 0 ? ' · +' + n + ' today' : '');
+      document.querySelectorAll('.liveCount').forEach(function(el){ el.textContent = txt; el.style.display = ''; });
+    }catch(e){}
+  }
   // scraped-jobs feed: /data/scraped.json (git-backed, free) — seed listings in data/jobs.json stay the offline fallback
   (function(){
     function normalizeJob(j){
@@ -1801,6 +1816,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
         }catch(e){}
       }
       if(added){ try{ renderJobs(); }catch(e){} }
+      try{ updateLiveCount(); }catch(e){}
     }).catch(function(){});
   })();
   const jobById = id => allJobs().find(j => j.id===id);
