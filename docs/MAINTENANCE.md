@@ -59,10 +59,11 @@ Security posture (audited 2026-12-18): no secrets in git history (all revisions 
 
 - `scraper/` — everything that produces data. `REPORT.md` = pass log (append-only). `AGENT.md` = agent instructions.
 - `data/` — `jobs.json` (the feed), `scraped.json` (raw), `ledger.json` + `monetization.json` (tracks 2/3), `agent_loop.log`.
-- `job/ city/ c/` — generated static pages (527 job pages as of 2026-12-18, 1:1 with feed, sitemap-verified). **Never hand-edit; regenerated every pass.**
+- `job/ city/ c/` — generated static pages (632 job pages as of 2026-12-18 pass 17, 1:1 with feed, sitemap-verified). **Never hand-edit; regenerated every pass.**
 - `docs/` — `MAINTENANCE.md` (this), `monetization-plan.md`, `PWA-APP-STORES.md`, `zerohedge-learnings.md`, `design-mockup.html` (old landing mockup, not linked anywhere).
 - `tools/generate_static.mjs` — standalone static generator (used by CI/agent flows).
-- Root HTML: `index.html` (SPA), `cities.html`, `for-employers.html`, `privacy.html`. Favicons/icons at root (referenced by manifest + `_headers` cache rules).
+- Root HTML: `index.html` (SPA shell, ~66 KB after the 2026-12-18 script extraction), `cities.html`, `for-employers.html`, `privacy.html`. Favicons/icons at root (referenced by manifest + `_headers` cache rules).
+- `vendor/app.js` — all client logic (map, job board + i18n, analytics, PWA), extracted from inline `<script>` blocks 2026-12-18. Edit here, not in index.html. Cached 7d like other vendor bundles.
 
 ## 6. House rules
 
@@ -70,3 +71,10 @@ Security posture (audited 2026-12-18): no secrets in git history (all revisions 
 2. The loop is the source of truth for data — hand-edits to `data/jobs.json` are overwritten on the next pass.
 3. `verify_feed()` failing = data problem, not a git problem. Read `loop.log`, check the source, don't bypass the gate.
 4. One loop instance only (`flock` handles it); never start a second `agent.py --loop` manually.
+
+## 7. Deploy checklist
+
+1. `node tools/generate_static.mjs` — regenerate feed + static pages; confirm counts match `data/scraped.json`.
+2. Bump `const V` in `sw.js` (e.g. `jobzone-v11`) whenever the app shell changes, so clients drop stale caches. `/sw.js` and `/manifest.webmanifest` ship `Cache-Control: no-cache` (see `_headers`) — do not remove.
+3. `python3 -m http.server` + open `/` and confirm the job board renders and `/vendor/app.js` returns 200 (it is the only script that builds the feed UI).
+4. Commit data + code separately where possible; the loop auto-commits `data:` only.
