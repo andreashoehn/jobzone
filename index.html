@@ -56,6 +56,7 @@ body{background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-syste
 .hdRelay:hover{border-color:var(--acc);color:var(--text)}
 .hdRelay .hddot{width:9px;height:9px;border-radius:50%;background:#8a8a96;display:inline-block;margin-right:6px;flex:0 0 auto;transition:background .25s}
 @media (max-width:560px){ .hdRelay #hdrRelayTxt{display:none} .hdRelay{padding:4px 8px} }
+@media (max-width:760px){ .liveCount .lcFull{display:none} .liveCount .lcShort{display:inline} }
 main{max-width:1180px;margin:0 auto;padding:22px 16px 90px}
 .screen{display:none;max-width:640px;margin:0 auto}
 .screen.on{display:block}
@@ -891,6 +892,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <div class="brand">💼 <b>JobZone</b></div>
   <div class="sp"></div>
   <button class="pill hdRelay" id="hdrRelay" type="button" title="Relay status — tap to see details in Me &amp; account"><span class="hddot" id="hdrRelayDot"></span><span id="hdrRelayTxt">Relay · off</span></button>
+  <span class="pill liveCount" id="hdCount" style="display:none;font-size:12px;white-space:nowrap" title="Live listings online"><span class="lcFull"></span><span class="lcShort" style="display:none"></span></span>
   <div class="pill" id="idPill">not signed in</div>
   <select id="langSel" class="langSel" title="Interface language"></select>
 </header>
@@ -903,7 +905,6 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <div class="card">
     <button id="enterBtn" class="primary">Get started — it's free</button>
     <div class="row" style="margin-top:12px;gap:8px"><span class="pill">✓ Free to use</span><span class="pill">🌐 Translate &amp; apply</span><span class="pill">📍 Live job map</span></div>
-    <div class="row" style="margin-top:10px;gap:8px"><span class="pill liveCount" style="display:none"></span></div>
   </div>
   <div class="note">Sandbox build — listings and applications stay in this browser. Nothing is uploaded.</div>
 </section>
@@ -950,7 +951,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 
   <div class="pane on" id="p-jobs">
     <div class="row" style="margin-bottom:12px">
-      <div style="flex:1"><b style="font-size:18px" data-i18n="jobs.headline">Find work nearby — or anywhere.</b> <span class="mut" data-i18n="jobs.sub">Verified employers · transparent salaries · apply in your language.</span><br><span class="pill liveCount" style="display:none;margin-top:6px"></span></div>
+      <div style="flex:1"><b style="font-size:18px" data-i18n="jobs.headline">Find work nearby — or anywhere.</b> <span class="mut" data-i18n="jobs.sub">Verified employers · transparent salaries · apply in your language.</span></div>
     </div>
     <div class="fbar">
       <input id="jobSearch" placeholder="Search title, company, keyword…" data-i18n-ph="jobs.searchPh">
@@ -1777,8 +1778,13 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       let n = 0;
       for(const j of jobs){ if(typeof j.scrapedAt === 'string' && j.scrapedAt.slice(0,10) === todayStr) n++; }
       n = Math.max(0, n);
-      const txt = '🟢 ' + total.toLocaleString('en-US') + ' ads online' + (n > 0 ? ' · +' + n + ' today' : '');
-      document.querySelectorAll('.liveCount').forEach(function(el){ el.textContent = txt; el.style.display = ''; });
+      const num = total.toLocaleString('en-US');
+      const pill = document.getElementById('hdCount');
+      if(!pill) return;
+      const f = pill.querySelector('.lcFull'), s = pill.querySelector('.lcShort');
+      if(f) f.textContent = '🟢 ' + num + ' ads online' + (n > 0 ? ' · +' + n + ' today' : '');
+      if(s) s.textContent = '🟢 ' + num + (n > 0 ? ' · +' + n : '');
+      pill.style.display = '';
     }catch(e){}
   }
   // scraped-jobs feed: /data/scraped.json (git-backed, free) — seed listings in data/jobs.json stay the offline fallback
