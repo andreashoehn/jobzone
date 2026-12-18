@@ -33,6 +33,18 @@ FEED_PATH = os.path.join(ROOT, 'data', 'scraped.json')
 
 UA = 'JobZone/1.0 (+https://jobzone.pages.dev; job-board aggregator; contact 4k.film@gmail.com)'
 PILOT_CITY = 'Berlin'
+# 2026-12-18: city + country expansion (Andreas: "spread out to the next cities, next countries")
+BA_CITIES = ['Berlin', 'München', 'Köln', 'Hamburg', 'Frankfurt am Main', 'Stuttgart',
+             'Düsseldorf', 'Leipzig', 'Dortmund', 'Essen']
+
+def _rotate(key, options):
+    """Round-robin through options, persisted in state.json['rotations']."""
+    r = state.setdefault('rotations', {}).setdefault(key, {'i': 0})
+    opt = options[int(r.get('i', 0)) % len(options)]
+    r['i'] = int(r.get('i', 0)) + 1
+    save_state()
+    return opt
+
 MAX_FEED = 3000
 KEEP_DAYS = 30
 MAX_AGE_DAYS = 180
@@ -411,12 +423,47 @@ def scrape_jobmensa(max_fetches=60, deadline=None, city=PILOT_CITY):
 # ---------- key-based APIs (optional, from keys.json — never committed) ----------
 # Adzuna HARD BUDGET (Andreas, 18 Dec 2026): 25 API calls TOTAL — overage costs money.
 # Policy: 1 call per pass, soft cap 20 (5 reserved for manual checks), query rotation
-# across Berlin segments (API clamps results_per_page at 50 — verified), counter bumped
+# across segments (API clamps results_per_page at 50 — verified), counter bumped
 # BEFORE the request so a crash can never overspend. Usage in state.json['adzuna'] + report.
+# 2026-12-18: country rotation — each call hits the next country (de→at→fr→gb→us→…);
+# queries rotate per language; DE uses the BA city rotation for `where`.
 ADZUNA_SOFT_CAP = 20
-ADZUNA_ROTATION = ['pflegerin pflege', 'handwerk', 'lager logistik', 'kueche gastronomie',
+ADZUNA_DE_QUERIES = ['pflegerin pflege', 'handwerk', 'lager logistik', 'kueche gastronomie',
                    'it software entwicklung', 'vertrieb sales', 'buero verwaltung',
                    'elektro', 'erzieher education', 'friseur beauty']
+ADZUNA_EN_QUERIES = ['nurse care', 'warehouse logistics', 'chef kitchen', 'IT software developer',
+                   'sales', 'office administration', 'electrician', 'teacher education',
+                   'driver delivery', 'customer service']
+ADZUNA_FR_QUERIES = ['infirmier', 'logistique entrepot', 'cuisine chef', 'developpeur informatique',
+                   'commercial vente', 'secretaire administration', 'electricien', 'enseignant',
+                   'chauffeur livraison', 'service client']
+ADZUNA_NL_QUERIES = ['verpleegkundige', 'magazijn logistiek', 'chef kitchen', 'software developer',
+                   'sales commercieel', 'administratie kantoor', 'elektricien', 'docent onderwijs',
+                   'koerier bezorger', 'customer service']
+ADZUNA_IT_QUERIES = ['infermiere', 'magazziniere logistica', 'cuoco cucina', 'sviluppatore software',
+                   'vendite commerciale', 'impiegato amministrativo', 'elettricista', 'insegnante',
+                   'autista consegne', 'customer service']
+ADZUNA_PL_QUERIES = ['pielęgniarka opieka', 'magazyn logistyka', 'kucharz kuchnia', 'programista it',
+                   'sprzedaz handel', 'administracja biuro', 'elektryk', 'nauczyciel edukacja',
+                   'kierowca dostawa', 'obsluga klienta']
+# (country code, queries, currency symbol, langs) — rotation order matters
+ADZUNA_COUNTRIES = [
+    ('de', ADZUNA_DE_QUERIES, '€', ['de']),
+    ('at', ADZUNA_DE_QUERIES, '€', ['de']),
+    ('fr', ADZUNA_FR_QUERIES, '€', ['fr']),
+    ('gb', ADZUNA_EN_QUERIES, '£', ['en']),
+    ('us', ADZUNA_EN_QUERIES, '$', ['en']),
+    ('nl', ADZUNA_NL_QUERIES, '€', ['nl']),
+    ('it', ADZUNA_IT_QUERIES, '€', ['it']),
+    ('pl', ADZUNA_PL_QUERIES, 'PLN', ['pl']),
+    ('ca', ADZUNA_EN_QUERIES, 'CAD', ['en']),
+    ('au', ADZUNA_EN_QUERIES, 'AUD', ['en']),
+    ('lu', ADZUNA_FR_QUERIES, '€', ['fr', 'de']),
+    ('be', ADZUNA_FR_QUERIES, '€', ['fr', 'nl']),
+    ('ie', ADZUNA_EN_QUERIES, '€', ['en']),
+    ('in', ADZUNA_EN_QUERIES, 'INR', ['en']),
+    ('br', ADZUNA_EN_QUERIES, 'BRL', ['en']),
+]
 
 def _adz_first(v):
     """Adzuna returns display_name as list or string depending on field — be robust."""
@@ -429,14 +476,18 @@ def scrape_adzuna(deadline=None):
     a = state.setdefault('adzuna', {'used': 0, 'cap': ADZUNA_SOFT_CAP, 'calls': []})
     if int(a.get('used', 0)) >= int(a.get('cap', ADZUNA_SOFT_CAP)):
         return [], 'budget-exhausted (%d/%d calls; hard limit 25 — overage billable)' % (a.get('used', 0), a.get('cap', ADZUNA_SOFT_CAP))
-    what = ADZUNA_ROTATION[len(a.get('calls') or []) % len(ADZUNA_ROTATION)]
+    n = len(a.get('calls') or [])
+    cc, queries, cur, langs = ADZUNA_COUNTRIES[n % len(ADZUNA_COUNTRIES)]
+    what = queries[(n // len(ADZUNA_COUNTRIES)) % len(queries)]
     # bump counter BEFORE the request — never risk an overspend
     a['used'] = int(a.get('used', 0)) + 1
-    a.setdefault('calls', []).append({'at': now_iso(), 'what': what})
+    a.setdefault('calls', []).append({'at': now_iso(), 'what': what, 'cc': cc})
     save_state()
     params = {'app_id': k['id'], 'app_key': k['key'], 'results_per_page': 50,
-              'sort_by': 'date', 'max_days_old': 30, 'where': PILOT_CITY, 'what': what}
-    url = 'https://api.adzuna.com/v1/api/jobs/de/search/1?' + urllib.parse.urlencode(params)
+              'sort_by': 'date', 'max_days_old': 30, 'what': what}
+    if cc == 'de':
+        params['where'] = _rotate('adz_de', BA_CITIES)
+    url = 'https://api.adzuna.com/v1/api/jobs/' + cc + '/search/1?' + urllib.parse.urlencode(params)
     data, st = http_get(url)
     if not data: return [], 'fetch failed: ' + str(st)
     try: j = json.loads(data)
@@ -451,14 +502,14 @@ def scrape_adzuna(deadline=None):
         try:
             lo, hi = float(r.get('salary_min') or 0), float(r.get('salary_max') or 0)
             if lo > 0 and hi > 0:
-                sal = (lo, hi, '€/y' if str(r.get('salary_interval') or '').lower().startswith('year') else '€/mo')
+                sal = (lo, hi, cur + ('/y' if str(r.get('salary_interval') or '').lower().startswith('year') else '/mo'))
         except Exception: pass
-        jobs.append(make_job(r.get('title'), company, loc, desc, r.get('redirect_url'), 'adzuna', 'DE',
+        jobs.append(make_job(r.get('title'), company, loc, desc, r.get('redirect_url'), 'adzuna', cc,
                              posted_iso=r.get('created'), sal=sal,
                              rtype=map_type_text(desc[:400]),
                              remote='remote' if re.search(r'\b(remote|home office)', desc[:600], re.I) else 'onsite',
-                             cat_text=str(r.get('title') or '') + ' ' + desc[:300], langs=['de']))
-    return [x for x in jobs if x], 'ok (%d calls used, query: %s)' % (a['used'], what)
+                             cat_text=str(r.get('title') or '') + ' ' + desc[:300], langs=langs))
+    return [x for x in jobs if x], 'ok (%d calls used, %s: %s)' % (a['used'], cc, what)
 
 def scrape_jooble(deadline=None):
     k = keys.get('jooble') or {}
@@ -645,7 +696,7 @@ def do_pass(args):
         if r.startswith('ok') and 'regression' in r: warnings.append('Source ' + s['name'] + ': regression? previously delivered, check parser.')
         stats.append(['validate', s['name'] + ' (' + cc + ')', r])
 
-    # 2) scrape pilot city (Berlin, DE) — each source budgeted by deadline
+    # 2) scrape rotating city (BA_CITIES) + rotating country (adzuna) — budgeted by deadline
     budget = 90 if smoke else 1500
     dl = t0 + budget
     def enabled(name):
@@ -653,10 +704,11 @@ def do_pass(args):
         return s is not None and s.get('status') not in ('blocked', 'dead')
 
     if not args.skip_ba and enabled('arbeitsagentur.de'):
-        js, r, pages = scrape_ba(city=PILOT_CITY, max_pages=(2 if smoke else 12), deadline=dl)
+        ba_city = _rotate('ba', BA_CITIES)
+        js, r, pages = scrape_ba(city=ba_city, max_pages=(2 if smoke else 12), deadline=dl)
         st = sstate('DE', 'arbeitsagentur.de'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
         all_new += js
-        stats.append(['scrape BA', 'Berlin, %d pages, %d kept' % (pages, len(js)), r])
+        stats.append(['scrape BA', '%s, %d pages, %d kept' % (ba_city, pages, len(js)), r])
         if not js and st.get('jobsNew', 0) > 0: warnings.append('BA regression: 0 jobs this pass.')
 
     if not args.skip_jobsde and enabled('jobs.de'):

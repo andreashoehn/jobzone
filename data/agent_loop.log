@@ -1,0 +1,9 @@
+[agent] loop mode: pass every 6.0h — Ctrl+C to stop
+[agent] robots: www.jobs.de crawl-delay=10.0
+[agent] loop mode: pass every 6.0h — Ctrl+C to stop
+[agent] robots: www.jobs.de crawl-delay=10.0
+[agent] jobs.de: 1844 job URLs from 1 sitemap pages
+[agent] jobmensa: 1430 sitemap jobs
+[agent] git: committed — data: agent pass 10 — +0 new jobs (feed 423/3000)
+[agent] git: pushed to origin/main
+[agent] pass 10 done in 740s — feed 423 jobs, +0 new
