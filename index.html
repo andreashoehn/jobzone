@@ -1805,7 +1805,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       const seenUrl = new Set(allJobs().map(function(j){ return j.url||''; }).filter(Boolean));
       let added = 0;
       for(const raw of d.jobs){
-        if(added >= 400) break;
+        if(added >= 800) break; // client render cap — keep above scraper MAX_FEED (500)
         try{
           if(!raw || !raw.id) continue;
           const j = normalizeJob(raw);

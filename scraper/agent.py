@@ -494,15 +494,18 @@ def merge_feed(new_jobs, dry=False):
         old = by_id.get(j['id'])
         if old:
             for k in ('title', 'company', 'salMin', 'salMax', 'salNeg', 'unit',
-                      'posted', 'desc', 'url', 'scrapedAt', 'type', 'remote', 'cat'):
+                      'posted', 'desc', 'url', 'type', 'remote', 'cat'):
                 if k in j: old[k] = j[k]
+            # scrapedAt = first seen (never re-stamped); lastSeen = still listed on source
+            old['lastSeen'] = j.get('scrapedAt') or old.get('scrapedAt') or old.get('lastSeen')
             updated += 1
         else:
             by_id[j['id']] = j; added += 1
             per_src[j['source']] = per_src.get(j['source'], 0) + 1
     cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=KEEP_DAYS)).isoformat()
-    jobs = [j for j in by_id.values() if (j.get('scrapedAt') or '9999') >= cutoff]
-    jobs.sort(key=lambda j: j.get('scrapedAt') or '', reverse=True)
+    seen_of = lambda j: j.get('lastSeen') or j.get('scrapedAt') or '9999'
+    jobs = [j for j in by_id.values() if seen_of(j) >= cutoff]
+    jobs.sort(key=seen_of, reverse=True)
     jobs = jobs[:MAX_FEED]
     if not dry:
         meta = feed.get('meta') or {}

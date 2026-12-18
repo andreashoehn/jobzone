@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v6';
+const V = 'jobzone-v7';
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/favicon.svg', '/apple-touch-icon.png', '/android-chrome-512x512.png',
