@@ -450,7 +450,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     'jobs.post':'+ Post a job','jobs.searchPh':'Search title, company, keyword…',
     'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Add to favorites','jobs.unsave':'Remove from favorites',
     'jobs.empty':'No jobs match your filters. Widen the search — or post the job yourself.',
-    'jobs.note':'Sandbox build: synthetic listings, applications and employer replies stay in this browser. Nothing is uploaded.',
+    'jobs.note':'Sandbox build: listings stay in this browser. With a signed-in identity + relay, applications, replies and favourites sync over nostr — nothing else leaves this device.',
     'jobs.featured':'FEATURED','jobs.showingOf':'Showing','jobs.catAll':'All categories','jobs.pageNav':'Job pages','jobs.prev':'Previous page','jobs.next':'Next page','jobs.page':'Page',
     'jobs.negotiable':'Negotiable','jobs.salAny':'Any salary','jobs.salRange':'With salary range','jobs.salNegOnly':'Negotiable only',
     'sh.appShare':'📤 Share JobZone','sh.copied':'✓ Link copied — thanks for sharing!','sh.congrats':'Congrats!','sh.featDay':'You earned +1 day FEATURED','sh.rewShare':'You shared JobZone. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.rewInstall':'You installed the JobZone app. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.daysLeft':'Featured days left: ','sh.nice':'Nice!','sh.useCredit':'🎉 Use my free FEATURED day — top of feed for 24 h','sh.applied':'⭐ FEATURED applied — top of the feed for 24 h','jobs.new':'New','jobs.newTip':'New — posted within the last 72 hours',
@@ -704,7 +704,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     scope.querySelectorAll('.jcard').forEach(c => {
       c.addEventListener('click', e => {
         const sv = e.target.closest('[data-save]');
-        if(sv){ const id=sv.dataset.save; SAVED = SAVED.includes(id) ? SAVED.filter(x=>x!==id) : SAVED.concat([id]); saveSets(); renderJobs(); renderFavs(); return; }
+        if(sv){ const id=sv.dataset.save; SAVED = SAVED.includes(id) ? SAVED.filter(x=>x!==id) : SAVED.concat([id]); saveSets(); renderJobs(); renderFavs(); try{ const R=window.__relay; if(R && R.publishFavs && R.getID && R.getID()) R.publishFavs(SAVED); }catch(e){} return; }
         openJob(c.dataset.id);
       });
     });
@@ -1027,6 +1027,17 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   // bridge: the relay module (type=module) delivers remote events here
   window.__board = {
     jobById, allJobs, renderJobs, renderApps, renderInbox, saveSets,
+    mergeFavs(ids, ts){
+      try{
+        if(ts != null && ts <= (window.__lastFavTs || 0)) return; // stale event
+        window.__lastFavTs = ts || Date.now();
+        const list = Array.isArray(ids) ? ids.map(String).slice(0, 500) : [];
+        if(list.length === SAVED.length && list.every(x => SAVED.includes(x))) return; // no change
+        SAVED = list; saveSets();
+        try{ renderJobs(); }catch(e){}
+        try{ renderFavs(); }catch(e){}
+      }catch(e){}
+    },
     get APPLIED(){ return APPLIED; },
     addRemoteJob(c){
       REMOTE.push(Object.assign({}, c, { id: c.slug, remote: true, applies: 0 }));

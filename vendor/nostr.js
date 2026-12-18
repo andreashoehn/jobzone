@@ -2354,6 +2354,10 @@ const relayOnMsg = raw => {
   const ev = m[1];
   if(!verifyEvent(ev) || seenIds.has(ev.id)) return;
   seenIds.add(ev.id);
+  if(ev.kind === 4004){ // favourites sync — own events must pass (other devices), foreign ones ignored
+    if(ID && ev.pubkey === hexOf(ID.bytes)){ try{ const c = JSON.parse(ev.content || '{}'); if(Array.isArray(c.ids) && window.__board && window.__board.mergeFavs) window.__board.mergeFavs(c.ids, ev.created_at || 0); }catch(e){} }
+    return;
+  }
   if(ID && ev.pubkey === hexOf(ID.bytes)) return; // own echo
   handleEvent(ev);
 };
@@ -2376,6 +2380,7 @@ const relayPublish = (kind, tags, obj) => {
 const publishJob = j => relayPublish(4001, [['d', j.city || ''], ['t', j.cat || '']], { slug: j.id, title: j.title, company: j.company, city: j.city, cat: j.cat, type: j.type, salMin: j.salMin, salMax: j.salMax, unit: j.unit, remote: j.remote, langs: j.langs, desc: (j.desc || '').slice(0, 600), reqs: j.reqs, reloc: !!j.reloc, employerPub: ID ? hexOf(ID.bytes) : '' });
 const publishApp = (j, a) => relayPublish(4002, [['e', j.id]].concat(j.employerPub ? [['p', j.employerPub]] : []), { slug: j.id, title: j.title, company: j.company, city: j.city, name: a.name, msg: (a.msg || '').slice(0, 400), lang: a.lang, employerPub: j.employerPub || '' });
 const publishReply = (j, a, status, text) => relayPublish(4003, [['e', j.id]].concat(a.replyPub ? [['p', a.replyPub]] : []), { slug: j.id, toPub: a.replyPub || '', status: status || '', text: text || '' });
+const publishFavs = ids => relayPublish(4004, [['d', 'favs']], { ids: (Array.isArray(ids) ? ids : []).map(String).slice(0, 500), t: Date.now() });
 const connectRelay = auto => {
   if(!ID) return;
   const urls = relayCfg.urls();
@@ -2392,6 +2397,7 @@ const connectRelay = auto => {
       try{
         ws.send(JSON.stringify(['SUB', 'jobzone', [{ kinds: [4001, 4002, 4003], limit: 200 }]]));
         ws.send(JSON.stringify(['REQ', 'mine4003', [{ kinds: [4003], '#p': [hexOf(ID.bytes)], limit: 100 }]]));
+        ws.send(JSON.stringify(['REQ', 'mine4004', [{ kinds: [4004], author: hexOf(ID.bytes), limit: 3 }]]));
         const q = OUTBOX.splice(0);
         q.forEach(e => { try{ ws.send(JSON.stringify(['EVENT', e])); }catch(err){} });
         if(q.length){ try{ localStorage.setItem('su_relay_outbox','[]'); }catch(e){} logRelay('[relay] → flushed '+q.length+' queued event(s)'); }
@@ -2680,7 +2686,7 @@ migrateProfile();
 if(ID && localStorage.getItem('su_profile')){ goApp(); show(); $('#v-app').classList.add('on'); }
 
 // bridge: the job board UI (classic script) publishes through here
-window.__relay = { publishJob, publishApp, publishReply, logRelay, RELAY, hexOf, getID: () => ID };
+window.__relay = { publishJob, publishApp, publishReply, publishFavs, logRelay, RELAY, hexOf, getID: () => ID };
 // bridge: UI script reads the state-machine helpers through here
 window.__flow = { STATES, nextOf, TERMINAL, migrateStates, stChip };
 
