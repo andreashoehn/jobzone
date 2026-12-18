@@ -166,7 +166,7 @@
   function popupHTML(p, km){
     const sal = escSal(p);
     return '<div class="suPop jzCard" data-jid="' + p.id + '">'
-      + '<div class="jzHead" onclick="window.__jzEl(this, event)">'
+      + '<div class="jzHead" data-jz-toggle>'
       + '<div class="jAvatar" style="background:' + catColor(p) + '">' + escInitial(p) + '</div>'
       + '<div class="jzHeadTxt"><b>' + escapeHtml(p.title||p.name||'Job') + '</b>'
       + '<div class="mut">' + escapeHtml(p.company||'') + (p.verified ? ' · <span class="jzVer">✓ verified</span>' : '') + '</div>'
@@ -188,8 +188,8 @@
       + '<div class="jzDesc">' + escapeHtml(p.desc||'') + '</div>'
       + ((p.reqs && p.reqs.length) ? '<div class="jzSec">Requirements</div><ul class="jzReqs">' + p.reqs.map(r => '<li>' + escapeHtml(r) + '</li>').join('') + '</ul>' : '')
       + '<div class="jzFoot">'
-      + '<button class="primary" style="flex:1;margin:0" onclick="window.__openJob(\'' + p.id + '\')">Open full job · apply →</button>'
-      + '<button class="ghost" style="width:auto;margin:0;padding:9px 12px" title="Collapse" onclick="window.__jzEl(this, event)">▲ collapse</button>'
+      + '<button class="primary" style="flex:1;margin:0" data-open-job="' + escapeHtml(p.id) + '">Open full job · apply →</button>'
+      + '<button class="ghost" style="width:auto;margin:0;padding:9px 12px" title="Collapse" data-jz-toggle>▲ collapse</button>'
       + '</div></div></div>';
   }
   function jzResetOnOpen(m){
@@ -224,8 +224,19 @@
     const t = e.target;
     if(!t || !t.closest) return;
     const el = t.closest('.suPop[data-jid]');
-    if(el && !el.classList.contains('open')) window.__jzCard(el, true);
+    if(el && !el.classList.contains('open') && !t.closest('[data-jz-toggle]')) window.__jzCard(el, true);
   });
+  // CSP hardening 2026-12-18: delegated handlers replace inline onclick= attributes
+  document.addEventListener('click', function(e){
+    const t = e.target;
+    if(!t || !t.closest) return;
+    const tg = t.closest('[data-jz-toggle]');
+    if(tg){ window.__jzEl(tg, e); return; }
+    const ob = t.closest('[data-open-job]');
+    if(ob){ window.__openJob(ob.getAttribute('data-open-job')); return; }
+    if(t.closest('[data-book-demo]')) window.__bookDemo();
+  });
+  window.__bookDemo = function(){ alert('Slot booked (demo) — featured ads go live in Phase 1.'); };
   function addAvatar(p, ll, center){
     const km = haversine([ll.lat, ll.lng], [center.lat, center.lng]).toFixed(1);
     const html = '<div class="avWrap st-' + (p.remote==='onsite'?'active':'online') + '" title="' + escapeHtml(p.title||p.name||'') + '"><div class="jAvatar" style="background:' + catColor(p) + '">' + escInitial(p) + '</div></div>' + (p.verified?'<span class="avCheck">✓</span>':'');

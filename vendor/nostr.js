@@ -2551,11 +2551,16 @@ function renderMyPhotos(){
   if(myPhotoIx >= ps.length) myPhotoIx = 0;
   box.innerHTML = `<div class="row"><div class="photoWrap">
       <img class="photo" src="${ps[myPhotoIx]}" alt="your photo ${myPhotoIx + 1} of ${ps.length}">
-      ${ps.length > 1 ? `<button class="photoNav prev" onclick="window.__myphoto(-1)" aria-label="Previous photo">‹</button><button class="photoNav next" onclick="window.__myphoto(1)" aria-label="Next photo">›</button>` : ''}
+      ${ps.length > 1 ? `<button class="photoNav prev" data-myphoto="-1" aria-label="Previous photo">‹</button><button class="photoNav next" data-myphoto="1" aria-label="Next photo">›</button>` : ''}
       <div class="photoDots">${ps.map((_, k) => `<span class="${k === myPhotoIx ? 'on' : ''}"></span>`).join('')}</div>
     </div><div><div class="pname">You</div><div class="mut">photo ${myPhotoIx + 1} of ${ps.length} · stored in this browser only</div></div></div>`;
 }
 window.__myphoto = d => { const n = loadMyPhotos().length; if(!n) return; myPhotoIx = (myPhotoIx + d + n) % n; localStorage.setItem('su_myphoto_ix', myPhotoIx); renderMyPhotos(); };
+// CSP hardening 2026-12-18: delegated handler replaces inline onclick= attribute
+document.addEventListener('click', e => {
+  const b = e.target && e.target.closest && e.target.closest('[data-myphoto]');
+  if(b) window.__myphoto(Number(b.getAttribute('data-myphoto')));
+});
 async function onPhotoFiles(e){
   const files = [...(e.target.files || [])].filter(f => f.type.startsWith('image/')).slice(0, MAX_MYPHOTOS);
   if(!files.length) return;
