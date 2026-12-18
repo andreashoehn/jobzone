@@ -418,21 +418,42 @@ def nextdata_to_job(c, url, source, country, city_filter=None):
         return None
 
 def scrape_jobsde(max_fetches=60, deadline=None, city=None):
-    """jobs.de: sitemap.xml?page=N → /job/ URLs → __NEXT_DATA__ extractor.
-    Replaces the JSON-LD path (9 passes, 0 jobs — verified dead 2026-12-18).
+    """jobs.de: newest-first sitemap scan → __NEXT_DATA__ extractor.
+    2026-12-18: page 1 holds the OLDEST listings (published ~2025-04, all filtered
+    stale); fresh jobs live on high page numbers (page 34 lastmod = yesterday).
+    Scan descends from the last page, <lastmod>-pre-filters for freshness, and
+    resumes mid-page via state offset so passes never re-fetch the same URLs.
     city=None → nationwide: BA already does city rotation, jobs.de fills breadth."""
-    job_urls, page, seen = [], 1, set()
-    while page <= 40 and len(job_urls) < max_fetches * 8:
+    st_pat = state['patterns'].setdefault('jobs.de', {})
+    if not st_pat.get('pages'):
+        idx, _ = http_get('https://www.jobs.de/sitemap.xml')
+        st_pat['pages'] = len(re.findall(r'sitemap\.xml\?page=\d+', idx or '')) or 40
+        st_pat['page'] = st_pat['pages']; st_pat['offset'] = 0
+        log('jobs.de: %d sitemap pages discovered' % st_pat['pages'])
+    need = max_fetches * 4
+    fresh, page, scanned = [], st_pat.get('page') or st_pat['pages'], 0
+    while page >= 1 and len(fresh) < need and scanned < 4:
         if deadline and time.time() > deadline: break
-        data, st = http_get('https://www.jobs.de/sitemap.xml?page=' + str(page))
-        if not data: break
-        locs = re.findall(r'<loc>(.*?)</loc>', data)
-        ju = [u for u in locs if '/job/' in u and u not in seen]
-        seen.update(ju); job_urls += ju
-        state['patterns'].setdefault('jobs.de', {})['sitemapPages'] = page
-        page += 1
-        if not ju: break
-    log('jobs.de: %d job URLs from %d sitemap pages' % (len(job_urls), page - 1))
+        data, _ = http_get('https://www.jobs.de/sitemap.xml?page=%d' % page)
+        locs = re.findall(r'<loc>(.*?)</loc>', data or '')
+        lms = re.findall(r'<lastmod>(.*?)</lastmod>', data or '')
+        if len(locs) != len(lms): lms = [''] * len(locs)
+        scanned += 1
+        i = st_pat.get('offset', 0) if page == st_pat.get('page') else 0
+        while i < len(locs) and len(fresh) < need:
+            if '/job/' in locs[i]:
+                try: ok = not lms[i] or days_since(lms[i]) <= MAX_AGE_DAYS
+                except Exception: ok = True
+                if ok: fresh.append(locs[i])
+            i += 1
+        st_pat['page'] = page; st_pat['offset'] = i
+        if i >= len(locs):
+            page -= 1; st_pat['offset'] = 0
+        elif len(fresh) >= need:
+            break
+    if page < 1:
+        st_pat['page'] = st_pat['pages']; st_pat['offset'] = 0
+    log('jobs.de: %d fresh URLs (page %d, offset %d, %d pages scanned)' % (len(fresh), st_pat.get('page', 0), st_pat.get('offset', 0), scanned))
     jobs, fetched = [], 0
     for u in job_urls:
         if fetched >= max_fetches: break
