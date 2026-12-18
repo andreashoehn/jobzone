@@ -664,6 +664,58 @@ def git_push():
     except Exception as e:
         log('git push failed: ' + str(e)[:160])
 
+# ---------- verification gate ----------
+# Andreas 2026-12-18: "do a commit / push after a verification every run."
+# A pass may only commit/push when the merged feed passes these sanity checks;
+# failures are logged as warnings and the commit is skipped (state stays local,
+# next pass retries the push once the feed is clean again).
+REQUIRED_JOB_FIELDS = ('id', 'title', 'company', 'city', 'url', 'source', 'country')
+
+def verify_feed(expected_total=None):
+    """Sanity-check data/scraped.json before commit. Returns (ok, problems)."""
+    problems = []
+    try:
+        d = load_json(FEED_PATH, None)
+    except Exception as e:
+        return False, ['feed unreadable: %r' % (e,)]
+    if not isinstance(d, dict) or not isinstance(d.get('jobs'), list):
+        return False, ['feed missing jobs array']
+    jobs = d['jobs']
+    total = len(jobs)
+    if total == 0:
+        problems.append('empty feed')
+    if total > MAX_FEED:
+        problems.append('feed %d > MAX_FEED %d' % (total, MAX_FEED))
+    ids = set()
+    now = datetime.datetime.now(datetime.timezone.utc)
+    for j in jobs:
+        missing = [f for f in REQUIRED_JOB_FIELDS if not str(j.get(f) or '').strip()]
+        if missing:
+            problems.append('job %s missing %s' % (str(j.get('id'))[:12], ','.join(missing)))
+        if len(str(j.get('desc') or '')) < 60:
+            problems.append('job %s short desc' % str(j.get('id'))[:12])
+        jid = j.get('id')
+        if jid in ids:
+            problems.append('dup id %s' % str(jid)[:12])
+        ids.add(jid)
+        try:
+            dt = datetime.datetime.fromisoformat(str(j.get('posted') or '').replace('Z', '+00:00'))
+            if dt > now + datetime.timedelta(days=1):
+                problems.append('future posted %s' % str(jid)[:12])
+            if dt < now - datetime.timedelta(days=MAX_AGE_DAYS + 5):
+                problems.append('stale posted %s' % str(jid)[:12])
+        except Exception:
+            pass
+        if len(problems) >= 25:
+            problems.append('...truncated')
+            break
+    meta = d.get('meta') or {}
+    if meta.get('count') not in (None, total):
+        problems.append('meta.count %s != jobs %d' % (meta.get('count'), total))
+    if expected_total is not None and total != expected_total:
+        problems.append('total %d != merged %d' % (total, expected_total))
+    return (not problems), problems[:8]
+
 def git_commit(msg, files):
     try:
         subprocess.run(['git', 'add'] + files, cwd=ROOT, check=True, capture_output=True)
@@ -787,7 +839,13 @@ def do_pass(args):
                 warnings.append('generator failed: ' + (r.stderr or '').strip()[:140])
         except Exception as e:
             warnings.append('generator error: %r' % (e,))
-        git_commit('data: agent pass %d — +%d new jobs (feed %d/%d)' % (state['runs'], added, feed_total, MAX_FEED), files)
+        ok, problems = verify_feed(feed_total)
+        if ok:
+            git_commit('data: agent pass %d — +%d new jobs (feed %d/%d, verified)' % (state['runs'], added, feed_total, MAX_FEED), files)
+            state['lastVerified'] = now_iso()
+        else:
+            warnings.append('VERIFY FAILED — commit/push skipped: ' + '; '.join(problems[:4]))
+            log('VERIFY FAILED: ' + '; '.join(problems[:4]))
     log('pass %d done in %.0fs — feed %d jobs, +%d new' % (state['runs'], time.time() - t0, feed_total, added))
     for w in warnings: log('WARN: ' + w)
 
