@@ -1,13 +1,13 @@
 {
  "sources": {
   "DE|jobs.de": {
-   "passes": 5,
+   "passes": 6,
    "jobsNew": 0,
    "jobsTotal": 0,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T11:45:41+00:00"
+   "lastRun": "2026-12-18T12:18:38+00:00"
   },
   "DE|interamt.de": {
    "passes": 1,
@@ -20,22 +20,22 @@
    "backoffH": 1
   },
   "DE|jobmensa.de": {
-   "passes": 5,
+   "passes": 6,
    "jobsNew": 59,
-   "jobsTotal": 236,
+   "jobsTotal": 295,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T11:47:08+00:00"
+   "lastRun": "2026-12-18T12:20:04+00:00"
   },
   "DE|arbeitsagentur.de": {
-   "passes": 5,
+   "passes": 6,
    "jobsNew": 265,
-   "jobsTotal": 1097,
+   "jobsTotal": 1359,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T11:35:37+00:00"
+   "lastRun": "2026-12-18T12:08:35+00:00"
   },
   "DE|stepstone.de": {
    "passes": 3,
@@ -73,7 +73,7 @@
    "failStreak": 1,
    "backoffUntil": 1797593472.250876,
    "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-18T11:47:23+00:00",
+   "lastRun": "2026-12-18T12:20:05+00:00",
    "backoffH": 1
   },
   "DE|jooble": {
@@ -89,7 +89,7 @@
  },
  "patterns": {
   "ba": {
-   "maxErgebnisse": 20880,
+   "maxErgebnisse": 20889,
    "pageSize": 25
   },
   "jobs.de": {
@@ -99,10 +99,10 @@
    "sitemapUrls": 1430
   }
  },
- "runs": 8,
- "lastRun": "2026-12-18T11:47:23+00:00",
+ "runs": 10,
+ "lastRun": "2026-12-18T12:20:05+00:00",
  "adzuna": {
-  "used": 3,
+  "used": 4,
   "cap": 20,
   "calls": [
    {
@@ -116,6 +116,10 @@
    {
     "at": "2026-12-18T11:47:08+00:00",
     "what": "lager logistik"
+   },
+   {
+    "at": "2026-12-18T12:20:04+00:00",
+    "what": "kueche gastronomie"
    }
   ]
  }
