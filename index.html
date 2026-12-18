@@ -56,6 +56,7 @@ body{background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-syste
 .hdRelay:hover{border-color:var(--acc);color:var(--text)}
 .hdRelay .hddot{width:9px;height:9px;border-radius:50%;background:#8a8a96;display:inline-block;margin-right:6px;flex:0 0 auto;transition:background .25s}
 @media (max-width:560px){ .hdRelay #hdrRelayTxt{display:none} .hdRelay{padding:4px 8px} }
+.liveCount .lcShort{display:none}
 @media (max-width:760px){ .liveCount .lcFull{display:none} .liveCount .lcShort{display:inline} }
 main{max-width:1180px;margin:0 auto;padding:22px 16px 90px}
 .screen{display:none;max-width:640px;margin:0 auto}
@@ -892,7 +893,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <div class="brand">💼 <b>JobZone</b></div>
   <div class="sp"></div>
   <button class="pill hdRelay" id="hdrRelay" type="button" title="Relay status — tap to see details in Me &amp; account"><span class="hddot" id="hdrRelayDot"></span><span id="hdrRelayTxt">Relay · off</span></button>
-  <span class="pill liveCount" id="hdCount" style="display:none;font-size:12px;white-space:nowrap" title="Live listings online"><span class="lcFull"></span><span class="lcShort" style="display:none"></span></span>
+  <span class="pill liveCount" id="hdCount" style="display:none;font-size:12px;white-space:nowrap" title="Live listings online"><span class="lcFull"></span><span class="lcShort"></span></span>
   <div class="pill" id="idPill">not signed in</div>
   <select id="langSel" class="langSel" title="Interface language"></select>
 </header>
