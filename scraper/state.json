@@ -1,13 +1,13 @@
 {
  "sources": {
   "DE|jobs.de": {
-   "passes": 4,
+   "passes": 5,
    "jobsNew": 0,
    "jobsTotal": 0,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T11:30:48+00:00"
+   "lastRun": "2026-12-18T11:45:41+00:00"
   },
   "DE|interamt.de": {
    "passes": 1,
@@ -20,22 +20,22 @@
    "backoffH": 1
   },
   "DE|jobmensa.de": {
-   "passes": 4,
+   "passes": 5,
    "jobsNew": 59,
-   "jobsTotal": 177,
+   "jobsTotal": 236,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T11:31:48+00:00"
+   "lastRun": "2026-12-18T11:47:08+00:00"
   },
   "DE|arbeitsagentur.de": {
-   "passes": 4,
+   "passes": 5,
    "jobsNew": 265,
-   "jobsTotal": 835,
+   "jobsTotal": 1097,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T11:20:47+00:00"
+   "lastRun": "2026-12-18T11:35:37+00:00"
   },
   "DE|stepstone.de": {
    "passes": 3,
@@ -68,12 +68,12 @@
   },
   "DE|adzuna": {
    "passes": 1,
-   "jobsNew": 49,
-   "jobsTotal": 49,
+   "jobsNew": 99,
+   "jobsTotal": 99,
    "failStreak": 1,
    "backoffUntil": 1797593472.250876,
    "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-18T11:31:48+00:00",
+   "lastRun": "2026-12-18T11:47:23+00:00",
    "backoffH": 1
   },
   "DE|jooble": {
@@ -89,20 +89,20 @@
  },
  "patterns": {
   "ba": {
-   "maxErgebnisse": 20882,
+   "maxErgebnisse": 20880,
    "pageSize": 25
   },
   "jobs.de": {
    "sitemapPages": 1
   },
   "jobmensa.de": {
-   "sitemapUrls": 1429
+   "sitemapUrls": 1430
   }
  },
  "runs": 8,
- "lastRun": "2026-12-18T11:35:07+00:00",
+ "lastRun": "2026-12-18T11:47:23+00:00",
  "adzuna": {
-  "used": 2,
+  "used": 3,
   "cap": 20,
   "calls": [
    {
@@ -112,6 +112,10 @@
    {
     "at": "2026-12-18T11:08:19+00:00",
     "what": "handwerk"
+   },
+   {
+    "at": "2026-12-18T11:47:08+00:00",
+    "what": "lager logistik"
    }
   ]
  }
