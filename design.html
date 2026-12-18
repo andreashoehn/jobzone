@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JobZone · FEATURED marker — diagonal band design options</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f7f8fa;--card:#ffffff;--line:#dfe3e8;--txt:#1c2028;--mut:#6b7280;--acc:#e0356e;--acc2:#f0762a;--ok:#0d9e6e}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;margin:0;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:30px 18px 70px}
+h1{font-size:27px;margin:0 0 6px}
+h1 b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);margin:0 0 26px;font-size:15px;max-width:760px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:840px){.grid{grid-template-columns:1fr}}
+.opt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;box-shadow:0 1px 3px rgba(16,24,40,.08)}
+.opthead{display:flex;align-items:center;gap:10px}
+.letter{width:30px;height:30px;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;flex:none}
+.letter.cur{background:#9aa1ac}
+.optname{font-weight:700;font-size:16px}
+.optdesc{color:var(--mut);font-size:13px;margin:6px 0 12px;min-height:38px}
+.specs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.spec{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:2px 9px;background:#fafbfc}
+.foot{margin-top:26px;color:var(--mut);font-size:13.5px;max-width:760px}
+/* ---- job card replica (matches live .jcard) ---- */
+.jcard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;overflow:hidden}
+.jcard.featured{border-color:var(--acc2);box-shadow:0 1px 10px rgba(240,118,42,.16)}
+.jtitle{font-weight:700;font-size:16px}
+.mut{color:var(--mut);font-size:13px}
+.vbadge{color:var(--ok);font-weight:700}
+.relocBadge{color:#0f766e;font-weight:700;white-space:nowrap}
+.jmeta{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:6px;font-size:12.5px;color:var(--mut)}
+.jsal{color:var(--txt);font-weight:700}
+.jchip{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:99px;padding:2px 8px;color:var(--mut);margin:8px 2px 0 0}
+.jbk{position:absolute;top:10px;right:10px;background:transparent;border:0;cursor:pointer;font-size:17px;color:var(--mut);padding:4px;line-height:1}
+.jbk.below{top:64px;right:8px}
+.jbk.deep{top:78px;right:8px}
+/* ---- current pill ---- */
+.featTag{position:absolute;top:10px;right:10px;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-size:10px;font-weight:800;letter-spacing:1.2px;padding:3px 9px;border-radius:999px;z-index:3}
+/* ---- diagonal bands (shared geometry: crosses the top-right corner) ---- */
+.band{position:absolute;top:16px;right:-44px;width:160px;transform:rotate(45deg);text-align:center;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-size:10.5px;font-weight:800;letter-spacing:1.5px;padding:5px 0;box-shadow:0 2px 6px rgba(30,15,5,.28);z-index:2}
+.band.b{opacity:.55;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);box-shadow:0 1px 4px rgba(30,15,5,.15)}
+.band.c{width:172px;top:11px;right:-51px;padding:8px 0;font-size:12px;letter-spacing:2.2px;opacity:.85}
+.band.d{width:232px;top:25px;right:-67px;opacity:.7;font-size:10px;letter-spacing:1.3px}
+.band.e{opacity:.25;box-shadow:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1><b>FEATURED</b> marker — diagonal band options</h1>
+<p class="sub">Design examples only — nothing is live yet. Each option replaces the current gradient pill with a semi-transparent diagonal band across the card's top-right corner. The orange border + soft glow stay. Reply with a letter (A–E) or ask for a mix (e.g. “B but wider”).</p>
+
+<div class="grid">
+
+  <div class="opt">
+    <div class="opthead"><span class="letter cur">•</span><span class="optname">Current (baseline)</span></div>
+    <p class="optdesc">Today's pill, top-right — note it overlaps the ☆ button (the faint circle in your screenshot).</p>
+    <div class="jcard featured">
+      <button class="jbk" aria-label="favorite">☆</button>
+      <span class="featTag">FEATURED</span>
+      <div class="jtitle">Warehouse Team Lead</div>
+      <div class="mut" style="font-size:13px">HansaLogistik · <span class="vbadge">✓ verified</span> · <span class="relocBadge">🌍 relocation OK</span></div>
+      <div class="jmeta"><span class="jsal">€2,800–3,300/mo</span><span>Hamburg</span><span>Full-time</span><span>2d ago</span><span>14 applicants</span></div>
+      <div><span class="jchip">Logistics</span><span class="jchip">German</span><span class="jchip">English</span></div>
+    </div>
+    <div class="specs"><span class="spec">pill 999px</span><span class="spec">☆ collides with pill</span></div>
+  </div>
+
+  <div class="opt">
+    <div class="opthead"><span class="letter">A</span><span class="optname">Classic Ribbon</span></div>
+    <p class="optdesc">45° corner ribbon in the brand gradient, near-opaque. The classic featured/sold look — maximum clarity, zero ambiguity.</p>
+    <div class="jcard featured">
+      <span class="band">FEATURED</span>
+      <button class="jbk below" aria-label="favorite">☆</button>
+      <div class="jtitle">Warehouse Team Lead</div>
+      <div class="mut" style="font-size:13px">HansaLogistik · <span class="vbadge">✓ verified</span> · <span class="relocBadge">🌍 relocation OK</span></div>
+      <div class="jmeta"><span class="jsal">€2,800–3,300/mo</span><span>Hamburg</span><span>Full-time</span><span>2d ago</span><span>14 applicants</span></div>
+      <div><span class="jchip">Logistics</span><span class="jchip">German</span><span class="jchip">English</span></div>
+    </div>
+    <div class="specs"><span class="spec">45°</span><span class="spec">24px band</span><span class="spec">opacity 92%</span><span class="spec">☆ tucks below</span></div>
+  </div>
+
+  <div class="opt">
+    <div class="opthead"><span class="letter">B</span><span class="optname">Glass Band</span></div>
+    <p class="optdesc">Same ribbon at 55% + a slight blur — the card shows faintly through it. Your “a bit transparent” idea, lightest touch.</p>
+    <div class="jcard featured">
+      <span class="band b">FEATURED</span>
+      <button class="jbk below" aria-label="favorite">☆</button>
+      <div class="jtitle">Warehouse Team Lead</div>
+      <div class="mut" style="font-size:13px">HansaLogistik · <span class="vbadge">✓ verified</span> · <span class="relocBadge">🌍 relocation OK</span></div>
+      <div class="jmeta"><span class="jsal">€2,800–3,300/mo</span><span>Hamburg</span><span>Full-time</span><span>2d ago</span><span>14 applicants</span></div>
+      <div><span class="jchip">Logistics</span><span class="jchip">German</span><span class="jchip">English</span></div>
+    </div>
+    <div class="specs"><span class="spec">45°</span><span class="spec">24px band</span><span class="spec">opacity 55% + blur</span><span class="spec">☆ tucks below</span></div>
+  </div>
+
+  <div class="opt">
+    <div class="opthead"><span class="letter">C</span><span class="optname">Bold Sash</span></div>
+    <p class="optdesc">Wider, chunkier band with bigger letters, 85% opaque. Unmissable — best if paid slots must pop hard in the feed.</p>
+    <div class="jcard featured">
+      <span class="band c">FEATURED</span>
+      <button class="jbk below" aria-label="favorite">☆</button>
+      <div class="jtitle">Warehouse Team Lead</div>
+      <div class="mut" style="font-size:13px">HansaLogistik · <span class="vbadge">✓ verified</span> · <span class="relocBadge">🌍 relocation OK</span></div>
+      <div class="jmeta"><span class="jsal">€2,800–3,300/mo</span><span>Hamburg</span><span>Full-time</span><span>2d ago</span><span>14 applicants</span></div>
+      <div><span class="jchip">Logistics</span><span class="jchip">German</span><span class="jchip">English</span></div>
+    </div>
+    <div class="specs"><span class="spec">45°</span><span class="spec">31px band</span><span class="spec">opacity 85%</span><span class="spec">☆ tucks below</span></div>
+  </div>
+
+  <div class="opt">
+    <div class="opthead"><span class="letter">D</span><span class="optname">Long Sash</span></div>
+    <p class="optdesc">Ribbon stretched edge-to-edge across the whole corner at 70%. Reads as a deliberate design element rather than a tag.</p>
+    <div class="jcard featured">
+      <span class="band d">FEATURED</span>
+      <button class="jbk deep" aria-label="favorite">☆</button>
+      <div class="jtitle">Warehouse Team Lead</div>
+      <div class="mut" style="font-size:13px">HansaLogistik · <span class="vbadge">✓ verified</span> · <span class="relocBadge">🌍 relocation OK</span></div>
+      <div class="jmeta"><span class="jsal">€2,800–3,300/mo</span><span>Hamburg</span><span>Full-time</span><span>2d ago</span><span>14 applicants</span></div>
+      <div><span class="jchip">Logistics</span><span class="jchip">German</span><span class="jchip">English</span></div>
+    </div>
+    <div class="specs"><span class="spec">45°</span><span class="spec">23px band · long</span><span class="spec">opacity 70%</span><span class="spec">☆ tucks deeper</span></div>
+  </div>
+
+  <div class="opt">
+    <div class="opthead"><span class="letter">E</span><span class="optname">Ghost Watermark</span></div>
+    <p class="optdesc">25% opacity, no shadow — a whisper of a band. Premium and subtle; least “saley”, but also the least eye-catching.</p>
+    <div class="jcard featured">
+      <span class="band e">FEATURED</span>
+      <button class="jbk below" aria-label="favorite">☆</button>
+      <div class="jtitle">Warehouse Team Lead</div>
+      <div class="mut" style="font-size:13px">HansaLogistik · <span class="vbadge">✓ verified</span> · <span class="relocBadge">🌍 relocation OK</span></div>
+      <div class="jmeta"><span class="jsal">€2,800–3,300/mo</span><span>Hamburg</span><span>Full-time</span><span>2d ago</span><span>14 applicants</span></div>
+      <div><span class="jchip">Logistics</span><span class="jchip">German</span><span class="jchip">English</span></div>
+    </div>
+    <div class="specs"><span class="spec">45°</span><span class="spec">24px band</span><span class="spec">opacity 25%</span><span class="spec">☆ tucks below</span></div>
+  </div>
+
+</div>
+
+<p class="foot">All band options keep: the orange card border + soft glow, the ☆ favorite (tucked below the band, since the band owns the corner), and the translated label via the i18n system (19 languages). Text stays white-on-gradient for contrast; only the band's opacity changes. Pick a letter and I'll implement it in the live build.</p>
+</div>
+</body>
+</html>
