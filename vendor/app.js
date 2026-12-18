@@ -2,6 +2,8 @@
 // Order preserved: 1) map+coords  2) job board + i18n  3) local analytics  4) PWA/install+SW
 // Shared helper — script top level on purpose: both the map IIFE and the jobs IIFE call it
 const styleify = root => (root || document).querySelectorAll('[data-style]').forEach(el => { el.style.cssText = el.getAttribute('data-style'); el.removeAttribute('data-style'); });
+// Debounce utility — delays function call until after `wait` ms have passed since last invocation
+function debounce(fn, wait){ let t; return function(...args){ clearTimeout(t); t = setTimeout(() => fn.apply(this, args), wait); }; }
 // Error beacon — best-effort runtime error report to /api/error (throttled client-side, size-capped server-side)
 (function(){ let last = 0; window.addEventListener('error', function(e){ try{ if(!e || !e.message) return; const now = Date.now(); if(now - last < 2000) return; last = now; fetch('/api/error', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ m:String(e.message).slice(0,200), s:String(e.filename||'').slice(0,120), l:e.lineno||0, u:location.pathname.slice(0,80) }), keepalive:true }).catch(function(){}); }catch(_){} }); })();
 
@@ -382,13 +384,16 @@ const styleify = root => (root || document).querySelectorAll('[data-style]').for
     }
     renderMarkers();
   }
-  document.querySelectorAll('#mapScope button').forEach(b => { b.addEventListener('click', () => setScope(b.dataset.s)); });
+    const dSetScope = debounce(setScope, 250);
+  document.querySelectorAll('#mapScope button').forEach(b => { b.addEventListener('click', () => dSetScope(b.dataset.s)); });
   document.getElementById('mapFilterBtn').addEventListener('click', ()=>{
     const p = document.getElementById('mapFilterPanel');
     p.style.display = p.style.display === 'none' ? 'block' : 'none';
   });
-  document.getElementById('mapLocateBtn').addEventListener('click', locate);
-  document.getElementById('tileProvider').addEventListener('change', e=>setTiles(e.target.value));
+    let dLocateTimer = null;
+    document.getElementById('mapLocateBtn').addEventListener('click', () => { clearTimeout(dLocateTimer); dLocateTimer = setTimeout(locate, 400); });
+    const dSetTiles = debounce(setTiles, 250);
+    document.getElementById('tileProvider').addEventListener('change', e=>{ dSetTiles(e.target.value); });
   function ensureLeaflet(then){ // Leaflet is an external preloaded script; load-then-run keeps the map safe even if the tab is clicked before it lands
   if(window.L) return then();
   if(!window.__lzLoading){
