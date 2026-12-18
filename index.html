@@ -118,7 +118,8 @@ button.tabPost{flex:0 0 auto;padding:8px 15px;font-size:13.5px;border-radius:99p
   .tab{padding:7px 12px;font-size:13.5px;flex:0 0 auto}
   .grid{grid-template-columns:1fr}
   button.primary{padding:14px;font-size:16px}
-  button.tabPost{position:sticky;right:0;padding:8px 13px;font-size:13px}
+  button.tabPost{position:fixed;left:auto;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));margin:0;z-index:1500;padding:13px 18px;font-size:14.5px;border-radius:99px;box-shadow:0 6px 20px rgba(224,53,110,.45)}
+  main{padding-bottom:100px}
   input,select,textarea{font-size:16px}
   .fbar input,.fbar select{font-size:16px;padding:8px 12px}
   .top{padding:10px 12px}
@@ -2479,6 +2480,17 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   }
   var ab = document.getElementById('appBtn');
   if(ab) ab.addEventListener('click', openAppModal);
+  // mobile FAB: hide over the map pane (its bottom-right controls would collide)
+  var mapPane = document.getElementById('p-map');
+  var mobMQ = window.matchMedia('(max-width:600px)');
+  function applyFab(){
+    var b = document.getElementById('postJobBtn'); if(!b) return;
+    var onMap = mapPane && mapPane.classList.contains('on');
+    b.style.display = (mobMQ.matches && onMap) ? 'none' : '';
+  }
+  if(mapPane) new MutationObserver(applyFab).observe(mapPane, {attributes:true, attributeFilter:['class']});
+  if(mobMQ.addEventListener) mobMQ.addEventListener('change', applyFab);
+  applyFab();
   document.getElementById('appModal').addEventListener('click', function(e){ if(e.target === this) this.classList.remove('on'); });
   window.jzOpenAppModal = openAppModal;
   window.jzTrack && window.jzTrack('app_install_open', {platform: platform()});
