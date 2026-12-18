@@ -2,14 +2,44 @@
 
 > https://jobzone.pages.dev · Free local job board: real listings aggregated from public job boards (Arbeitsagentur, jobmensa, Adzuna), updated daily, free to browse.
 
-Generated 2026-12-18 · 521 live listings · 49 cities · 11 categories.
+Generated 2026-12-18 · 527 live listings · 54 cities · 11 categories.
 
 ## How it works
 - Browse and search live listings; applications happen on the original employer or platform listing.
-- JobZone itself is free; revenue comes only from clearly labeled featured ad slots (from €29/week, max 3 labeled slots per page, no pop-ups).
+- JobZone itself is free; revenue comes only from clearly labeled featured ad slots (from €19/week, max 3 labeled slots per page, no pop-ups).
 - The catalog is refreshed daily by the JobZone data agent; expired listings age out automatically.
 
 ## Job catalog
+
+### [Support Specialist Buchhaltung (d/m/w) - Lexware Office - Inklusiver Job — Haufe Group (Freiburg im Breisgau)](https://jobzone.pages.dev/job/freiburg-im-breisgau-support-specialist-buchhaltung-d-m-w-lexware-office-inklusiver-job)
+- Tech · Full-time · Negotiable · On-site · source: jobs.de · posted today
+- „Ich helfe Menschen, die ihr Unternehmen lieben – und mache ihren Alltag ein Stückchen leichter.“ Genau dafür suchen wir dich als Support Specialist Buchhaltung (d/m/w) bei Lexware . Lexware Office begeistert über 450.000 Selbstständige und Kleinunternehmer:innen in Deutschland – mit Software, die ihnen den Rücken freihält: Buchhaltung, Rechnungen, Lohn - sodass diese sich auf das konzentrieren können, was sie am besten können: Ihren Traum der Selbständigkeit! In unserem Support-Team Buchhaltung geht es darum, echten Menschen mit echten Fragen zu helfen. Hinter jeder Anfrage steckt jemand, der sein Unternehmen selbst führt und dafür sorgt, dass die Zahlen am Ende des Monats stimmen. Das ist mehr als ein Ticket, das ist Vertrauen. Manchmal bedeutet das, sich tief in die Buchhaltung von unseren Kund:innen ein zudenken: Warum stimmt der Saldo nicht? Wo liegt der Buchungsfehler? Wie erkläre ich die Lösung so, dass sie auch wirklich ankommt und mögliche Folgefragen gleich mit abdeckt? Wir beantworten nicht einfach Fragen, wir gestalten Erlebnisse, denken Prozesse weiter und fragen uns jeden Tag: Wie können wir das noch besser machen? KI spielt dabei eine große Rolle und macht unsere Arbeit spannender, nicht überflüssig. Unser Standort befindet sich im wunderschönen Freiburg im Breisgau . Wir arbeiten überwiegend vor Ort im Büro, schätzen jedoch auch Flexibilität. Nach der Einarbeitungszeit kannst du hybrid arbeiten: sowohl von zuhause als auch gemeinsam mit uns an mind. 2-3 Tagen pro Woche vor Ort im Office. DAS ERWARTET DICH: Fachliche Beratung: Du beantwortest knifflige Fragen zu Buchhaltung und Steuern. Dafür liest du BWA, EÜR/GuV und Summen- und Saldenliste mit geübtem Blick. Du erkennst Auffälligkeiten, Fehlbuchungen und falsche Abgrenzungen und kannst erklären, was dahintersteckt Wissen teilen: Dein Fachwissen bereitest du adäquat für unsere Wissensdatenbank in Confluence auf oder findest passende Wege der Wissensverteilung, sodass das gesamte Team davon profitiere
+- Original listing: https://www.jobs.de/job/support-specialist-buchhaltung-dmw-lexware-office-inklusiver-job-2309873
+
+### [Fluggerätmechaniker (m/w/d) in Faßberg - Inklusiver Job — Airbus (Faßberg)](https://jobzone.pages.dev/job/fassberg-fluggeraetmechaniker-m-w-d-in-fassberg-inklusiver-job)
+- Logistics · Full-time · Negotiable · On-site · source: jobs.de · posted today
+- Job Description: An unserem Airbus Helicopters Onsite-Support Standort Faßberg suchen wir Fluggerätmechaniker (m/w/d) für die Wartung des Hubschraubers NH90 . Die Ausübung dieser Stelle ist auch mit reduzierter Wochenarbeitszeit und darauf angepasstem Aufgabenumfang möglich. Bitte teile uns Deine Stunden/Woche im Anschreiben mit. Dein Arbeitsort Neben unserem Stammwerk in Donauwörth betreiben wir in Faßberg einen spezialisierten Standort direkt auf dem Heeresfliegerstützpunkt. Inmitten der Lüneburger Heide arbeiten wir im „gemischten Betrieb“ Seite an Seite mit der Bundeswehr an der Wartung des NH90. Hier erwartet Sie eine partnerschaftliche Zusammenarbeit und die Chance, die Einsatzbereitschaft unserer Hubschrauber direkt vor Ort sicherzustellen. Werden Sie Teil unseres Teams in Faßberg und erleben Sie die technologische Stärke von Airbus in einem hochprofessionellen Umfeld. Deine Vorteile bei uns: Faire Vergütung & Extras: Attraktive Vergütung und individuelle Zusatzleistungen, z. B. betriebliche Vorsorgemodelle, Mobilitätsangebote (bspw. Fahrradleasing) oder Mitarbeitervorteile bei kooperierenden Unternehmen gemäß unseren jeweils gültigen Richtlinien. Zeit für Sie (und Ihre Angehörigen): 30 Tage Jahresurlaub gem. Tarifvertrag (35h/Woche); Vereinbarkeit von Familie & Beruf (Gleitzeit, mobiles Arbeiten, Teilzeit, Jobsharing, Sabbatical) Weiterkommen leicht gemacht: Ausgezeichnete Weiterbildungsmöglichkeiten und internationale, konzernweite Entwicklungsperspektiven Vielfalt verbindet: Arbeiten in einem diversen Umfeld, mit mehr als 140 Nationalitäten, in dem Austausch, Unterstützung und Vielfalt gelebt wird Deine Aufgaben und Verantwortlichkeiten: Wartungsarbeiten gemäß der gültigen Wartungsvorschriften Mechanische Rüsttätigkeiten am Luftfahrzeug Durchführung aller planbaren Wartungsereignisse an mechanischen Hubschrauberkomponenten, Flugsteuerung, Hydraulik, Tanksystemen und Dynamik System in Zusammenarbeit mit dem militärischem Personal Fehlersuche und -behebung i
+- Original listing: https://www.jobs.de/job/fluggeraetmechaniker-mwd-fassberg-inklusiver-job-2309872
+
+### [x - Inklusiver Job — Haufe Group (Freiburg im Breisgau)](https://jobzone.pages.dev/job/freiburg-im-breisgau-x-inklusiver-job)
+- Tech · Full-time · Negotiable · On-site · source: jobs.de · posted today
+- Bitte nicht bewerben! Dies ist eine interne Teststelle, die wir, Haufe Group HR, aktuell für Entwicklungszwecke benötigen. Wir werden sie sobald wie möglich wieder offline schalten. Danke für euer Verständnis. DAS ERWARTET DICH: xxx DAS BRINGST DU MIT: xxx
+- Original listing: https://www.jobs.de/job/x-inklusiver-job-2309871
+
+### [LKW-Fahrer (m/w/d) — Geiger FM Home of Healthcare (Schongau)](https://jobzone.pages.dev/job/schongau-lkw-fahrer-m-w-d)
+- Care · Full-time · Negotiable · On-site · source: jobs.de · posted today
+- Über Uns Mit rund 12.000 Mitarbeitenden gehört die Geiger FM Dienstleistungsgruppe zu den führenden Full-Service-Facility-Management-Unternehmen Deutschlands. Familiengeführt, bodenständig und deutschlandweit im Einsatz – mit vielfältigen Geschäftsbereichen von Gebäudeservice und Technik über Engineering und Grünpflege bis zu Catering, Gesundheit & Pflege sowie Food & Lifestyle. Zuhause im Allgäu. Gemacht für mich. Für unsere Servicegesellschaft, die DGWS, in Schongau und Weilheim suchen wir Dich ab sofort als LKW-Fahrer (m/w/d) als Minijob am Wochenende. Deine Tätigkeit Be- und Entladen des Fahrzeuges Sichere, reibungslose und pünktliche Belieferung Überwachung der Ladungssicherung Kontrolle aller Fahrzeugfunktionen und Fahrzeugpflege Einhaltung der Lenk- und Ruhezeiten Dein Profil Erfahrung: Du verfügst über entsprechende Berufserfahrung Kenntnisse: Du verfügst über einen gültigen Führerschein der Klasse C1, hast eine Fahrerkarte sowie idealerweise die Module BKrFQG und verfügst über gute Deutschkenntnisse Persönlichkeit: Du bist flexibel, belastbar und integrierst dich gut in das bestehende Team Arbeitsweise: Du arbeitest verantwortungsbewusst Deine Benefits Sicherer Arbeitsplatz mit 1-2 Arbeitstagen am Wochenende als geringfügige Beschäftigung Corporate Benefits und Benefits.me Professionelles Onboarding Online-Sportkurse Angebote durch deutschlandweite Kooperationen 30 Tage Urlaub Hauseigene Schulungsakademie mit einer Auswahl an Schulungen aus den verschiedensten Fachbereichen und Bereichen der Persönlichkeitsentwicklung Ideenfabrik: Damit Verbesserungsvorschläge und neue, kreative Ideen nicht unentdeckt bleiben! Deine Ansprechpartnerin Wir bitten Personaldienstleister und Vermittlungsagenturen ausdrücklich und freundlich, von jeglicher Kontaktaufnahme abzusehen. Die angegebenen Kontaktdaten sind ausschließlich für Bewerbende vorgesehen. Bei Fragen melde Dich gerne bei Carolin Geiß Leitung Akademie und Recruiting Tel: 08374/2323 298
+- Original listing: https://www.jobs.de/job/lkw-fahrer-mwd-2309870
+
+### [Erzieher (w/m/d) Kita Kronsrode — CJD Baden-Württemberg (Hannover)](https://jobzone.pages.dev/job/hannover-erzieher-w-m-d-kita-kronsrode)
+- Care · Full-time · Negotiable · On-site · source: jobs.de · posted today
+- Weilindividuell verbindendist. Erzieher (w/m/d) Kita KronsrodeIhr neuer Wirkungskreis Die CJD Kindertagesstätte Kronsrode entsteht im neuen Stadtteil Kronsberg-Süd in Hannover und bietet Kindern einen sicheren Ort, an dem sie neugierig sein, entdecken und wachsen können. Als moderne Kita verbinden wir Natur, Umwelt und Sinneserfahrungen mit einer zeitgemäßen Pädagogik. Für bis zu 105 Kinder entsteht ein lebendiger Bildungsort mit 2 U3- und 3 Ü3-Gruppen . Das pädagogische Profil entwickelt sich gemeinsam im Team. Dabei sind Ihre Ideen und Ihre pädagogische Haltung ausdrücklich gefragt. Ihr neues Aufgabengebiet Kinder individuell begleiten und ihre Entwicklung im U3- oder Ü3-Bereich fördern Bildungs- und Spielangebote gestalten , die Neugier wecken und eigene Erfahrungen ermöglichen Das pädagogische Konzept mitentwickeln und eigene Ideen in den Kitaalltag einbringen Natur und Umwelt erlebbar machen und vielfältige Sinneserfahrungen ermöglichen Eine vertrauensvolle Zusammenarbeit mit Familien gestalten Die neue Kita gemeinsam im Team aufbauen und ihre Entwicklung aktiv mitgestalten Ihr Profil Abgeschlossene Ausbildung als staatlich anerkannter Erzieher (w/m/d) Freude daran, Kinder in ihrer Entwicklung zu begleiten und ihre Stärken zu fördern Interesse an frühkindlicher Bildung und einer abwechslungsreichen pädagogischen Arbeit Eine wertschätzende und ressourcenorientierte Haltung gegenüber Kindern und Familien Offenheit für neue Ideen und die Bereitschaft, eigene Impulse einzubringen Freude an der Zusammenarbeit im Team und an der gemeinsamen Konzeptentwicklung Wünschenswert ist die Mitgliedschaft in einer christlichen Kirche, die der Arbeitsgemeinschaft Christlicher Kirchen (ACK) Deutschlands angehört Wir bieten Attraktive Vergütung nach AVR.DD/CJD EG 7 (1.986 € – 4.059 € bei Teilzeitanstellung (20–39h/Woche) und abhängig von der beruflichen Vorerfahrung) Kinderzuschlag (pro Kind 51,28 € – 100,00 € brutto pro Monat bei 20–39 Std./Woche) und Jahressonderzahlung Kinderz
+- Original listing: https://www.jobs.de/job/erzieher-wmd-kita-kronsrode-2309869
+
+### [Alltagsbegleitung (w/m/d) Ambulante Dienste — CJD Baden-Württemberg (Erfurt)](https://jobzone.pages.dev/job/erfurt-alltagsbegleitung-w-m-d-ambulante-dienste)
+- Care · Full-time · Negotiable · On-site · source: jobs.de · posted today
+- Teilhabe ermöglichen. Alltagsbegleitung (w/m/d) Ambulante DiensteIhr neuer Wirkungskreis Das CJD ist das größte gemeinnützige christliche Bildungs- und Sozialunternehmen in Deutschland . Seine mehr als 11.800 Mitarbeitenden fördern und begleiten Kinder, Jugendliche und Erwachsene an über 350 Standorten in Kitas, Schulen, Berufsbildungswerken und Lehrbetrieben, in Kliniken, Reha-Einrichtungen, Wohngruppen und Werkstätten. Im ambulanten Bereich der Personenzentrierten Komplexleistung (PKL) begleiten Sie gemeinsam mit einem multiprofessionellen Team Menschen mit seelischen oder geistigen Beeinträchtigungen in ihrem eigenen Lebensumfeld. Mit Ihrer Arbeit fördern Sie Selbstständigkeit , Teilhabe und Inklusion und unterstützen Menschen dabei, ihren Alltag selbstbestimmt zu gestalten und ihre individuellen Ziele zu erreichen. Ihr neues Aufgabengebiet Unterstützung im Alltag (Haushaltsführung, Einkäufe, Arzt- und Behördengänge) Begleitung bei Freizeitaktivitäten und sozialer Teilhabe Unterstützung bei der Umsetzung von Tagesstruktur und individuellen Zielen Begleitung in Krisensituationen nach Rücksprache mit Fachkräften Dokumentation der durchgeführten Assistenzleistungen Ihr Profil Freude und Offenheit in der Begleitung von Menschen mit Behinderung Zuverlässigkeit , Empathie , Flexibilität und Teamgeist Bereitschaft zur Tätigkeit im ambulanten Setting mit flexibler Einsatzgestaltung Eine pädagogische oder pflegerische Ausbildung ist nicht zwingend erforderlich – Erfahrung in der Arbeit mit Menschen ist von Vorteil Einsatzbereitschaft auch am Wochenende Wünschenswert ist die Mitgliedschaft in einer christlichen Kirche, die der Arbeitsgemeinschaft Christlicher Kirchen (ACK) Deutschlands angehört Wir bieten Attraktive Vergütung nach AVR.DD/CJD EG 4 (1.195 € – 1.250 € bei 15 Std./Woche und abhängig von der beruflichen Vorerfahrung) Kinderzuschlag und Jahressonderzahlung Kontinuierliche Tarifsteigerungen 31 Tage Urlaub (bei 5-Tage-Woche), für Heiligabend und Silvester keine Ur
+- Original listing: https://www.jobs.de/job/alltagsbegleitung-wmd-ambulante-dienste-2309868
 
 ### [Verzorgende 3 Ig Via Zorgwerk In Noord-Holland, Gooi En Vechtstreek, Hilversum O.A. Ouder En Gezin — Jooble (Nederland)](https://jobzone.pages.dev/job/nederland-verzorgende-3-ig-via-zorgwerk-in-noord-holland-gooi-en-vechtstreek-hilversum-o-a-ouder-en-gezin)
 - Other · Full-time · Negotiable · On-site · source: Adzuna · posted today
@@ -2617,15 +2647,15 @@ Generated 2026-12-18 · 521 live listings · 49 cities · 11 categories.
 - Original listing: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002425787-S
 
 ## Categories
-- [Care jobs](https://jobzone.pages.dev/c/care) — 112 positions
+- [Care jobs](https://jobzone.pages.dev/c/care) — 115 positions
 - [Cleaning jobs](https://jobzone.pages.dev/c/cleaning) — 23 positions
 - [Customer service jobs](https://jobzone.pages.dev/c/customer-service) — 2 positions
 - [Hospitality jobs](https://jobzone.pages.dev/c/hospitality) — 16 positions
-- [Logistics jobs](https://jobzone.pages.dev/c/logistics) — 36 positions
+- [Logistics jobs](https://jobzone.pages.dev/c/logistics) — 37 positions
 - [Office jobs](https://jobzone.pages.dev/c/office) — 19 positions
 - [Retail jobs](https://jobzone.pages.dev/c/retail) — 45 positions
 - [Security jobs](https://jobzone.pages.dev/c/security) — 12 positions
-- [Tech jobs](https://jobzone.pages.dev/c/tech) — 38 positions
+- [Tech jobs](https://jobzone.pages.dev/c/tech) — 40 positions
 - [Trades jobs](https://jobzone.pages.dev/c/trades) — 66 positions
 - [Other jobs](https://jobzone.pages.dev/c/other) — 152 positions
 
@@ -2639,15 +2669,19 @@ Generated 2026-12-18 · 521 live listings · 49 cities · 11 categories.
 - [Jobs in Chicago](https://jobzone.pages.dev/city/chicago) · 1 positions
 - [Jobs in East Meadow](https://jobzone.pages.dev/city/east-meadow) · 1 positions
 - [Jobs in Elwood](https://jobzone.pages.dev/city/elwood) · 1 positions
+- [Jobs in Erfurt](https://jobzone.pages.dev/city/erfurt) · 1 positions
 - [Jobs in Eureka](https://jobzone.pages.dev/city/eureka) · 1 positions
 - [Jobs in Fairfield](https://jobzone.pages.dev/city/fairfield) · 1 positions
+- [Jobs in Faßberg](https://jobzone.pages.dev/city/fassberg) · 1 positions
 - [Jobs in Fishkill](https://jobzone.pages.dev/city/fishkill) · 1 positions
 - [Jobs in Fort Worth](https://jobzone.pages.dev/city/fort-worth) · 1 positions
 - [Jobs in Framingham So](https://jobzone.pages.dev/city/framingham-so) · 1 positions
 - [Jobs in Franconia](https://jobzone.pages.dev/city/franconia) · 1 positions
 - [Jobs in Freeport](https://jobzone.pages.dev/city/freeport) · 1 positions
+- [Jobs in Freiburg im Breisgau](https://jobzone.pages.dev/city/freiburg-im-breisgau) · 2 positions
 - [Jobs in Grandview](https://jobzone.pages.dev/city/grandview) · 1 positions
 - [Jobs in Gulf Breeze](https://jobzone.pages.dev/city/gulf-breeze) · 1 positions
+- [Jobs in Hannover](https://jobzone.pages.dev/city/hannover) · 1 positions
 - [Jobs in Haverhill](https://jobzone.pages.dev/city/haverhill) · 1 positions
 - [Jobs in Houston](https://jobzone.pages.dev/city/houston) · 1 positions
 - [Jobs in Jackson](https://jobzone.pages.dev/city/jackson) · 1 positions
@@ -2670,6 +2704,7 @@ Generated 2026-12-18 · 521 live listings · 49 cities · 11 categories.
 - [Jobs in Pemberton](https://jobzone.pages.dev/city/pemberton) · 1 positions
 - [Jobs in Philpot](https://jobzone.pages.dev/city/philpot) · 1 positions
 - [Jobs in Red Boiling Springs](https://jobzone.pages.dev/city/red-boiling-springs) · 1 positions
+- [Jobs in Schongau](https://jobzone.pages.dev/city/schongau) · 1 positions
 - [Jobs in Schönefeld](https://jobzone.pages.dev/city/schoenefeld) · 1 positions
 - [Jobs in Sheffield](https://jobzone.pages.dev/city/sheffield) · 1 positions
 - [Jobs in State House](https://jobzone.pages.dev/city/state-house) · 1 positions
@@ -2687,4 +2722,4 @@ Generated 2026-12-18 · 521 live listings · 49 cities · 11 categories.
 - JSON-LD JobPosting on every /job/* page
 
 ## Advertising
-Featured slots: €29/week (4-week block €116), top of feed, FEATURED badge, city targeting. See [for-employers](https://jobzone.pages.dev/for-employers).
+Featured slots: €19/week (4-week block €59), top of feed, FEATURED badge, city targeting. See [for-employers](https://jobzone.pages.dev/for-employers).
