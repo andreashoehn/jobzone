@@ -717,6 +717,21 @@ def do_pass(args):
         write_report(stats, warnings, next_steps, feed_total, per_cc)
         save_state(); save_registry()
         files = ['scraper/sources.json', 'scraper/state.json', 'scraper/REPORT.md', 'data/scraped.json']
+        # regenerate static pages from the fresh data so the site never goes stale
+        try:
+            r = subprocess.run(['node', os.path.join(ROOT, 'tools', 'generate_static.mjs')],
+                               cwd=ROOT, capture_output=True, text=True, timeout=180)
+            if r.returncode == 0:
+                files += ['index.html', 'cities.html', 'sitemap.xml', 'llms-full.txt', 'data/jobs.json']
+                for d in ('job', 'city', 'c'):
+                    dp = os.path.join(ROOT, d)
+                    if os.path.isdir(dp):
+                        files += [d + '/' + f for f in os.listdir(dp)]
+                stats.append(('static', 'generate_static.mjs', 'regenerated'))
+            else:
+                warnings.append('generator failed: ' + (r.stderr or '').strip()[:140])
+        except Exception as e:
+            warnings.append('generator error: %r' % (e,))
         git_commit('data: agent pass %d — +%d new jobs (feed %d/%d)' % (state['runs'], added, feed_total, MAX_FEED), files)
     log('pass %d done in %.0fs — feed %d jobs, +%d new' % (state['runs'], time.time() - t0, feed_total, added))
     for w in warnings: log('WARN: ' + w)
