@@ -39,7 +39,8 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .row{display:flex;gap:10px;align-items:center}
 /* card grids — mobile first: single column, auto-fit columns from 640px up */
 .grid{display:grid;grid-template-columns:1fr;gap:12px}
-@media(min-width:640px){.grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}}
+@media(min-width:640px){.grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}}
 .pager{grid-column:1/-1;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap;padding:10px 12px}
 .pager .pgBtn{min-width:36px;height:36px;padding:0 10px;border-radius:999px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;justify-content:center}
 .pager .pgBtn.on{background:var(--acc);border-color:var(--acc);color:#fff}
@@ -97,8 +98,12 @@ button.tabPost{flex:0 0 auto;width:auto;padding:8px 15px;font-size:13.5px;border
 .feed-wrap{display:block}
 .rail-sponsored{display:none}
 @media(min-width:1024px){
-  .feed-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
-  .rail-sponsored{display:block;position:sticky;top:76px}
+  .feed-wrap{display:grid;grid-template-columns:1fr;gap:18px;align-items:start}
+  .rail-sponsored{display:none}
+  @media(min-width:900px){
+    .feed-wrap{grid-template-columns:1fr 320px}
+    .rail-sponsored{display:block;position:sticky;top:76px}
+  }
 }
 .adbar-mobile{display:none}
 @media(max-width:1023px){
