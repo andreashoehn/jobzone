@@ -2,6 +2,8 @@
 // Order preserved: 1) map+coords  2) job board + i18n  3) local analytics  4) PWA/install+SW
 // Shared helper — script top level on purpose: both the map IIFE and the jobs IIFE call it
 const styleify = root => (root || document).querySelectorAll('[data-style]').forEach(el => { el.style.cssText = el.getAttribute('data-style'); el.removeAttribute('data-style'); });
+// LRU cache for Nominatim lookups — 50 entries, 5-min TTL
+(function(){ let cache = new Map(); const SIZE = 50; const TTL = 300000; function evict(){ if(cache.size > SIZE){ const first = cache.keys().next().value; cache.delete(first); } } function get(key){ const now = Date.now(); for(const [k, v] of cache){ if(k === key && v.ts + TTL > now) return v.val; cache.delete(k); } return null; } function set(key, val){ evict(); cache.set(key, {val, ts: Date.now()}); } window.__nominatimCache = {get,set,evict}; })();
 // Debounce utility — delays function call until after `wait` ms have passed since last invocation
 function debounce(fn, wait){ let t; return function(...args){ clearTimeout(t); t = setTimeout(() => fn.apply(this, args), wait); }; }
 // Error beacon — best-effort runtime error report to /api/error (throttled client-side, size-capped server-side)
@@ -344,10 +346,12 @@ function debounce(fn, wait){ let t; return function(...args){ clearTimeout(t); t
     q = (q||'').trim(); if(!q) return;
     const key = q.toLowerCase();
     for(const ck of Object.keys(CITY_COORDS)){ if(ck.startsWith(key)){ map.setView(CITY_COORDS[ck], 12); renderMarkers(); document.getElementById('mapNote').textContent = 'Centered on ' + q + '. ' + visibleJobs().length + ' jobs ' + (SCOPE==='elsewhere'?'listed in this area.':SCOPE==='nearby'?'nearby.':'in this area.'); return; } }
+    const cached = window.__nominatimCache && window.__nominatimCache.get(key);
+    if(cached){ map.setView([+cached.lat, +cached.lon], 13); renderMarkers(); document.getElementById('mapNote').textContent = 'Found: '+cached.name; return; }
     try{
       const r = await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&q='+encodeURIComponent(q));
       const j = await r.json();
-      if(j.length){ map.setView([+j[0].lat, +j[0].lon], 13); renderMarkers(); document.getElementById('mapNote').textContent = 'Found: '+j[0].display_name; return; }
+      if(j.length){ const n = j[0].display_name || 'Location'; window.__nominatimCache && window.__nominatimCache.set(key, {lat:+j[0].lon, lon:+j[0].lat, name:n}); map.setView([+j[0].lat, +j[0].lon], 13); renderMarkers(); document.getElementById('mapNote').textContent = 'Found: '+n; return; }
     }catch(e){}
     document.getElementById('mapNote').textContent = 'No match for "'+q+'" — try a city name (Berlin, Cologne, London…).';
   }
