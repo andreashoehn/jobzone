@@ -1,13 +1,13 @@
 {
  "sources": {
   "DE|jobs.de": {
-   "passes": 10,
-   "jobsNew": 6,
-   "jobsTotal": 6,
+   "passes": 11,
+   "jobsNew": 60,
+   "jobsTotal": 66,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T13:42:46+00:00"
+   "lastRun": "2026-12-18T13:57:16+00:00"
   },
   "DE|interamt.de": {
    "passes": 1,
@@ -20,22 +20,22 @@
    "backoffH": 1
   },
   "DE|jobmensa.de": {
-   "passes": 10,
+   "passes": 11,
    "jobsNew": 59,
-   "jobsTotal": 295,
+   "jobsTotal": 354,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T13:42:46+00:00"
+   "lastRun": "2026-12-18T13:58:17+00:00"
   },
   "DE|arbeitsagentur.de": {
-   "passes": 9,
-   "jobsNew": 266,
-   "jobsTotal": 1405,
+   "passes": 10,
+   "jobsNew": 268,
+   "jobsTotal": 1407,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-18T13:41:32+00:00"
+   "lastRun": "2026-12-18T13:47:16+00:00"
   },
   "DE|stepstone.de": {
    "passes": 3,
@@ -68,12 +68,12 @@
   },
   "DE|adzuna": {
    "passes": 1,
-   "jobsNew": 196,
-   "jobsTotal": 199,
+   "jobsNew": 245,
+   "jobsTotal": 248,
    "failStreak": 1,
    "backoffUntil": 1797593472.250876,
    "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-18T13:42:46+00:00",
+   "lastRun": "2026-12-18T13:58:18+00:00",
    "backoffH": 1
   },
   "DE|jooble": {
@@ -89,23 +89,23 @@
  },
  "patterns": {
   "ba": {
-   "maxErgebnisse": 15314,
+   "maxErgebnisse": 550,
    "pageSize": 25
   },
   "jobs.de": {
    "sitemapPages": 1,
    "pages": 34,
    "page": 34,
-   "offset": 32
+   "offset": 272
   },
   "jobmensa.de": {
    "sitemapUrls": 1434
   }
  },
- "runs": 15,
- "lastRun": "2026-12-18T13:42:46+00:00",
+ "runs": 17,
+ "lastRun": "2026-12-18T13:58:18+00:00",
  "adzuna": {
-  "used": 6,
+  "used": 7,
   "cap": 20,
   "calls": [
    {
@@ -133,12 +133,17 @@
     "at": "2026-12-18T12:29:13+00:00",
     "what": "verpleegkundige",
     "cc": "nl"
+   },
+   {
+    "at": "2026-12-18T13:58:17+00:00",
+    "what": "infermiere",
+    "cc": "it"
    }
   ]
  },
  "rotations": {
   "ba": {
-   "i": 4
+   "i": 5
   }
  }
 }
