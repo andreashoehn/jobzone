@@ -1,4 +1,5 @@
 window.__bootErr=[];window.addEventListener('error',function(e){window.__bootErr.push(String(e.message)+' @line '+e.lineno+':'+e.colno);});
+window.__bootErr2=[];
 // JobZone app bundle — extracted from inline <script> blocks 2026-12-18 (optimisation pass).
 // Order preserved: 1) map+coords  2) job board + i18n  3) local analytics  4) PWA/install+SW
 (function(){
@@ -975,12 +976,13 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   }
 
   // ---------- boot ----------
-  fillSelects();
-  renderJobs();
-  renderApps();
-  renderMyPosted();
-  renderInbox();
-  initEmployerProfile();
+  const bootStep=(fn,name)=>{ try{ fn(); }catch(e){ window.__bootErr2.push(name+': '+e.message+' | '+String(e.stack).split('\n').slice(0,4).join(' / ')); } };
+  bootStep(fillSelects,'fillSelects');
+  bootStep(renderJobs,'renderJobs');
+  bootStep(renderApps,'renderApps');
+  bootStep(renderMyPosted,'renderMyPosted');
+  bootStep(renderInbox,'renderInbox');
+  bootStep(initEmployerProfile,'initEmployerProfile');
   window.__JOBS = allJobs;      // map script reads jobs instead of profiles
   window.__openJob = openJob;   // map popup "View job →"
   // bridge: the relay module (type=module) delivers remote events here
