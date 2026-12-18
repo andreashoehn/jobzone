@@ -1,0 +1,34 @@
+name: Manual scrape test
+on:
+  workflow_dispatch:
+    inputs:
+      smoke:
+        description: Smoke test (tiny limits)
+        type: boolean
+        default: true
+permissions:
+  contents: write
+jobs:
+  pass:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run one pass
+        run: |
+          cd scraper
+          if [ "${{ inputs.smoke }}" = "true" ]; then
+            python agent.py --pass --smoke --no-git
+          else
+            python agent.py --pass --limit-hosts 3 --no-git
+          fi
+      - name: Commit results
+        run: |
+          git config user.name "jobzone-bot"
+          git config user.email "jobzone-bot@users.noreply.github.com"
+          git pull --rebase origin main
+          git add data scraper/state.json || true
+          git diff --cached --quiet || git commit -m "chore: manual test pass results"
+          git push
