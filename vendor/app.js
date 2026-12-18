@@ -531,7 +531,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       const f = pill.querySelector('.lcFull'), s = pill.querySelector('.lcShort');
       if(f) f.textContent = '🟢 ' + num + ' ads online' + (n > 0 ? ' · +' + n + ' new in the last hour' : '');
       if(s) s.textContent = '🟢 ' + num + (n > 0 ? ' · +' + n + '/h' : '');
-      pill.style.display = '';
+      pill.classList.remove('d-none'); // d-none is !important — must drop the class, not just inline style
     }catch(e){}
   }
   try{ setInterval(updateLiveCount, 60e3); }catch(e){}
@@ -1104,7 +1104,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   if('serviceWorker' in navigator){
     window.addEventListener('load', function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); });
     // version pill beside the relay pill — bump with every release
-    try{ var vp = document.getElementById('verPill'); if(vp) vp.textContent = 'v24'; }catch(e){}
+    try{ var vp = document.getElementById('verPill'); if(vp) vp.textContent = 'v25'; }catch(e){}
   }
   var deferredPrompt = null;
   window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferredPrompt = e; });
