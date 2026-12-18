@@ -32,20 +32,16 @@ export async function onRequest(context) {
   // fetches carry no referer by default, so send ours explicitly.
   const resp = await fetch(url, { headers: { 'User-Agent': UA, 'Referer': 'https://jobzone.pages.dev/' } });
 
-  // TEMP DIAGNOSTIC: reveals whether the secret reached the Function (boolean only, never the key)
-  const diag = (r) => { const hh = withCache(new Headers(r.headers)); hh.set('X-Jobzone-Key', key ? 'present' : 'missing'); return new Response(r.body, { status: r.status, headers: hh }); };
-
-  if (resp.ok) return diag(resp);
+  if (resp.ok) return new Response(resp.body, { status: resp.status, headers: withCache(new Headers(resp.headers)) });
 
   // CARTO quota/auth error or outage → OSM fallback (needs no key)
   const m = p.match(/(\d+)\/(\d+)\/(\d+)\.(png|jpe?g)/i);
   if (m) {
     const ext = /png/i.test(m[4]) ? 'png' : 'jpg';
     const osm = await fetch(OSM_BASE + m[1] + '/' + m[2] + '/' + m[3] + '.' + ext, { headers: { 'User-Agent': UA } });
-    if (osm.ok) { const hh = withCache(new Headers()); hh.set('X-Jobzone-Key', key ? 'present' : 'missing'); hh.set('X-Jobzone-Fallback', 'osm'); return new Response(osm.body, { status: 200, headers: hh }); }
+    if (osm.ok) { const hh = withCache(new Headers()); hh.set('X-Jobzone-Fallback', 'osm'); return new Response(osm.body, { status: 200, headers: hh }); }
   }
 
   // last resort: pass CARTO's error through unchanged
-  const hh2 = withCache(new Headers(resp.headers)); hh2.set('X-Jobzone-Key', key ? 'present' : 'missing');
-  return new Response(resp.body, { status: resp.status, headers: hh2 });
+  return new Response(resp.body, { status: resp.status, headers: withCache(new Headers(resp.headers)) });
 }
