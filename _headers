@@ -11,6 +11,12 @@
 /vendor/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=604800
 
+# Service worker + manifest must always revalidate, or clients stick on stale caches
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache
+
 # Live data read by dashboard + SEO pages: short cache keeps numbers fresh
 /data/*
   Cache-Control: public, max-age=60
