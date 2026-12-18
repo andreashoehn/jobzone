@@ -443,7 +443,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     'tabs.favs':'⭐ Favorites','favs.head':'Your favorites.','favs.sub':'Jobs you starred — saved in this browser only.','favs.empty':'Nothing here yet — tap ☆ on any job card to add it.',
     'apps.headline':'Your applications.','apps.sub':'Each message is translated into the employer’s language before it is sent.','apps.empty':'No applications yet — apply from any job card.','apps.follow':'Follow up with the employer…','apps.send':'Send','apps.replied':'Employer replied','me.posted':'My posted jobs','me.unpost':'Remove','me.unposted':'deleted from this device','me.none':'— no posted jobs yet —','map.headline':'Jobs near you.','map.sub':'Employer postings shown as approximate areas — never exact addresses.',
     'jobs.headline':'Find work nearby — or anywhere.','jobs.sub':'Verified employers · transparent salaries · apply in your language.',
-    'jobs.post':'+ Post a job','jobs.searchPh':'Search title, company, keyword…','jobs.savedOnly':'Favorites',
+    'jobs.post':'+ Post a job','jobs.searchPh':'Search title, company, keyword…',
     'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Add to favorites','jobs.unsave':'Remove from favorites',
     'jobs.empty':'No jobs match your filters. Widen the search — or post the job yourself.',
     'jobs.note':'Sandbox build: synthetic listings, applications and employer replies stay in this browser. Nothing is uploaded.',
@@ -611,7 +611,6 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       if(salF==='neg' && (j.salNeg || j.salMin>0)) return false;
       if(rem==='remote' && !(j.remote==='remote'||j.remote==='hybrid')) return false;
       if(city && j.city!==city) return false;
-      if($('#jobSavedOnly').checked && !SAVED.includes(j.id)) return false;
       const scF = ($('#jobScope')||{}).value || 'any';
       if(scF!=='country' && scF!=='europe' && scF!=='any' && (j.km||0) > (+scF)) return false;
       return true;
@@ -621,7 +620,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const elsewhere = scv==='country'||scv==='europe'||scv==='any';
     const myC = (PR0.city||'').trim();
     const cityBoost = (a,b) => myC ? ((b.city===myC)?1:0)-((a.city===myC)?1:0) : 0;
-    const sig = [q,cat,type,rem,city,sort,scv,salF,$('#jobSavedOnly')?$('#jobSavedOnly').checked:0,myC].join('|');
+    const sig = [q,cat,type,rem,city,sort,scv,salF,myC].join('|');
     if(sig !== __fSig){ __fSig = sig; FEED_LIMIT = 12; }
     if(elsewhere && sort!=='km' && sort!=='sal') list.sort((a,b)=>isFeat(b)-isFeat(a)||cityBoost(a,b)||(b.reloc?1:0)-(a.reloc?1:0)||a.km-b.km);
     else if(sort==='sal') list.sort((a,b)=>isFeat(b)-isFeat(a)||(b.salMax||0)-(a.salMax||0));
@@ -690,7 +689,6 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       if(sel && (pr.city||'').trim() && allJobs().some(j => j.remote || (j.km||0) <= 200)) sel.value='200';
     }catch(e){}
     ['jobSearch','jobCat','jobType','jobRemote','jobSal','jobCity','jobSort'].forEach(id => { const el=$('#'+id); if(el) el.addEventListener('input', renderJobs); });
-    $('#jobSavedOnly').addEventListener('change', renderJobs);
     const scSel = $('#jobScope'); if(scSel) scSel.addEventListener('change', renderJobs);
   }
 

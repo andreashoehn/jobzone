@@ -33,11 +33,6 @@ label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
 .fbar input,.fbar select{width:100%;min-width:0;padding:6px 10px;font-size:12.5px;border-radius:999px}
 .fbar select{cursor:pointer;text-overflow:ellipsis;color:var(--txt)}
 .fbar #jobSearch{grid-column:1/-1;padding-left:13px}
-.fbar .chk{justify-self:start}
-.fbar .chk{margin:0;font-size:12.5px;gap:6px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;white-space:nowrap;transition:border-color .15s,background .15s,color .15s}
-.fbar .chk:hover{border-color:var(--acc)}
-.fbar .chk:has(input:checked){border-color:var(--acc);background:rgba(23,84,111,.09);color:var(--acc);font-weight:600}
-.fbar .chk input{width:13px;height:13px;padding:0;margin:0;accent-color:var(--acc)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
 .chip{border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px;cursor:pointer;user-select:none;background:#fff}
 .chip.sel{background:var(--acc);border-color:transparent;color:#fff;font-weight:600}
