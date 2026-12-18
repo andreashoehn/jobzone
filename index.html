@@ -1731,7 +1731,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Add to favorites','jobs.unsave':'Remove from favorites',
     'jobs.empty':'No jobs match your filters. Widen the search — or post the job yourself.',
     'jobs.note':'Sandbox build: synthetic listings, applications and employer replies stay in this browser. Nothing is uploaded.',
-    'jobs.featured':'FEATURED',
+    'jobs.featured':'FEATURED','jobs.showMore':'Show more jobs','jobs.showingOf':'Showing',
     'sh.appShare':'📤 Share JobZone','sh.copied':'✓ Link copied — thanks for sharing!','sh.congrats':'Congrats!','sh.featDay':'You earned +1 day FEATURED','sh.rewShare':'You shared JobZone. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.rewInstall':'You installed the JobZone app. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.daysLeft':'Featured days left: ','sh.nice':'Nice!','sh.useCredit':'🎉 Use my free FEATURED day — top of feed for 24 h','sh.applied':'⭐ FEATURED applied — top of the feed for 24 h','jobs.new':'New','jobs.newTip':'New — posted within the last 72 hours',
     'ads.slot':'Featured slot','ads.slotSub':'Top of the feed, badge, city targeting. From €29/week (demo pricing).',
     'ads.book':'Book slot','ads.max':'Max 3 labeled ad slots per page. No pop-ups, no interstitials.',
@@ -2040,6 +2040,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   function dismissAdBar(){ var b=document.getElementById('adBarMobile'); if(b){ b.classList.add('dismissed'); try{ sessionStorage.setItem('adbar_x','1'); }catch(e){} } }
   try{ if(sessionStorage.getItem('adbar_x')==='1'){ var __ab=document.getElementById('adBarMobile'); if(__ab) __ab.classList.add('dismissed'); } }catch(e){}
 
+  let FEED_LIMIT = 12; let __fSig = null;
   function renderJobs(){
     const feed = $('#jobFeed'); if(!feed) return;
     const q = ($('#jobSearch').value||'').toLowerCase().trim();
@@ -2061,17 +2062,25 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const isFeat = j => (j.promoted && (!j.featuredUntil || j.featuredUntil > Date.now())) ? 1 : 0;
     const scv = ($('#jobScope')||{}).value || 'any';
     const elsewhere = scv==='country'||scv==='europe'||scv==='any';
-    if(elsewhere && sort!=='km' && sort!=='sal') list.sort((a,b)=>isFeat(b)-isFeat(a)||(b.reloc?1:0)-(a.reloc?1:0)||a.km-b.km);
+    const myC = (PR0.city||'').trim();
+    const cityBoost = (a,b) => myC ? ((b.city===myC)?1:0)-((a.city===myC)?1:0) : 0;
+    const sig = [q,cat,type,rem,city,sort,scv,$('#jobSavedOnly')?$('#jobSavedOnly').checked:0,myC].join('|');
+    if(sig !== __fSig){ __fSig = sig; FEED_LIMIT = 12; }
+    if(elsewhere && sort!=='km' && sort!=='sal') list.sort((a,b)=>isFeat(b)-isFeat(a)||cityBoost(a,b)||(b.reloc?1:0)-(a.reloc?1:0)||a.km-b.km);
     else if(sort==='sal') list.sort((a,b)=>isFeat(b)-isFeat(a)||b.salMax-a.salMax);
     else if(sort==='km') list.sort((a,b)=>isFeat(b)-isFeat(a)||a.km-b.km);
-    else list.sort((a,b)=>isFeat(b)-isFeat(a)||a.posted-b.posted);
-    $('#jobNote').textContent = t('jobs.note');
-    const cards = list.map(jobCardHTML);
+    else list.sort((a,b)=>isFeat(b)-isFeat(a)||cityBoost(a,b)||a.posted-b.posted);
+    const total = list.length;
+    const shown = (FEED_LIMIT && total > FEED_LIMIT) ? list.slice(0, FEED_LIMIT) : list;
+    $('#jobNote').textContent = t('jobs.note') + (total > shown.length ? ' · ' + t('jobs.showingOf') + ' ' + shown.length + ' / ' + total : '');
+    const cards = shown.map(jobCardHTML);
     if(cards.length >= 5) cards.splice(4, 0, adSlotHTML(1));   // after 4th card
     if(cards.length >= 10) cards.splice(10, 0, adSlotHTML(2)); // after 9th card
+    if(total > shown.length) cards.push(`<div class="card" style="text-align:center;padding:14px"><button id="feedMoreBtn" style="padding:10px 22px;font-weight:600">${esc(t('jobs.showMore'))} (+${Math.min(12,total-shown.length)})</button></div>`);
     feed.innerHTML = cards.length ? cards.join('') : `<div class="card">${esc(t('jobs.empty'))}</div>`;
     bindJobCards(feed);
     observeAdSlots(feed);
+    const fmb = $('#feedMoreBtn'); if(fmb) fmb.addEventListener('click', ()=>{ FEED_LIMIT += 12; renderJobs(); });
   }
   function jobCardHTML(j){
     const PR0=(()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
@@ -2119,6 +2128,10 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     mk($('#jobCity'), cities, 'Any city');
     mk($('#jobSort'), [['new','Newest first'],['sal','Highest salary'],['km','Closest first']], 'Sort by');
     $('#jobSort').innerHTML = '<option value="new">Newest first</option><option value="sal">Highest salary</option><option value="km">Closest first</option>';
+    // location-based default on open: local radius (≤200 km) when the profile has a city and jobs match it
+    try{ const pr=JSON.parse(localStorage.getItem('su_profile')||'{}'); const sel=$('#jobScope');
+      if(sel && (pr.city||'').trim() && allJobs().some(j => j.remote || (j.km||0) <= 200)) sel.value='200';
+    }catch(e){}
     ['jobSearch','jobCat','jobType','jobRemote','jobCity','jobSort'].forEach(id => $('#'+id).addEventListener('input', renderJobs));
     $('#jobSavedOnly').addEventListener('change', renderJobs);
     const scSel = $('#jobScope'); if(scSel) scSel.addEventListener('change', renderJobs);
