@@ -121,6 +121,27 @@ button.tabPost{margin-left:auto;flex:0 0 auto;padding:8px 15px;font-size:13.5px;
 .relaylog .ok{color:var(--ok)}
 .adcard{border:1px dashed var(--line);border-radius:12px;padding:12px;margin-bottom:10px;font-size:13.5px}
 .adlabel{font-size:10.5px;letter-spacing:1.5px;color:var(--warn);font-weight:700;margin-bottom:4px}
+/* --- Ad slots: mobile-first, static in flow, never overlay content (ZH pattern) --- */
+.ad-slot{border:1px dashed var(--line);border-radius:14px;padding:12px 14px;margin:0 0 14px;background:var(--card);min-height:96px}
+.ad-slot .spons{font-size:10.5px;letter-spacing:1.5px;color:var(--warn);font-weight:700;margin-bottom:4px}
+.ad-slot b{display:block;font-size:14.5px;margin-bottom:2px}
+.ad-slot .mut{font-size:12.5px}
+.ad-slot .cta{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--acc);cursor:pointer}
+.feed-wrap{display:block}
+.rail-sponsored{display:none}
+@media(min-width:1024px){
+  .feed-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+  .rail-sponsored{display:block;position:sticky;top:76px}
+}
+.adbar-mobile{display:none}
+@media(max-width:1023px){
+  .sandwich{position:static}
+  .adbar-mobile{display:flex;align-items:center;gap:10px;position:sticky;bottom:0;z-index:7;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -2px 8px rgba(16,24,40,.08);font-size:12.5px}
+  .adbar-mobile.dismissed{display:none}
+  .adbar-mobile .bar-body{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .adbar-mobile .bar-cta{flex:none;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:700;font-size:12px;padding:7px 12px;border-radius:999px;text-decoration:none;cursor:pointer}
+  .adbar-mobile .bar-x{flex:none;border:0;background:transparent;color:var(--mut);font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
+}
 .report{color:var(--mut);font-size:12px;cursor:pointer;text-decoration:underline}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;align-items:center;justify-content:center;z-index:2000}
 .modal.on{display:flex}
@@ -926,7 +947,24 @@ svg.leaflet-image-layer.leaflet-interactive path {
       </select>
       <label class="chk"><input type="checkbox" id="jobSavedOnly" data-i18n-ph="jobs.savedOnly"> ⭐ Favorites</label>
     </div>
-    <div id="jobFeed" class="grid"></div>
+    <div class="feed-wrap">
+      <div id="jobFeed" class="grid"></div>
+      <aside class="rail-sponsored" aria-label="Sponsored jobs">
+        <div class="card" style="padding:12px 14px">
+          <div class="adlabel">SPONSORED</div>
+          <b style="font-size:14px">Warehouse Team Lead</b>
+          <div class="mut" style="font-size:12.5px;margin-top:2px">HansaLogistik · Hamburg · €2,800–3,300/mo</div>
+          <div style="font-size:12px;margin-top:6px;cursor:pointer;color:var(--acc);font-weight:700" onclick="alert('Demo slot — sponsored rail goes live with the first campaign (Phase 1).')">View job →</div>
+        </div>
+        <div class="card" style="padding:12px 14px">
+          <div class="adlabel">SPONSORED</div>
+          <b style="font-size:14px">IT Support Technician</b>
+          <div class="mut" style="font-size:12.5px;margin-top:2px">TechCo · Frankfurt · €3,100–3,600/mo</div>
+          <div style="font-size:12px;margin-top:6px;cursor:pointer;color:var(--acc);font-weight:700" onclick="alert('Demo slot — sponsored rail goes live with the first campaign (Phase 1).')">View job →</div>
+        </div>
+        <div class="mut" style="font-size:11.5px;margin-top:8px">Sponsored listings from verified employers. Max 3 labeled ad slots per page.</div>
+      </aside>
+    </div>
     <div id="jobNote" class="mut" style="margin-top:10px"></div>
   </div>
 
@@ -1160,6 +1198,12 @@ svg.leaflet-image-layer.leaflet-interactive path {
   © 2026 JobZone · Sandbox build — listings and applications stay in this browser · <a href="https://jobzone.pages.dev/">jobzone.pages.dev</a>
 </div>
 </main>
+<div class="adbar-mobile" id="adBarMobile" role="complementary" aria-label="Sponsored">
+  <span class="adlabel" style="margin:0;flex:none">AD</span>
+  <span class="bar-body"><b>Warehouse Team Lead</b> · HansaLogistik, Hamburg — €2,800–3,300/mo</span>
+  <span class="bar-cta" onclick="alert('Demo slot — this is the mobile leaderboard. Real campaigns wire into the ad network in Phase 1.')">View</span>
+  <button class="bar-x" aria-label="Dismiss this ad" onclick="dismissAdBar()">×</button>
+</div>
 <div class="sandwich">Free means free. We make money from advertisers — not you. No premium tier. No coins. No paywalled messages.</div>
 <!-- Leaflet 1.9.4 (min) extracted to /vendor/leaflet.js — preloaded in <head>, executed on first map open -->
 <script type="module" src="/vendor/nostr.js"></script>
@@ -1910,6 +1954,21 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   // ---------- feed ----------
   const fmtSal = j => '€' + j.salMin.toLocaleString('en-US') + '–' + j.salMax.toLocaleString('en-US') + ' ' + j.unit;
   const remoteChip = r => r==='remote' ? '<span class="jchip hi">Remote</span>' : r==='hybrid' ? '<span class="jchip hi">Hybrid</span>' : r==='mobile' ? '<span class="jchip">Mobile</span>' : '';
+  /* ---- Ad slots (mobile-first, ZH pattern): static containers in the feed flow,
+     never overlays. Mobile cap = 3/page: 2 in-feed slots + 1 sticky bottom bar.
+     Desktop (≥1024px) adds a right rail; rails are hidden on mobile.
+     Real networks (GPT/prebid) plug into observeAdSlots() later. ---- */
+  const AD_DEMOS = [
+    {t:'Warehouse Team Lead', c:'HansaLogistik · Hamburg · €2,800–3,300/mo', d:'Night shifts, company canteen, weekly bonus.'},
+    {t:'IT Support Technician', c:'TechCo · Frankfurt · €3,100–3,600/mo', d:'Hybrid 3/2, laptop + phone, English-speaking team.'}
+  ];
+  function adSlotHTML(n){ const a = AD_DEMOS[(n-1)%AD_DEMOS.length];
+    return '<div class="ad-slot" data-slot="feed-'+n+'" role="complementary" aria-label="Sponsored job"><div class="spons">SPONSORED</div><b>'+esc(a.t)+'</b><div class="mut">'+esc(a.c)+'</div><div class="mut" style="margin-top:2px">'+esc(a.d)+'</div><span class="cta" onclick="alert(\'Demo slot — this is where a sponsored job ad renders. Campaigns wire into the ad network in Phase 1.\')">View job →</span></div>'; }
+  const __adIO = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) e.target.classList.add('inview'); }); }, {rootMargin:'400px'}) : null;
+  function observeAdSlots(root){ if(!__adIO) return; root.querySelectorAll('.ad-slot:not(.inview)').forEach(function(el){ __adIO.observe(el); }); }
+  function dismissAdBar(){ var b=document.getElementById('adBarMobile'); if(b){ b.classList.add('dismissed'); try{ sessionStorage.setItem('adbar_x','1'); }catch(e){} } }
+  try{ if(sessionStorage.getItem('adbar_x')==='1'){ var __ab=document.getElementById('adBarMobile'); if(__ab) __ab.classList.add('dismissed'); } }catch(e){}
+
   function renderJobs(){
     const feed = $('#jobFeed'); if(!feed) return;
     const q = ($('#jobSearch').value||'').toLowerCase().trim();
@@ -1935,8 +1994,12 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     else if(sort==='km') list.sort((a,b)=>a.km-b.km);
     else list.sort((a,b)=>(b.promoted?1:0)-(a.promoted?1:0)||a.posted-b.posted);
     $('#jobNote').textContent = t('jobs.note');
-    feed.innerHTML = list.length ? list.map(jobCardHTML).join('') : `<div class="card">${esc(t('jobs.empty'))}</div>`;
+    const cards = list.map(jobCardHTML);
+    if(cards.length >= 5) cards.splice(4, 0, adSlotHTML(1));   // after 4th card
+    if(cards.length >= 10) cards.splice(10, 0, adSlotHTML(2)); // after 9th card
+    feed.innerHTML = cards.length ? cards.join('') : `<div class="card">${esc(t('jobs.empty'))}</div>`;
     bindJobCards(feed);
+    observeAdSlots(feed);
   }
   function jobCardHTML(j){
     const PR0=(()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
