@@ -563,12 +563,30 @@ def write_report(stats, warnings, next_steps, feed_total, per_cc):
     lines += ['- ' + n for n in next_steps]
     with open(REPORT_PATH, 'a') as f: f.write('\n'.join(lines) + '\n')
 
+def git_push():
+    """Push to origin/main using the fine-grained PAT stored in .git/gh_credentials (perms 600,
+    configured via credential.helper). Non-fatal: on failure commits stay local and the next
+    pass pushes them. Credentials never appear in logs or URLs."""
+    try:
+        env = dict(os.environ, GIT_TERMINAL_PROMPT='0')
+        r = subprocess.run(['git', 'push', 'origin', 'main'], cwd=ROOT, capture_output=True,
+                           text=True, timeout=120, env=env)
+        if r.returncode == 0:
+            log('git: pushed to origin/main')
+        else:
+            err = (r.stderr or r.stdout).strip()
+            log('git push failed: ' + err[:200])
+    except Exception as e:
+        log('git push failed: ' + str(e)[:160])
+
 def git_commit(msg, files):
     try:
         subprocess.run(['git', 'add'] + files, cwd=ROOT, check=True, capture_output=True)
         r = subprocess.run(['git', 'commit', '-m', msg], cwd=ROOT, capture_output=True, text=True)
         if r.returncode == 0:
-            log('git: committed — ' + msg); return True
+            log('git: committed — ' + msg)
+            git_push()
+            return True
         log('git: ' + (r.stdout or r.stderr).strip()[:160])
     except Exception as e:
         log('git failed: ' + str(e)[:160])
