@@ -1,7 +1,7 @@
 # JobZone — free job board (jobzone.pages.dev)
 
-> **Maintenance doc — read fully before changing anything.** Verified 2026-12-18.
-> Status: feed 423 real jobs / cap 500 · collection loop autonomous · login + relay sync working.
+> **Maintenance runbook: [`docs/MAINTENANCE.md`](docs/MAINTENANCE.md) — read it before changing anything.** Verified 2026-12-18.
+> Status: feed 527 real jobs / cap 3000 · collection loop autonomous (6-hourly, flock single-instance) · login + relay sync working.
 
 Free job board for Germany/EU: real listings with direct apply links, no accounts needed to browse,
 Nostr-key identity (NIP-07 or in-browser keygen) to apply/post, relay sync beta, auto-translation, live map.
