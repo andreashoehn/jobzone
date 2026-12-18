@@ -100,13 +100,15 @@ function renderMarket(){
   const max = Math.max(...Object.values(byCat));
   const topCities = Object.entries(byCity).sort((a,b)=>b[1]-a[1]).slice(0,10);
   $('#market').innerHTML =
-    Object.entries(byCat).sort((a,b)=>b[1]-a[1]).map(([c,n])=>'<div class="bar"><span class="bl">'+esc(c)+'</span><span class="bt"><span class="bf" style="width:'+Math.round(n/max*100)+'%"></span></span><span class="bn">'+n+'</span></div>').join('')+
-    '<p class="small mut" style="margin:10px 0 4px"><b>Top cities</b></p>'+
+    Object.entries(byCat).sort((a,b)=>b[1]-a[1]).map(([c,n])=>'<div class="bar"><span class="bl">'+esc(c)+'</span><span class="bt"><span class="bf" data-style="width:'+Math.round(n/max*100)+'%"></span></span><span class="bn">'+n+'</span></div>').join('')+
+    '<p class="small mut m-10-0-4"><b>Top cities</b></p>'+
     '<div class="frow small">'+topCities.map(([c,n])=>'<span class="tag open">'+esc(c)+' · '+n+'</span>').join(' ')+
-    '<p class="small mut" style="margin:10px 0 4px"><b>Work modes</b></p>'+
+    '<p class="small mut m-10-0-4"><b>Work modes</b></p>'+
     Object.entries(byType).map(([t,n])=>'<span class="tag open">'+esc(t)+' · '+n+'</span>').join(' ')+'</div>';
+  styleify($('#market'));
 }
 
+const styleify = root => (root || document).querySelectorAll('[data-style]').forEach(el => { el.style.cssText = el.getAttribute('data-style'); el.removeAttribute('data-style'); });
 function tag(status){ const m={paid:'paid',pending:'invoice-pending',refunded:'refunded',open:'open'}; return '<span class="tag '+esc(m[status]||status)+'">'+esc(status)+'</span>'; }
 
 function renderTx(M){
@@ -118,7 +120,7 @@ function renderTx(M){
   rows=rows.filter(t=>(!fS||t.status===fS)&&(!fA||(t.advertiser||'').toLowerCase().includes(fA))&&(!fM||((t.date||'').slice(0,7)===fM)));
   $('#txCount').textContent = rows.length+' of '+M.tx.length+' transactions';
   const head='<tr><th>Date</th><th>Slot</th><th>Advertiser</th><th>Amount</th><th>Period</th><th>Status</th><th>Method</th><th>Note</th></tr>';
-  $('#txTable').innerHTML = head + (rows.length?rows.map(t=>'<tr><td>'+esc(fmtDate(t.date))+'</td><td class="small">'+esc(t.slotId||'—')+'</td><td><b>'+esc(t.advertiser||'—')+'</b></td><td style="font-weight:700">'+eur(t.amount)+'</td><td class="small">'+esc(fmtDate(t.periodStart))+' → '+esc(fmtDate(t.periodEnd))+'<br><span class="mut">'+(t.periodWeeks||'?')+' wk</span></td><td>'+tag(t.status)+'</td><td class="small">'+esc(t.method||'—')+'</td><td class="small mut">'+esc(t.note||'')+'</td></tr>').join(''):'<tr><td colspan="8" class="mut" style="text-align:center;padding:18px">no transactions match</td></tr>');
+  $('#txTable').innerHTML = head + (rows.length?rows.map(t=>'<tr><td>'+esc(fmtDate(t.date))+'</td><td class="small">'+esc(t.slotId||'—')+'</td><td><b>'+esc(t.advertiser||'—')+'</b></td><td class="fw-700">>'+eur(t.amount)+'</td><td class="small">'+esc(fmtDate(t.periodStart))+' → '+esc(fmtDate(t.periodEnd))+'<br><span class="mut">'+(t.periodWeeks||'?')+' wk</span></td><td>'+tag(t.status)+'</td><td class="small">'+esc(t.method||'—')+'</td><td class="small mut">'+esc(t.note||'')+'</td></tr>').join(''):'<tr><td colspan="8" class="mut ta-center-p-18">no transactions match</td></tr>');
   const paid=rows.filter(t=>t.status==='paid').reduce((a,t)=>a+Number(t.amount||0),0);
   const pend=rows.filter(t=>t.status==='invoice-pending').reduce((a,t)=>a+Number(t.amount||0),0);
   $('#txTotals').textContent='Shown: '+eur(paid)+' received · '+eur(pend)+' pending'+(rows.length?'':' · (filtered view)');

@@ -160,6 +160,7 @@
   }
   function statusLabel(st){ return st==='online' ? 'online now' : st==='active' ? 'active recently' : 'offline'; }
   const CAT_COLORS = {Hospitality:'#e11d48',Logistics:'#0891b2',Care:'#7c3aed',Cleaning:'#059669',Security:'#475569',Retail:'#f59e0b',Office:'#2563eb',Tech:'#9333ea',Trades:'#ea580c','Customer service':'#db2777'};
+  const styleify = root => (root || document).querySelectorAll('[data-style]').forEach(el => { el.style.cssText = el.getAttribute('data-style'); el.removeAttribute('data-style'); });
   const catColor = p => CAT_COLORS[p.cat] || '#64748b';
   const escInitial = p => String(p.title||p.name||'?').trim().charAt(0).toUpperCase();
   const escSal = p => (p.salMin>0 && p.salMax>0) ? ('€'+p.salMin+'–'+p.salMax+' '+p.unit) : (p.salNeg ? 'Negotiable' : '');
@@ -167,7 +168,7 @@
     const sal = escSal(p);
     return '<div class="suPop jzCard" data-jid="' + p.id + '">'
       + '<div class="jzHead" data-jz-toggle>'
-      + '<div class="jAvatar" style="background:' + catColor(p) + '">' + escInitial(p) + '</div>'
+      + '<div class="jAvatar" data-style="background:' + catColor(p) + '">' + escInitial(p) + '</div>'
       + '<div class="jzHeadTxt"><b>' + escapeHtml(p.title||p.name||'Job') + '</b>'
       + '<div class="mut">' + escapeHtml(p.company||'') + (p.verified ? ' · <span class="jzVer">✓ verified</span>' : '') + '</div>'
       + '<div class="mut">' + escapeHtml(p.city||'') + ' · ~' + km + ' km' + (sal ? ' · <b class="jzSal">' + sal + '</b>' : '') + '</div>'
@@ -175,7 +176,7 @@
       + '</div></div>'
       + '<div class="jzHint">👆 tap for full details</div>'
       + '<div class="jzMore">'
-      + '<div class="jzChips" style="margin-top:9px">'
+      + '<div class="jzChips mt-9">'
       + (sal ? '<span class="intent jzSalChip">' + sal + '</span>' : '')
       + '<span class="intent">📍 ' + escapeHtml(p.city||'') + ' · ~' + km + ' km</span>'
       + '<span class="intent">🕐 ' + (p.posted||0) + ' d ago</span>'
@@ -188,8 +189,8 @@
       + '<div class="jzDesc">' + escapeHtml(p.desc||'') + '</div>'
       + ((p.reqs && p.reqs.length) ? '<div class="jzSec">Requirements</div><ul class="jzReqs">' + p.reqs.map(r => '<li>' + escapeHtml(r) + '</li>').join('') + '</ul>' : '')
       + '<div class="jzFoot">'
-      + '<button class="primary" style="flex:1;margin:0" data-open-job="' + escapeHtml(p.id) + '">Open full job · apply →</button>'
-      + '<button class="ghost" style="width:auto;margin:0;padding:9px 12px" title="Collapse" data-jz-toggle>▲ collapse</button>'
+      + '<button class="primary flex-1-m-0" data-open-job="' + escapeHtml(p.id) + '">Open full job · apply →</button>'
+      + '<button class="ghost w-auto-m-0-p-9-12" title="Collapse" data-jz-toggle>▲ collapse</button>'
       + '</div></div></div>';
   }
   function jzResetOnOpen(m){
@@ -239,7 +240,7 @@
   window.__bookDemo = function(){ alert('Slot booked (demo) — featured ads go live in Phase 1.'); };
   function addAvatar(p, ll, center){
     const km = haversine([ll.lat, ll.lng], [center.lat, center.lng]).toFixed(1);
-    const html = '<div class="avWrap st-' + (p.remote==='onsite'?'active':'online') + '" title="' + escapeHtml(p.title||p.name||'') + '"><div class="jAvatar" style="background:' + catColor(p) + '">' + escInitial(p) + '</div></div>' + (p.verified?'<span class="avCheck">✓</span>':'');
+    const html = '<div class="avWrap st-' + (p.remote==='onsite'?'active':'online') + '" title="' + escapeHtml(p.title||p.name||'') + '"><div class="jAvatar" data-style="background:' + catColor(p) + '">' + escInitial(p) + '</div></div>' + (p.verified?'<span class="avCheck">✓</span>':'');
     const m = L.marker(ll, {icon: L.divIcon({className:'su-marker', html, iconSize:[50,50], iconAnchor:[25,25]}), title: p.title||p.name});
     m.bindPopup(popupHTML(p, km), {maxWidth:300, autoPanPadding:[18,18]});
     jzResetOnOpen(m);
@@ -307,9 +308,9 @@
     panel.dataset.built = '1';
     const CATS = ['Hospitality','Logistics','Care','Cleaning','Security','Retail','Office','Tech','Trades','Customer service'];
     const TYPES = ['Full-time','Part-time','Freelance','Agency'];
-    panel.innerHTML = '<b style="font-size:13px">Job filters</b>'
-      + '<div class="chips" style="margin-top:10px" id="fCats">' + CATS.map(i => '<button type="button" class="chip" data-v="' + i + '">' + i + '</button>').join('') + '</div>'
-      + '<div class="chips" style="margin-top:10px" id="fTypes">' + TYPES.map(i => '<button type="button" class="chip" data-v="' + i + '">' + i + '</button>').join('') + '</div>';
+    panel.innerHTML = '<b class="fs-13">>Job filters</b>'
+      + '<div class="chips mt-10" id="fCats">' + CATS.map(i => '<button type="button" class="chip" data-v="' + i + '">' + i + '</button>').join('') + '</div>'
+      + '<div class="chips mt-10" id="fTypes">' + TYPES.map(i => '<button type="button" class="chip" data-v="' + i + '">' + i + '</button>').join('') + '</div>';
     const apply = () => {
       document.querySelectorAll('#fCats .chip').forEach(c => c.classList.toggle('sel', filters.cats.has(c.dataset.v)));
       document.querySelectorAll('#fTypes .chip').forEach(c => c.classList.toggle('sel', filters.types.has(c.dataset.v)));
@@ -576,7 +577,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   const STATES = ['new', 'screening', 'interview', 'offer', 'hired'];
   const nextOf = s => { const f = window.__flow; if(f && f.nextOf) return f.nextOf(s); const i = STATES.indexOf(s); return (i >= 0 && i < STATES.length - 1) ? STATES[i + 1] : null; };
   const TERMINAL = ['hired', 'rejected', 'withdrawn'];
-  const stChip = s => { const f = window.__flow; if(f && f.stChip) return f.stChip(s); return '<span class="vbadge" style="background:#8a8a96;color:#fff">' + String(s || 'new') + '</span>'; };
+  const stChip = s => { const f = window.__flow; if(f && f.stChip) return f.stChip(s); return '<span class="vbadge bg-h8a8a96-c-hfff">' + String(s || 'new') + '</span>'; };
   const migrateStates = () => { const f = window.__flow; if(f && f.migrateStates) f.migrateStates(); };
 
   // ---------- feed ----------
@@ -632,8 +633,8 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const cards = shown.map(jobCardHTML);
     if(cards.length >= 5) cards.splice(4, 0, adSlotHTML(1));   // after 4th card
     if(cards.length >= 10) cards.splice(10, 0, adSlotHTML(2)); // after 9th card
-    if(total > shown.length) cards.push(`<div class="card" style="text-align:center;padding:14px"><button id="feedMoreBtn" style="padding:10px 22px;font-weight:600">${esc(t('jobs.showMore'))} (+${Math.min(12,total-shown.length)})</button></div>`);
-    feed.innerHTML = cards.length ? cards.join('') : `<div class="card">${esc(t('jobs.empty'))}</div>`;
+    if(total > shown.length) cards.push(`<div class="card ta-center-p-14"><button id="feedMoreBtn" class="p-10-22-fw-600">>${esc(t('jobs.showMore'))} (+${Math.min(12,total-shown.length)})</button></div>`);
+    feed.innerHTML = cards.length ? cards.join('') : `<div class="card">${esc(t('jobs.empty'))}</div>`; styleify(feed);
     bindJobCards(feed);
     observeAdSlots(feed);
     const fmb = $('#feedMoreBtn'); if(fmb) fmb.addEventListener('click', ()=>{ FEED_LIMIT += 12; renderJobs(); });
@@ -642,20 +643,20 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const PR0=(()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
     const isFav=SAVED.includes(j.id);
     return `
-      <div class="jcard ${j.promoted?'featured':''}" style="position:relative" data-id="${j.id}">
+      <div class="jcard ${j.promoted?'featured':''} pos-relative" data-id="${j.id}">
         ${(j.promoted&&(!j.featuredUntil||j.featuredUntil>Date.now()))?`<span class="featTag">${t('jobs.featured')}</span>`:''}
         <button class="jbk ${isFav?'on':''}" data-save="${j.id}" title="${t(isFav?'jobs.unsave':'jobs.save')}" aria-label="${t(isFav?'jobs.unsave':'jobs.save')}">${isFav?'★':'☆'}</button>
         <div class="jtitle">${(j.posted!=null&&j.posted<3&&!j.promoted)?`<span class="newIco" role="img" aria-label="${esc(t('jobs.new'))}" title="${esc(t('jobs.newTip'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></span>`:''}${esc(j.title)}</div>
         ${(j.reloc && PR0.reloc && PR0.reloc!=='none')?`<div class="relocBadge">🎯 ${esc(t('rd.match')||'Relocation match')}</div>`:''}
-        <div class="mut" style="font-size:13px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}${j.source?` · via ${esc(j.source)}`:''}</div>
+        <div class="mut fs-13">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}${j.source?` · via ${esc(j.source)}`:''}</div>
         <div class="jmeta">
           <span class="jsal">${fmtSal(j)}</span>
           <span>${esc(j.city)}${(j.km == null) ? '' : ' · ' + j.km + ' km'}</span>
           <span>${esc(j.type)}</span>
           <span>${j.posted}d ago</span>
         </div>
-        <div style="margin-top:6px">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.langs.map(l=>`<span class="jchip">${LANGS[l]?LANGS[l].slice(0,7):l}</span>`).join('')}</div>
-        ${APPLIED[j.id]?`<div style="margin-top:8px">${stChip(APPLIED[j.id].status||'new')}</div>`:''}
+        <div class="mt-6">>${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.langs.map(l=>`<span class="jchip">${LANGS[l]?LANGS[l].slice(0,7):l}</span>`).join('')}</div>
+        ${APPLIED[j.id]?`<div class="mt-8">>${stChip(APPLIED[j.id].status||'new')}</div>`:''}
       </div>`;
   }
   function bindJobCards(scope){
@@ -671,7 +672,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const feed = $('#favFeed'); if(!feed) return;
     const list = allJobs().filter(j => SAVED.includes(j.id));
     const cnt = $('#favCount'); if(cnt) cnt.textContent = list.length ? '('+list.length+')' : '';
-    feed.innerHTML = list.length ? list.map(jobCardHTML).join('') : `<div class="card">${esc(t('favs.empty'))}</div>`;
+    feed.innerHTML = list.length ? list.map(jobCardHTML).join('') : `<div class="card">${esc(t('favs.empty'))}</div>`; styleify(feed);
     bindJobCards(feed);
   }
   function fillSelects(){
@@ -705,42 +706,42 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const j = curJob;
     const body = jdTrText || j.desc;
     $('#jdBody').innerHTML = `
-      <div class="row" style="justify-content:space-between;align-items:flex-start;gap:10px">
+      <div class="row ju-space-between-al-flex-start-gap-10">
         <div>
-          <div style="font-size:20px;font-weight:800">${esc(j.title)}</div>
-          <div class="mut" style="margin-top:2px">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified employer</span>':''}${j.source?` · via ${esc(j.source)}`:''}</div>
+          <div class="fs-20-fw-800">>${esc(j.title)}</div>
+          <div class="mut mt-2">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified employer</span>':''}${j.source?` · via ${esc(j.source)}`:''}</div>
         </div>
-        <button class="ghost" id="jdClose" style="width:auto" title="${esc(t('jd.close'))}">✕</button>
+        <button class="ghost" id="jdClose" class="w-auto"> title="${esc(t('jd.close'))}">✕</button>
       </div>
-      <div class="jmeta" style="margin-top:8px">
-        <span class="jsal" style="font-size:16px">${fmtSal(j)}</span>
+      <div class="jmeta mt-8">
+        <span class="jsal fs-16">${fmtSal(j)}</span>
         <span>${esc(j.city)}${(j.km == null) ? '' : ' · ~' + j.km + ' km'}</span><span>${esc(j.type)}</span>
         <span>posted ${j.posted} d ago</span>${j.applies>0?`<span>${j.applies} applicants</span>`:''}
       </div>
-      <div style="margin-top:6px">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span></div>
+      <div class="mt-6">>${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span></div>
       ${(()=>{const pr=JSON.parse(localStorage.getItem('su_profile')||'null')||{};if(!pr.reloc||pr.reloc==='none')return '';
         const open={'50km':'within 50 km','country':'within country','abroad':'abroad'}[pr.reloc]||pr.reloc;
         let out=j.reloc
-          ? `<div style="margin-top:8px" class="relocBadge">🌍 Match: you are open to relocate (${esc(open)}) — this employer offers relocation.</div>`
-          : `<div style="margin-top:8px;color:#a16207;font-size:12.5px">⚠ You are open to relocate (${esc(open)}), but this employer does not advertise relocation support — ask directly.</div>`;
+          ? `<div class="mt-8"> class="relocBadge">🌍 Match: you are open to relocate (${esc(open)}) — this employer offers relocation.</div>`
+          : `<div class="mt-8-c-ha16207-fs-12.5">>⚠ You are open to relocate (${esc(open)}), but this employer does not advertise relocation support — ask directly.</div>`;
         if(pr.visa) out += j.reloc
-          ? `<div style="margin-top:4px;color:var(--ok);font-size:12.5px">✓ You need visa sponsorship — this employer accepts applications from abroad.</div>`
-          : `<div style="margin-top:4px;color:#a16207;font-size:12.5px">⚠ You need visa sponsorship and this employer does not flag abroad applicants.</div>`;
+          ? `<div class="mt-4-c-var(--ok)-fs-12.5">>✓ You need visa sponsorship — this employer accepts applications from abroad.</div>`
+          : `<div class="mt-4-c-ha16207-fs-12.5">>⚠ You need visa sponsorship and this employer does not flag abroad applicants.</div>`;
         return out;})()}
-      ${APPLIED[j.id]?'<div style="margin-top:10px">'+stChip(APPLIED[j.id].status||'new')+'</div>':''}
+      ${APPLIED[j.id]?'<div class="mt-10">>'+stChip(APPLIED[j.id].status||'new')+'</div>':''}
       <div class="jdsec"><h4>${esc(t('jd.about'))}</h4>
-        <div style="white-space:pre-wrap">${esc(body)}</div>
-        ${jdTrText?`<div style="margin-top:6px"><span class="trBadge trDone">${esc(t('jd.trDone'))} · ${esc(LANGS[jdTrLang]||jdTrLang)}</span></div>`:''}
+        <div class="wh-pre-wrap">>${esc(body)}</div>
+        ${jdTrText?`<div class="mt-6">><span class="trBadge trDone">${esc(t('jd.trDone'))} · ${esc(LANGS[jdTrLang]||jdTrLang)}</span></div>`:''}
       </div>
-      <div class="jdsec"><h4>${esc(t('jd.reqs'))}</h4><ul style="margin:0;padding-inline-start:20px">${j.reqs.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div>
+      <div class="jdsec"><h4>${esc(t('jd.reqs'))}</h4><ul class="m-0-pa-20">>${j.reqs.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div>
       <div class="jdsec"><h4>${esc(t('jd.langs'))}</h4>${j.langs.map(l=>`<span class="jchip">${esc(LANGS[l]||l)}</span>`).join('')}</div>
-      <div class="row" style="margin-top:14px;gap:8px;flex-wrap:wrap">
-        <select id="jdTrSel" style="flex:1;min-width:150px">${Object.keys(LANGS).filter(k=>k!=='en').map(k=>`<option value="${k}" ${k===(LANG!=='en'?LANG:'de')?'selected':''}>${esc(t('jd.trTo'))}: ${esc(LANGS[k])}</option>`).join('')}</select>
-        <button class="ghost" id="jdTrBtn" style="width:auto" title="${esc(t('jd.tr'))}">${esc(t('jd.tr'))}</button>
-        ${j.url?`<a class="primary" style="width:auto;flex:1;text-align:center;text-decoration:none" href="${esc(j.url)}" target="_blank" rel="noopener">Apply on ${esc(j.source||'original listing')} \u2197</a>`:`<button class="primary" id="jdApply" style="width:auto;flex:1">${APPLIED[j.id]?esc(t('jobs.applied')):esc(t('jd.applyNow'))}</button>`}
-        <button class="ghost" id="jdMap" style="width:auto">${esc(t('jd.showOnMap'))}</button>
+      <div class="row mt-14-gap-8-fl-wrap">
+        <select id="jdTrSel" class="flex-1-mw-150">>${Object.keys(LANGS).filter(k=>k!=='en').map(k=>`<option value="${k}" ${k===(LANG!=='en'?LANG:'de')?'selected':''}>${esc(t('jd.trTo'))}: ${esc(LANGS[k])}</option>`).join('')}</select>
+        <button class="ghost" id="jdTrBtn" class="w-auto"> title="${esc(t('jd.tr'))}">${esc(t('jd.tr'))}</button>
+        ${j.url?`<a class="primary w-auto-flex-1-ta-center-te-none" href="${esc(j.url)}" target="_blank" rel="noopener">Apply on ${esc(j.source||'original listing')} \u2197</a>`:`<button class="primary" id="jdApply" class="w-auto-flex-1">>${APPLIED[j.id]?esc(t('jobs.applied')):esc(t('jd.applyNow'))}</button>`}
+        <button class="ghost" id="jdMap" class="w-auto">>${esc(t('jd.showOnMap'))}</button>
       </div>
-      <div id="jdTrMsg" class="mut" style="margin-top:8px;font-size:12.5px"></div>`;
+      <div id="jdTrMsg" class="mut mt-8-fs-12.5"></div>`;
     $('#jdClose').onclick = () => $('#jobModal').classList.remove('on');
     if($('#jdApply')) $('#jdApply').onclick = () => { $('#jobModal').classList.remove('on'); openApply(j.id); };
     $('#jdMap').onclick = () => {
@@ -766,18 +767,18 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     curJob = j;
     let pname = ''; try{ pname = (JSON.parse(localStorage.getItem('su_profile')||'{}')).name || ''; }catch(e){}
     $('#amBody').innerHTML = `
-      <div style="font-size:17px;font-weight:800">${esc(t('ap.title'))} — ${esc(j.title)}</div>
-      <div class="mut" style="margin-bottom:10px">${esc(j.company)} · ${esc(j.city)} · ${fmtSal(j)}</div>
+      <div class="fs-17-fw-800">>${esc(t('ap.title'))} — ${esc(j.title)}</div>
+      <div class="mut mb-10">${esc(j.company)} · ${esc(j.city)} · ${fmtSal(j)}</div>
       <label>${esc(t('ap.name'))}<input id="apName" value="${esc(pname)}" placeholder="e.g. Alex"></label>
-      <label style="margin-top:10px">${esc(t('ap.contact'))}<input id="apContact" placeholder="you@mail.com"></label>
-      <label style="margin-top:10px">${esc(t('ap.msg'))}<textarea id="apMsg" rows="4" placeholder="2–3 sentences: experience, availability, why this job"></textarea></label>
-      <label style="margin-top:10px">${esc(t('ap.lang'))}<select id="apLang">${Object.keys(LANGS).map(k=>`<option value="${k}" ${k===(LANG!=='en'?LANG:'en')?'selected':''}>${esc(LANGS[k])}</option>`).join('')}</select></label>
-      <label style="margin-top:10px">${esc(t('ap.cv'))}<input type="file" id="apCv" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg" style="margin-top:4px;width:100%"></label>
-      <div class="row" style="margin-top:12px;gap:8px">
-        <button class="primary" id="apSend" style="flex:1">${esc(t('ap.send'))}</button>
-        <button class="ghost" id="apClose" style="width:auto">${esc(t('common.close'))}</button>
+      <label class="mt-10">>${esc(t('ap.contact'))}<input id="apContact" placeholder="you@mail.com"></label>
+      <label class="mt-10">>${esc(t('ap.msg'))}<textarea id="apMsg" rows="4" placeholder="2–3 sentences: experience, availability, why this job"></textarea></label>
+      <label class="mt-10">>${esc(t('ap.lang'))}<select id="apLang">${Object.keys(LANGS).map(k=>`<option value="${k}" ${k===(LANG!=='en'?LANG:'en')?'selected':''}>${esc(LANGS[k])}</option>`).join('')}</select></label>
+      <label class="mt-10">>${esc(t('ap.cv'))}<input type="file" id="apCv" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg" class="mt-4-w-100%">></label>
+      <div class="row mt-12-gap-8">
+        <button class="primary" id="apSend" class="flex-1">>${esc(t('ap.send'))}</button>
+        <button class="ghost" id="apClose" class="w-auto">>${esc(t('common.close'))}</button>
       </div>
-      <div id="apMsgBox" class="mut" style="margin-top:8px;font-size:12.5px"></div>`;
+      <div id="apMsgBox" class="mut mt-8-fs-12.5"></div>`;
     $('#applyModal').classList.add('on');
     $('#apClose').onclick = () => $('#applyModal').classList.remove('on');
     $('#apSend').onclick = async () => {
@@ -817,28 +818,28 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   $('#postJobBtn').addEventListener('click', () => {
     const prof = (()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
     $('#pjBody').innerHTML = `
-      <div style="font-size:17px;font-weight:800">${esc(t('pj.title'))}</div>
-      <div class="mut" style="margin-bottom:10px">Published jobs sync to your other devices via the relay — offline posts queue and flush on reconnect.</div>
+      <div class="fs-17-fw-800">>${esc(t('pj.title'))}</div>
+      <div class="mut mb-10">Published jobs sync to your other devices via the relay — offline posts queue and flush on reconnect.</div>
       <label>${esc(t('pj.firm'))}<input id="pjFirm" value="${esc(prof.name?prof.name+' GmbH':'' || '')}" placeholder="Company name"></label>
-      <label style="margin-top:10px">${esc(t('pj.t1'))}<input id="pjT1" placeholder="e.g. Barista"></label>
-      <div class="row" style="margin-top:10px;gap:8px">
-        <label style="flex:1">${esc(t('pj.cat'))}<select id="pjCat">${CATS.map(c=>`<option>${c}</option>`).join('')}</select></label>
-        <label style="flex:1">${esc(t('pj.city'))}<input id="pjCity" value="${esc(prof.city||'Berlin')}" placeholder="City"></label>
+      <label class="mt-10">>${esc(t('pj.t1'))}<input id="pjT1" placeholder="e.g. Barista"></label>
+      <div class="row mt-10-gap-8">
+        <label class="flex-1">>${esc(t('pj.cat'))}<select id="pjCat">${CATS.map(c=>`<option>${c}</option>`).join('')}</select></label>
+        <label class="flex-1">>${esc(t('pj.city'))}<input id="pjCity" value="${esc(prof.city||'Berlin')}" placeholder="City"></label>
       </div>
-      <div class="row" style="margin-top:10px;gap:8px">
-        <label style="flex:1">${esc(t('pj.type'))}<select id="pjType">${TYPES.map(x=>`<option>${x}</option>`).join('')}</select></label>
-        <label style="flex:1">${esc(t('pj.salMin'))}<input id="pjMin" type="number" placeholder="15"></label>
-        <label style="flex:1">${esc(t('pj.salMax'))}<input id="pjMax" type="number" placeholder="20"></label>
-        <label style="flex:1">${esc(t('pj.unit'))}<select id="pjUnit"><option>€/h</option><option>€/mo</option></select></label>
+      <div class="row mt-10-gap-8">
+        <label class="flex-1">>${esc(t('pj.type'))}<select id="pjType">${TYPES.map(x=>`<option>${x}</option>`).join('')}</select></label>
+        <label class="flex-1">>${esc(t('pj.salMin'))}<input id="pjMin" type="number" placeholder="15"></label>
+        <label class="flex-1">>${esc(t('pj.salMax'))}<input id="pjMax" type="number" placeholder="20"></label>
+        <label class="flex-1">>${esc(t('pj.unit'))}<select id="pjUnit"><option>€/h</option><option>€/mo</option></select></label>
       </div>
-      <label style="margin-top:10px">${esc(t('pj.desc'))}<textarea id="pjDesc" rows="4" placeholder="What the job is, hours, team, perks"></textarea></label>
-      <label style="margin-top:10px">${esc(t('pj.langs'))}<input id="pjLangs" value="${esc(LANG)}" placeholder="comma-separated: de, en, tr"></label>
-      ${(()=>{ try{ return (+localStorage.getItem('jz_feat_days')||0)>0 ? '<label class="row" style="margin-top:10px;gap:8px;font-weight:600;font-size:13.5px"><input type="checkbox" id="pjFeat" checked style="width:auto;flex:0 0 auto"> '+esc(t('sh.useCredit'))+'</label>' : ''; }catch(e){ return ''; } })()}
-      <div class="row" style="margin-top:12px;gap:8px">
-        <button class="primary" id="pjPub" style="flex:1">${esc(t('pj.pub'))}</button>
-        <button class="ghost" id="pjClose" style="width:auto">${esc(t('pj.close'))}</button>
+      <label class="mt-10">>${esc(t('pj.desc'))}<textarea id="pjDesc" rows="4" placeholder="What the job is, hours, team, perks"></textarea></label>
+      <label class="mt-10">>${esc(t('pj.langs'))}<input id="pjLangs" value="${esc(LANG)}" placeholder="comma-separated: de, en, tr"></label>
+      ${(()=>{ try{ return (+localStorage.getItem('jz_feat_days')||0)>0 ? '<label class="row mt-10-gap-8-fw-600-fs-13.5"><input type="checkbox" id="pjFeat" checked class="w-auto-flex-0-0-auto">> '+esc(t('sh.useCredit'))+'</label>' : ''; }catch(e){ return ''; } })()}
+      <div class="row mt-12-gap-8">
+        <button class="primary" id="pjPub" class="flex-1">>${esc(t('pj.pub'))}</button>
+        <button class="ghost" id="pjClose" class="w-auto">>${esc(t('pj.close'))}</button>
       </div>
-      <div id="pjMsg" class="mut" style="margin-top:8px;font-size:12.5px"></div>`;
+      <div id="pjMsg" class="mut mt-8-fs-12.5"></div>`;
     $('#postModal').classList.add('on');
     $('#pjClose').onclick = () => $('#postModal').classList.remove('on');
     $('#pjPub').onclick = () => {
@@ -867,14 +868,14 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     if(!ids.length){ box.innerHTML = '<div class="card">' + esc(t('apps.empty')) + '</div>'; return; }
     migrateStates();
     box.innerHTML = ids.map(id => { const j = jobById(id), a = APPLIED[id]; if(!j) return '';
-      return '<div class="card" style="text-align:left">'
-        + '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><b>' + esc(j.title) + '</b><div class="mut">' + esc(j.company) + ' · ' + esc(j.city) + ' · sent ' + new Date(a.sentAt).toLocaleString() + (a.cv ? ' · <a download="' + esc(a.cv.name) + '" href="' + a.cv.data + '" style="color:var(--acc)">📎 CV</a>' : '') + '</div></div>'
-        + '<div style="margin-top:6px;display:flex;gap:8px;align-items:center">' + stChip(a.status || 'new') + ((TERMINAL.indexOf(a.status || 'new') >= 0) ? '' : '<button class="ghost ibWd" data-id="' + id + '" style="width:auto;font-size:11.5px;padding:3px 9px">↩ ' + esc(t('apps.withdraw')) + '</button>') + '</div>'
-        + '<div style="margin-top:10px;border-left:3px solid var(--line);padding-left:10px">'
-        + '<div class="mut" style="font-size:12px">You' + (a.lang ? ' · ' + esc(LANGS[a.lang]||a.lang) : '') + '</div><div>' + esc(a.msg) + '</div>'
-        + ((a.replies && a.replies.length ? a.replies : [{who:'employer', text:'We received your application — interview this week. Please bring your certificates.'}]).map(r => '<div class="mut" style="font-size:12px;margin-top:8px">' + (r.who==='you' ? 'You' : esc(j.company)) + ' · ' + (r.at ? new Date(r.at).toLocaleString() : esc(t('apps.replied'))) + '</div><div>' + esc(r.text) + '</div>').join(''))
-        + '<div class="row" style="margin-top:8px;gap:6px"><input class="fuIn" data-id="' + id + '" placeholder="' + esc(t('apps.follow')) + '" style="flex:1"><button class="ghost fuBtn" data-id="' + id + '" style="width:auto">' + esc(t('apps.send')) + '</button></div>'
-        + '<div class="fuOut mut" data-id="' + id + '" style="font-size:13px"></div></div></div>';
+      return '<div class="card ta-left">'
+        + '<div class="row ju-space-between-al-flex-start"><div><b>' + esc(j.title) + '</b><div class="mut">' + esc(j.company) + ' · ' + esc(j.city) + ' · sent ' + new Date(a.sentAt).toLocaleString() + (a.cv ? ' · <a download="' + esc(a.cv.name) + '" href="' + a.cv.data + '" class="c-var(--acc)">>📎 CV</a>' : '') + '</div></div>'
+        + '<div class="mt-6-d-flex-gap-8-al-center">>' + stChip(a.status || 'new') + ((TERMINAL.indexOf(a.status || 'new') >= 0) ? '' : '<button class="ghost ibWd" data-id="' + id + '" class="w-auto-fs-11.5-p-3-9">>↩ ' + esc(t('apps.withdraw')) + '</button>') + '</div>'
+        + '<div class="mt-10-bo-3-solid-var(--line)-pl-10">>'
+        + '<div class="mut fs-12">You' + (a.lang ? ' · ' + esc(LANGS[a.lang]||a.lang) : '') + '</div><div>' + esc(a.msg) + '</div>'
+        + ((a.replies && a.replies.length ? a.replies : [{who:'employer', text:'We received your application — interview this week. Please bring your certificates.'}]).map(r => '<div class="mut fs-12-mt-8">' + (r.who==='you' ? 'You' : esc(j.company)) + ' · ' + (r.at ? new Date(r.at).toLocaleString() : esc(t('apps.replied'))) + '</div><div>' + esc(r.text) + '</div>').join(''))
+        + '<div class="row mt-8-gap-6"><input class="fuIn" data-id="' + id + '" placeholder="' + esc(t('apps.follow')) + '" class="flex-1">><button class="ghost fuBtn" data-id="' + id + '" class="w-auto">>' + esc(t('apps.send')) + '</button></div>'
+        + '<div class="fuOut mut" data-id="' + id + '" class="fs-13">></div></div></div>';
     }).join('');
     box.querySelectorAll('.ibWd').forEach(b => b.addEventListener('click', () => {
       const a = APPLIED[b.dataset.id]; if(!a || TERMINAL.indexOf(a.status || 'new') >= 0) return;
@@ -888,7 +889,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       inp.value = '';
       const aa2 = APPLIED[b.dataset.id]; if(aa2){ aa2.replies = aa2.replies||[]; aa2.replies.push({who:'you', text:txt, at:Date.now()}); saveSets(); }
       const out = box.querySelector('.fuOut[data-id="' + b.dataset.id + '"]');
-      out.innerHTML = '<div style="margin-top:6px">' + esc(txt) + '</div><div class="mut" style="font-size:12px;margin-top:6px">' + esc(jj.company) + ': Thanks — noted. We will get back to you shortly.</div>';
+      out.innerHTML = '<div class="mt-6">>' + esc(txt) + '</div><div class="mut fs-12-mt-6">' + esc(jj.company) + ': Thanks — noted. We will get back to you shortly.</div>';
       log('[job] follow-up → ' + jj.company + ': ' + txt.slice(0, 60));
     }));
   }
@@ -898,7 +899,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const box = document.getElementById('myPostedJobs'); if(!box) return;
     const rows = EXTRA.map(j => ({j:j, tag:''})).concat(REMOTE.map(j => ({j:j, tag:' · 📱 synced'})));
     if(!rows.length){ box.textContent = t('me.none'); return; }
-    box.innerHTML = rows.map(r => '<div class="row" style="justify-content:space-between;gap:8px;margin-top:6px"><span style="min-width:0;overflow-wrap:anywhere">' + esc(r.j.title) + ' · ' + esc(r.j.company) + ' · ' + esc(r.j.city) + r.tag + '</span><button class="ghost unpost" data-id="' + esc(r.j.id) + '" style="width:auto;flex:0 0 auto">' + esc(t('me.unpost')) + '</button></div>').join('');
+    box.innerHTML = rows.map(r => '<div class="row ju-space-between-gap-8-mt-6"><span class="mw-0-ov-anywhere">>' + esc(r.j.title) + ' · ' + esc(r.j.company) + ' · ' + esc(r.j.city) + r.tag + '</span><button class="ghost unpost" data-id="' + esc(r.j.id) + '" class="w-auto-flex-0-0-auto">>' + esc(t('me.unpost')) + '</button></div>').join('');
     box.querySelectorAll('.unpost').forEach(b => b.addEventListener('click', () => {
       const id = b.dataset.id;
       const job = EXTRA.find(x => x.id === id) || REMOTE.find(x => x.id === id);
@@ -908,7 +909,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       i = REMOTE.findIndex(x => x.id === id);
       if(i > -1){ removed = true; REMOTE.splice(i, 1); try{ localStorage.setItem('su_jobs_remote', JSON.stringify(REMOTE.slice(-200))); }catch(e){} try{ if(window.__refreshMap) window.__refreshMap(); }catch(e){} }
       renderJobs(); renderMyPosted();
-      if(removed){ const bx = document.getElementById('myPostedJobs'); if(bx) bx.insertAdjacentHTML('afterbegin', '<div style="color:var(--ok);font-weight:600;margin:2px 0 6px">✓ "' + esc(job ? job.title : '') + '" ' + esc(t('me.unposted')) + '</div>'); }
+      if(removed){ const bx = document.getElementById('myPostedJobs'); if(bx) bx.insertAdjacentHTML('afterbegin', '<div class="c-var(--ok)-fw-600-m-2-0-6">>✓ "' + esc(job ? job.title : '') + '" ' + esc(t('me.unposted')) + '</div>'); }
     }));
   }
 
@@ -927,21 +928,21 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       const hist = (a.timeline && a.timeline.length)
         ? a.timeline.map(e => esc(t('st.' + e.s) || e.s)).join(' → ')
         : esc(t('st.new'));
-      return '<div class="card" style="text-align:left">'
-        + '<div class="row" style="justify-content:space-between;align-items:flex-start"><div><b>' + esc(a.name || 'Candidate') + '</b><div class="mut">' + esc(j.title) + ' · ' + esc(j.company) + '</div></div><div>' + stChip(st) + '</div></div>'
-        + '<div class="mut" style="margin-top:6px;font-size:11.5px">' + esc(t('ib.hist')) + ': ' + hist + '</div>'
-        + '<div style="margin-top:10px;border-left:3px solid var(--line);padding-left:10px">'
-        + (a.cv ? '<div style="margin-bottom:6px">📎 <a download="' + esc(a.cv.name) + '" href="' + a.cv.data + '" style="color:var(--acc)">' + esc(a.cv.name) + '</a></div>' : '')
+      return '<div class="card ta-left">'
+        + '<div class="row ju-space-between-al-flex-start"><div><b>' + esc(a.name || 'Candidate') + '</b><div class="mut">' + esc(j.title) + ' · ' + esc(j.company) + '</div></div><div>' + stChip(st) + '</div></div>'
+        + '<div class="mut mt-6-fs-11.5">' + esc(t('ib.hist')) + ': ' + hist + '</div>'
+        + '<div class="mt-10-bo-3-solid-var(--line)-pl-10">>'
+        + (a.cv ? '<div class="mb-6">>📎 <a download="' + esc(a.cv.name) + '" href="' + a.cv.data + '" class="c-var(--acc)">>' + esc(a.cv.name) + '</a></div>' : '')
         + '<div>' + esc(a.msg) + '</div>'
-        + a.replies.map(r => '<div class="mut" style="font-size:12px;margin-top:8px">' + (r.who === 'you' ? 'You' : 'Employer') + (r.at ? ' · ' + new Date(r.at).toLocaleDateString() : '') + ': ' + esc(r.text) + '</div>').join('')
+        + a.replies.map(r => '<div class="mut fs-12-mt-8">' + (r.who === 'you' ? 'You' : 'Employer') + (r.at ? ' · ' + new Date(r.at).toLocaleDateString() : '') + ': ' + esc(r.text) + '</div>').join('')
         + '</div>'
         + (closed
-          ? '<div class="mut" style="margin-top:10px;font-size:12.5px">🔒 ' + esc(t('ib.closed')) + '</div>'
-          : '<div class="row" style="margin-top:10px;gap:6px">'
-            + (nx ? '<button class="primary ibAdv" data-id="' + id + '" data-to="' + nx + '" style="width:auto;flex:1">' + esc(t('ib.advance')) + ' — ' + esc(t('st.' + nx)) + ' →</button>' : '')
-            + '<button class="ibRj" data-id="' + id + '" style="width:auto">✗ ' + esc(t('ib.rejected')) + '</button>'
+          ? '<div class="mut mt-10-fs-12.5">🔒 ' + esc(t('ib.closed')) + '</div>'
+          : '<div class="row mt-10-gap-6">'
+            + (nx ? '<button class="primary ibAdv" data-id="' + id + '" data-to="' + nx + '" class="w-auto-flex-1">>' + esc(t('ib.advance')) + ' — ' + esc(t('st.' + nx)) + ' →</button>' : '')
+            + '<button class="ibRj" data-id="' + id + '" class="w-auto">>✗ ' + esc(t('ib.rejected')) + '</button>'
             + '</div>'
-            + '<div class="row" style="margin-top:8px;gap:6px"><input class="ibIn" data-id="' + id + '" placeholder="' + esc(t('ib.replyTo')) + '" style="flex:1"><button class="ibSend" data-id="' + id + '" style="width:auto">➤</button></div>')
+            + '<div class="row mt-8-gap-6"><input class="ibIn" data-id="' + id + '" placeholder="' + esc(t('ib.replyTo')) + '" class="flex-1">><button class="ibSend" data-id="' + id + '" class="w-auto">>➤</button></div>')
         + '</div>';
     }).join('');
     const setStatus = (a, s, note) => {
@@ -1072,26 +1073,26 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function openAppModal(){
     var p = platform(), html = '';
-    html += '<div style="display:flex;align-items:center;gap:10px;margin-bottom:6px"><img src="/apple-touch-icon.png" width="44" height="44" style="border-radius:10px" alt="JobZone"><b style="font-size:18px">' + t('app.title') + '</b></div>';
-    html += '<div class="mut" style="margin-bottom:12px">' + t('app.sub') + '</div>';
+    html += '<div class="d-flex-al-center-gap-10-mb-6">><img src="/apple-touch-icon.png" width="44" height="44" class="br-10"> alt="JobZone"><b class="fs-18">>' + t('app.title') + '</b></div>';
+    html += '<div class="mut mb-12">' + t('app.sub') + '</div>';
     if(isStandalone()){
-      html += '<div style="padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(13,158,110,.08);color:var(--ok);font-weight:600">' + t('app.installed') + '</div>';
+      html += '<div class="p-12-14-bd-1-solid-var(--line)-br-12-bg-rgba(13,158,110,.08)-c-var(--ok)-fw-600">>' + t('app.installed') + '</div>';
     } else if(p === 'ios'){
-      html += '<div style="font-weight:700;margin-bottom:6px">' + t('app.ios') + '</div>';
-      html += '<ol style="margin:0 0 8px 18px;padding:0;font-size:14.5px"><li>' + t('app.ios1') + '</li><li>' + t('app.ios2') + '</li><li>' + t('app.ios3') + '</li></ol>';
-      html += '<div class="mut" style="font-size:13.5px;margin-bottom:12px">' + t('app.ios4') + '</div>';
+      html += '<div class="fw-700-mb-6">>' + t('app.ios') + '</div>';
+      html += '<ol class="m-0-0-8-18-p-0-fs-14.5">><li>' + t('app.ios1') + '</li><li>' + t('app.ios2') + '</li><li>' + t('app.ios3') + '</li></ol>';
+      html += '<div class="mut fs-13.5-mb-12">' + t('app.ios4') + '</div>';
     } else if(p === 'android' && deferredPrompt){
-      html += '<button class="primary" id="appInstallBtn" style="width:100%;margin-bottom:8px">' + t('app.install') + '</button>';
-      html += '<div class="mut" style="font-size:13.5px;margin-bottom:12px">' + t('app.installOr') + '</div>';
+      html += '<button class="primary" id="appInstallBtn" class="w-100%-mb-8">>' + t('app.install') + '</button>';
+      html += '<div class="mut fs-13.5-mb-12">' + t('app.installOr') + '</div>';
     } else {
-      html += '<div style="font-weight:700;margin-bottom:4px">' + t('app.desktop') + '</div>';
-      html += '<div class="mut" style="font-size:14px;margin-bottom:12px">' + t('app.desktopNote') + (p === 'android' ? '<br>' + t('app.installOr') : '') + '</div>';
+      html += '<div class="fw-700-mb-4">>' + t('app.desktop') + '</div>';
+      html += '<div class="mut fs-14-mb-12">' + t('app.desktopNote') + (p === 'android' ? '<br>' + t('app.installOr') : '') + '</div>';
     }
-    html += '<button class="ghost" id="appShareBtn" style="width:100%;margin-bottom:8px">📤 ' + t('sh.appShare') + '</button>';
-    html += '<div class="mut" style="font-size:12.5px;border-top:1px solid var(--line);padding-top:10px;margin-bottom:12px">' + t('app.stores') + '</div>';
-    html += '<button id="appClose" style="width:100%">' + t('common.close') + '</button>';
+    html += '<button class="ghost" id="appShareBtn" class="w-100%-mb-8">>📤 ' + t('sh.appShare') + '</button>';
+    html += '<div class="mut fs-12.5-bo-1-solid-var(--line)-pt-10-mb-12">' + t('app.stores') + '</div>';
+    html += '<button id="appClose" class="w-100%">>' + t('common.close') + '</button>';
     var body = document.getElementById('appBody');
-    body.innerHTML = html;
+    body.innerHTML = html; styleify(body);
     var _ab = document.getElementById('appShareBtn'); if(_ab) _ab.addEventListener('click', function(){ try{ window.jzDoShare && window.jzDoShare(); }catch(e){} });
     document.getElementById('appModal').classList.add('on');
     document.getElementById('appClose').onclick = function(){ document.getElementById('appModal').classList.remove('on'); };
@@ -1141,13 +1142,13 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   function celebrate(kind){
     confetti();
     var m=document.createElement('div'); m.className='modal on';
-    m.innerHTML='<div class="card celebCard" style="text-align:left;max-width:420px;width:100%">'
-      +'<div style="font-size:44px;text-align:center;line-height:1.1">🎉</div>'
-      +'<h3 style="margin:8px 0 4px;text-align:center">'+esc(t('sh.congrats'))+'</h3>'
-      +'<p style="margin:0 0 4px;font-weight:700;text-align:center;color:var(--acc)">'+esc(t('sh.featDay'))+'</p>'
-      +'<p class="mut" style="margin:0 0 10px;text-align:center;font-size:13.5px">'+esc(kind==='install'?t('sh.rewInstall'):t('sh.rewShare'))+'</p>'
-      +'<p class="mut" style="margin:0 0 14px;text-align:center;font-size:12.5px">'+esc(t('sh.daysLeft'))+days()+'</p>'
-      +'<div class="row" style="gap:8px"><button class="primary" id="celOk" style="flex:1">'+esc(t('sh.nice'))+'</button></div></div>';
+    m.innerHTML='<div class="card celebCard ta-left-mxw-420-w-100%">'
+      +'<div class="fs-44-ta-center-lh-1.1">>🎉</div>'
+      +'<h3 class="m-8-0-4-ta-center">>'+esc(t('sh.congrats'))+'</h3>'
+      +'<p class="m-0-0-4-fw-700-ta-center-c-var(--acc)">>'+esc(t('sh.featDay'))+'</p>'
+      +'<p class="mut m-0-0-10-ta-center-fs-13.5">'+esc(kind==='install'?t('sh.rewInstall'):t('sh.rewShare'))+'</p>'
+      +'<p class="mut m-0-0-14-ta-center-fs-12.5">'+esc(t('sh.daysLeft'))+days()+'</p>'
+      +'<div class="row gap-8"><button class="primary" id="celOk" class="flex-1">>'+esc(t('sh.nice'))+'</button></div></div>';
     document.body.appendChild(m);
     m.addEventListener('click', function(e){ if(e.target===m || (e.target.id||'')==='celOk'){ try{ m.remove(); }catch(_){} } });
   }

@@ -5,72 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>JobZone — Owner Dashboard (internal)</title>
-<style>
-:root{--bg:#f5f4f0;--card:#fff;--line:#d8dee4;--txt:#171c20;--mut:#6f6b64;--acc:#17546f;--acc2:#5d94b8;--ok:#0e8a63;--warn:#a16207;--err:#dc2626}
-*{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--txt);font:15px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:12px 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.top h1{font-size:18px;font-weight:800}
-.top h1 b{background:var(--acc);-webkit-background-clip:text;background-clip:text;color:transparent}
-.badge{font-size:11px;font-weight:700;border-radius:99px;padding:3px 10px;white-space:nowrap}
-.badge.demo{background:rgba(217,119,6,.12);color:var(--warn);border:1px solid rgba(217,119,6,.35)}
-.sp{flex:1}
-.wrap{max-width:1120px;margin:0 auto;padding:18px 14px 60px}
-section{margin-bottom:26px}
-h2{font-size:16px;font-weight:800;margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.kpi .l{font-size:11.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.4px}
-.kpi .v{font-size:22px;font-weight:800;margin-top:2px}
-.kpi .s{font-size:11.5px;color:var(--mut);margin-top:2px}
-.kpi.good .v{color:var(--ok)}.kpi.warn .v{color:var(--warn)}
-.grid2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
-.slots{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.slot{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card)}
-.slot.sold{border-color:rgba(13,158,110,.45)}
-.slot.soon{border-color:rgba(217,119,6,.5);box-shadow:0 0 0 1px rgba(217,119,6,.15)}
-.slot .st{font-size:10.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
-.slot.sold .st{color:var(--ok)}.slot.open .st{color:var(--mut)}.slot.soon .st{color:var(--warn)}
-.slot .ad{font-weight:700;font-size:15px;margin:4px 0 1px}
-.slot .meta{font-size:12px;color:var(--mut)}
-.slot .days{font-size:12px;font-weight:700;margin-top:6px}
-.slot .days.urgent{color:var(--warn)}
-table{width:100%;border-collapse:collapse;font-size:13px}
-th{color:var(--mut);text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid var(--line);padding:6px 8px}
-td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
-tr:hover td{background:rgba(224,53,110,.03)}
-.tag{display:inline-block;font-size:11px;font-weight:700;border-radius:99px;padding:2px 9px}
-.tag.paid{background:rgba(13,158,110,.12);color:var(--ok)}
-.tag.pending{background:rgba(217,119,6,.12);color:var(--warn)}
-.tag.refunded{background:rgba(220,38,38,.1);color:var(--err)}
-.tag.open{background:rgba(107,114,128,.12);color:var(--mut)}
-button,select,input,textarea{font:inherit}
-.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 14px;cursor:pointer;font-weight:600}
-.btn:hover{border-color:var(--acc)}
-.btn.primary{background:var(--acc);color:#fff;border:0}
-.btn.danger{color:var(--err);border-color:rgba(220,38,38,.4)}
-.frow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.frow select,.frow input{border:1px solid var(--line);border-radius:10px;padding:7px 10px;background:#fff}
-.formgrid{display:grid;gap:8px;grid-template-columns:1fr 1fr}
-.formgrid input,.formgrid select,.formgrid textarea{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fff;width:100%}
-.formgrid .wide{grid-column:1/-1}
-.mut{color:var(--mut)}.small{font-size:12.5px}
-.bar{display:flex;align-items:center;gap:8px;margin:4px 0}
-.bar .bl{width:110px;font-size:12.5px;flex-shrink:0;text-align:right}
-.bar .bt{flex:1;background:rgba(224,53,110,.12);border-radius:6px;height:14px;overflow:hidden}
-.bar .bf{height:100%;background:var(--acc);border-radius:6px}
-.bar .bn{font-size:11.5px;color:var(--mut);width:26px}
-.evt{display:flex;gap:8px;font-size:12.5px;padding:5px 0;border-bottom:1px solid var(--line)}
-.evt .et{font-weight:700;white-space:nowrap}
-.evt .ed{color:var(--mut);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.evt .ee{color:var(--mut);white-space:nowrap}
-.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#171c20;color:#fff;padding:10px 18px;border-radius:12px;font-size:13px;opacity:0;transition:opacity .25s;z-index:9}
-.toast.on{opacity:1}
-.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:30px;line-height:1.8}
-.foot a{color:var(--mut)}
-@media(max-width:640px){.formgrid{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="/css/dashboard.css">
+<link rel="stylesheet" href="/css/util.css">
 </head>
 <body>
 <div class="top">
@@ -110,7 +46,7 @@ button,select,input,textarea{font:inherit}
       <textarea id="sNote" class="wide" rows="2" placeholder="note (optional)"></textarea>
       <button class="btn primary" type="submit">＋ Record sale</button>
     </form>
-    <p class="small mut" style="margin-top:8px">Saved to this browser (localStorage overlay) until committed to <code>data/ledger.json</code>. Use <b>Export merged JSON</b> and send it to your agent to commit.</p>
+    <p class="small mut mt-8">>Saved to this browser (localStorage overlay) until committed to <code>data/ledger.json</code>. Use <b>Export merged JSON</b> and send it to your agent to commit.</p>
   </div>
 </section>
 </div>
@@ -119,35 +55,35 @@ button,select,input,textarea{font:inherit}
   <h2>💳 Payments <span class="badge demo">STRIPE · TEST MODE</span></h2>
   <div class="grid2">
     <div class="card">
-      <p class="small" style="margin:0 0 8px"><b>Processor: Stripe</b> — selected 18 Dec 2026. Test mode works <b>without a company</b>; go-live later needs only a <b>Kleingewerbe</b> (DE sole proprietorship) + Stripe verification. Methods: cards · SEPA · Klarna. EU cards ~1.9% + €0.25.</p>
+      <p class="small m-0-0-8">><b>Processor: Stripe</b> — selected 18 Dec 2026. Test mode works <b>without a company</b>; go-live later needs only a <b>Kleingewerbe</b> (DE sole proprietorship) + Stripe verification. Methods: cards · SEPA · Klarna. EU cards ~1.9% + €0.25.</p>
       <table>
-        <tr><th>Product</th><th>Price</th><th style="min-width:280px">Test payment link</th></tr>
-        <tr><td>Featured slot · week</td><td style="font-weight:700">€29</td><td><div class="frow"><input id="plWeek" placeholder="https://buy.stripe.com/test_…" style="flex:1"><button class="btn" id="plSaveW" type="button">Save</button></div></td></tr>
-        <tr><td>Featured slot · 4-week block</td><td style="font-weight:700">€116</td><td><div class="frow"><input id="plBlock" placeholder="https://buy.stripe.com/test_…" style="flex:1"><button class="btn" id="plSaveB" type="button">Save</button></div></td></tr>
+        <tr><th>Product</th><th>Price</th><th class="mw-280">>Test payment link</th></tr>
+        <tr><td>Featured slot · week</td><td class="fw-700">>€29</td><td><div class="frow"><input id="plWeek" placeholder="https://buy.stripe.com/test_…" class="flex-1">><button class="btn" id="plSaveW" type="button">Save</button></div></td></tr>
+        <tr><td>Featured slot · 4-week block</td><td class="fw-700">>€116</td><td><div class="frow"><input id="plBlock" placeholder="https://buy.stripe.com/test_…" class="flex-1">><button class="btn" id="plSaveB" type="button">Save</button></div></td></tr>
       </table>
-      <div class="frow" style="margin-top:10px">
+      <div class="frow mt-10">>
         <a class="btn" href="https://dashboard.stripe.com/test/payment_links" target="_blank" rel="noopener">↗ Stripe test dashboard</a>
         <a class="btn" href="https://docs.stripe.com/payment-links" target="_blank" rel="noopener">Payment Links docs</a>
       </div>
-      <p class="small mut" style="margin:8px 0 0">Links are stored in this browser (like the sales overlay). Once saved, they get wired into the site (Book-slot buttons) — no backend needed.</p>
+      <p class="small mut m-8-0-0">>Links are stored in this browser (like the sales overlay). Once saved, they get wired into the site (Book-slot buttons) — no backend needed.</p>
     </div>
     <div class="card">
-      <p class="small" style="margin:0 0 6px"><b>Decision record</b></p>
-      <ul class="small mut" style="margin:0;padding-left:18px;line-height:1.8">
+      <p class="small m-0-0-6">><b>Decision record</b></p>
+      <ul class="small mut m-0-pl-18-lh-1.8">>
         <li><b>Stripe</b> — primary: test w/o company · Payment Links = zero backend · DE go-live = Kleingewerbe</li>
         <li><b>Paddle</b> — plan B (merchant of record, individuals OK, ~5% + $0.50)</li>
         <li><b>PayPal</b> — supplement later (Business account for commercial receipts)</li>
         <li><s>Mollie</s> — excluded: registered businesses only</li>
         <li><s>Lemon Squeezy</s> — excluded: shutting down (payments end 31 Mar 2027)</li>
       </ul>
-      <p class="small mut" style="margin:8px 0 0">Full research: <code>60_Brain/payments-research-2026-12.md</code></p>
+      <p class="small mut m-8-0-0">>Full research: <code>60_Brain/payments-research-2026-12.md</code></p>
     </div>
   </div>
 </section>
 
 <section>
   <h2>🧾 Transactions <span class="small mut" id="txCount"></span></h2>
-  <div class="frow" style="margin-bottom:10px">
+  <div class="frow mb-10">>
     <select id="fStatus"><option value="">all statuses</option><option>paid</option><option>invoice-pending</option><option>refunded</option></select>
     <input id="fAdv" placeholder="filter advertiser…">
     <select id="fMonth"><option value="">all months</option></select>
@@ -156,8 +92,8 @@ button,select,input,textarea{font:inherit}
     <button class="btn" id="expBtn">⬇ Export merged JSON</button>
     <button class="btn danger" id="clearOv">Clear overlay</button>
   </div>
-  <div class="card" style="overflow-x:auto"><table id="txTable"></table></div>
-  <p class="small" id="txTotals" style="margin-top:8px;font-weight:700"></p>
+  <div class="card ov-auto">><table id="txTable"></table></div>
+  <p class="small mt-8-fw-700" id="txTotals">></p>
 </section>
 
 <div class="grid2">
@@ -167,8 +103,8 @@ button,select,input,textarea{font:inherit}
 </section>
 <section>
   <h2>📡 Local activity <span class="small mut" id="evtCount"></span></h2>
-  <div class="card" id="events" style="max-height:340px;overflow:auto"></div>
-  <p class="small mut" style="margin-top:8px">Events from the live site in <b>this browser only</b> (no backend in sandbox). Real visitor analytics come with the production build.</p>
+  <div class="card ma-340-ov-auto" id="events">></div>
+  <p class="small mut mt-8">>Events from the live site in <b>this browser only</b> (no backend in sandbox). Real visitor analytics come with the production build.</p>
 </section>
 </div>
 
