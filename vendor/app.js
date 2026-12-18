@@ -449,7 +449,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     'jobs.apply':'Apply','jobs.applied':'✓ Applied','jobs.details':'Details','jobs.save':'Add to favorites','jobs.unsave':'Remove from favorites',
     'jobs.empty':'No jobs match your filters. Widen the search — or post the job yourself.',
     'jobs.note':'Sandbox build: synthetic listings, applications and employer replies stay in this browser. Nothing is uploaded.',
-    'jobs.featured':'FEATURED','jobs.showingOf':'Showing','jobs.pageNav':'Job pages','jobs.prev':'Previous page','jobs.next':'Next page','jobs.page':'Page',
+    'jobs.featured':'FEATURED','jobs.showingOf':'Showing','jobs.catAll':'All categories','jobs.pageNav':'Job pages','jobs.prev':'Previous page','jobs.next':'Next page','jobs.page':'Page',
     'jobs.negotiable':'Negotiable','jobs.salAny':'Any salary','jobs.salRange':'With salary range','jobs.salNegOnly':'Negotiable only',
     'sh.appShare':'📤 Share JobZone','sh.copied':'✓ Link copied — thanks for sharing!','sh.congrats':'Congrats!','sh.featDay':'You earned +1 day FEATURED','sh.rewShare':'You shared JobZone. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.rewInstall':'You installed the JobZone app. Your next posted job gets top-of-feed placement with the FEATURED badge — free for 24 hours.','sh.daysLeft':'Featured days left: ','sh.nice':'Nice!','sh.useCredit':'🎉 Use my free FEATURED day — top of feed for 24 h','sh.applied':'⭐ FEATURED applied — top of the feed for 24 h','jobs.new':'New','jobs.newTip':'New — posted within the last 72 hours',
     'ads.slot':'Featured slot','ads.slotSub':'Top of the feed, badge, city targeting. From €29/week (demo pricing).',
