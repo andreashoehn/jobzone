@@ -730,7 +730,6 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     mk($('#jobCat'), CATS, t('jobs.catAll')==='jobs.catAll'?'All categories':t('jobs.catAll'));
     mk($('#jobType'), TYPES, 'Any type');
     mk($('#jobRemote'), ['Remote/hybrid','Remote'], 'Any location');
-    const salSel = $('#jobSal'); if(salSel) salSel.innerHTML = '<option value="">Any salary</option><option value="range">With salary range</option><option value="neg">Negotiable only</option>';
     mk($('#jobCity'), cities, 'Any city');
     mk($('#jobSort'), [['new','Newest first'],['sal','Highest salary'],['km','Closest first']], 'Sort by');
     $('#jobSort').innerHTML = '<option value="new">Newest first</option><option value="sal">Highest salary</option><option value="km">Closest first</option>';
