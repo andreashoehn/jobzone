@@ -28,3 +28,6 @@
   Cache-Control: public, max-age=86400
 /favicon.ico
   Cache-Control: public, max-age=86400
+
+/csptest/*
+  Content-Security-Policy: default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'
