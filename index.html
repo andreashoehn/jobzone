@@ -1147,21 +1147,24 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <style>
 /* --- map markers & overlays (TheBlowers-style, upgraded) --- */
 .mapWrap{position:relative}
-.mapSearchBar{position:absolute;top:12px;left:12px;right:12px;z-index:1000;display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.97);border-radius:12px;padding:6px 10px;box-shadow:0 4px 16px rgba(0,0,0,.28)}
-.mapSearchBar .icon{font-size:15px;opacity:.55}
-.mapSearchBar input{flex:1;border:none;outline:none;background:transparent;color:#17181d;font-size:14px;min-width:0}
-.mapSearchBar button{border:none;background:#f1f2f4;width:32px;height:30px;border-radius:8px;cursor:pointer;font-size:15px;color:#444}
-.mapSearchBar button:hover{background:#e4e5e9}
-.mapSearchBar .scopeSeg button{width:auto;height:auto;padding:5px 10px;border-radius:8px;font-size:12px;background:transparent;color:var(--mut)}
-.mapSearchBar .scopeSeg button.on{background:#fff;color:var(--acc);box-shadow:0 1px 3px rgba(0,0,0,.12)}
-.mapFilterPanel{position:absolute;top:58px;left:12px;z-index:1000;width:250px;background:rgba(255,255,255,.97);border-radius:12px;padding:12px 14px;box-shadow:0 6px 20px rgba(0,0,0,.3);color:#17181d}
+.mapSearchBar{position:absolute;top:10px;left:10px;right:auto;z-index:1000;display:flex;align-items:center;gap:4px;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(0,0,0,.05);border-radius:10px;padding:3px 5px;box-shadow:0 2px 10px rgba(0,0,0,.16);max-width:min(380px,calc(100% - 20px))}
+.mapSearchBar .icon{font-size:12px;opacity:.45;margin-left:2px}
+.mapSearchBar input{flex:1;border:none;outline:none;background:transparent;color:#17181d;font-size:12.5px;min-width:0;width:100%;padding:3px 2px}
+.mapSearchBar input::placeholder{color:#9aa0aa}
+.mapSearchBar button{border:none;background:transparent;width:24px;height:24px;border-radius:6px;cursor:pointer;font-size:12px;color:#666;display:flex;align-items:center;justify-content:center}
+.mapSearchBar button:hover{background:#eef0f3}
+.mapSearchBar .scopeSeg{background:#eef2f7;border-radius:7px;padding:2px;gap:1px}
+.mapSearchBar .scopeSeg button{width:auto;height:auto;padding:2px 6px;border-radius:5px;font-size:10.5px;font-weight:600;background:transparent;color:var(--mut)}
+.mapSearchBar .scopeSeg button.on{background:#fff;color:var(--acc);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.mapFilterPanel{position:absolute;top:46px;left:10px;z-index:1000;width:240px;background:rgba(255,255,255,.97);border-radius:12px;padding:12px 14px;box-shadow:0 6px 20px rgba(0,0,0,.22);color:#17181d}
 .mapFilterPanel input{background:#fff;color:#17181d;border:1px solid #ccd;border-radius:6px;padding:5px 7px;width:100%;font-size:13px}
 .mapFilterPanel .chip{background:#eef0f4;color:#333;border:1px solid #d8dae2;cursor:pointer;border-radius:999px;padding:4px 10px;font-size:12px;display:inline-block;margin:2px 3px 0 0}
 .mapFilterPanel .chip.sel{background:#ff2d6f;color:#fff;border-color:#ff2d6f}
-.mapLocateBtn{position:absolute;right:14px;bottom:14px;z-index:1000;width:44px;height:44px;border-radius:50%;border:none;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.32);cursor:pointer;font-size:19px}
-.mapLocateBtn:hover{background:#f4f5f7}
-.mapTileBox{position:absolute;right:12px;top:62px;z-index:1000;background:rgba(255,255,255,.95);border-radius:10px;padding:5px 9px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
-.mapTileBox select{border:none;background:transparent;font-size:12px;color:#333;max-width:190px;outline:none}
+.mapLocateBtn{position:absolute;right:12px;bottom:12px;z-index:1000;width:34px;height:34px;border-radius:50%;border:none;background:rgba(255,255,255,.95);box-shadow:0 2px 8px rgba(0,0,0,.22);cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center}
+.mapLocateBtn:hover{background:#fff}
+.mapTileBox{position:absolute;right:10px;top:10px;z-index:1000;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(0,0,0,.05);border-radius:8px;padding:2px 6px;box-shadow:0 2px 8px rgba(0,0,0,.14)}
+.mapTileBox select{border:none;background:transparent;font-size:10.5px;color:#555;max-width:130px;outline:none;padding:2px 0;cursor:pointer}
+@media(max-width:620px){.mapSearchBar{right:10px;max-width:none}.mapTileBox{top:auto;bottom:52px;right:10px}.mapTileBox select{max-width:110px}}
 #posBubble{position:absolute;z-index:1001;transform:translate(-50%,-100%);background:#fff;color:#222;padding:9px 14px;border-radius:11px;font-size:12.5px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.3);white-space:nowrap;display:none;pointer-events:none}
 #posBubble::after{content:'';position:absolute;left:50%;top:100%;transform:translateX(-50%);border:7px solid transparent;border-top-color:#fff}
 .su-marker{background:transparent;border:none}
