@@ -517,6 +517,11 @@ def scrape_jobmensa(max_fetches=60, deadline=None, city=PILOT_CITY):
 # the cap (e.g. after activating a paid plan in the Adzuna dashboard).
 # 2026-12-18: country rotation — each call hits the next country (de→at→fr→gb→us→…);
 # queries rotate per language; DE uses the BA city rotation for `where`.
+# 2026-12-19 (Andreas): (1) JobZone targets ALL of Europe incl. UK; (2) stay on the
+# FREE tier until income is generated. The free plan only covers "Job search (UK)",
+# so UK_ONLY restricts Adzuna to gb calls — every free call hits a working endpoint.
+# Set ADZUNA_UK_ONLY = False again if/when a paid plan is activated.
+ADZUNA_UK_ONLY = True
 ADZUNA_SOFT_CAP = 20  # MONTHLY soft cap (test plan: 25/day AND 25/month; 5 kept for manual)
 ADZUNA_DE_QUERIES = ['pflegerin pflege', 'handwerk', 'lager logistik', 'kueche gastronomie',
                    'it software entwicklung', 'vertrieb sales', 'buero verwaltung',
@@ -570,8 +575,9 @@ def scrape_adzuna(deadline=None):
     if int(a.get('used', 0)) >= int(a.get('cap', ADZUNA_SOFT_CAP)):
         return [], 'monthly budget exhausted (%d/%d calls; Adzuna test plan = 25/day AND 25/month — Andreas must raise the cap or activate a paid plan)' % (a.get('used', 0), a.get('cap', ADZUNA_SOFT_CAP))
     n = int(a.get('used', 0))
-    cc, queries, cur, langs = ADZUNA_COUNTRIES[n % len(ADZUNA_COUNTRIES)]
-    what = queries[(n // len(ADZUNA_COUNTRIES)) % len(queries)]
+    countries = [c for c in ADZUNA_COUNTRIES if c[0] == 'gb'] if ADZUNA_UK_ONLY else ADZUNA_COUNTRIES
+    cc, queries, cur, langs = countries[n % len(countries)]
+    what = queries[(n // len(countries)) % len(queries)]
     # bump counter BEFORE the request — never risk an overspend
     a['used'] = int(a.get('used', 0)) + 1
     a.setdefault('calls', []).append({'at': now_iso(), 'what': what, 'cc': cc})
