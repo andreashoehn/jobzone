@@ -20,19 +20,30 @@ const withCache = (h) => {
   return h;
 };
 
-// C1: strict tile allowlist — path must be exactly z/x/y.(png|jpg|jpeg) with
-// in-range coordinates. Anything else 404s instead of being proxied (the old
+// C1: strict tile allowlist — path must be [style/]z/x/y.(png|jpg|jpeg) with
+// in-range coordinates, and the style (if present) must be one of the known
+// CARTO raster styles. Anything else 404s instead of being proxied (the old
 // code forwarded arbitrary suffixes to CARTO with the key attached).
-const TILE_RE = /^(\d{1,2})\/(\d{1,7})\/(\d{1,7})\.(png|jpe?g)$/i;
+// The frontend requests CARTO styles with a path prefix
+// (/tiles/rastertiles/voyager/z/x/y.png, /tiles/light_all/...) — those must
+// pass or every CARTO tile 404s and the map renders bare.
+const STYLES = new Set([
+  'rastertiles/voyager', 'rastertiles/voyager_nolabels', 'rastertiles/voyager_only_labels',
+  'rastertiles/light_all', 'rastertiles/dark_all', 'rastertiles/positron',
+  'light_all', 'light_all_nolabels', 'dark_all', 'dark_all_nolabels',
+]);
+const TILE_RE = /^(?:([a-z0-9_]+(?:\/[a-z0-9_]+)?)\/)?(\d{1,2})\/(\d{1,7})\/(\d{1,7})\.(png|jpe?g)$/i;
 const MAX_Z = 19;
 function parseTile(p) {
   const m = p.match(TILE_RE);
   if (!m) return null;
-  const z = +m[1], x = +m[2], y = +m[3];
+  const style = (m[1] || '').toLowerCase();
+  if (style && !STYLES.has(style)) return null;
+  const z = +m[2], x = +m[3], y = +m[4];
   if (z > MAX_Z) return null;
   const n = 2 ** z;
   if (x >= n || y >= n) return null;
-  return { z, x, y, ext: /png/i.test(m[4]) ? 'png' : 'jpg' };
+  return { style, z, x, y, ext: /png/i.test(m[5]) ? 'png' : 'jpg' };
 }
 
 const notFound = () => new Response('not a tile', { status: 404, headers: withCache(new Headers({ 'content-type': 'text/plain; charset=utf-8' })) });
@@ -66,7 +77,11 @@ export async function onRequest(context) {
     return notFound();
   }
 
-  const url = CARTO_BASE + t.z + '/' + t.x + '/' + t.y + '.' + t.ext + '?key=' + encodeURIComponent(key);
+  // CARTO raster tiles live under the style prefix in the path; the frontend
+  // already sends it (/tiles/rastertiles/voyager/...). Bare z/x/y maps to
+  // light_all, the classic keyless-era path.
+  const style = t.style || 'light_all';
+  const url = CARTO_BASE + style + '/' + t.z + '/' + t.x + '/' + t.y + '.' + t.ext + '?key=' + encodeURIComponent(key);
   // The CARTO key is referer-restricted to jobzone.pages.dev; server-side
   // fetches carry no referer by default, so send ours explicitly.
   const resp = await fetch(url, { headers: { 'User-Agent': UA, 'Referer': 'https://jobzone.pages.dev/' } });
