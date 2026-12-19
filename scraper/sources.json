@@ -230,7 +230,7 @@
    "name": "Germany",
    "pop_m": 83.6,
    "quota_target": 1612,
-   "progress": 2422,
+   "progress": 2610,
    "sources": [
     {
      "name": "cleanjobdata",
@@ -2267,7 +2267,7 @@
    "name": "Norway",
    "pop_m": 5.5,
    "quota_target": 106,
-   "progress": 66,
+   "progress": 115,
    "sources": [
     {
      "name": "nav.no",
