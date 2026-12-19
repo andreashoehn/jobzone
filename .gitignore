@@ -1,4 +1,5 @@
 scraper/keys.json
+scraper/cf.json
 scraper/state.json.tmp
 scraper/sources.json.tmp
 data/scraped.json.tmp
