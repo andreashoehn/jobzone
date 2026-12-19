@@ -53,7 +53,7 @@ def _rotate(key, options):
     return opt
 
 MAX_FEED = 3000
-KEEP_DAYS = 30
+KEEP_DAYS = 10
 MAX_AGE_DAYS = 180
 HOST_DELAY = 1.0
 CRAWL_DELAY = {}
