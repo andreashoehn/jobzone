@@ -1,13 +1,13 @@
 {
  "sources": {
   "DE|jobs.de": {
-   "passes": 22,
-   "jobsNew": 373,
-   "jobsTotal": 387,
+   "passes": 23,
+   "jobsNew": 433,
+   "jobsTotal": 447,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T11:01:22+00:00"
+   "lastRun": "2026-12-19T11:16:09+00:00"
   },
   "DE|interamt.de": {
    "passes": 1,
@@ -20,22 +20,22 @@
    "backoffH": 1
   },
   "DE|jobmensa.de": {
-   "passes": 22,
+   "passes": 23,
    "jobsNew": 60,
-   "jobsTotal": 649,
+   "jobsTotal": 708,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T11:01:22+00:00"
+   "lastRun": "2026-12-19T11:17:09+00:00"
   },
   "DE|arbeitsagentur.de": {
-   "passes": 21,
-   "jobsNew": 1538,
-   "jobsTotal": 2729,
+   "passes": 22,
+   "jobsNew": 1788,
+   "jobsTotal": 2983,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T11:00:06+00:00"
+   "lastRun": "2026-12-19T11:06:08+00:00"
   },
   "DE|stepstone.de": {
    "passes": 3,
@@ -73,7 +73,7 @@
    "failStreak": 1,
    "backoffUntil": 1797593472.250876,
    "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-19T11:01:22+00:00",
+   "lastRun": "2026-12-19T11:17:09+00:00",
    "backoffH": 1
   },
   "DE|jooble": {
@@ -88,41 +88,41 @@
   },
   "NO|finn.no": {
    "passes": 0,
-   "jobsNew": 0,
-   "jobsTotal": 0,
+   "jobsNew": 66,
+   "jobsTotal": 66,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T11:01:24+00:00"
+   "lastRun": "2026-12-19T11:19:53+00:00"
   },
   "AT|karriere.at": {
    "passes": 0,
-   "jobsNew": 0,
-   "jobsTotal": 0,
+   "jobsNew": 60,
+   "jobsTotal": 60,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T11:01:26+00:00",
-   "lastId": 0
+   "lastRun": "2026-12-19T11:21:55+00:00",
+   "lastId": 10042572
   }
  },
  "patterns": {
   "ba": {
-   "maxErgebnisse": 2094,
+   "maxErgebnisse": 2198,
    "pageSize": 25
   },
   "jobs.de": {
    "sitemapPages": 1,
    "pages": 34,
    "page": 33,
-   "offset": 1080
+   "offset": 1320
   },
   "jobmensa.de": {
    "sitemapUrls": 1441
   }
  },
- "runs": 30,
- "lastRun": "2026-12-19T11:01:26+00:00",
+ "runs": 31,
+ "lastRun": "2026-12-19T11:21:55+00:00",
  "adzuna": {
   "used": 10,
   "cap": 20,
@@ -138,7 +138,7 @@
  },
  "rotations": {
   "ba": {
-   "i": 16
+   "i": 17
   },
   "adz_de": {
    "i": 2

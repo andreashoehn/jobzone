@@ -422,3 +422,31 @@ Sources: `sources.json` · State: `state.json` · Feed: `../data/scraped.json`
 - Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
 - Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
 - DE quota reached — move pilot to next country (AT or NL) or tune filters.
+
+## Pass 31 — 2026-12-19T11:21:55+00:00
+
+| step | detail | result |
+|---|---|---|
+| validate | jobs.de (DE) | ok |
+| validate | jobmensa.de (DE) | ok |
+| validate | arbeitsagentur.de (DE) | ok |
+| scrape BA | Wuppertal, 12 pages, 254 kept | ok |
+| scrape jobs.de | 60 kept | ok |
+| scrape jobmensa.de | 59 kept | ok |
+| scrape adzuna | 0 kept | keys-missing |
+| scrape finn.no | 66 kept | ok: 100 ads fetched, 0 known skipped, 2000 entries in feed |
+| scrape karriere.at | 60 kept | ok: 60 new ids of 12694 in sitemap |
+| merge | +436 new, 63 updated | 2721 in feed |
+
+**Feed:** 2721 jobs live · by country: {"AT": 60, "NO": 66, "DE": 2380, "de": 69, "it": 49, "nl": 47, "us": 50}
+
+**Warnings:**
+- Adzuna key missing → scraper/keys.json
+- D1 write-through failed: D1 credentials missing: set CF_API_TOKEN / CF_ACCOUNT_ID / D1_DATABASE_ID or create scraper/cf.json {api_token, account_id, database_id}
+- D1 verify failed: D1 credentials missing: set CF_API_TOKEN / CF_ACCOUNT_ID / D1_DATABASE_ID or create scraper/cf.json {api_token, account_id, database_id}
+
+**Next steps:**
+- Adzuna key: register free at https://developer.adzuna.com → put id+key in scraper/keys.json (gitignored).
+- Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
+- Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
+- DE quota reached — move pilot to next country (AT or NL) or tune filters.

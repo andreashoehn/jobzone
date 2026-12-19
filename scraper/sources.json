@@ -230,7 +230,7 @@
    "name": "Germany",
    "pop_m": 83.6,
    "quota_target": 1612,
-   "progress": 2070,
+   "progress": 2380,
    "sources": [
     {
      "name": "jobs.de",
@@ -1755,7 +1755,7 @@
    "name": "Austria",
    "pop_m": 9.2,
    "quota_target": 177,
-   "progress": 0,
+   "progress": 60,
    "sources": [
     {
      "name": "karriere.at",
@@ -2252,7 +2252,7 @@
    "name": "Norway",
    "pop_m": 5.5,
    "quota_target": 106,
-   "progress": 0,
+   "progress": 66,
    "sources": [
     {
      "name": "nav.no",
