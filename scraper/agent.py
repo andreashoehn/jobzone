@@ -660,11 +660,40 @@ def scrape_adzuna(deadline=None):
                              cat_text=str(r.get('title') or '') + ' ' + desc[:300], langs=langs))
     return [x for x in jobs if x], 'ok (%d calls used, %s: %s)' % (a['used'], cc, what)
 
+# ---------- Jooble API (key-based, regional country domains) ----------
+# Andreas 2026-12-19: key registered on the ES site. Live-verified same day:
+#  - keys are per country domain: the es key works ONLY at https://es.jooble.org/api/<key>
+#    (main jooble.org/api/<key> returns 403)
+#  - it accepts any location, but index depth varies hugely: Madrid ~30k totalCount,
+#    Berlin ~267, Dubai 0 → with this key rotate ES cities; deeper DE/FR/IT/… coverage
+#    needs keys registered on those country domains (de.jooble.org, fr.jooble.org, …)
+#  - budget: Andreas reports 100 calls/day; Jooble help center says 500 LIFETIME per key.
+#    Enforce both conservatively (env-tunable): 24/day (= one per CI pass) + 450 lifetime.
+#  - ResultOnPage=100 verified → ~100 jobs per single call.
+JOOBLE_MAX_PER_DAY = int(os.environ.get('JOOBLE_MAX_PER_DAY', '24'))
+JOOBLE_MAX_LIFETIME = int(os.environ.get('JOOBLE_MAX_LIFETIME', '450'))
+# ES cities by population — one per pass via _rotate
+ES_CITIES = ['Madrid', 'Barcelona', 'Valencia', 'Sevilla', 'Zaragoza', 'Málaga',
+             'Murcia', 'Palma', 'Las Palmas de Gran Canaria', 'Bilbao', 'Alicante', 'Córdoba']
+
 def scrape_jooble(deadline=None):
     k = keys.get('jooble') or {}
     if not k.get('key'): return [], 'keys-missing'
-    data, st = http_post('https://jooble.org/api/' + str(k['key']),
-                         json.dumps({'keywords': '', 'location': PILOT_CITY}).encode())
+    site = str(k.get('site') or 'es')
+    base = ('https://%s.jooble.org/api/' % site) if site else 'https://jooble.org/api/'
+    # Budget guard: daily + lifetime counters in state.json['jooble']
+    ju = state.setdefault('jooble', {'day': None, 'calls_today': 0, 'lifetime': 0})
+    today = now_iso()[:10]
+    if ju.get('day') != today:
+        ju['day'] = today; ju['calls_today'] = 0
+    if ju['calls_today'] >= JOOBLE_MAX_PER_DAY or ju['lifetime'] >= JOOBLE_MAX_LIFETIME:
+        return [], 'budget-exhausted (day %d/%d, lifetime %d/%d)' % (
+            ju['calls_today'], JOOBLE_MAX_PER_DAY, ju['lifetime'], JOOBLE_MAX_LIFETIME)
+    city = _rotate('jooble_city', ES_CITIES)
+    data, st = http_post(base + str(k['key']),
+                         json.dumps({'keywords': '', 'location': city, 'page': 1,
+                                     'ResultOnPage': 100}).encode())
+    ju['calls_today'] += 1; ju['lifetime'] += 1; save_state()
     if not data: return [], 'fetch failed: ' + str(st)
     try: j = json.loads(data)
     except Exception: return [], 'bad json'
@@ -672,15 +701,16 @@ def scrape_jooble(deadline=None):
     for r in (j.get('jobs') or []):
         loc = collapse(str(r.get('location') or ''))
         desc = strip_html(str(r.get('snippet') or r.get('description') or ''))
-        if len(desc) < 60: desc = (desc + ' Bewerbung über den Link in der Anzeige. Quelle: Jooble-Stellenbörse.').strip()
+        if len(desc) < 60:
+            desc = (desc + ' Consulta la oferta completa en el enlace de la fuente. Jooble.').strip()
         jobs.append(make_job(r.get('title') or r.get('position'), r.get('company') or r.get('employer'),
-                             loc, desc, r.get('link') or r.get('url'), 'jooble', 'DE',
+                             loc, desc, r.get('link') or r.get('url'), 'jooble', 'ES',
                              posted_iso=r.get('updated'),
                              sal=parse_salary_text(str(r.get('salary') or '')),
                              rtype=map_type_text(desc[:400]),
-                             remote='remote' if re.search(r'\b(remote|home office)', desc[:600], re.I) else 'onsite',
-                             cat_text=str(r.get('title') or '') + ' ' + desc[:300], langs=['de']))
-    return [x for x in jobs if x], 'ok'
+                             remote='remote' if re.search(r'\b(remote|teletrabajo|home office)', desc[:600], re.I) else 'onsite',
+                             cat_text=str(r.get('title') or '') + ' ' + desc[:300], langs=['es']))
+    return [x for x in jobs if x], 'ok: %s (ES), call %d lifetime' % (city, ju['lifetime'])
 
 # ---------- merge into data/scraped.json ----------
 def merge_feed(new_jobs, dry=False):
@@ -1185,10 +1215,12 @@ def do_pass(args):
     # "i have the jooble key" — Europe/Dubai rotation plan.)
     if enabled('jooble') or (keys.get('jooble') or {}).get('key'):
         js, r = scrape_jooble(deadline=dl)
-        st = sstate('DE', 'jooble'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
+        # jobs are tagged ES (es-key rotates Spanish cities) → record source state under ES
+        st = sstate('ES', 'jooble'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
         all_new += js
         stats.append(['scrape jooble', '%d kept' % len(js), r])
         if r == 'keys-missing': warnings.append('Jooble key missing → scraper/keys.json')
+        if r.startswith('budget'): warnings.append('Jooble budget: ' + r)
 
     if enabled('finn.no'):
         js, r = scrape_finnno(deadline=dl, max_fetches=(8 if smoke else None))
