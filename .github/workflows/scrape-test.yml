@@ -25,13 +25,16 @@ jobs:
         with:
           python-version: '3.11'
       - name: Run one pass
+        id: agent
+        continue-on-error: true  # agent exits 1 when the verify gate fires — handled below
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           D1_DATABASE_ID: ${{ secrets.D1_DATABASE_ID }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
-          JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
+          # JOOBLE_KEY removed 2026-12-19 (review O4): jooble source is dead (robots-blocked);
+          # re-add here + secret if it is ever revived.
           CLEANJOBDATA_API_KEY: ${{ secrets.CLEANJOBDATA_API_KEY }}
         run: |
           cd scraper
@@ -42,11 +45,31 @@ jobs:
           else
             python agent.py --pass --no-git
           fi
-      - name: Commit results
+      # Review P0-1 (2nd half): when the agent's verify gate fires (exit 1) NO data may
+      # deploy, but scraper ops state (adzuna quota, backoff, REPORT.md with the failure)
+      # must still persist — losing it resets quota tracking and can burn the monthly
+      # Adzuna budget. Job stays red on purpose.
+      - name: Save scraper state after failed verify gate
+        if: steps.agent.outcome == 'failure'
         run: |
           git config user.name "jobzone-bot"
           git config user.email "jobzone-bot@users.noreply.github.com"
-          git add -A
+          git add scraper/state.json scraper/sources.json scraper/REPORT.md
+          git diff --cached --quiet || git commit -m "chore: scraper state after failed verify gate (no data deploy)"
+          git pull --rebase --autostash origin main
+          git push
+          exit 1
+      # Review CI-race: explicit output paths only (never `git add -A`); autostash keeps
+      # the rebase safe if a manual push lands mid-run or stray files exist.
+      - name: Commit results
+        if: steps.agent.outcome == 'success'
+        run: |
+          git config user.name "jobzone-bot"
+          git config user.email "jobzone-bot@users.noreply.github.com"
+          paths="scraper/sources.json scraper/state.json scraper/REPORT.md data/scraped.json data/jobs.json index.html cities.html sitemap.xml llms-full.txt job city c"
+          existing=""
+          for p in $paths; do [ -e "$p" ] && existing="$existing $p"; done
+          if [ -n "$existing" ]; then git add $existing; fi
           git diff --cached --quiet || git commit -m "chore: scrape pass results"
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push
