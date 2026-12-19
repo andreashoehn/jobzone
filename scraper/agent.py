@@ -1200,9 +1200,11 @@ def do_pass(args):
     if per_cc.get('DE', 0) >= quota:
         next_steps.append('DE quota reached — move pilot to next country (AT or NL) or tune filters.')
 
-    # 5) report + commit
+    # 5) regenerate + verify + report + commit. Report runs AFTER verify so REPORT.md
+    #    carries generator/verify warnings (review P2-11); a failed verify exits 1 so
+    #    CI skips the data commit (review P0-1 — corrupt/empty feed must never deploy).
+    ok = True
     if not args.dry:
-        write_report(stats, warnings, next_steps, feed_total, per_cc)
         save_state(); save_registry()
         files = ['scraper/sources.json', 'scraper/state.json', 'scraper/REPORT.md', 'data/scraped.json']
         # regenerate static pages from the fresh data so the site never goes stale
@@ -1221,14 +1223,18 @@ def do_pass(args):
         except Exception as e:
             warnings.append('generator error: %r' % (e,))
         ok, problems = verify_feed(feed_total)
+        if not ok:
+            warnings.append('VERIFY FAILED — commit/push skipped: ' + '; '.join(problems[:4]))
+            log('VERIFY FAILED: ' + '; '.join(problems[:4]))
+        write_report(stats, warnings, next_steps, feed_total, per_cc)
         if ok:
             git_commit('data: agent pass %d — +%d new jobs (feed %d/%d, verified)' % (state['runs'], added, feed_total, MAX_FEED), files)
             state['lastVerified'] = now_iso()
-        else:
-            warnings.append('VERIFY FAILED — commit/push skipped: ' + '; '.join(problems[:4]))
-            log('VERIFY FAILED: ' + '; '.join(problems[:4]))
     log('pass %d done in %.0fs — feed %d jobs, +%d new' % (state['runs'], time.time() - t0, feed_total, added))
     for w in warnings: log('WARN: ' + w)
+    if not ok:
+        log('exit 1 — verify gate blocked this pass (no data commit)')
+        sys.exit(1)
 
 # ---------- entry ----------
 def main():
@@ -1250,7 +1256,7 @@ def main():
         log('loop mode: pass every %sh — Ctrl+C to stop' % args.loop)
         while True:
             try: do_pass(args)
-            except Exception as e:
+            except (Exception, SystemExit) as e:  # SystemExit = verify gate; keep loop alive
                 log('PASS FAILED: ' + repr(e))
                 import traceback; traceback.print_exc()
             time.sleep(max(60, args.loop * 3600))
