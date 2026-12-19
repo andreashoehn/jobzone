@@ -271,7 +271,11 @@ def make_job(title, company, city, desc, url, source, country, posted_iso=None,
     desc = collapse(desc)[:2000]; city = collapse(city)[:60]
     if not title or not company or not city or len(desc) < 60: return None  # quality gate
     if posted_iso and days_since(posted_iso) > MAX_AGE_DAYS: return None    # stale listing
-    jid = 'sc-' + hashlib.sha1((source + '|' + title + '|' + company + '|' + city).encode()).hexdigest()[:16]
+    # stable id: hash the immutable ad URL, not volatile title/company/city text
+    # (2026-12-19: id scheme change ends the drift that broke pass 34; fallback
+    # keeps old behaviour for the (nonexistent-per-feed-audit) url-less case)
+    idkey = url if url else (title + '|' + company + '|' + city)
+    jid = 'sc-' + hashlib.sha1((source + '|' + idkey).encode()).hexdigest()[:16]
     j = {'id': jid, 'title': title, 'company': company, 'city': city,
          'cat': map_cat(cat_text or title, desc), 'type': rtype, 'remote': remote,
          'salNeg': sal is None, 'posted': days_since(posted_iso), 'applies': 0,
@@ -954,9 +958,10 @@ def d1_reconcile(feed_jobs):
     from d1 import D1, load_creds
     t, acct, db_id = load_creds()
     db = D1(t, acct, db_id)
-    # gap detection keys on the BUSINESS key (source, url), not the surrogate id:
-    # feed ids hash title/company/city (volatile), so an id-keyed diff reports
-    # permanent false 'missing' rows whenever an id drifted (2026-12-19 pass 34)
+    # gap detection keys on the BUSINESS key (source, url), not the surrogate id.
+    # Ids are now stable (sha1 of source|ad-url since 2026-12-19), but the business
+    # key remains the robust choice: it also absorbs rows created before the
+    # scheme change until the one-time migrate_ids.py runs.
     mirror = {}
     off = 0
     while True:
