@@ -536,3 +536,31 @@ Sources: `sources.json` · State: `state.json` · Feed: `../data/scraped.json`
 - Adzuna budget: 10/20 calls used this MONTH (test plan: 5/min, 25/day, 25/month — overage is BILLABLE; Andreas raises the cap or activates a paid plan).
 - Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
 - DE quota reached — move pilot to next country (AT or NL) or tune filters.
+
+## Pass 35 — 2026-12-19T19:33:46+00:00
+
+| step | detail | result |
+|---|---|---|
+| validate | jobs.de (DE) | ok |
+| validate | jobmensa.de (DE) | ok |
+| validate | arbeitsagentur.de (DE) | ok |
+| scrape BA | Karlsruhe, 12 pages, 233 kept | ok |
+| scrape jobs.de | 59 kept | ok |
+| scrape jobmensa.de | 59 kept | ok |
+| scrape adzuna | 0 kept | adzuna throttled: last call 12.7h ago < 23h gap (keeps 25/month quota alive all month) |
+| scrape jooble | 100 kept | ok: Valencia (ES), call 6 lifetime |
+| scrape finn.no | 1 kept | ok: 46 ads fetched, 69 known skipped, 2000 entries in feed |
+| scrape karriere.at | 0 kept | ok: 0 new ids of 12694 in sitemap |
+| scrape cleanjobdata | 0 kept | ok (5 calls today, window 3h, 0 pages) |
+| merge | +375 new, 77 updated | 3833 in feed |
+| d1 | upserted 452 jobs | mirror |
+| d1-reconcile | 0 missing refilled (mirror 4016, feed 3833) | 183 stale rows in mirror, left in place |
+| verify | 40 checked: 1 ok / 0 dead-hits / 39 errors | 0 marked dead, 0 deleted |
+| static | generate_static.mjs | regenerated |
+
+**Feed:** 3833 jobs live · by country: {"NO": 145, "ES": 276, "DE": 3206, "AT": 60, "IT": 49, "NL": 47, "US": 50}
+
+**Next steps:**
+- Adzuna budget: 10/20 calls used this MONTH (test plan: 5/min, 25/day, 25/month — overage is BILLABLE; Andreas raises the cap or activates a paid plan).
+- Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
+- DE quota reached — move pilot to next country (AT or NL) or tune filters.
