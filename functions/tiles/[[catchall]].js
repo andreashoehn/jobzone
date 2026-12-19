@@ -103,7 +103,10 @@ export async function onRequest(context) {
     let body = '';
     try { body = (await resp.text()).slice(0, 200); } catch (e) {}
     const safe = body.replace(/[^A-Za-z0-9 ,.:;()_\/-]/g, ' ').trim();
-    osm.headers.set('X-Jobzone-Diag', ('key=set,carto=' + resp.status + ',body=' + safe).slice(0, 250));
+    // TEMP: key fingerprint (first 6 chars + length — not secret) to verify
+    // the CF secret matches the known-good env key; removed after diagnosis.
+    const fp = key.slice(0, 6) + ':' + key.length;
+    osm.headers.set('X-Jobzone-Diag', ('key=set,fp=' + fp + ',carto=' + resp.status + ',body=' + safe).slice(0, 250));
     return osm;
   }
 
