@@ -53,6 +53,8 @@ def ensure_schema(db):
 
 
 def check_url(url, timeout=TIMEOUT):
+    if not str(url or '').lower().startswith(('http://', 'https://')):
+        return 'error', 0, 'not an http(s) URL'   # e.g. javascript: — never fetch (review P0-2)
     req = urllib.request.Request(url, headers={
         'User-Agent': UA,
         'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
