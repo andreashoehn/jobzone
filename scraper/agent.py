@@ -645,7 +645,7 @@ def scrape_adzuna(deadline=None):
             if lo > 0 and hi > 0:
                 sal = (lo, hi, cur + ('/y' if str(r.get('salary_interval') or '').lower().startswith('year') else '/mo'))
         except Exception: pass
-        jobs.append(make_job(r.get('title'), company, loc, desc, r.get('redirect_url'), 'adzuna', cc,
+        jobs.append(make_job(r.get('title'), company, loc, desc, r.get('redirect_url'), 'adzuna', cc.upper(),  # uppercase ISO — feed convention (review P1-13)
                              posted_iso=r.get('created'), sal=sal,
                              rtype=map_type_text(desc[:400]),
                              remote='remote' if re.search(r'\b(remote|home office)', desc[:600], re.I) else 'onsite',
