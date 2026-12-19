@@ -1,0 +1,110 @@
+name: Ops health check
+# Daily watchdog: is the scraper pipeline actually landing jobs?
+# Timing: 07:42 UTC — after the hourly :13 scrape window closes (:58 worst case).
+on:
+  schedule:
+    - cron: '42 7 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  issues: write
+  actions: read
+  contents: read
+
+concurrency:
+  group: ops-health
+  cancel-in-progress: false
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scraper health watchdog
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          python3 - << 'PY'
+          import json, subprocess, datetime, os, sys
+          now = datetime.datetime.now(datetime.timezone.utc)
+          repo = os.environ['GH_REPO']
+          problems, facts = [], []
+
+          def gh(*args):
+              return subprocess.run(['gh'] + list(args), capture_output=True, text=True).stdout
+
+          def parse(s):
+              if not isinstance(s, str): return None
+              try: return datetime.datetime.fromisoformat(s.replace('Z', '+00:00'))
+              except Exception: return None
+
+          # 1) feed freshness — newest scrapedAt in data/scraped.json
+          try:
+              feed = json.load(open('data/scraped.json'))
+              jobs = feed.get('jobs', []) if isinstance(feed, dict) else feed
+              stamps = [parse(j.get('scrapedAt')) for j in jobs]
+              stamps = [s for s in stamps if s]
+              if stamps:
+                  age_h = (now - max(stamps)).total_seconds() / 3600
+                  facts.append('newest job scraped %.1f h ago (feed size %d)' % (age_h, len(jobs)))
+                  if age_h > 30:
+                      problems.append('Feed STALE: newest scrapedAt is %.0f h old (threshold 30 h).' % age_h)
+              else:
+                  problems.append('data/scraped.json has no parseable scrapedAt stamps.')
+          except Exception as e:
+              problems.append('Cannot read data/scraped.json: %s' % e)
+
+          # 2) scheduled-run liveness + failure streak (Scrape workflow only)
+          try:
+              runs = json.loads(gh('api', 'repos/%s/actions/runs?event=schedule&per_page=30' % repo) or '{}')
+              sruns = [r for r in runs.get('workflow_runs', []) if (r.get('name') or '') == 'Scrape']
+              if sruns:
+                  created = lambda r: datetime.datetime.fromisoformat(r['created_at'].replace('Z', '+00:00'))
+                  gap_h = (now - max(created(r) for r in sruns)).total_seconds() / 3600
+                  chrono = sorted(sruns, key=created)
+                  facts.append('last scheduled Scrape run %.1f h ago (%s/%s)' % (gap_h, chrono[-1]['status'], chrono[-1].get('conclusion')))
+                  if gap_h > 30:
+                      problems.append('NO scheduled Scrape run in %.0f h — cron disabled or repo inactive?' % gap_h)
+                  last3 = chrono[-3:]
+                  if len(last3) == 3 and all(r.get('conclusion') == 'failure' for r in last3):
+                      problems.append('Last 3 scheduled Scrape runs all FAILED — check Actions logs.')
+                  elif len(chrono) >= 2 and chrono[-2].get('conclusion') == 'failure':
+                      facts.append('note: the most recent scheduled run failed (not 3x yet).')
+              else:
+                  problems.append('No scheduled Scrape runs found — is the schedule enabled in scrape-test.yml?')
+          except Exception as e:
+              problems.append('Could not query Actions runs: %s' % e)
+
+          # 3) state.json lastRun (secondary signal)
+          try:
+              st = json.load(open('scraper/state.json'))
+              lr = parse(st.get('lastRun'))
+              if lr and (now - lr).total_seconds() / 3600 > 30:
+                  problems.append('state.json lastRun is %.0f h old.' % ((now - lr).total_seconds() / 3600))
+          except Exception:
+              pass
+
+          # issue management (label: ops)
+          gh('label', 'create', 'ops', '--repo', repo, '--color', 'd73a4a', '--description', 'Scraper ops alerts', '--force')
+          def open_issues():
+              try: return json.loads(gh('issue', 'list', '--repo', repo, '--label', 'ops', '--state', 'open', '--json', 'number') or '[]')
+              except Exception: return []
+          ts = now.strftime('%Y-%m-%d %H:%M')
+          if problems:
+              full = ('## Scraper health check FAILED (%s UTC)\n\n%s\n\n### Context\n%s\n\n[Run history](https://github.com/%s/actions/workflows/ops-health.yml)'
+                      % (ts, chr(10).join('- ' + p for p in problems), chr(10).join('- ' + f for f in facts), repo))
+              oi = open_issues()
+              if oi:
+                  gh('issue', 'comment', str(oi[0]['number']), '--repo', repo, '--body', full)
+              else:
+                  gh('issue', 'create', '--repo', repo, '--label', 'ops', '--title', 'Scraper ops — action needed (%s)' % now.strftime('%Y-%m-%d'), '--body', full)
+              print('UNHEALTHY: ' + ' | '.join(problems))
+              sys.exit(1)
+          else:
+              for i in open_issues():
+                  gh('issue', 'comment', str(i['number']), '--repo', repo, '--body', 'Health check passed (%s UTC) — auto-closing.' % ts)
+                  gh('issue', 'close', str(i['number']), '--repo', repo)
+              print('HEALTHY: ' + ' | '.join(facts))
+          PY

@@ -1,35 +1,40 @@
 # JobZone — Maintenance Runbook
 
-_Last audited: 2026-12-18 (Sloth). Repo: [github.com/andreashoehn/jobzone](https://github.com/andreashoehn/jobzone) · Live: [jobzone.pages.dev](https://jobzone.pages.dev)_
+_Last audited: 2026-12-19 (Sloth — GitHub-first ops). Repo: [github.com/andreashoehn/jobzone](https://github.com/andreashoehn/jobzone) · Live: [jobzone.pages.dev](https://jobzone.pages.dev)_
 
 ## 1. Architecture (30-second version)
 
 | Piece | Where | What it does |
 |---|---|---|
 | Scraper agent | `scraper/agent.py` | Pulls arbeitsagentur.de, adzuna, jobmensa → `data/scraped.json` → regenerates `data/jobs.json`, `job/*.html`, `city/`, `c/`, `sitemap.xml`, `llms-full.txt`. **Sanity gate:** commits/pushes only if `verify_feed()` passes (dup ids, required fields, stale/future dates, MAX_FEED 3000). |
-| Loop | `scraper/run_loop.sh` | `flock` single-instance, one `--pass` every 6 h, 60 s auto-restart, cron `@reboot`. Log: `scraper/loop.log`. |
+| **Scrape cron (PRIMARY)** | `.github/workflows/scrape-test.yml` | Hourly at `:13` UTC (offset from top-of-hour congestion; GitHub may delay up to ~1 h under load). Public repo → free, unmetered minutes. Runs `agent.py --pass --no-git`, then `jobzone-bot` commits state+feed. **All scraping runs here since 2026-12-19.** |
+| Local loop (RETIRED) | `scraper/run_loop.sh` | Stopped 2026-12-19 on Andreas's instruction — CI is the only runner; local crontab entry disabled. Kept as emergency fallback only. |
+| Ops watchdog | `.github/workflows/ops-health.yml` | Daily 07:42 UTC: feed freshness (>30 h), cron liveness, 3× failure streak → opens/updates/closes `ops` issues. |
+| Weekly report | `.github/workflows/ops-weekly.yml` | Mon 08:00 UTC: opens/refreshes "Weekly scraper ops report" issue = the agent's maintenance queue. |
 | Site | `index.html` + static pages | Cloudflare Pages, auto-deploys on every push to `main`. SPA logic in `vendor/nostr.js` (generic tab switcher, job cards, favorites). |
 | Manual trigger | `functions/api/run.js` + `.github/workflows/scrape-test.yml` | POST `/api/run` (needs `x-run-key`) → GitHub `workflow_dispatch` (smoke or full) → CI runs a pass and `jobzone-bot` commits results. |
 | Metrics dashboard | `dashboard/` + `data/*.json` | Live job counts per source; manual-run button. |
 
-## 2. Daily/regular operations
+## 2. Daily/regular operations (GitHub-first)
+
+**Everything is checked from the repo, not the local box:**
+- Open `ops` issues on GitHub → anything open means the watchdog found a problem (stale feed, dead cron, 3× failures).
+- Monday "Weekly scraper ops report" issue → maintenance queue (pass stats, source health, quota, checklist).
+- Actions tab → `Scrape` runs, last hour's pass log.
 
 ```bash
 cd /home/andreas/fileserver/50_Sales/webs/jobzone
 
-# Is the loop alive?  (should print a bash run_loop.sh process)
-pgrep -af run_loop.sh || (nohup bash scraper/run_loop.sh >/dev/null 2>&1 & disown)
-tail -5 scraper/loop.log          # pass results, warnings
+# Trigger a manual pass (full): dashboard button, /api/run, or:
+gh workflow run scrape-test.yml -R andreashoehn/jobzone
 
-# One-off full pass (commits + pushes itself if verified)
-python3 scraper/agent.py --pass
-
-# Quick test pass (tiny limits, no git)
-python3 scraper/agent.py --pass --smoke --no-git
-
-# Dry run — no writes at all
-python3 scraper/agent.py --pass --dry
+# EMERGENCY ONLY — local fallback pass (CI owns state.json/feed; local copies go stale):
+python3 scraper/agent.py --pass --no-git     # never --pass (it commits) from local
+python3 scraper/agent.py --pass --smoke --no-git   # tiny-limit test, no writes to git
+python3 scraper/agent.py --pass --dry        # no writes at all
 ```
+
+**Do not re-enable the local loop** unless GitHub Actions is down for >24 h (watchdog will tell you). Double runners cause state conflicts and adzuna quota burn.
 
 **Manual CI test:** dashboard button, or
 `curl -X POST https://jobzone.pages.dev/api/run -H "x-run-key: $RUN_KEY" -H 'content-type: application/json' -d '{"smoke":true}'`
