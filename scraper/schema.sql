@@ -29,6 +29,7 @@ CREATE TABLE IF NOT EXISTS jobs (
   last_seen_at     TEXT,                          -- last time it appeared in a source feed
   last_verified_at TEXT,                          -- last successful URL check; NULL = never
   verify_fails     INTEGER NOT NULL DEFAULT 0,    -- consecutive failed URL checks
+  dead_since       TEXT,                          -- set when status flips to 'dead', row deleted DEAD_DAYS later
   status           TEXT NOT NULL DEFAULT 'active',-- active | unverified | dead
   content_hash     TEXT,                          -- title|company|city|desc fingerprint
   page_path        TEXT                           -- /job/<id>.html once the page is generated

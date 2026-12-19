@@ -820,6 +820,27 @@ def git_commit(msg, files):
     return False
 
 # ---------- one pass ----------
+# ---------- Cloudflare D1 mirror (additive; scraped.json stays the site feed) ----------
+D1_VERIFY_PER_PASS = int(os.environ.get('JOBZONE_D1_VERIFY', '40'))  # URLs per pass; 0 disables
+
+def d1_upsert_jobs(jobs):
+    """Write-through: upsert newly seen/updated jobs into the D1 mirror. Raises on failure."""
+    from d1 import D1, load_creds
+    from import_to_d1 import map_job, chunked, build_upsert
+    t, acct, db_id = load_creds()
+    db = D1(t, acct, db_id)
+    rows = [map_job(j, now_iso()) for j in jobs if j and j.get('id')]
+    for ch in chunked(rows):
+        sql, params = build_upsert(ch)
+        db.run(sql, params)
+        time.sleep(0.05)
+    return len(rows)
+
+def d1_verify_pass():
+    import d1verify
+    return d1verify.run_pass(d1verify.connect(), limit=D1_VERIFY_PER_PASS)
+
+
 def do_pass(args):
     state['runs'] += 1
     save_state()
@@ -882,6 +903,22 @@ def do_pass(args):
     # 3) merge
     added, updated, feed_total, per_src = merge_feed(all_new, dry=args.dry)
     stats.append(['merge', '+%d new, %d updated' % (added, updated), '%d in feed' % feed_total])
+
+    # D1 mirror: write-through + URL liveness verification (additive, never fatal)
+    if not args.dry:
+        try:
+            n = d1_upsert_jobs(all_new)
+            stats.append(['d1', 'upserted %d jobs' % n, 'mirror'])
+        except Exception as e:
+            warnings.append('D1 write-through failed: ' + str(e)[:140])
+        if D1_VERIFY_PER_PASS > 0:
+            try:
+                vs = d1_verify_pass()
+                stats.append(['verify',
+                              '%d checked: %d ok / %d dead-hits / %d errors' % (vs['checked'], vs['ok'], vs['dead'], vs['error']),
+                              '%d marked dead, %d deleted' % (vs['marked_dead'], vs['deleted'])])
+            except Exception as e:
+                warnings.append('D1 verify failed: ' + str(e)[:140])
 
     # 4) progress + self-improvement bookkeeping
     per_cc = update_progress()
