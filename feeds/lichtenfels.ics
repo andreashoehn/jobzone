@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lichtenfels jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cc5c2f108503969c@jobzone.pages.dev
+DTSTAMP:20261219T191545Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:CNC-Fräser m/w/d — Robert Hofmann GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Lichtenfels. Open: https:
+ //jobzone.pages.dev/job/lichtenfels-cnc-fraeser-m-w-d
+URL:https://jobzone.pages.dev/job/lichtenfels-cnc-fraeser-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b7ea3ad8d07a764f@jobzone.pages.dev
+DTSTAMP:20261218T135016Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CNC-Fräser m/w/d — Robert Hofmann GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Lichtenfels. Open: https:
+ //jobzone.pages.dev/job/lichtenfels-cnc-fraeser-m-w-d-2
+URL:https://jobzone.pages.dev/job/lichtenfels-cnc-fraeser-m-w-d-2
+END:VEVENT
+END:VCALENDAR

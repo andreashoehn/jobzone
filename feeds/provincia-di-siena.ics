@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Provincia di Siena jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c4f52f780738c060@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CAPO/A CENTRALE DI STRUMENTARIO CHIRUGICO — LAVOROPIÙ S.P.A. - A
+ GENZIA PER IL LAVORO
+DESCRIPTION:Negotiable · Full-time · On-site · Provincia di Siena. Open:
+  https://jobzone.pages.dev/job/provincia-di-siena-capo-a-centrale-di-strum
+ entario-chirugico
+URL:https://jobzone.pages.dev/job/provincia-di-siena-capo-a-centrale-di-str
+ umentario-chirugico
+END:VEVENT
+END:VCALENDAR

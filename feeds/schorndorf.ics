@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schorndorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-db7cb917362d301a@jobzone.pages.dev
+DTSTAMP:20261218T235008Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Serviceberater (m/w/d) — Autohaus Walter Mulfinger GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Schorndorf. Open: https:/
+ /jobzone.pages.dev/job/schorndorf-serviceberater-m-w-d
+URL:https://jobzone.pages.dev/job/schorndorf-serviceberater-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-959571f967462b73@jobzone.pages.dev
+DTSTAMP:20261218T234858Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mitarbeiter Tierheim (m/w/d) — Tierschutzverein Schorndorf und Um
+ gebung e. V.
+DESCRIPTION:Negotiable · Full-time · On-site · Schorndorf. Open: https:/
+ /jobzone.pages.dev/job/schorndorf-mitarbeiter-tierheim-m-w-d
+URL:https://jobzone.pages.dev/job/schorndorf-mitarbeiter-tierheim-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7066d82dbc1b28bb@jobzone.pages.dev
+DTSTAMP:20261218T185636Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Steuerberater (m/w/d)\,Stuttgart\,Schorndorf\,München — Wirtscha
+ ftstreuhand GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Schorndorf. Open: https:/
+ /jobzone.pages.dev/job/schorndorf-steuerberater-m-w-d-stuttgart-schorndorf
+ -muenchen
+URL:https://jobzone.pages.dev/job/schorndorf-steuerberater-m-w-d-stuttgart-
+ schorndorf-muenchen
+END:VEVENT
+END:VCALENDAR

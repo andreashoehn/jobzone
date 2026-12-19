@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Arnstadt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f114ec8833899701@jobzone.pages.dev
+DTSTAMP:20261219T191235Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer (m/w/d) in Arnstadt - Teilzeit — Sagasser-Vertriebs Gm
+ bH
+DESCRIPTION:Negotiable · Part-time · On-site · Arnstadt. Open: https://j
+ obzone.pages.dev/job/arnstadt-verkaeufer-m-w-d-in-arnstadt-teilzeit
+URL:https://jobzone.pages.dev/job/arnstadt-verkaeufer-m-w-d-in-arnstadt-tei
+ lzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cb410fb6ee6e8a5e@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kfz Meister Werkstattleiter (m/w/d) Wechselprämie 2.000€ — A.T
+ .U Auto-Teile-Unger
+DESCRIPTION:Negotiable · Full-time · On-site · Arnstadt. Open: https://j
+ obzone.pages.dev/job/arnstadt-kfz-meister-werkstattleiter-m-w-d-wechselpra
+ emie-2-000
+URL:https://jobzone.pages.dev/job/arnstadt-kfz-meister-werkstattleiter-m-w-
+ d-wechselpraemie-2-000
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-038bf1ef92ccc9cc@jobzone.pages.dev
+DTSTAMP:20261218T134956Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Verkäufer (m/w/d) in Arnstadt - Teilzeit — Sagasser-Vertriebs Gm
+ bH
+DESCRIPTION:Negotiable · Part-time · On-site · Arnstadt. Open: https://j
+ obzone.pages.dev/job/arnstadt-verkaeufer-m-w-d-in-arnstadt-teilzeit-2
+URL:https://jobzone.pages.dev/job/arnstadt-verkaeufer-m-w-d-in-arnstadt-tei
+ lzeit-2
+END:VEVENT
+END:VCALENDAR

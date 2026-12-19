@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lauingen (Donau) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ff4d51e03d084855@jobzone.pages.dev
+DTSTAMP:20261219T050330Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:International Sales Manager (m/w/d) — Zill GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Lauingen (Donau). Open: h
+ ttps://jobzone.pages.dev/job/lauingen-donau-international-sales-manager-m-
+ w-d
+URL:https://jobzone.pages.dev/job/lauingen-donau-international-sales-manage
+ r-m-w-d
+END:VEVENT
+END:VCALENDAR

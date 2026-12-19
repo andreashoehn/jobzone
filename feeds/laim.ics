@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Laim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9782beae03de0f80@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent Einkauf (m/w/d) — Obermeyer GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Laim. Open: https://jobzo
+ ne.pages.dev/job/laim-werkstudent-einkauf-m-w-d
+URL:https://jobzone.pages.dev/job/laim-werkstudent-einkauf-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Lebring-Sankt Margarethen</title>
+  <link>https://jobzone.pages.dev/city/lebring-sankt-margarethen</link>
+  <description>Live job listings in Lebring-Sankt Margarethen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/lebring-sankt-margarethen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Software Engineer m/w/d — AXIS Flight Training Systems GmbH (Lebring-Sankt Margarethen)</title>
+      <link>https://jobzone.pages.dev/job/lebring-sankt-margarethen-software-engineer-m-w-d</link>
+      <guid isPermaLink="false">sc-e7ea3615e81f7777</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3500 €/mo · Full-time · On-site · Lebring-Sankt Margarethen — via karriere.at. Original: https://www.karriere.at/jobs/10042492</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Landsberg bei Halle</title>
+  <link>https://jobzone.pages.dev/city/landsberg-bei-halle</link>
+  <description>Live job listings in Landsberg bei Halle. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/landsberg-bei-halle" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gebietsverkaufsleiter (m/w/d) für den Großraum Leipzig — Kulinaria Kreuzer GmbH (Landsberg bei Halle)</title>
+      <link>https://jobzone.pages.dev/job/landsberg-bei-halle-gebietsverkaufsleiter-m-w-d-fuer-den-grossraum-leipzig</link>
+      <guid isPermaLink="false">sc-27a367fbdcbc73a1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Landsberg bei Halle — via Arbeitsagentur. Original: https://www.halle-jobanzeiger.de/job/detail/REG-47851/?utm_source=bundesagentur&amp;utm_medium=unpaid-partner&amp;utm_campaign=000</description>
+    </item>
+</channel>
+</rss>

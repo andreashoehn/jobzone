@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Halsa jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9ac284628a193a36@jobzone.pages.dev
+DTSTAMP:20261219T111824Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Operatør - Cargill avd. Halsa — Cargill/Ewos
+DESCRIPTION:Negotiable · Full-time · On-site · Halsa. Open: https://jobz
+ one.pages.dev/job/halsa-operat-r-cargill-avd-halsa
+URL:https://jobzone.pages.dev/job/halsa-operat-r-cargill-avd-halsa
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1e8e4f81197b0b3e@jobzone.pages.dev
+DTSTAMP:20261219T111820Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Industrimekaniker avd. Halsa — Cargill/Ewos
+DESCRIPTION:Negotiable · Full-time · On-site · Halsa. Open: https://jobz
+ one.pages.dev/job/halsa-industrimekaniker-avd-halsa
+URL:https://jobzone.pages.dev/job/halsa-industrimekaniker-avd-halsa
+END:VEVENT
+END:VCALENDAR

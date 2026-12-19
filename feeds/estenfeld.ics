@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Estenfeld jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-249d2ac0da645617@jobzone.pages.dev
+DTSTAMP:20261219T173145Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:LKW-Fahrer (m/w/d) für Gastronomiebelieferung - Würzburg — Saga
+ sser-Vertriebs GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Estenfeld. Open: https://
+ jobzone.pages.dev/job/estenfeld-lkw-fahrer-m-w-d-fuer-gastronomiebelieferu
+ ng-wuerzburg
+URL:https://jobzone.pages.dev/job/estenfeld-lkw-fahrer-m-w-d-fuer-gastronom
+ iebelieferung-wuerzburg
+END:VEVENT
+END:VCALENDAR

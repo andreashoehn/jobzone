@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Rangendingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-451524270aadaa4c@jobzone.pages.dev
+DTSTAMP:20261218T193649Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Gruppenleiter Instrumentenfertigung Reinraum in Wechselschicht (m/w
+ /d) — Erbe Elektromedizin GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Rangendingen. Open: https
+ ://jobzone.pages.dev/job/rangendingen-gruppenleiter-instrumentenfertigung-
+ reinraum-in-wechselschicht-m-w-d
+URL:https://jobzone.pages.dev/job/rangendingen-gruppenleiter-instrumentenfe
+ rtigung-reinraum-in-wechselschicht-m-w-d
+END:VEVENT
+END:VCALENDAR

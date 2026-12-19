@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Rottenburg an der Laaber jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2f94c1ebb2b66fcf@jobzone.pages.dev
+DTSTAMP:20261219T050111Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausfahrer Essen auf Räder — Caritasverband Kelheim e.V. So ziale
+  Dienste
+DESCRIPTION:Negotiable · Part-time · On-site · Rottenburg an der Laaber.
+  Open: https://jobzone.pages.dev/job/rottenburg-an-der-laaber-ausfahrer-es
+ sen-auf-raeder
+URL:https://jobzone.pages.dev/job/rottenburg-an-der-laaber-ausfahrer-essen-
+ auf-raeder
+END:VEVENT
+END:VCALENDAR

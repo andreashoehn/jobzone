@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wiener Neustadt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4d9479e4b9e16978@jobzone.pages.dev
+DTSTAMP:20261219T112015Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reisebürofachkraft (m|w|d) — Allmer Reisen GmbH
+DESCRIPTION:2520 €/mo · Full-time · On-site · Wiener Neustadt. Open: h
+ ttps://jobzone.pages.dev/job/wiener-neustadt-reisebuerofachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/wiener-neustadt-reisebuerofachkraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6518331f2e048f74@jobzone.pages.dev
+DTSTAMP:20261219T112005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sonnenschutztechniker / Monteur für Sonnenschutzanlagen (m/w/d) 
+ — Sonnenschutz Gruber FlexCo
+DESCRIPTION:45000 €/y · Full-time · On-site · Wiener Neustadt. Open: h
+ ttps://jobzone.pages.dev/job/wiener-neustadt-sonnenschutztechniker-monteur
+ -fuer-sonnenschutzanlagen-m-w-d
+URL:https://jobzone.pages.dev/job/wiener-neustadt-sonnenschutztechniker-mon
+ teur-fuer-sonnenschutzanlagen-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Jesteburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b4818921aeaee688@jobzone.pages.dev
+DTSTAMP:20261218T193639Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Gemeindearbeiter:in bzw. Bauhofmitarbeiter:in (m/w/d) am Bauhof Jes
+ teburg — Samtgemeinde Jesteburg
+DESCRIPTION:Negotiable · Part-time · On-site · Jesteburg. Open: https://
+ jobzone.pages.dev/job/jesteburg-gemeindearbeiter-in-bzw-bauhofmitarbeiter-
+ in-m-w-d-am-bauhof-jesteburg
+URL:https://jobzone.pages.dev/job/jesteburg-gemeindearbeiter-in-bzw-bauhofm
+ itarbeiter-in-m-w-d-am-bauhof-jesteburg
+END:VEVENT
+END:VCALENDAR

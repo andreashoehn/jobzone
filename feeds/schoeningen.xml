@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Schöningen</title>
+  <link>https://jobzone.pages.dev/city/schoeningen</link>
+  <description>Live job listings in Schöningen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/schoeningen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632 (Schöningen)</title>
+      <link>https://jobzone.pages.dev/job/schoeningen-azubi-sport-und-fitnesskaufmann-frau-m-w-d-ist</link>
+      <guid isPermaLink="false">sc-26d52b9278301e33</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Internship · On-site · Schöningen — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257065</description>
+    </item>
+    <item>
+      <title>Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) — 96033632 (Schöningen)</title>
+      <link>https://jobzone.pages.dev/job/schoeningen-duales-studium-fitnessoekonomie-fitnesswissenschaften-m-w-d</link>
+      <guid isPermaLink="false">sc-a4122464a4e0b037</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Internship · On-site · Schöningen — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257128</description>
+    </item>
+    <item>
+      <title>Studioleitung (m/w/d) — 96033632 (Schöningen)</title>
+      <link>https://jobzone.pages.dev/job/schoeningen-studioleitung-m-w-d</link>
+      <guid isPermaLink="false">sc-3a3d7591fad3ca29</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schöningen — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257415</description>
+    </item>
+    <item>
+      <title>stellv. Studioleitung (m/w/d) — 96033632 (Schöningen)</title>
+      <link>https://jobzone.pages.dev/job/schoeningen-stellv-studioleitung-m-w-d</link>
+      <guid isPermaLink="false">sc-f7bda4e85544d400</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schöningen — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257406</description>
+    </item>
+</channel>
+</rss>

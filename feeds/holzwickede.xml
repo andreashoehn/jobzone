@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Holzwickede</title>
+  <link>https://jobzone.pages.dev/city/holzwickede</link>
+  <description>Live job listings in Holzwickede. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/holzwickede" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Serviceberater / Service Advisor (m/w/d) - Dortmund-Holzwickede — Tesla Germany GmbH (Holzwickede)</title>
+      <link>https://jobzone.pages.dev/job/holzwickede-serviceberater-service-advisor-m-w-d-dortmund-holzwickede</link>
+      <guid isPermaLink="false">sc-bdba8d9a3e565d9f</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Holzwickede — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/15158-2026288967-S</description>
+    </item>
+    <item>
+      <title>Customer Experience Specialist (m/w/d) Dortmund — Tesla Germany GmbH (Holzwickede)</title>
+      <link>https://jobzone.pages.dev/job/holzwickede-customer-experience-specialist-m-w-d-dortmund</link>
+      <guid isPermaLink="false">sc-ab9a136b8f10f0a7</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Holzwickede — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/15158-2026287184-S</description>
+    </item>
+    <item>
+      <title>Pflegefachkräfte (m/w/d) Dortmund, Kamen, Holzwickede — Johanneswerk proTeam gGmbH Dortmund (Holzwickede)</title>
+      <link>https://jobzone.pages.dev/job/holzwickede-pflegefachkraefte-m-w-d-dortmund-kamen-holzwickede</link>
+      <guid isPermaLink="false">sc-f5c024d9b3cfbccb</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Holzwickede — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004046396-S</description>
+    </item>
+</channel>
+</rss>

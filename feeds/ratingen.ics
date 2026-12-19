@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ratingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2979fa7f41e4cf80@jobzone.pages.dev
+DTSTAMP:20261219T141422Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projektkaufmann / Baukaufmann (m/w/d) Raum Bonn — AMAND Bau NRW G
+ mbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Ratingen. Open: https://j
+ obzone.pages.dev/job/ratingen-projektkaufmann-baukaufmann-m-w-d-raum-bonn
+URL:https://jobzone.pages.dev/job/ratingen-projektkaufmann-baukaufmann-m-w-
+ d-raum-bonn
+END:VEVENT
+END:VCALENDAR

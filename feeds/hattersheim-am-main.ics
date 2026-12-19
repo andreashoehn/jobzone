@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hattersheim am Main jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a6561e0bd07c18e0@jobzone.pages.dev
+DTSTAMP:20261219T111239Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sozialpädagogische THA-Fachkoordination (m/w/d) — Dienstleistung
+ sgesellschaft Taunus (DGT gGmbH)
+DESCRIPTION:Negotiable · Full-time · On-site · Hattersheim am Main. Open
+ : https://jobzone.pages.dev/job/hattersheim-am-main-sozialpaedagogische-th
+ a-fachkoordination-m-w-d
+URL:https://jobzone.pages.dev/job/hattersheim-am-main-sozialpaedagogische-t
+ ha-fachkoordination-m-w-d
+END:VEVENT
+END:VCALENDAR

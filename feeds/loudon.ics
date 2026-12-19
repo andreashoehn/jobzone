@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Loudon jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-25dbb0f23a761aa8@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Director of Nursing (DON) — River Grove Health and Rehabilitation
+DESCRIPTION:110104.61 $/mo · Full-time · On-site · Loudon. Open: https:/
+ /jobzone.pages.dev/job/loudon-director-of-nursing-don
+URL:https://jobzone.pages.dev/job/loudon-director-of-nursing-don
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kappel jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-88494eef5a3bc296@jobzone.pages.dev
+DTSTAMP:20261218T192421Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mitarbeiter in der Aufbereitung (w/m/d) — Bw Bekleidungsmanagemen
+ t GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Kappel. Open: https://job
+ zone.pages.dev/job/kappel-mitarbeiter-in-der-aufbereitung-w-m-d
+URL:https://jobzone.pages.dev/job/kappel-mitarbeiter-in-der-aufbereitung-w-
+ m-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Aulla jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-edd16db2bf9c0ab1@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiera/Infermiere per RSA ad Aulla (MS) — LAVOROPIÙ S.P.A. -
+  AGENZIA PER IL LAVORO
+DESCRIPTION:Negotiable · Full-time · On-site · Aulla. Open: https://jobz
+ one.pages.dev/job/aulla-infermiera-infermiere-per-rsa-ad-aulla-ms
+URL:https://jobzone.pages.dev/job/aulla-infermiera-infermiere-per-rsa-ad-au
+ lla-ms
+END:VEVENT
+END:VCALENDAR

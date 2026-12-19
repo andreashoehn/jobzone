@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Røros jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9c1a08dd65962769@jobzone.pages.dev
+DTSTAMP:20261219T142545Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Leder driftsteknisk avdeling — NORBIT EMS AS
+DESCRIPTION:Negotiable · Full-time · On-site · Røros. Open: https://job
+ zone.pages.dev/job/r-ros-leder-driftsteknisk-avdeling
+URL:https://jobzone.pages.dev/job/r-ros-leder-driftsteknisk-avdeling
+END:VEVENT
+END:VCALENDAR

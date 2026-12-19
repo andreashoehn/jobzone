@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Königsbrunn jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2430472e64d6dacb@jobzone.pages.dev
+DTSTAMP:20261218T234718Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Steuerberater (m/w/d) — HIRSCHBECK Steuerberatungsgesellschaft mb
+ H
+DESCRIPTION:Negotiable · Full-time · On-site · Königsbrunn. Open: https
+ ://jobzone.pages.dev/job/koenigsbrunn-steuerberater-m-w-d
+URL:https://jobzone.pages.dev/job/koenigsbrunn-steuerberater-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-56638f2940211d52@jobzone.pages.dev
+DTSTAMP:20261218T234637Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Steuerfachkraft (m/w/d) — HIRSCHBECK Steuerberatungsgesellschaft 
+ mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Königsbrunn. Open: https
+ ://jobzone.pages.dev/job/koenigsbrunn-steuerfachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/koenigsbrunn-steuerfachkraft-m-w-d
+END:VEVENT
+END:VCALENDAR

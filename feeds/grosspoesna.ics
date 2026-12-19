@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Großpösna jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-402315de84fa517c@jobzone.pages.dev
+DTSTAMP:20261218T193146Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mitarbeiter im Winterdienst (w/m/d) in der AM Leipzig — Die Autob
+ ahn GmbH des Bundes Niederlassung Ost (Halle/Saale)
+DESCRIPTION:Negotiable · Full-time · On-site · Großpösna. Open: https:
+ //jobzone.pages.dev/job/grosspoesna-mitarbeiter-im-winterdienst-w-m-d-in-d
+ er-am-leipzig
+URL:https://jobzone.pages.dev/job/grosspoesna-mitarbeiter-im-winterdienst-w
+ -m-d-in-der-am-leipzig
+END:VEVENT
+END:VCALENDAR

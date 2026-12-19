@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ohrdruf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f8dd4a8a6bb50063@jobzone.pages.dev
+DTSTAMP:20261219T192035Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lagermitarbeiter (m/w/d) in Teilzeit — Geis Gruppe
+DESCRIPTION:Negotiable · Part-time · On-site · Ohrdruf. Open: https://jo
+ bzone.pages.dev/job/ohrdruf-lagermitarbeiter-m-w-d-in-teilzeit
+URL:https://jobzone.pages.dev/job/ohrdruf-lagermitarbeiter-m-w-d-in-teilzei
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-18c49dda3ba092e4@jobzone.pages.dev
+DTSTAMP:20261218T134736Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Lagermitarbeiter (m/w/d) in Teilzeit — Geis Gruppe
+DESCRIPTION:Negotiable · Part-time · On-site · Ohrdruf. Open: https://jo
+ bzone.pages.dev/job/ohrdruf-lagermitarbeiter-m-w-d-in-teilzeit-2
+URL:https://jobzone.pages.dev/job/ohrdruf-lagermitarbeiter-m-w-d-in-teilzei
+ t-2
+END:VEVENT
+END:VCALENDAR

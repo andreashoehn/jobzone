@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Lodi</title>
+  <link>https://jobzone.pages.dev/city/lodi</link>
+  <description>Live job listings in Lodi. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/lodi" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Infermiere/a per struttura sanitaria nella zona di Lodi (LO) — Lavoropiù (Lodi)</title>
+      <link>https://jobzone.pages.dev/job/lodi-infermiere-a-per-struttura-sanitaria-nella-zona-di-lodi-lo</link>
+      <guid isPermaLink="false">sc-2eb34528d9103a82</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>24–22618 €/mo · Full-time · On-site · Lodi — via Adzuna. Original: https://www.adzuna.it/land/ad/6009605216?se=vjO3E-v68RGAI_3gMjwOcg&amp;utm_medium=api&amp;utm_source=3fc05b79&amp;v=ADDF8B24CAAEFE265E20BF2E54F1E3653C7B5B3A</description>
+    </item>
+</channel>
+</rss>

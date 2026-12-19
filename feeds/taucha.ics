@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Taucha jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0e1d881e0f047cfd@jobzone.pages.dev
+DTSTAMP:20261219T105633Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:LKW-Fahrer/Bauhofmitarbeiter (w-m-d) — OTTO HEIL Bau GmbH & Co. K
+ G
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha. Open: https://job
+ zone.pages.dev/job/taucha-lkw-fahrer-bauhofmitarbeiter-w-m-d
+URL:https://jobzone.pages.dev/job/taucha-lkw-fahrer-bauhofmitarbeiter-w-m-d
+END:VEVENT
+END:VCALENDAR

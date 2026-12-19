@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Brockton jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7300e345aebc6f2a@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Nurse Manager\, Med Surg — UpLevel Search
+DESCRIPTION:113500–164500 $/mo · Full-time · On-site · Brockton. Open:
+  https://jobzone.pages.dev/job/brockton-nurse-manager-med-surg
+URL:https://jobzone.pages.dev/job/brockton-nurse-manager-med-surg
+END:VEVENT
+END:VCALENDAR

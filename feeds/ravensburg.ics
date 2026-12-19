@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ravensburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c52df164f4171eb2@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) —
+  96033632
+DESCRIPTION:Negotiable · Internship · On-site · Ravensburg. Open: https:
+ //jobzone.pages.dev/job/ravensburg-duales-studium-fitnessoekonomie-fitness
+ wissenschaften-m-w-d
+URL:https://jobzone.pages.dev/job/ravensburg-duales-studium-fitnessoekonomi
+ e-fitnesswissenschaften-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c7b4fbfd0f477142@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632
+DESCRIPTION:Negotiable · Internship · On-site · Ravensburg. Open: https:
+ //jobzone.pages.dev/job/ravensburg-azubi-sport-und-fitnesskaufmann-frau-m-
+ w-d-ist
+URL:https://jobzone.pages.dev/job/ravensburg-azubi-sport-und-fitnesskaufman
+ n-frau-m-w-d-ist
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b332bfa24d5225f8@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Studioleitung (m/w/d) Ravensburg — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Ravensburg. Open: https:/
+ /jobzone.pages.dev/job/ravensburg-studioleitung-m-w-d-ravensburg
+URL:https://jobzone.pages.dev/job/ravensburg-studioleitung-m-w-d-ravensburg
+END:VEVENT
+END:VCALENDAR

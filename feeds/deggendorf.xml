@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Deggendorf</title>
+  <link>https://jobzone.pages.dev/city/deggendorf</link>
+  <description>Live job listings in Deggendorf. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/deggendorf" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Außendienstmitarbeiter (m/w/d) Haustechnik/SHK — Nerlich &amp; Lesser KG (Deggendorf)</title>
+      <link>https://jobzone.pages.dev/job/deggendorf-aussendienstmitarbeiter-m-w-d-haustechnik-shk</link>
+      <guid isPermaLink="false">sc-a0aba03c12fe8eb3</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Deggendorf — via jobs.de. Original: https://www.jobs.de/job/aussendienstmitarbeiter-mwd-haustechnikshk-2307732</description>
+    </item>
+</channel>
+</rss>

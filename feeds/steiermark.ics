@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Steiermark jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a8dfbac8ec05b634@jobzone.pages.dev
+DTSTAMP:20261219T112039Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Experte Mobilfunk RAN (m/w/d) — ArgoNET GmbH
+DESCRIPTION:3900 €/mo · Full-time · On-site · Steiermark. Open: https:
+ //jobzone.pages.dev/job/steiermark-experte-mobilfunk-ran-m-w-d
+URL:https://jobzone.pages.dev/job/steiermark-experte-mobilfunk-ran-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-586d4ec26895fa65@jobzone.pages.dev
+DTSTAMP:20261219T112013Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sales Area Manager – Gebietsleiter (m/w/d) — Undercover GmbH
+DESCRIPTION:33070 €/y · Full-time · On-site · Steiermark. Open: https:
+ //jobzone.pages.dev/job/steiermark-sales-area-manager-gebietsleiter-m-w-d
+URL:https://jobzone.pages.dev/job/steiermark-sales-area-manager-gebietsleit
+ er-m-w-d
+END:VEVENT
+END:VCALENDAR

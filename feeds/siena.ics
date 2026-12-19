@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Siena jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2cae4f75b5f85552@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CAPO CENTRALE STERILIZZAZIONE — Rekeep
+DESCRIPTION:28–35 €/mo · Full-time · On-site · Siena. Open: https://
+ jobzone.pages.dev/job/siena-capo-centrale-sterilizzazione
+URL:https://jobzone.pages.dev/job/siena-capo-centrale-sterilizzazione
+END:VEVENT
+END:VCALENDAR

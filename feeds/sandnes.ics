@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Sandnes jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e8ac513fd87b2141@jobzone.pages.dev
+DTSTAMP:20261219T142804Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ingeniør — Sandnes kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Sandnes. Open: https://jo
+ bzone.pages.dev/job/sandnes-ingeni-r
+URL:https://jobzone.pages.dev/job/sandnes-ingeni-r
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-825878d490784905@jobzone.pages.dev
+DTSTAMP:20261219T142657Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:VIC butikkleder — Voice Norge AS
+DESCRIPTION:Negotiable · Full-time · On-site · Sandnes. Open: https://jo
+ bzone.pages.dev/job/sandnes-vic-butikkleder
+URL:https://jobzone.pages.dev/job/sandnes-vic-butikkleder
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ec197a393cb1dd32@jobzone.pages.dev
+DTSTAMP:20261219T142550Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Administrasjonskonsulent — Sandnes kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Sandnes. Open: https://jo
+ bzone.pages.dev/job/sandnes-administrasjonskonsulent
+URL:https://jobzone.pages.dev/job/sandnes-administrasjonskonsulent
+END:VEVENT
+END:VCALENDAR

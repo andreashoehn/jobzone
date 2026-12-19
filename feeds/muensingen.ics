@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Münsingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-aa865ea3d0816241@jobzone.pages.dev
+DTSTAMP:20261219T064311Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ingenieure SiWa (Planung) gesucht! (Bachelor / Master / Bautechnike
+ r) (m/w/d) — pirker + pfeiffer ingenieure GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Münsingen. Open: https:/
+ /jobzone.pages.dev/job/muensingen-ingenieure-siwa-planung-gesucht-bachelor
+ -master-bautechniker-m-w-d
+URL:https://jobzone.pages.dev/job/muensingen-ingenieure-siwa-planung-gesuch
+ t-bachelor-master-bautechniker-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Klagenfurt am Wörthersee jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3e7712f469188a75@jobzone.pages.dev
+DTSTAMP:20261219T112109Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bauleiter/in Hochbau — Wohnbaugruppe ENNSTAL
+DESCRIPTION:4580 €/mo · Full-time · On-site · Klagenfurt am Wörtherse
+ e. Open: https://jobzone.pages.dev/job/klagenfurt-am-woerthersee-bauleiter
+ -in-hochbau
+URL:https://jobzone.pages.dev/job/klagenfurt-am-woerthersee-bauleiter-in-ho
+ chbau
+END:VEVENT
+END:VCALENDAR

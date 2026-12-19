@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Niederdorfelden</title>
+  <link>https://jobzone.pages.dev/city/niederdorfelden</link>
+  <description>Live job listings in Niederdorfelden. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/niederdorfelden" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Küchenhilfe (m/w/d) — LILIEN Pflege NDF GmbH (Niederdorfelden)</title>
+      <link>https://jobzone.pages.dev/job/niederdorfelden-kuechenhilfe-m-w-d</link>
+      <guid isPermaLink="false">sc-54d85eec7b1db3a0</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Niederdorfelden — via jobs.de. Original: https://www.jobs.de/job/kuechenhilfe-mwd-2308800</description>
+    </item>
+    <item>
+      <title>Pflegehilfskraft (m/w/d) — LILIEN Pflege NDF GmbH (Niederdorfelden)</title>
+      <link>https://jobzone.pages.dev/job/niederdorfelden-pflegehilfskraft-m-w-d</link>
+      <guid isPermaLink="false">sc-a296b2550c60cd1e</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Niederdorfelden — via jobs.de. Original: https://www.jobs.de/job/pflegehilfskraft-mwd-2308788</description>
+    </item>
+    <item>
+      <title>Pflegefachkraft (m/w/d) — LILIEN Pflege NDF GmbH (Niederdorfelden)</title>
+      <link>https://jobzone.pages.dev/job/niederdorfelden-pflegefachkraft-m-w-d</link>
+      <guid isPermaLink="false">sc-60fe7271ff6c0c12</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Niederdorfelden — via jobs.de. Original: https://www.jobs.de/job/pflegefachkraft-mwd-2308786</description>
+    </item>
+    <item>
+      <title>Pflegehilfskraft (m/w/d) in der Tagespflege, Teilzeit — LILIEN Pflege NDF GmbH (Niederdorfelden)</title>
+      <link>https://jobzone.pages.dev/job/niederdorfelden-pflegehilfskraft-m-w-d-in-der-tagespflege-teilzeit</link>
+      <guid isPermaLink="false">sc-90b8c02a60d93a8d</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Niederdorfelden — via jobs.de. Original: https://www.jobs.de/job/pflegehilfskraft-mwd-der-tagespflege-teilzeit-2307307</description>
+    </item>
+    <item>
+      <title>Hausmeister (m/w/d) für modernes Seniorenzentrum — LILIEN Pflege NDF GmbH (Niederdorfelden)</title>
+      <link>https://jobzone.pages.dev/job/niederdorfelden-hausmeister-m-w-d-fuer-modernes-seniorenzentrum</link>
+      <guid isPermaLink="false">sc-f26628453a373acd</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Niederdorfelden — via jobs.de. Original: https://www.jobs.de/job/hausmeister-mwd-fuer-modernes-seniorenzentrum-2306935</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Barstadvik</title>
+  <link>https://jobzone.pages.dev/city/barstadvik</link>
+  <description>Live job listings in Barstadvik. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/barstadvik" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Driftsoperatør i vikariat — AquaGen AS (Barstadvik)</title>
+      <link>https://jobzone.pages.dev/job/barstadvik-driftsoperat-r-i-vikariat</link>
+      <guid isPermaLink="false">sc-0b19c5ce5c4d3fa9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Freelance · On-site · Barstadvik — via finn.no. Original: https://www.finn.no/483075190</description>
+    </item>
+</channel>
+</rss>

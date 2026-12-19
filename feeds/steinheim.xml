@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Steinheim</title>
+  <link>https://jobzone.pages.dev/city/steinheim</link>
+  <description>Live job listings in Steinheim. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/steinheim" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Küchenleiter (m/w/d) Schwerpunkt Service, Cafeterien und Essen auf Rädern — KWE Service GmbH (Steinheim)</title>
+      <link>https://jobzone.pages.dev/job/steinheim-kuechenleiter-m-w-d-schwerpunkt-service-cafeterien-und-essen-auf-raedern</link>
+      <guid isPermaLink="false">sc-3b3fe81ac9140621</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Steinheim — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208543189-S</description>
+    </item>
+</channel>
+</rss>

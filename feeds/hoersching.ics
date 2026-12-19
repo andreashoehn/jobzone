@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hörsching jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a2a45fc09e20862d@jobzone.pages.dev
+DTSTAMP:20261219T112135Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Branchencontroller (m/w/d) — Schachinger Logistik
+DESCRIPTION:65000–70000 €/y · Full-time · On-site · Hörsching. Open
+ : https://jobzone.pages.dev/job/hoersching-branchencontroller-m-w-d
+URL:https://jobzone.pages.dev/job/hoersching-branchencontroller-m-w-d
+END:VEVENT
+END:VCALENDAR

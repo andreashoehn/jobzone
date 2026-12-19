@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Sulzbach-Rosenberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d765b18aaf2f28d4@jobzone.pages.dev
+DTSTAMP:20261219T142823Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Team Leader Operations Planning & Purchasing (m/w/d) — Stäubli
+DESCRIPTION:Negotiable · Full-time · On-site · Sulzbach-Rosenberg. Open:
+  https://jobzone.pages.dev/job/sulzbach-rosenberg-team-leader-operations-p
+ lanning-purchasing-m-w-d
+URL:https://jobzone.pages.dev/job/sulzbach-rosenberg-team-leader-operations
+ -planning-purchasing-m-w-d
+END:VEVENT
+END:VCALENDAR

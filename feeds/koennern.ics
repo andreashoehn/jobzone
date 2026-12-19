@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Könnern jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e9b18d8907be9be8@jobzone.pages.dev
+DTSTAMP:20261218T192411Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mitarbeiter Lager (w/m/d) — Bw Bekleidungsmanagement GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Könnern. Open: https://j
+ obzone.pages.dev/job/koennern-mitarbeiter-lager-w-m-d
+URL:https://jobzone.pages.dev/job/koennern-mitarbeiter-lager-w-m-d
+END:VEVENT
+END:VCALENDAR

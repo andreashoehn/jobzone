@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Euskirchen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b7c8267b18116a23@jobzone.pages.dev
+DTSTAMP:20261219T141430Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegekräfte (m/w/d) für unsere Teams im südlichen Rhein-Erft-Kr
+ eis\, im Kreis Euskirchen/Eifel/Bonn — SAPV Rhein-Erft-Bonn GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Euskirchen. Open: https:/
+ /jobzone.pages.dev/job/euskirchen-pflegekraefte-m-w-d-fuer-unsere-teams-im
+ -suedlichen-rhein-erft-kreis-im-kreis-euskirchen-eifel-bonn
+URL:https://jobzone.pages.dev/job/euskirchen-pflegekraefte-m-w-d-fuer-unser
+ e-teams-im-suedlichen-rhein-erft-kreis-im-kreis-euskirchen-eifel-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3e272ba4c64ca27d@jobzone.pages.dev
+DTSTAMP:20261219T110605Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer MINI (m/w/d) in Euskirchen\, Procar Automobile Wuppertal
+  GmbH & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Euskirchen. Open: https:/
+ /jobzone.pages.dev/job/euskirchen-verkaeufer-mini-m-w-d-in-euskirchen-proc
+ ar-automobile-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/euskirchen-verkaeufer-mini-m-w-d-in-euski
+ rchen-procar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-45443c689486d878@jobzone.pages.dev
+DTSTAMP:20261219T110603Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kfz-Mechatroniker (m/w/d) in Euskirchen\, Procar Automobile Wuppert
+ al GmbH & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Euskirchen. Open: https:/
+ /jobzone.pages.dev/job/euskirchen-kfz-mechatroniker-m-w-d-in-euskirchen-pr
+ ocar-automobile-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/euskirchen-kfz-mechatroniker-m-w-d-in-eus
+ kirchen-procar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ae8b16e4348575ea@jobzone.pages.dev
+DTSTAMP:20261219T110603Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer Neue Automobile BMW (m/w/d) in Euskirchen\, Procar Autom
+ obile Wuppertal GmbH & Co. KG — Procar Automobile Wuppertal GmbH & Co. K
+ G
+DESCRIPTION:Negotiable · Full-time · On-site · Euskirchen. Open: https:/
+ /jobzone.pages.dev/job/euskirchen-verkaeufer-neue-automobile-bmw-m-w-d-in-
+ euskirchen-procar-automobile-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/euskirchen-verkaeufer-neue-automobile-bmw
+ -m-w-d-in-euskirchen-procar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-368d9d06d68af19f@jobzone.pages.dev
+DTSTAMP:20261219T110602Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Serviceberater (m/w/d) in Euskirchen\, Procar Automobile Wuppertal 
+ GmbH & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Euskirchen. Open: https:/
+ /jobzone.pages.dev/job/euskirchen-serviceberater-m-w-d-in-euskirchen-proca
+ r-automobile-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/euskirchen-serviceberater-m-w-d-in-euskir
+ chen-procar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+END:VCALENDAR

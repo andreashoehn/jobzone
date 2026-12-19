@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Alfter</title>
+  <link>https://jobzone.pages.dev/city/alfter</link>
+  <description>Live job listings in Alfter. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/alfter" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Koch (m/w/d) Kita- und Schulverpflegung Bonn Alfter Bornheim — Lukullus Schulcatering GmbH &amp; Co. KG (Alfter)</title>
+      <link>https://jobzone.pages.dev/job/alfter-koch-m-w-d-kita-und-schulverpflegung-bonn-alfter-bornheim</link>
+      <guid isPermaLink="false">sc-d3c941136b35d518</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Alfter — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208143734-S</description>
+    </item>
+    <item>
+      <title>Zahntechniker (m/w/d) Kombitechnik – Voll- oder Teilzeit – Alfter bei Bonn — Zahntechnik Rauch GmbH &amp; Co.KG (Alfter)</title>
+      <link>https://jobzone.pages.dev/job/alfter-zahntechniker-m-w-d-kombitechnik-voll-oder-teilzeit-alfter-bei-bonn</link>
+      <guid isPermaLink="false">sc-fbcb56de47712fa1</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Alfter — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209021146-S</description>
+    </item>
+    <item>
+      <title>Zahntechniker (m/w/d) CAD/CAM – Voll- oder Teilzeit – Alfter bei Bonn — Zahntechnik Rauch GmbH &amp; Co.KG (Alfter)</title>
+      <link>https://jobzone.pages.dev/job/alfter-zahntechniker-m-w-d-cad-cam-voll-oder-teilzeit-alfter-bei-bonn</link>
+      <guid isPermaLink="false">sc-e7312242289bb4e0</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Alfter — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209020427-S</description>
+    </item>
+</channel>
+</rss>

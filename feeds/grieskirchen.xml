@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Grieskirchen</title>
+  <link>https://jobzone.pages.dev/city/grieskirchen</link>
+  <description>Live job listings in Grieskirchen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/grieskirchen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mitarbeiter (m/w/d) Produktentwicklung &amp; Produktionsbegleitung — Scoot &amp; Ride Vertriebs GmbH (Grieskirchen)</title>
+      <link>https://jobzone.pages.dev/job/grieskirchen-mitarbeiter-m-w-d-produktentwicklung-produktionsbegleitung</link>
+      <guid isPermaLink="false">sc-908ae95871837feb</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Grieskirchen — via karriere.at. Original: https://www.karriere.at/jobs/10042488</description>
+    </item>
+    <item>
+      <title>Sachbearbeiter (m/w/d) Innendienst — Scoot &amp; Ride Vertriebs GmbH (Grieskirchen)</title>
+      <link>https://jobzone.pages.dev/job/grieskirchen-sachbearbeiter-m-w-d-innendienst</link>
+      <guid isPermaLink="false">sc-b9ba3ae67456a51c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Grieskirchen — via karriere.at. Original: https://www.karriere.at/jobs/10042489</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Voghera jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-118dafdc818077e9@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere/a LP - Medicina del Lavoro (VOGHERA) — Synlab Italia
+DESCRIPTION:Negotiable · Full-time · On-site · Voghera. Open: https://jo
+ bzone.pages.dev/job/voghera-infermiere-a-lp-medicina-del-lavoro-voghera
+URL:https://jobzone.pages.dev/job/voghera-infermiere-a-lp-medicina-del-lavo
+ ro-voghera
+END:VEVENT
+END:VCALENDAR

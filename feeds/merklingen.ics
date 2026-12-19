@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Merklingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b8ca27f52d8d6a9c@jobzone.pages.dev
+DTSTAMP:20261219T050116Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrer (m/w/d) für unseren Service "Essen auf Rädern" — Arbeite
+ r Samariter Bund BW e.V. Reg. Alb&Stauferl.
+DESCRIPTION:Negotiable · Part-time · On-site · Merklingen. Open: https:/
+ /jobzone.pages.dev/job/merklingen-fahrer-m-w-d-fuer-unseren-service-essen-
+ auf-raedern
+URL:https://jobzone.pages.dev/job/merklingen-fahrer-m-w-d-fuer-unseren-serv
+ ice-essen-auf-raedern
+END:VEVENT
+END:VCALENDAR

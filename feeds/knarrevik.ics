@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Knarrevik jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f7b3dc4b66b5b3b0@jobzone.pages.dev
+DTSTAMP:20261219T174727Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Tømrer — BS Vest AS
+DESCRIPTION:Negotiable · Full-time · On-site · Knarrevik. Open: https://
+ jobzone.pages.dev/job/knarrevik-t-mrer
+URL:https://jobzone.pages.dev/job/knarrevik-t-mrer
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-405d9270c6fbebeb@jobzone.pages.dev
+DTSTAMP:20261219T174648Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Barne og ungdomsarbeidar 100% fast — Øygarden kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Knarrevik. Open: https://
+ jobzone.pages.dev/job/knarrevik-barne-og-ungdomsarbeidar-100-fast
+URL:https://jobzone.pages.dev/job/knarrevik-barne-og-ungdomsarbeidar-100-fa
+ st
+END:VEVENT
+END:VCALENDAR

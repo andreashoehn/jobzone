@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bremerhaven jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d232367a4db1f986@jobzone.pages.dev
+DTSTAMP:20261219T063537Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vertriebsmitarbeiter (m/w/d) Außendienst\,Bremen\,Bremerhaven — 
+ SHK Handels GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bremerhaven. Open: https:
+ //jobzone.pages.dev/job/bremerhaven-vertriebsmitarbeiter-m-w-d-aussendiens
+ t-bremen-bremerhaven
+URL:https://jobzone.pages.dev/job/bremerhaven-vertriebsmitarbeiter-m-w-d-au
+ ssendienst-bremen-bremerhaven
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d0d69450d6265203@jobzone.pages.dev
+DTSTAMP:20261219T063533Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Qualitätsmanager (m/w/d) Bremen in Direkteinstellung — DEKRA Arb
+ eit GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bremerhaven. Open: https:
+ //jobzone.pages.dev/job/bremerhaven-qualitaetsmanager-m-w-d-bremen-in-dire
+ kteinstellung
+URL:https://jobzone.pages.dev/job/bremerhaven-qualitaetsmanager-m-w-d-breme
+ n-in-direkteinstellung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5f90c3de5d070b21@jobzone.pages.dev
+DTSTAMP:20261218T234507Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter Elektrotechnik (w/m/d) — PAUL Tech AG
+DESCRIPTION:Negotiable · Full-time · On-site · Bremerhaven. Open: https:
+ //jobzone.pages.dev/job/bremerhaven-bauleiter-elektrotechnik-w-m-d
+URL:https://jobzone.pages.dev/job/bremerhaven-bauleiter-elektrotechnik-w-m-
+ d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schwäbisch Hall jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8ccde39f3c7cb945@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) —
+  96033632
+DESCRIPTION:Negotiable · Internship · On-site · Schwäbisch Hall. Open: 
+ https://jobzone.pages.dev/job/schwaebisch-hall-duales-studium-fitnessoekon
+ omie-fitnesswissenschaften-m-w-d
+URL:https://jobzone.pages.dev/job/schwaebisch-hall-duales-studium-fitnessoe
+ konomie-fitnesswissenschaften-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3e0ce508418fc9f6@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632
+DESCRIPTION:Negotiable · Internship · On-site · Schwäbisch Hall. Open: 
+ https://jobzone.pages.dev/job/schwaebisch-hall-azubi-sport-und-fitnesskauf
+ mann-frau-m-w-d-ist
+URL:https://jobzone.pages.dev/job/schwaebisch-hall-azubi-sport-und-fitnessk
+ aufmann-frau-m-w-d-ist
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a7eaf5b8b56d5b74@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kurstrainer Yoga/Pilates (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Schwäbisch Hall. Open: h
+ ttps://jobzone.pages.dev/job/schwaebisch-hall-kurstrainer-yoga-pilates-m-w
+ -d
+URL:https://jobzone.pages.dev/job/schwaebisch-hall-kurstrainer-yoga-pilates
+ -m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fd660fa2360146e5@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Studioleitung (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Schwäbisch Hall. Open: h
+ ttps://jobzone.pages.dev/job/schwaebisch-hall-studioleitung-m-w-d
+URL:https://jobzone.pages.dev/job/schwaebisch-hall-studioleitung-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lünen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5d568519da07f4dd@jobzone.pages.dev
+DTSTAMP:20261218T233959Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegehelfer/In mit Behandlungsschein LG1/LG2 (m/w/d) in Dortmund-M
+ itte gesucht — Pflegebüro Bahrenberg Dortmund GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Lünen. Open: https://job
+ zone.pages.dev/job/luenen-pflegehelfer-in-mit-behandlungsschein-lg1-lg2-m-
+ w-d-in-dortmund-mitte-gesucht
+URL:https://jobzone.pages.dev/job/luenen-pflegehelfer-in-mit-behandlungssch
+ ein-lg1-lg2-m-w-d-in-dortmund-mitte-gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cf411b4867deec95@jobzone.pages.dev
+DTSTAMP:20261218T233957Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Maschinen- und Anlagenführer (m/w/d) in Dortmund gesucht — Offic
+ e People Personalmanagment GmbH Dortmund
+DESCRIPTION:Negotiable · Full-time · On-site · Lünen. Open: https://job
+ zone.pages.dev/job/luenen-maschinen-und-anlagenfuehrer-m-w-d-in-dortmund-g
+ esucht
+URL:https://jobzone.pages.dev/job/luenen-maschinen-und-anlagenfuehrer-m-w-d
+ -in-dortmund-gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f1c03127f6eccd90@jobzone.pages.dev
+DTSTAMP:20261218T233953Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Maschinenbediener (m/w/d) in Dortmund gesucht — Office People Per
+ sonalmanagment GmbH Dortmund
+DESCRIPTION:Negotiable · Full-time · On-site · Lünen. Open: https://job
+ zone.pages.dev/job/luenen-maschinenbediener-m-w-d-in-dortmund-gesucht
+URL:https://jobzone.pages.dev/job/luenen-maschinenbediener-m-w-d-in-dortmun
+ d-gesucht
+END:VEVENT
+END:VCALENDAR

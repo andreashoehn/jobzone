@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Burgebrach</title>
+  <link>https://jobzone.pages.dev/city/burgebrach</link>
+  <description>Live job listings in Burgebrach. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/burgebrach" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fachberater für die Fachabteilung Gitarre &amp; Bass (m/w/d) — Thomann GmbH (Burgebrach)</title>
+      <link>https://jobzone.pages.dev/job/burgebrach-fachberater-fuer-die-fachabteilung-gitarre-bass-m-w-d</link>
+      <guid isPermaLink="false">sc-17cce3247d4509fa</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Burgebrach — via jobs.de. Original: https://www.jobs.de/job/fachberater-fuer-die-fachabteilung-gitarre-bass-mwd-2309663</description>
+    </item>
+    <item>
+      <title>LKW-Fahrer (m/w/d) für Gastronomiebelieferung – im Raum Bamberg — Sagasser-Vertriebs GmbH (Burgebrach)</title>
+      <link>https://jobzone.pages.dev/job/burgebrach-lkw-fahrer-m-w-d-fuer-gastronomiebelieferung-im-raum-bamberg</link>
+      <guid isPermaLink="false">sc-1b46cdf6fddd318d</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Burgebrach — via jobs.de. Original: https://www.jobs.de/job/lkw-fahrer-mwd-fuer-gastronomiebelieferung-im-raum-bamberg-2309572</description>
+    </item>
+    <item>
+      <title>Fachberater für die Fachabteilung Gitarre &amp; Bass (m/w/d) — Thomann GmbH (Burgebrach)</title>
+      <link>https://jobzone.pages.dev/job/burgebrach-fachberater-fuer-die-fachabteilung-gitarre-bass-m-w-d-2</link>
+      <guid isPermaLink="false">sc-4f2033ff6624fd27</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Burgebrach — via jobs.de. Original: https://www.jobs.de/job/fachberater-fuer-die-fachabteilung-gitarre-bass-mwd-2309902</description>
+    </item>
+</channel>
+</rss>

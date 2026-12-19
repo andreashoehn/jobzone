@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Cornellà de Llobregat jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-33787cd9460d92db@jobzone.pages.dev
+DTSTAMP:20261219T174514Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Especialista Mantenimiento itinerante para Sercotel Hoteles — Ser
+ cotel Hotel Group
+DESCRIPTION:Negotiable · Full-time · On-site · Cornellà de Llobregat. O
+ pen: https://jobzone.pages.dev/job/cornella-de-llobregat-especialista-mant
+ enimiento-itinerante-para-sercotel-hoteles
+URL:https://jobzone.pages.dev/job/cornella-de-llobregat-especialista-manten
+ imiento-itinerante-para-sercotel-hoteles
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e7c48e7a4303b18c@jobzone.pages.dev
+DTSTAMP:20261219T174514Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Oferta de prácticas - Administración y Contabilidad — Grupo Bel
+ leza
+DESCRIPTION:Negotiable · Full-time · On-site · Cornellà de Llobregat. O
+ pen: https://jobzone.pages.dev/job/cornella-de-llobregat-oferta-de-practic
+ as-administracion-y-contabilidad
+URL:https://jobzone.pages.dev/job/cornella-de-llobregat-oferta-de-practicas
+ -administracion-y-contabilidad
+END:VEVENT
+END:VCALENDAR

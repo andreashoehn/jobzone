@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Fishkill jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-290194bdec2e5a60@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Licensed Practical Nurse (LPN) – Long-Term Care LTC | All Shifts 
+ | Fishkill\, NY — White Glove Placement New York
+DESCRIPTION:70720 $/mo · Part-time · On-site · Fishkill. Open: https://j
+ obzone.pages.dev/job/fishkill-licensed-practical-nurse-lpn-long-term-care-
+ ltc-all-shifts-fishkill-ny
+URL:https://jobzone.pages.dev/job/fishkill-licensed-practical-nurse-lpn-lon
+ g-term-care-ltc-all-shifts-fishkill-ny
+END:VEVENT
+END:VCALENDAR

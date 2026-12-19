@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Leinfelden-Echterdingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e56e89efdadb2584@jobzone.pages.dev
+DTSTAMP:20261219T142254Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Leinfelden-Echterdingen. 
+ Open: https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelo
+ r-bwl-m-w-d-spezialisierung-digital-business-b-a
+URL:https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelor-b
+ wl-m-w-d-spezialisierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fcea07806fda29b1@jobzone.pages.dev
+DTSTAMP:20261219T141924Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Nachhaltigkeitsmana
+ gement (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Leinfelden-Echterdingen. 
+ Open: https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelo
+ r-bwl-m-w-d-spezialisierung-nachhaltigkeitsmanagement-b-a
+URL:https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelor-b
+ wl-m-w-d-spezialisierung-nachhaltigkeitsmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-311d7dbb5139c049@jobzone.pages.dev
+DTSTAMP:20261218T190627Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Leinfelden-Echterdingen. 
+ Open: https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelo
+ r-bwl-m-w-d-spezialisierung-unternehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelor-b
+ wl-m-w-d-spezialisierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e551288e77bd0b80@jobzone.pages.dev
+DTSTAMP:20261218T190227Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Leinfelden-Echterdingen. 
+ Open: https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelo
+ r-bwl-m-w-d-spezialisierung-projektmanagement-b-a
+URL:https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelor-b
+ wl-m-w-d-spezialisierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-da60c697b3c3d485@jobzone.pages.dev
+DTSTAMP:20261218T185827Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Pflegemanagement (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Leinfelden-Echterdingen. 
+ Open: https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelo
+ r-bwl-m-w-d-spezialisierung-pflegemanagement-b-a
+URL:https://jobzone.pages.dev/job/leinfelden-echterdingen-dualer-bachelor-b
+ wl-m-w-d-spezialisierung-pflegemanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1c1af8507dd843bc@jobzone.pages.dev
+DTSTAMP:20261218T185627Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Elektriker / Elektroinstallateur (m/w/d)\, Stuttgart — ACP IT Sol
+ utions GmbH (Leinfelden-Echterdingen/Ulm/Mannheim)
+DESCRIPTION:Negotiable · Full-time · On-site · Leinfelden-Echterdingen. 
+ Open: https://jobzone.pages.dev/job/leinfelden-echterdingen-elektriker-ele
+ ktroinstallateur-m-w-d-stuttgart
+URL:https://jobzone.pages.dev/job/leinfelden-echterdingen-elektriker-elektr
+ oinstallateur-m-w-d-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2bb40d80bb5869be@jobzone.pages.dev
+DTSTAMP:20261218T185626Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Haustechnik (m/w/d): Stuttgart — Instatec GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Leinfelden-Echterdingen. 
+ Open: https://jobzone.pages.dev/job/leinfelden-echterdingen-haustechnik-m-
+ w-d-stuttgart
+URL:https://jobzone.pages.dev/job/leinfelden-echterdingen-haustechnik-m-w-d
+ -stuttgart
+END:VEVENT
+END:VCALENDAR

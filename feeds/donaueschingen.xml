@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Donaueschingen</title>
+  <link>https://jobzone.pages.dev/city/donaueschingen</link>
+  <description>Live job listings in Donaueschingen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/donaueschingen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kundenberatung für Bildungsträger in unserem Trainingscenter - Vollzeit(m/w/x) — GFN GmbH (Donaueschingen)</title>
+      <link>https://jobzone.pages.dev/job/donaueschingen-kundenberatung-fuer-bildungstraeger-in-unserem-trainingscenter-vollzeit-m-w-x</link>
+      <guid isPermaLink="false">sc-7dfc3904ce0f9253</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Donaueschingen — via jobs.de. Original: https://www.jobs.de/job/kundenberatung-fuer-bildungstraeger-unserem-trainingscenter-vollzeitmwx-2309127</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kirkenes</title>
+  <link>https://jobzone.pages.dev/city/kirkenes</link>
+  <description>Live job listings in Kirkenes. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kirkenes" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bymisjonsprest — Stiftelsen Kirkens Bymisjon Tromsø (Kirkenes)</title>
+      <link>https://jobzone.pages.dev/job/kirkenes-bymisjonsprest</link>
+      <guid isPermaLink="false">sc-c73afad8a3fec5fb</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Kirkenes — via finn.no. Original: https://www.finn.no/483076626</description>
+    </item>
+    <item>
+      <title>Rådgiver marked og kommunikasjon — Stiftelsen Kirkens Bymisjon Tromsø (Kirkenes)</title>
+      <link>https://jobzone.pages.dev/job/kirkenes-radgiver-marked-og-kommunikasjon</link>
+      <guid isPermaLink="false">sc-ffbb15f303ce61a9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kirkenes — via finn.no. Original: https://www.finn.no/483076863</description>
+    </item>
+</channel>
+</rss>

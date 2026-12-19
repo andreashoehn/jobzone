@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Morciano di Romagna</title>
+  <link>https://jobzone.pages.dev/city/morciano-di-romagna</link>
+  <description>Live job listings in Morciano di Romagna. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/morciano-di-romagna" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>INFERMIERE/A RSA MORCIANO DI ROMAGNA — Gruppo Coopselios (Morciano di Romagna)</title>
+      <link>https://jobzone.pages.dev/job/morciano-di-romagna-infermiere-a-rsa-morciano-di-romagna</link>
+      <guid isPermaLink="false">sc-ca2f819f5553271a</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Morciano di Romagna — via Adzuna. Original: https://www.adzuna.it/details/6009490433?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

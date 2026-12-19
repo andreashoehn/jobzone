@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wachtberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-12777bf0e3ee8143@jobzone.pages.dev
+DTSTAMP:20261219T141425Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verwaltungskraft (m/w/d) – Jugendhilfe Wachtberg bei Bonn | Teilz
+ eit — Gemeinnützige Jugendhilfe einrichtung Leuchtturm GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Wachtberg. Open: https://
+ jobzone.pages.dev/job/wachtberg-verwaltungskraft-m-w-d-jugendhilfe-wachtbe
+ rg-bei-bonn-teilzeit
+URL:https://jobzone.pages.dev/job/wachtberg-verwaltungskraft-m-w-d-jugendhi
+ lfe-wachtberg-bei-bonn-teilzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3057390f813afa25@jobzone.pages.dev
+DTSTAMP:20261219T141424Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Generalist Technischer Kundenservice (m/w/d) Wachtberg bei Bonn —
+  Heizkurier GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Wachtberg. Open: https://
+ jobzone.pages.dev/job/wachtberg-generalist-technischer-kundenservice-m-w-d
+ -wachtberg-bei-bonn
+URL:https://jobzone.pages.dev/job/wachtberg-generalist-technischer-kundense
+ rvice-m-w-d-wachtberg-bei-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c600bd9470a5a649@jobzone.pages.dev
+DTSTAMP:20261219T141418Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachbearbeiter Verwaltung (m/w/d) - Bonn — Heizkurier GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Wachtberg. Open: https://
+ jobzone.pages.dev/job/wachtberg-sachbearbeiter-verwaltung-m-w-d-bonn
+URL:https://jobzone.pages.dev/job/wachtberg-sachbearbeiter-verwaltung-m-w-d
+ -bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-35713b242f39d3ea@jobzone.pages.dev
+DTSTAMP:20261219T141417Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachbearbeiter Verwaltung (m/w/d) Bonn — Heizkurier GmbH - Ihre m
+ obile Heizzentrale
+DESCRIPTION:Negotiable · Full-time · On-site · Wachtberg. Open: https://
+ jobzone.pages.dev/job/wachtberg-sachbearbeiter-verwaltung-m-w-d-bonn-2
+URL:https://jobzone.pages.dev/job/wachtberg-sachbearbeiter-verwaltung-m-w-d
+ -bonn-2
+END:VEVENT
+END:VCALENDAR

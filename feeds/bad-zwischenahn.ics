@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Zwischenahn jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6cec73c7eb1744e8@jobzone.pages.dev
+DTSTAMP:20261219T112539Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bezirksleiter (m/w/d) für Raum Bielefeld — Rügenwalder Mühle C
+ arl Müller GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Zwischenahn. Open: ht
+ tps://jobzone.pages.dev/job/bad-zwischenahn-bezirksleiter-m-w-d-fuer-raum-
+ bielefeld
+URL:https://jobzone.pages.dev/job/bad-zwischenahn-bezirksleiter-m-w-d-fuer-
+ raum-bielefeld
+END:VEVENT
+END:VCALENDAR

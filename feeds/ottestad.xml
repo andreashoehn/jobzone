@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Ottestad</title>
+  <link>https://jobzone.pages.dev/city/ottestad</link>
+  <description>Live job listings in Ottestad. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/ottestad" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Regionsleder — Prima Assistanse (Ottestad)</title>
+      <link>https://jobzone.pages.dev/job/ottestad-regionsleder</link>
+      <guid isPermaLink="false">sc-3105e5fdbd823352</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Ottestad — via finn.no. Original: https://www.finn.no/483075174</description>
+    </item>
+</channel>
+</rss>

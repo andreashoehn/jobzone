@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Rheinau</title>
+  <link>https://jobzone.pages.dev/city/rheinau</link>
+  <description>Live job listings in Rheinau. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/rheinau" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fitnesstrainer im Therapiezentrum (m/w/d) — Medefiteum (Rheinau)</title>
+      <link>https://jobzone.pages.dev/job/rheinau-fitnesstrainer-im-therapiezentrum-m-w-d</link>
+      <guid isPermaLink="false">sc-f2c76d61480f59e4</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Rheinau — via jobs.de. Original: https://www.jobs.de/job/fitnesstrainer-im-therapiezentrum-mwd-2307291</description>
+    </item>
+    <item>
+      <title>Duales Studium Sport- und Bewegungstherapie (m/w/d) — Medefiteum (Rheinau)</title>
+      <link>https://jobzone.pages.dev/job/rheinau-duales-studium-sport-und-bewegungstherapie-m-w-d</link>
+      <guid isPermaLink="false">sc-d2ab433b26bf1aa3</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Rheinau — via jobs.de. Original: https://www.jobs.de/job/duales-studium-sport-und-bewegungstherapie-mwd-2307290</description>
+    </item>
+</channel>
+</rss>

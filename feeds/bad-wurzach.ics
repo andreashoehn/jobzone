@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Wurzach jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-78a87da93b071eb2@jobzone.pages.dev
+DTSTAMP:20261219T050820Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Steuerberater/-in (m/w/d) — Mayinger Gschwind Reischmann Steuerbe
+ ratungsgesellschaft mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Wurzach. Open: https:
+ //jobzone.pages.dev/job/bad-wurzach-steuerberater-in-m-w-d
+URL:https://jobzone.pages.dev/job/bad-wurzach-steuerberater-in-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b5f4b12139672577@jobzone.pages.dev
+DTSTAMP:20261219T050730Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Steuerfachangestellte/-r\, Steuerfachwirt/-in\, Bilanzbuchhalter/-i
+ n (m/w/d) — Mayinger Gschwind Reischmann Steuerberatungsgesellschaft mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Wurzach. Open: https:
+ //jobzone.pages.dev/job/bad-wurzach-steuerfachangestellte-r-steuerfachwirt
+ -in-bilanzbuchhalter-in-m-w-d
+URL:https://jobzone.pages.dev/job/bad-wurzach-steuerfachangestellte-r-steue
+ rfachwirt-in-bilanzbuchhalter-in-m-w-d
+END:VEVENT
+END:VCALENDAR

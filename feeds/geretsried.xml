@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Geretsried</title>
+  <link>https://jobzone.pages.dev/city/geretsried</link>
+  <description>Live job listings in Geretsried. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/geretsried" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Technischer Mitarbeiter / Qualitätskontrolle / Prüffeldtechniker (m/w/d) — Lucius &amp; Baer GmbH (Geretsried)</title>
+      <link>https://jobzone.pages.dev/job/geretsried-technischer-mitarbeiter-qualitaetskontrolle-prueffeldtechniker-m-w-d</link>
+      <guid isPermaLink="false">sc-16020b0beab76048</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Geretsried — via jobs.de. Original: https://www.jobs.de/job/technischer-mitarbeiter-qualitaetskontrolle-prueffeldtechniker-mwd-2307289</description>
+    </item>
+</channel>
+</rss>

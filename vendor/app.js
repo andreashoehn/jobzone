@@ -705,7 +705,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
           <span>${esc(j.type)}</span>
           <span>${esc(j.posted)}d ago</span>
         </div>
-        <div class="mt-6">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.langs.map(l=>`<span class="jchip">${esc(LANGS[l]?LANGS[l].slice(0,7):l)}</span>`).join('')}</div>
+        <div class="mt-6">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.langs.map(l=>`<span class="jchip">${esc(LANGS[l]?LANGS[l].slice(0,7):l)}</span>`).join('')}<button class="jchip jshrbtn" data-share data-title="${esc(j.title)} — ${esc(j.company)} (${esc(j.city)})" data-text="${esc(fmtSal(j)+' · '+j.type)}" data-url="${esc(j.url||'')}" aria-label="Share this job" title="Share this job">⤴ Share</button></div>
         ${APPLIED[j.id]?`<div class="mt-8">${stChip(APPLIED[j.id].status||'new')}</div>`:''}
       </div>`;
   }

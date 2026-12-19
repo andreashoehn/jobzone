@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Jaren jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-94ed8c70b82ef34c@jobzone.pages.dev
+DTSTAMP:20261219T142742Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vil du delta i spennende sikkerhetsarbeid i politiets anskaffelser 
+ — Politiets Fellestjenester
+DESCRIPTION:Negotiable · Full-time · On-site · Jaren. Open: https://jobz
+ one.pages.dev/job/jaren-vil-du-delta-i-spennende-sikkerhetsarbeid-i-politi
+ ets-anskaffelser
+URL:https://jobzone.pages.dev/job/jaren-vil-du-delta-i-spennende-sikkerhets
+ arbeid-i-politiets-anskaffelser
+END:VEVENT
+END:VCALENDAR

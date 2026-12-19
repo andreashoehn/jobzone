@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Korntal-Münchingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e25837a187306717@jobzone.pages.dev
+DTSTAMP:20261218T185636Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Anlagenführer (m/w/d) – Montageanlagen Stuttgart — E+S Connect
+  GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Korntal-Münchingen. Open
+ : https://jobzone.pages.dev/job/korntal-muenchingen-anlagenfuehrer-m-w-d-m
+ ontageanlagen-stuttgart
+URL:https://jobzone.pages.dev/job/korntal-muenchingen-anlagenfuehrer-m-w-d-
+ montageanlagen-stuttgart
+END:VEVENT
+END:VCALENDAR

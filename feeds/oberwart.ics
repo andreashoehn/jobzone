@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Oberwart jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1fd272af8dd046a6@jobzone.pages.dev
+DTSTAMP:20261219T112155Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Arzt für Allgemeinmedizin für die Betreuung der ME/CFS-Ambulanz (
+ all gender) — Gesundheit Burgenland - Burgenländische Krankenanstalten-
+  Gesellschaft m.b.H.
+DESCRIPTION:107330 €/y · Part-time · On-site · Oberwart. Open: https:/
+ /jobzone.pages.dev/job/oberwart-arzt-fuer-allgemeinmedizin-fuer-die-betreu
+ ung-der-me-cfs-ambulanz-all-gender
+URL:https://jobzone.pages.dev/job/oberwart-arzt-fuer-allgemeinmedizin-fuer-
+ die-betreuung-der-me-cfs-ambulanz-all-gender
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Napoli jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2af6310d90143c50@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere/infermiera — Tudor Language House srl
+DESCRIPTION:Negotiable · Full-time · On-site · Napoli. Open: https://job
+ zone.pages.dev/job/napoli-infermiere-infermiera
+URL:https://jobzone.pages.dev/job/napoli-infermiere-infermiera
+END:VEVENT
+END:VCALENDAR

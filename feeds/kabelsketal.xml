@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kabelsketal</title>
+  <link>https://jobzone.pages.dev/city/kabelsketal</link>
+  <description>Live job listings in Kabelsketal. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kabelsketal" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Industrie-Isolierer/ Isolierer (w/m/d) - Leipzig — KAEFER Deutschland Pro Services GmbH Standort Bremen (Kabelsketal)</title>
+      <link>https://jobzone.pages.dev/job/kabelsketal-industrie-isolierer-isolierer-w-m-d-leipzig</link>
+      <guid isPermaLink="false">sc-fc83b9156540f819</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kabelsketal — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003875785-S</description>
+    </item>
+</channel>
+</rss>

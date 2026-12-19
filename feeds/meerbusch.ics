@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Meerbusch jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7e3f5315a435806c@jobzone.pages.dev
+DTSTAMP:20261219T141428Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Alltagshelfer (m/w/d) - Kita Meerbusch Laacher Weg\,Bonn\,Meerbusch
+  — kitea gGmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Meerbusch. Open: https://
+ jobzone.pages.dev/job/meerbusch-alltagshelfer-m-w-d-kita-meerbusch-laacher
+ -weg-bonn-meerbusch
+URL:https://jobzone.pages.dev/job/meerbusch-alltagshelfer-m-w-d-kita-meerbu
+ sch-laacher-weg-bonn-meerbusch
+END:VEVENT
+END:VCALENDAR

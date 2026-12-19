@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Recklinghausen</title>
+  <link>https://jobzone.pages.dev/city/recklinghausen</link>
+  <description>Live job listings in Recklinghausen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/recklinghausen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Solutions Manager EMEA - Lifecycle &amp; Professional Services — TES AMM Central Europe GmbH (Recklinghausen)</title>
+      <link>https://jobzone.pages.dev/job/recklinghausen-solutions-manager-emea-lifecycle-professional-services</link>
+      <guid isPermaLink="false">sc-e5c652d17e264862</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Recklinghausen — via jobs.de. Original: https://www.jobs.de/job/solutions-manager-emea-lifecycle-professional-services-2308813</description>
+    </item>
+    <item>
+      <title>Fachassistenz (w/m/d) Kundenservice in der Agentur für Arbeit (Arbeitsort: Recklinghausen) - Inklusiver Job — Bundesagentur für Arbeit (Recklinghausen)</title>
+      <link>https://jobzone.pages.dev/job/recklinghausen-fachassistenz-w-m-d-kundenservice-in-der-agentur-fuer-arbeit-arbeitsort-recklinghausen-inklusiver-job</link>
+      <guid isPermaLink="false">sc-743fbfb83de318bf</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Recklinghausen — via jobs.de. Original: https://www.jobs.de/job/fachassistenz-wmd-kundenservice-der-agentur-fuer-arbeit-arbeitsort-recklinghausen-inklusiver-job-2304661</description>
+    </item>
+</channel>
+</rss>

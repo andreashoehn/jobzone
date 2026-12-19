@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Sætre jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e4e98d419413e353@jobzone.pages.dev
+DTSTAMP:20261219T142725Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Prosessingeniør — Chemring Nobel
+DESCRIPTION:Negotiable · Full-time · On-site · Sætre. Open: https://job
+ zone.pages.dev/job/s-tre-prosessingeni-r
+URL:https://jobzone.pages.dev/job/s-tre-prosessingeni-r
+END:VEVENT
+END:VCALENDAR

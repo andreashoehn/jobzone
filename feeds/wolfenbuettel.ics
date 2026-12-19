@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wolfenbüttel jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7e5e65b2d137b06e@jobzone.pages.dev
+DTSTAMP:20261218T193659Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fachbereichsleitung "Betrieb und Verkehr" — Niedersächsische Lan
+ desbehörde für Straßenbau und Verkehr (NLStBV)
+DESCRIPTION:Negotiable · Part-time · On-site · Wolfenbüttel. Open: http
+ s://jobzone.pages.dev/job/wolfenbuettel-fachbereichsleitung-betrieb-und-ve
+ rkehr
+URL:https://jobzone.pages.dev/job/wolfenbuettel-fachbereichsleitung-betrieb
+ -und-verkehr
+END:VEVENT
+END:VCALENDAR

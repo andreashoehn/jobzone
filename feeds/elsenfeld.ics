@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Elsenfeld jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e52c6f97e4654e43@jobzone.pages.dev
+DTSTAMP:20261219T050540Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Leitung Logistik (m/w/d)\, Vollzeit — SEGU Bad
+DESCRIPTION:Negotiable · Full-time · On-site · Elsenfeld. Open: https://
+ jobzone.pages.dev/job/elsenfeld-leitung-logistik-m-w-d-vollzeit
+URL:https://jobzone.pages.dev/job/elsenfeld-leitung-logistik-m-w-d-vollzeit
+END:VEVENT
+END:VCALENDAR

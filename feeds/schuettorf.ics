@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schüttorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3ba0d5412c90f2af@jobzone.pages.dev
+DTSTAMP:20261219T172851Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Servicetechniker Außendienst (m/w/d) - Raum Münster/Borken — LI
+ EBHERR-Baumaschinen Vertrieb s- und Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Schüttorf. Open: https:/
+ /jobzone.pages.dev/job/schuettorf-servicetechniker-aussendienst-m-w-d-raum
+ -muenster-borken
+URL:https://jobzone.pages.dev/job/schuettorf-servicetechniker-aussendienst-
+ m-w-d-raum-muenster-borken
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3a30f3fa95bfb6c8@jobzone.pages.dev
+DTSTAMP:20261219T172850Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Servicetechniker Außendienst (m/w/d) - Raum Münster/Borken — Li
+ ebherr-Baumaschinen Vertriebs- und Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Schüttorf. Open: https:/
+ /jobzone.pages.dev/job/schuettorf-servicetechniker-aussendienst-m-w-d-raum
+ -muenster-borken-2
+URL:https://jobzone.pages.dev/job/schuettorf-servicetechniker-aussendienst-
+ m-w-d-raum-muenster-borken-2
+END:VEVENT
+END:VCALENDAR

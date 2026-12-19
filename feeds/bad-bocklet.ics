@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Bocklet jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7722d3cad5b9d995@jobzone.pages.dev
+DTSTAMP:20261219T173133Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung zum Biologielaboranten (m/w/d) — Labor LS SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Bocklet. Open: https:
+ //jobzone.pages.dev/job/bad-bocklet-ausbildung-zum-biologielaboranten-m-w-
+ d
+URL:https://jobzone.pages.dev/job/bad-bocklet-ausbildung-zum-biologielabora
+ nten-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b95f4a282057eb69@jobzone.pages.dev
+DTSTAMP:20261219T173123Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung zum Chemielaboranten (m/w/d) — Labor LS SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Bocklet. Open: https:
+ //jobzone.pages.dev/job/bad-bocklet-ausbildung-zum-chemielaboranten-m-w-d
+URL:https://jobzone.pages.dev/job/bad-bocklet-ausbildung-zum-chemielaborant
+ en-m-w-d
+END:VEVENT
+END:VCALENDAR

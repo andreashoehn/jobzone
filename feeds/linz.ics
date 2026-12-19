@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Linz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a84550908e597cd5@jobzone.pages.dev
+DTSTAMP:20261219T112119Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausstattungsberatung & Bemusterung Wohnbau (m/w/d) — Wimberger Gr
+ uppe
+DESCRIPTION:3660 €/mo · Part-time · On-site · Linz. Open: https://jobz
+ one.pages.dev/job/linz-ausstattungsberatung-bemusterung-wohnbau-m-w-d
+URL:https://jobzone.pages.dev/job/linz-ausstattungsberatung-bemusterung-woh
+ nbau-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-07e0f6b2a189d7a8@jobzone.pages.dev
+DTSTAMP:20261219T112031Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teamplayer Service Helpdesk (m/w/d) — EDUCATION GROUP GmbH
+DESCRIPTION:2700 €/mo · Full-time · On-site · Linz. Open: https://jobz
+ one.pages.dev/job/linz-teamplayer-service-helpdesk-m-w-d
+URL:https://jobzone.pages.dev/job/linz-teamplayer-service-helpdesk-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d06d9ddc24146da0@jobzone.pages.dev
+DTSTAMP:20261219T111959Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Marketing Manager:in B2B — XEOMETRIC GmbH / ELITECAD
+DESCRIPTION:Negotiable · Part-time · On-site · Linz. Open: https://jobzo
+ ne.pages.dev/job/linz-marketing-manager-in-b2b
+URL:https://jobzone.pages.dev/job/linz-marketing-manager-in-b2b
+END:VEVENT
+END:VCALENDAR

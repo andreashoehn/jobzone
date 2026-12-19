@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wien 3. Bezirk (Landstraße)</title>
+  <link>https://jobzone.pages.dev/city/wien-3-bezirk-landstrasse</link>
+  <description>Live job listings in Wien 3. Bezirk (Landstraße). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wien-3-bezirk-landstrasse" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Office Manager (all genders) — smart Energy Services GmbH (Wien 3. Bezirk (Landstraße))</title>
+      <link>https://jobzone.pages.dev/job/wien-3-bezirk-landstrasse-office-manager-all-genders</link>
+      <guid isPermaLink="false">sc-5f940f2fed1aa025</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3150 €/mo · Full-time · On-site · Wien 3. Bezirk (Landstraße) — via karriere.at. Original: https://www.karriere.at/jobs/10042496</description>
+    </item>
+</channel>
+</rss>

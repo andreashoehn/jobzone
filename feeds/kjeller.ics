@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kjeller jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2730ee59c9e5bd3c@jobzone.pages.dev
+DTSTAMP:20261219T111738Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Markedsansvarlig — SensorNordic AS
+DESCRIPTION:55580–64130 €/y · Full-time · On-site · Kjeller. Open: h
+ ttps://jobzone.pages.dev/job/kjeller-markedsansvarlig
+URL:https://jobzone.pages.dev/job/kjeller-markedsansvarlig
+END:VEVENT
+END:VCALENDAR

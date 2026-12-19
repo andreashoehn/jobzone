@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Brunn am Gebirge jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-095a9277c4c5684c@jobzone.pages.dev
+DTSTAMP:20261219T112003Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionsmitarbeiter*in Präzisionsmontage (m/w/d) — Space-Lock
+  GmbH
+DESCRIPTION:3460 €/mo · Part-time · On-site · Brunn am Gebirge. Open: 
+ https://jobzone.pages.dev/job/brunn-am-gebirge-produktionsmitarbeiter-in-p
+ raezisionsmontage-m-w-d
+URL:https://jobzone.pages.dev/job/brunn-am-gebirge-produktionsmitarbeiter-i
+ n-praezisionsmontage-m-w-d
+END:VEVENT
+END:VCALENDAR

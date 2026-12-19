@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Schwabing-Freimann</title>
+  <link>https://jobzone.pages.dev/city/schwabing-freimann</link>
+  <description>Live job listings in Schwabing-Freimann. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/schwabing-freimann" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegefachkraft Primary Nurse (m/w/d) in Führungsfunktion — MÜNCHENSTIFT GmbH (Schwabing-Freimann)</title>
+      <link>https://jobzone.pages.dev/job/schwabing-freimann-pflegefachkraft-primary-nurse-m-w-d-in-fuehrungsfunktion</link>
+      <guid isPermaLink="false">sc-d4edaa3ed37ab2c5</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Schwabing-Freimann — via Adzuna. Original: https://www.adzuna.de/details/6001840288?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

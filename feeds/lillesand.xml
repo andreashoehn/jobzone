@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Lillesand</title>
+  <link>https://jobzone.pages.dev/city/lillesand</link>
+  <description>Live job listings in Lillesand. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/lillesand" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Seksjonssjef for internett og digitale tjenester — Nasjonal kommunikasjonsmyndighet (Nkom) (Lillesand)</title>
+      <link>https://jobzone.pages.dev/job/lillesand-seksjonssjef-for-internett-og-digitale-tjenester</link>
+      <guid isPermaLink="false">sc-a5fe6e382080c705</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Lillesand — via finn.no. Original: https://www.finn.no/483077866</description>
+    </item>
+    <item>
+      <title>Seksjonssjef - logisk sikkerhet — Nasjonal kommunikasjonsmyndighet (Nkom) (Lillesand)</title>
+      <link>https://jobzone.pages.dev/job/lillesand-seksjonssjef-logisk-sikkerhet</link>
+      <guid isPermaLink="false">sc-32449674a948c58b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Lillesand — via finn.no. Original: https://www.finn.no/483078477</description>
+    </item>
+</channel>
+</rss>

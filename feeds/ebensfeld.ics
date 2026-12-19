@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ebensfeld jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-67b5438ab1aba028@jobzone.pages.dev
+DTSTAMP:20261219T174143Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Account Manager - Professional AV (m/w/d) — SYSTEAM AG
+DESCRIPTION:Negotiable · Full-time · On-site · Ebensfeld. Open: https://
+ jobzone.pages.dev/job/ebensfeld-account-manager-professional-av-m-w-d
+URL:https://jobzone.pages.dev/job/ebensfeld-account-manager-professional-av
+ -m-w-d
+END:VEVENT
+END:VCALENDAR

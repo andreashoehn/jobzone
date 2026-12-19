@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Garbsen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8b67958747379ce4@jobzone.pages.dev
+DTSTAMP:20261218T193144Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Servicetechniker (m/w/d) – Region Leipzig — Kammeyer-Grupp GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Garbsen. Open: https://jo
+ bzone.pages.dev/job/garbsen-servicetechniker-m-w-d-region-leipzig
+URL:https://jobzone.pages.dev/job/garbsen-servicetechniker-m-w-d-region-lei
+ pzig
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kongsberg</title>
+  <link>https://jobzone.pages.dev/city/kongsberg</link>
+  <description>Live job listings in Kongsberg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kongsberg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Logistikkmedarbeider — Kongsberg Defence &amp; Aerospace (Kongsberg)</title>
+      <link>https://jobzone.pages.dev/job/kongsberg-logistikkmedarbeider</link>
+      <guid isPermaLink="false">sc-e9bd97f2c32a0d75</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kongsberg — via finn.no. Original: https://www.finn.no/483076416</description>
+    </item>
+    <item>
+      <title>Seksjonsleder — Kongsberg kommune Helse og omsorg - Bolig, aktivitet og avlastning (Kongsberg)</title>
+      <link>https://jobzone.pages.dev/job/kongsberg-seksjonsleder</link>
+      <guid isPermaLink="false">sc-469733a5acc206b5</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kongsberg — via finn.no. Original: https://www.finn.no/483076624</description>
+    </item>
+    <item>
+      <title>Manufacturing Quality Assurance Engineer (MQA) — Kongsberg Defence &amp; Aerospace - Defence Systems (Kongsberg)</title>
+      <link>https://jobzone.pages.dev/job/kongsberg-manufacturing-quality-assurance-engineer-mqa</link>
+      <guid isPermaLink="false">sc-14b3141381927f51</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kongsberg — via finn.no. Original: https://www.finn.no/483076864</description>
+    </item>
+    <item>
+      <title>Seksjonsleder barn og unge — Kongsberg kommune Helse og omsorg - Bolig, aktivitet og avlastning (Kongsberg)</title>
+      <link>https://jobzone.pages.dev/job/kongsberg-seksjonsleder-barn-og-unge</link>
+      <guid isPermaLink="false">sc-5792b925cc4658b6</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kongsberg — via finn.no. Original: https://www.finn.no/483076866</description>
+    </item>
+</channel>
+</rss>

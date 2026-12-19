@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Crailsheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-159371fabebb1741@jobzone.pages.dev
+DTSTAMP:20261218T185633Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bezirksleiter:in Apotheke (m/w/d) im Raum Stuttgart - Crailsheim 
+ — Dr. Pfleger Arzneimittel GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Crailsheim. Open: https:/
+ /jobzone.pages.dev/job/crailsheim-bezirksleiter-in-apotheke-m-w-d-im-raum-
+ stuttgart-crailsheim
+URL:https://jobzone.pages.dev/job/crailsheim-bezirksleiter-in-apotheke-m-w-
+ d-im-raum-stuttgart-crailsheim
+END:VEVENT
+END:VCALENDAR

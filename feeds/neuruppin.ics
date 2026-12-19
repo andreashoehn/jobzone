@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Neuruppin jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-828b23388868646d@jobzone.pages.dev
+DTSTAMP:20261219T064231Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projektleiter Elektrotechnik (m/w/d) — Riverstate Premium Recruit
+ ing
+DESCRIPTION:Negotiable · Full-time · On-site · Neuruppin. Open: https://
+ jobzone.pages.dev/job/neuruppin-projektleiter-elektrotechnik-m-w-d
+URL:https://jobzone.pages.dev/job/neuruppin-projektleiter-elektrotechnik-m-
+ w-d
+END:VEVENT
+END:VCALENDAR

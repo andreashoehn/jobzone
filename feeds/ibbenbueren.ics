@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ibbenbüren jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-84791cfd3249ed49@jobzone.pages.dev
+DTSTAMP:20261219T172850Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkaufsberater (m/w/d) - Renault Trucks\,Münster\,Ibbenbüren —
+  A+T Nutzfahrzeuge Süd-West GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Ibbenbüren. Open: https:
+ //jobzone.pages.dev/job/ibbenbueren-verkaufsberater-m-w-d-renault-trucks-m
+ uenster-ibbenbueren
+URL:https://jobzone.pages.dev/job/ibbenbueren-verkaufsberater-m-w-d-renault
+ -trucks-muenster-ibbenbueren
+END:VEVENT
+END:VCALENDAR

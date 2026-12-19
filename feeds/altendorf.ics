@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Altendorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c9a9280aaccddcd9@jobzone.pages.dev
+DTSTAMP:20261218T134836Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Technischer Projektleiter (m/w/d) — Lohmann-koester GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Altendorf. Open: https://
+ jobzone.pages.dev/job/altendorf-technischer-projektleiter-m-w-d
+URL:https://jobzone.pages.dev/job/altendorf-technischer-projektleiter-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Vörstetten jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f82b95bbbbe38d01@jobzone.pages.dev
+DTSTAMP:20261218T234817Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:SPS und PLS Programmierer (M/W/D) — PM-Technik GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Vörstetten. Open: https:
+ //jobzone.pages.dev/job/voerstetten-sps-und-pls-programmierer-m-w-d
+URL:https://jobzone.pages.dev/job/voerstetten-sps-und-pls-programmierer-m-w
+ -d
+END:VEVENT
+END:VCALENDAR

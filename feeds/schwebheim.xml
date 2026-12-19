@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Schwebheim</title>
+  <link>https://jobzone.pages.dev/city/schwebheim</link>
+  <description>Live job listings in Schwebheim. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/schwebheim" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegefachkraft (m/w/d) — Diakonisches Werk Schweinfurt (Schwebheim)</title>
+      <link>https://jobzone.pages.dev/job/schwebheim-pflegefachkraft-m-w-d</link>
+      <guid isPermaLink="false">sc-0b5962098e1cf4ca</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schwebheim — via jobs.de. Original: https://www.jobs.de/job/pflegefachkraft-mwd-2309943</description>
+    </item>
+    <item>
+      <title>Pflegehilfskraft (m/w/d) — Diakonisches Werk Schweinfurt (Schwebheim)</title>
+      <link>https://jobzone.pages.dev/job/schwebheim-pflegehilfskraft-m-w-d</link>
+      <guid isPermaLink="false">sc-227a5b0456311b18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schwebheim — via jobs.de. Original: https://www.jobs.de/job/pflegehilfskraft-mwd-2309942</description>
+    </item>
+</channel>
+</rss>

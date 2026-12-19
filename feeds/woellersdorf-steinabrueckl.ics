@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wöllersdorf-Steinabrückl jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cdbd2074422fc809@jobzone.pages.dev
+DTSTAMP:20261219T112101Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Junior Inhouse Jurist (M/W/D) — Kirchdorfer Group Services GmbH
+DESCRIPTION:1650 €/mo · Part-time · On-site · Wöllersdorf-Steinabrüc
+ kl. Open: https://jobzone.pages.dev/job/woellersdorf-steinabrueckl-junior-
+ inhouse-jurist-m-w-d
+URL:https://jobzone.pages.dev/job/woellersdorf-steinabrueckl-junior-inhouse
+ -jurist-m-w-d
+END:VEVENT
+END:VCALENDAR

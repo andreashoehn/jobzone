@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Grottaferrata jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8f3b4ca6f7c6f61e@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere/a - grottaferrata — Humangest S.p.A.
+DESCRIPTION:Negotiable · Full-time · On-site · Grottaferrata. Open: http
+ s://jobzone.pages.dev/job/grottaferrata-infermiere-a-grottaferrata
+URL:https://jobzone.pages.dev/job/grottaferrata-infermiere-a-grottaferrata
+END:VEVENT
+END:VCALENDAR

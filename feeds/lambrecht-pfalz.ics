@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lambrecht (Pfalz) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-07b26a5009ffba6e@jobzone.pages.dev
+DTSTAMP:20261219T050119Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrer Essen auf Rädern (m/w/d) für unsere Sozialstation — AWO 
+ Sozialstation Neustadt AWO Bezirksverband Pfalz e.V.
+DESCRIPTION:Negotiable · Part-time · On-site · Lambrecht (Pfalz). Open: 
+ https://jobzone.pages.dev/job/lambrecht-pfalz-fahrer-essen-auf-raedern-m-w
+ -d-fuer-unsere-sozialstation
+URL:https://jobzone.pages.dev/job/lambrecht-pfalz-fahrer-essen-auf-raedern-
+ m-w-d-fuer-unsere-sozialstation
+END:VEVENT
+END:VCALENDAR

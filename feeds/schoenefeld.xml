@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Schönefeld</title>
+  <link>https://jobzone.pages.dev/city/schoenefeld</link>
+  <description>Live job listings in Schönefeld. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/schoenefeld" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sicherheitsmitarbeiter (m/w/d) für Wohnheim in Schönefeld — HR Dpt. (Schönefeld)</title>
+      <link>https://jobzone.pages.dev/job/schoenefeld-sicherheitsmitarbeiter-m-w-d-fuer-wohnheim-in-schoenefeld</link>
+      <guid isPermaLink="false">sc-2207993734c5f3ff</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schönefeld — via cleanjobdata. Original: https://cleanjobdata.com/apply/138252664</description>
+    </item>
+    <item>
+      <title>Mitarbeiter m/w/d Verkaufsteam Weihnachtssaison in Berlin-Waltersdorf — Smyths Toys Deutschland SE &amp; Co. KG (Schönefeld)</title>
+      <link>https://jobzone.pages.dev/job/schoenefeld-mitarbeiter-m-w-d-verkaufsteam-weihnachtssaison-in-berlin-waltersdorf</link>
+      <guid isPermaLink="false">sc-c861cfa1b1d29c37</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>20 €/h · Part-time · On-site · Schönefeld — via jobmensa. Original: https://www.jobmensa.de/jobs/ex/mitarbeiter-m-w-d-verkaufsteam-weihnachtssaison-in-berlin-waltersdorf-schoenefeld-742668ead099b372</description>
+    </item>
+</channel>
+</rss>

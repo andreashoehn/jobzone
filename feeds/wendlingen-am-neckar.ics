@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wendlingen am Neckar jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f25d29e6c5df5cef@jobzone.pages.dev
+DTSTAMP:20261218T185632Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kundendienstmonteur (m/w/d) - Großraum Stuttgart — repaBAD GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Wendlingen am Neckar. Ope
+ n: https://jobzone.pages.dev/job/wendlingen-am-neckar-kundendienstmonteur-
+ m-w-d-grossraum-stuttgart
+URL:https://jobzone.pages.dev/job/wendlingen-am-neckar-kundendienstmonteur-
+ m-w-d-grossraum-stuttgart
+END:VEVENT
+END:VCALENDAR

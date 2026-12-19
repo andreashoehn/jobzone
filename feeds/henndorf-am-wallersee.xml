@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Henndorf am Wallersee</title>
+  <link>https://jobzone.pages.dev/city/henndorf-am-wallersee</link>
+  <description>Live job listings in Henndorf am Wallersee. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/henndorf-am-wallersee" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Einkäufer:in (m/w/d) — ETHERMA Elektrowärme GmbH (Henndorf am Wallersee)</title>
+      <link>https://jobzone.pages.dev/job/henndorf-am-wallersee-einkaeufer-in-m-w-d</link>
+      <guid isPermaLink="false">sc-b388723b21946329</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>49000 €/y · Full-time · On-site · Henndorf am Wallersee — via karriere.at. Original: https://www.karriere.at/jobs/10042445</description>
+    </item>
+</channel>
+</rss>

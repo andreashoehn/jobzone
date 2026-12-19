@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Niederaula jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7daaccae908e8953@jobzone.pages.dev
+DTSTAMP:20261218T234207Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Monteur für die Absicherung von Baustellen (m/w/d) — AVS
+DESCRIPTION:Negotiable · Full-time · On-site · Niederaula. Open: https:/
+ /jobzone.pages.dev/job/niederaula-monteur-fuer-die-absicherung-von-baustel
+ len-m-w-d
+URL:https://jobzone.pages.dev/job/niederaula-monteur-fuer-die-absicherung-v
+ on-baustellen-m-w-d
+END:VEVENT
+END:VCALENDAR

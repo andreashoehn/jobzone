@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Velbert jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-bdeb03172564a4b9@jobzone.pages.dev
+DTSTAMP:20261219T110557Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Montagehelfer (m/w/d) in Wuppertal - 2-Schicht-System 15\,33 EUR pr
+ o Stunde + Leistungsprämie bis 17\, — Piening GmbH (Wuppertal)
+DESCRIPTION:Negotiable · Full-time · On-site · Velbert. Open: https://jo
+ bzone.pages.dev/job/velbert-montagehelfer-m-w-d-in-wuppertal-2-schicht-sys
+ tem-15-33-eur-pro-stunde-leistungspraemie-bis-17
+URL:https://jobzone.pages.dev/job/velbert-montagehelfer-m-w-d-in-wuppertal-
+ 2-schicht-system-15-33-eur-pro-stunde-leistungspraemie-bis-17
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-373b4f11a722e79c@jobzone.pages.dev
+DTSTAMP:20261219T050117Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegehelfer/-in (m/w/d) in Essen & Umgebung gesucht! — Absolut P
+ ersonal Management
+DESCRIPTION:Negotiable · Full-time · On-site · Velbert. Open: https://jo
+ bzone.pages.dev/job/velbert-pflegehelfer-in-m-w-d-in-essen-umgebung-gesuch
+ t
+URL:https://jobzone.pages.dev/job/velbert-pflegehelfer-in-m-w-d-in-essen-um
+ gebung-gesucht
+END:VEVENT
+END:VCALENDAR

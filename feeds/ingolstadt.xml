@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Ingolstadt</title>
+  <link>https://jobzone.pages.dev/city/ingolstadt</link>
+  <description>Live job listings in Ingolstadt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/ingolstadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Produktionsmitarbeiter m/w/d — KREMER BAYERN (Ingolstadt)</title>
+      <link>https://jobzone.pages.dev/job/ingolstadt-produktionsmitarbeiter-m-w-d</link>
+      <guid isPermaLink="false">sc-c5ed7df30303e3e5</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Ingolstadt — via jobs.de. Original: https://www.jobs.de/job/produktionsmitarbeiter-mwd-2309113</description>
+    </item>
+</channel>
+</rss>

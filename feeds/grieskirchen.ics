@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Grieskirchen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-908ae95871837feb@jobzone.pages.dev
+DTSTAMP:20261219T112057Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter (m/w/d) Produktentwicklung & Produktionsbegleitung — 
+ Scoot & Ride Vertriebs GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Grieskirchen. Open: https
+ ://jobzone.pages.dev/job/grieskirchen-mitarbeiter-m-w-d-produktentwicklung
+ -produktionsbegleitung
+URL:https://jobzone.pages.dev/job/grieskirchen-mitarbeiter-m-w-d-produktent
+ wicklung-produktionsbegleitung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b9ba3ae67456a51c@jobzone.pages.dev
+DTSTAMP:20261219T112055Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachbearbeiter (m/w/d) Innendienst — Scoot & Ride Vertriebs GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Grieskirchen. Open: https
+ ://jobzone.pages.dev/job/grieskirchen-sachbearbeiter-m-w-d-innendienst
+URL:https://jobzone.pages.dev/job/grieskirchen-sachbearbeiter-m-w-d-innendi
+ enst
+END:VEVENT
+END:VCALENDAR

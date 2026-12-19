@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gran jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-37b91d2cd7354a17@jobzone.pages.dev
+DTSTAMP:20261219T111933Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sanner Hotell styrker kjøkkenteamet! — Sanner Hotell AS
+DESCRIPTION:Negotiable · Full-time · On-site · Gran. Open: https://jobzo
+ ne.pages.dev/job/gran-sanner-hotell-styrker-kj-kkenteamet
+URL:https://jobzone.pages.dev/job/gran-sanner-hotell-styrker-kj-kkenteamet
+END:VEVENT
+END:VCALENDAR

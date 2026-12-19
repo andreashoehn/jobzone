@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Cuasso al Monte jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5db9af5290ae64f9@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE / INFERMIERA - CUASSO AL MONTE (VA) — Orienta
+DESCRIPTION:19200–24000 €/mo · Full-time · On-site · Cuasso al Monte
+ . Open: https://jobzone.pages.dev/job/cuasso-al-monte-infermiere-infermier
+ a-cuasso-al-monte-va
+URL:https://jobzone.pages.dev/job/cuasso-al-monte-infermiere-infermiera-cua
+ sso-al-monte-va
+END:VEVENT
+END:VCALENDAR

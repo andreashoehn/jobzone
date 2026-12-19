@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Stavanger jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9ebdff7df70a54d3@jobzone.pages.dev
+DTSTAMP:20261219T174710Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Helsesekretær — Hinnatrekanten Legesenter
+DESCRIPTION:Negotiable · Full-time · On-site · Stavanger. Open: https://
+ jobzone.pages.dev/job/stavanger-helsesekret-r
+URL:https://jobzone.pages.dev/job/stavanger-helsesekret-r
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-14ce6e94f3141358@jobzone.pages.dev
+DTSTAMP:20261219T142719Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:AI-utvikler — Apply
+DESCRIPTION:Negotiable · Full-time · On-site · Stavanger. Open: https://
+ jobzone.pages.dev/job/stavanger-ai-utvikler
+URL:https://jobzone.pages.dev/job/stavanger-ai-utvikler
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a21c54c1bb002aa5@jobzone.pages.dev
+DTSTAMP:20261219T142706Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Stipendiat i samfunnsvitenskap — Universitetet i Stavanger
+DESCRIPTION:Negotiable · Freelance · On-site · Stavanger. Open: https://
+ jobzone.pages.dev/job/stavanger-stipendiat-i-samfunnsvitenskap
+URL:https://jobzone.pages.dev/job/stavanger-stipendiat-i-samfunnsvitenskap
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-253b006520bd3455@jobzone.pages.dev
+DTSTAMP:20261219T111859Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Har du lyst å bli vår nye avdelingssykepleier på A6 sør? — He
+ lse Stavanger HF
+DESCRIPTION:Negotiable · Full-time · On-site · Stavanger. Open: https://
+ jobzone.pages.dev/job/stavanger-har-du-lyst-a-bli-var-nye-avdelingssykeple
+ ier-pa-a6-s-r
+URL:https://jobzone.pages.dev/job/stavanger-har-du-lyst-a-bli-var-nye-avdel
+ ingssykepleier-pa-a6-s-r
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5a33122258ad17d1@jobzone.pages.dev
+DTSTAMP:20261219T111851Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Personlig Trener Stavanger — MOVA AS
+DESCRIPTION:Negotiable · Full-time · On-site · Stavanger. Open: https://
+ jobzone.pages.dev/job/stavanger-personlig-trener-stavanger
+URL:https://jobzone.pages.dev/job/stavanger-personlig-trener-stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-77ba9fc7c2b38df0@jobzone.pages.dev
+DTSTAMP:20261219T111828Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Miljøterapeut – ekstravakter i barnevern og PU — UWORK AS
+DESCRIPTION:Negotiable · Part-time · On-site · Stavanger. Open: https://
+ jobzone.pages.dev/job/stavanger-milj-terapeut-ekstravakter-i-barnevern-og-
+ pu
+URL:https://jobzone.pages.dev/job/stavanger-milj-terapeut-ekstravakter-i-ba
+ rnevern-og-pu
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9485ad11a02127fa@jobzone.pages.dev
+DTSTAMP:20261219T111729Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Klassifisør - småfe og gris — Nortura SA\, Forus
+DESCRIPTION:Negotiable · Full-time · On-site · Stavanger. Open: https://
+ jobzone.pages.dev/job/stavanger-klassifis-r-smafe-og-gris
+URL:https://jobzone.pages.dev/job/stavanger-klassifis-r-smafe-og-gris
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cd9fca88f83e6bb1@jobzone.pages.dev
+DTSTAMP:20261219T111725Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Linjeleder slakt / Opplæringsansvarlig — Nortura SA\, Forus
+DESCRIPTION:Negotiable · Full-time · On-site · Stavanger. Open: https://
+ jobzone.pages.dev/job/stavanger-linjeleder-slakt-oppl-ringsansvarlig
+URL:https://jobzone.pages.dev/job/stavanger-linjeleder-slakt-oppl-ringsansv
+ arlig
+END:VEVENT
+END:VCALENDAR

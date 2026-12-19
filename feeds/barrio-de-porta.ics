@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Barrio de Porta jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ecbafdf918981997@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Presupuesto de armario de aluminio para balcón — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Barrio de Porta. Open: ht
+ tps://jobzone.pages.dev/job/barrio-de-porta-presupuesto-de-armario-de-alum
+ inio-para-balcon
+URL:https://jobzone.pages.dev/job/barrio-de-porta-presupuesto-de-armario-de
+ -aluminio-para-balcon
+END:VEVENT
+END:VCALENDAR

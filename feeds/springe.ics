@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Springe jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-531d9bed725414a7@jobzone.pages.dev
+DTSTAMP:20261219T110939Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft Pflegeheim (m/w/d) (m/w/d) — Nordik-Care Unterneh
+ mensgruppe
+DESCRIPTION:Negotiable · Full-time · On-site · Springe. Open: https://jo
+ bzone.pages.dev/job/springe-pflegefachkraft-pflegeheim-m-w-d-m-w-d
+URL:https://jobzone.pages.dev/job/springe-pflegefachkraft-pflegeheim-m-w-d-
+ m-w-d
+END:VEVENT
+END:VCALENDAR

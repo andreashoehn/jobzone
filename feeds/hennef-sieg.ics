@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hennef (Sieg) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6ddeba9b281568ad@jobzone.pages.dev
+DTSTAMP:20261219T141431Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sicherheitsmitarbeiter gesucht in 53117 Bonn (SÜ2 Nachweis Erforde
+ rlich) — Securevents Security & Safety Inh. Daniel Seppeler e.Kfm.
+DESCRIPTION:Negotiable · Full-time · On-site · Hennef (Sieg). Open: http
+ s://jobzone.pages.dev/job/hennef-sieg-sicherheitsmitarbeiter-gesucht-in-53
+ 117-bonn-sue2-nachweis-erforderlich
+URL:https://jobzone.pages.dev/job/hennef-sieg-sicherheitsmitarbeiter-gesuch
+ t-in-53117-bonn-sue2-nachweis-erforderlich
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-dd9920cbda224b7b@jobzone.pages.dev
+DTSTAMP:20261219T141427Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Revierdienst Sicherheitsmitarbeiter gesucht Raum Bonn/Hennef — Se
+ curevents Security & Safety Inh. Daniel Seppeler e.Kfm.
+DESCRIPTION:Negotiable · Full-time · On-site · Hennef (Sieg). Open: http
+ s://jobzone.pages.dev/job/hennef-sieg-revierdienst-sicherheitsmitarbeiter-
+ gesucht-raum-bonn-hennef
+URL:https://jobzone.pages.dev/job/hennef-sieg-revierdienst-sicherheitsmitar
+ beiter-gesucht-raum-bonn-hennef
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5a73297395444bb5@jobzone.pages.dev
+DTSTAMP:20261219T141421Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Objektleiter/in im Raum Hennef und Bonn — Securevents Security & 
+ Safety Inh. Daniel Seppeler e.Kfm.
+DESCRIPTION:Negotiable · Full-time · On-site · Hennef (Sieg). Open: http
+ s://jobzone.pages.dev/job/hennef-sieg-objektleiter-in-im-raum-hennef-und-b
+ onn
+URL:https://jobzone.pages.dev/job/hennef-sieg-objektleiter-in-im-raum-henne
+ f-und-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-69c25871ba6e705c@jobzone.pages.dev
+DTSTAMP:20261219T141418Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegehelfer/in (m/w/d) in Bonn gesucht ! — ABSOLUT PersonalManag
+ ement GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hennef (Sieg). Open: http
+ s://jobzone.pages.dev/job/hennef-sieg-pflegehelfer-in-m-w-d-in-bonn-gesuch
+ t
+URL:https://jobzone.pages.dev/job/hennef-sieg-pflegehelfer-in-m-w-d-in-bonn
+ -gesucht
+END:VEVENT
+END:VCALENDAR

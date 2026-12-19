@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Jesewitz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-28f42e40015a8d9c@jobzone.pages.dev
+DTSTAMP:20261219T050940Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kaufmännischer Mitarbeiter (m/w/d) — Rösl Bauunternehmen GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Jesewitz. Open: https://j
+ obzone.pages.dev/job/jesewitz-kaufmaennischer-mitarbeiter-m-w-d
+URL:https://jobzone.pages.dev/job/jesewitz-kaufmaennischer-mitarbeiter-m-w-
+ d
+END:VEVENT
+END:VCALENDAR

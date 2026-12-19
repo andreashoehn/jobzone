@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Waiblingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-64def54fb02bbb44@jobzone.pages.dev
+DTSTAMP:20261218T185637Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Monteur (m/w/d) für Werksmontagen im Großraum Stuttgart — Credo
+ mont GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Waiblingen. Open: https:/
+ /jobzone.pages.dev/job/waiblingen-monteur-m-w-d-fuer-werksmontagen-im-gros
+ sraum-stuttgart
+URL:https://jobzone.pages.dev/job/waiblingen-monteur-m-w-d-fuer-werksmontag
+ en-im-grossraum-stuttgart
+END:VEVENT
+END:VCALENDAR

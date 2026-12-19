@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wetter (Hessen)</title>
+  <link>https://jobzone.pages.dev/city/wetter-hessen</link>
+  <description>Live job listings in Wetter (Hessen). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wetter-hessen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fahrer*in f. Essen auf Rädern (m/w/d) — Altenhilfe St. Elisabeth gGmbH (Wetter (Hessen))</title>
+      <link>https://jobzone.pages.dev/job/wetter-hessen-fahrer-in-f-essen-auf-raedern-m-w-d</link>
+      <guid isPermaLink="false">sc-afb7f2f0e633dff0</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Wetter (Hessen) — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/18084-k59993.1451-S</description>
+    </item>
+</channel>
+</rss>

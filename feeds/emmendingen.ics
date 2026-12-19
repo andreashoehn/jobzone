@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Emmendingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b51fb82fface8a43@jobzone.pages.dev
+DTSTAMP:20261219T063741Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Embedded Engineer (m/w/d) – Entwicklung & Architektur — 
+ NXT Hero GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · Emmendingen. Open: https:/
+ /jobzone.pages.dev/job/emmendingen-senior-embedded-engineer-m-w-d-entwickl
+ ung-architektur
+URL:https://jobzone.pages.dev/job/emmendingen-senior-embedded-engineer-m-w-
+ d-entwicklung-architektur
+END:VEVENT
+END:VCALENDAR

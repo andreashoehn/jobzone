@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Horten jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f1a880097849d80c@jobzone.pages.dev
+DTSTAMP:20261219T174638Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Operasjonsleder — Torghatten
+DESCRIPTION:Negotiable · Full-time · On-site · Horten. Open: https://job
+ zone.pages.dev/job/horten-operasjonsleder
+URL:https://jobzone.pages.dev/job/horten-operasjonsleder
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9e5b764eeec7597f@jobzone.pages.dev
+DTSTAMP:20261219T111952Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Test & Dev.Ops Engineer — Kongsberg Norcontrol
+DESCRIPTION:Negotiable · Full-time · On-site · Horten. Open: https://job
+ zone.pages.dev/job/horten-test-dev-ops-engineer
+URL:https://jobzone.pages.dev/job/horten-test-dev-ops-engineer
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e95c5e0b35d42830@jobzone.pages.dev
+DTSTAMP:20261219T111942Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Software Engineer — Kongsberg Norcontrol
+DESCRIPTION:Negotiable · Full-time · On-site · Horten. Open: https://job
+ zone.pages.dev/job/horten-software-engineer
+URL:https://jobzone.pages.dev/job/horten-software-engineer
+END:VEVENT
+END:VCALENDAR

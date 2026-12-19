@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Rudolstadt</title>
+  <link>https://jobzone.pages.dev/city/rudolstadt</link>
+  <description>Live job listings in Rudolstadt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/rudolstadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Standortleiter (m/w/d) — Geis Gruppe (Rudolstadt)</title>
+      <link>https://jobzone.pages.dev/job/rudolstadt-standortleiter-m-w-d</link>
+      <guid isPermaLink="false">sc-def534a980742f68</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Rudolstadt — via jobs.de. Original: https://www.jobs.de/job/standortleiter-mwd-2309633</description>
+    </item>
+    <item>
+      <title>Standortleiter (m/w/d) — Geis Gruppe (Rudolstadt)</title>
+      <link>https://jobzone.pages.dev/job/rudolstadt-standortleiter-m-w-d-2</link>
+      <guid isPermaLink="false">sc-9b482bdf9ffc4951</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Rudolstadt — via jobs.de. Original: https://www.jobs.de/job/standortleiter-mwd-2309919</description>
+    </item>
+</channel>
+</rss>

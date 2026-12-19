@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Pirmasens jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ce2ade9db4420091@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) —
+  96033632
+DESCRIPTION:Negotiable · Internship · On-site · Pirmasens. Open: https:/
+ /jobzone.pages.dev/job/pirmasens-duales-studium-fitnessoekonomie-fitnesswi
+ ssenschaften-m-w-d
+URL:https://jobzone.pages.dev/job/pirmasens-duales-studium-fitnessoekonomie
+ -fitnesswissenschaften-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-82d89e39f37228a3@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632
+DESCRIPTION:Negotiable · Internship · On-site · Pirmasens. Open: https:/
+ /jobzone.pages.dev/job/pirmasens-azubi-sport-und-fitnesskaufmann-frau-m-w-
+ d-ist
+URL:https://jobzone.pages.dev/job/pirmasens-azubi-sport-und-fitnesskaufmann
+ -frau-m-w-d-ist
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ad5616b47adddd19@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kaiserslautern | Studioleitung (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Pirmasens. Open: https://
+ jobzone.pages.dev/job/pirmasens-kaiserslautern-studioleitung-m-w-d
+URL:https://jobzone.pages.dev/job/pirmasens-kaiserslautern-studioleitung-m-
+ w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d99bd6da73815417@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kaiserslautern | Fitnesstrainer (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Pirmasens. Open: https://
+ jobzone.pages.dev/job/pirmasens-kaiserslautern-fitnesstrainer-m-w-d
+URL:https://jobzone.pages.dev/job/pirmasens-kaiserslautern-fitnesstrainer-m
+ -w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-69aaed8185c36659@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fitnesstrainer (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Pirmasens. Open: https://
+ jobzone.pages.dev/job/pirmasens-fitnesstrainer-m-w-d
+URL:https://jobzone.pages.dev/job/pirmasens-fitnesstrainer-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-0574abb1ca360dbb@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Studioleitung (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Pirmasens. Open: https://
+ jobzone.pages.dev/job/pirmasens-studioleitung-m-w-d
+URL:https://jobzone.pages.dev/job/pirmasens-studioleitung-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-374a4af1528edc67@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Saarbrücken | Studioleitung (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Pirmasens. Open: https://
+ jobzone.pages.dev/job/pirmasens-saarbruecken-studioleitung-m-w-d
+URL:https://jobzone.pages.dev/job/pirmasens-saarbruecken-studioleitung-m-w-
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e2c7915dcd8d3ecb@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Saarbrücken | Fitnesstrainer (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Pirmasens. Open: https://
+ jobzone.pages.dev/job/pirmasens-saarbruecken-fitnesstrainer-m-w-d
+URL:https://jobzone.pages.dev/job/pirmasens-saarbruecken-fitnesstrainer-m-w
+ -d
+END:VEVENT
+END:VCALENDAR

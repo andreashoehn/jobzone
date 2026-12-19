@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Oldenburg (Oldb) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5b58246852b04dfa@jobzone.pages.dev
+DTSTAMP:20261219T141634Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Finanz- oder Bilanzbuchhalter*in (m/w/d) | bis 2 Tage Homeoffice/Wo
+ che | attraktives Jahresgehalt — QTalents - Real Estate Recruiting
+DESCRIPTION:Negotiable · Full-time · Remote · Oldenburg (Oldb). Open: ht
+ tps://jobzone.pages.dev/job/oldenburg-oldb-finanz-oder-bilanzbuchhalter-in
+ -m-w-d-bis-2-tage-homeoffice-woche-attraktives-jahresgehalt
+URL:https://jobzone.pages.dev/job/oldenburg-oldb-finanz-oder-bilanzbuchhalt
+ er-in-m-w-d-bis-2-tage-homeoffice-woche-attraktives-jahresgehalt
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f99fed5d6d3ef946@jobzone.pages.dev
+DTSTAMP:20261219T110042Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Elektroniker:in für Betriebstechnik (m/w/d) — AI Robotic
+DESCRIPTION:Negotiable · Full-time · On-site · Oldenburg (Oldb). Open: h
+ ttps://jobzone.pages.dev/job/oldenburg-oldb-elektroniker-in-fuer-betriebst
+ echnik-m-w-d
+URL:https://jobzone.pages.dev/job/oldenburg-oldb-elektroniker-in-fuer-betri
+ ebstechnik-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9622aa685e94b25d@jobzone.pages.dev
+DTSTAMP:20261218T194049Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mechatroniker / Elektroniker für Inbetriebnahme (m/w/d) — SmarAc
+ t Automation GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Oldenburg (Oldb). Open: h
+ ttps://jobzone.pages.dev/job/oldenburg-oldb-mechatroniker-elektroniker-fue
+ r-inbetriebnahme-m-w-d
+URL:https://jobzone.pages.dev/job/oldenburg-oldb-mechatroniker-elektroniker
+ -fuer-inbetriebnahme-m-w-d
+END:VEVENT
+END:VCALENDAR

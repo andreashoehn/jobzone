@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ruhpolding jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a7d0670455e72ca0@jobzone.pages.dev
+DTSTAMP:20261218T193959Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Betreuungskraft / Alltagsbegleitung — SenVital Senioren- und Pfle
+ gezentrum Ruhpolding am Rathausplatz
+DESCRIPTION:Negotiable · Part-time · On-site · Ruhpolding. Open: https:/
+ /jobzone.pages.dev/job/ruhpolding-betreuungskraft-alltagsbegleitung
+URL:https://jobzone.pages.dev/job/ruhpolding-betreuungskraft-alltagsbegleit
+ ung
+END:VEVENT
+END:VCALENDAR

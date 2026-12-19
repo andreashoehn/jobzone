@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kirchheim unter Teck</title>
+  <link>https://jobzone.pages.dev/city/kirchheim-unter-teck</link>
+  <description>Live job listings in Kirchheim unter Teck. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kirchheim-unter-teck" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Projektleitung Komplettbau (m/w/d) in Stuttgart — TM Ausbau GmbH Hauptverwaltung (Kirchheim unter Teck)</title>
+      <link>https://jobzone.pages.dev/job/kirchheim-unter-teck-projektleitung-komplettbau-m-w-d-in-stuttgart</link>
+      <guid isPermaLink="false">sc-708f31b82b7f88ab</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kirchheim unter Teck — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003992363-S</description>
+    </item>
+</channel>
+</rss>

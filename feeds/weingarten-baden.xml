@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Weingarten (Baden)</title>
+  <link>https://jobzone.pages.dev/city/weingarten-baden</link>
+  <description>Live job listings in Weingarten (Baden). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/weingarten-baden" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegefachkraft (m/w/d) für unser FLEX-TEAM im Großraum Karlsruhe — Haus Edelberg Holding GmbH (Weingarten (Baden))</title>
+      <link>https://jobzone.pages.dev/job/weingarten-baden-pflegefachkraft-m-w-d-fuer-unser-flex-team-im-grossraum-karlsruhe</link>
+      <guid isPermaLink="false">sc-cf2652f5f56a5d5c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Weingarten (Baden) — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004163734-S</description>
+    </item>
+</channel>
+</rss>

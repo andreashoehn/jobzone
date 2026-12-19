@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Calden jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-73ae3319a9afbcee@jobzone.pages.dev
+DTSTAMP:20261218T193319Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:DEMAR CAMO Teamleitung (m/w/d) für die Einsatz- und Wartungsplanun
+ g - Inklusiver Job — Airbus
+DESCRIPTION:Negotiable · Full-time · On-site · Calden. Open: https://job
+ zone.pages.dev/job/calden-demar-camo-teamleitung-m-w-d-fuer-die-einsatz-un
+ d-wartungsplanung-inklusiver-job
+URL:https://jobzone.pages.dev/job/calden-demar-camo-teamleitung-m-w-d-fuer-
+ die-einsatz-und-wartungsplanung-inklusiver-job
+END:VEVENT
+END:VCALENDAR

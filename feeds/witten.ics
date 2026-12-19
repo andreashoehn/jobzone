@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Witten jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0292037296665af1@jobzone.pages.dev
+DTSTAMP:20261218T234005Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Schulbegleiter / Integrationshelfer (m/w/d) in Dortmund Hombruch - 
+ 32 Stunden/Woche — Schulbegleiter PRO NRW GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Witten. Open: https://job
+ zone.pages.dev/job/witten-schulbegleiter-integrationshelfer-m-w-d-in-dortm
+ und-hombruch-32-stunden-woche
+URL:https://jobzone.pages.dev/job/witten-schulbegleiter-integrationshelfer-
+ m-w-d-in-dortmund-hombruch-32-stunden-woche
+END:VEVENT
+END:VCALENDAR

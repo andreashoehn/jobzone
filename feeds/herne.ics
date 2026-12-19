@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Herne jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9645e2bf246b7800@jobzone.pages.dev
+DTSTAMP:20261219T110603Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Serviceberater (m/w/d) in Herne\, Procar Automobile Wuppertal GmbH 
+ & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Herne. Open: https://jobz
+ one.pages.dev/job/herne-serviceberater-m-w-d-in-herne-procar-automobile-wu
+ ppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/herne-serviceberater-m-w-d-in-herne-proca
+ r-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b37fb30a912eb5b2@jobzone.pages.dev
+DTSTAMP:20261219T050113Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Personalsachbearbeiter (w/m/d) – in Essen gesucht! — Michael Pa
+ ge Zeitarbeit GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Herne. Open: https://jobz
+ one.pages.dev/job/herne-personalsachbearbeiter-w-m-d-in-essen-gesucht
+URL:https://jobzone.pages.dev/job/herne-personalsachbearbeiter-w-m-d-in-ess
+ en-gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-21e17a98c934d1ec@jobzone.pages.dev
+DTSTAMP:20261218T233959Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Monteur für Kälte- und Klimaanlagen (m/w/d) Dortmund — RoVa Per
+ sonaldienstleistungen GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Herne. Open: https://jobz
+ one.pages.dev/job/herne-monteur-fuer-kaelte-und-klimaanlagen-m-w-d-dortmun
+ d
+URL:https://jobzone.pages.dev/job/herne-monteur-fuer-kaelte-und-klimaanlage
+ n-m-w-d-dortmund
+END:VEVENT
+END:VCALENDAR

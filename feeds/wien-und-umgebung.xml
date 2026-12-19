@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wien und Umgebung</title>
+  <link>https://jobzone.pages.dev/city/wien-und-umgebung</link>
+  <description>Live job listings in Wien und Umgebung. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wien-und-umgebung" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sicherheitsfachkraft (SFK) 20–40 Wochenstunden — HelmCare Arbeitsmedizinisches Zentrum (Wien und Umgebung)</title>
+      <link>https://jobzone.pages.dev/job/wien-und-umgebung-sicherheitsfachkraft-sfk-20-40-wochenstunden</link>
+      <guid isPermaLink="false">sc-21f525390a18f91f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3450 €/mo · Part-time · On-site · Wien und Umgebung — via karriere.at. Original: https://www.karriere.at/jobs/10042470</description>
+    </item>
+    <item>
+      <title>Front Office Mitarbeiter (w/m/d) — SEW-EURODRIVE GesmbH (Wien und Umgebung)</title>
+      <link>https://jobzone.pages.dev/job/wien-und-umgebung-front-office-mitarbeiter-w-m-d</link>
+      <guid isPermaLink="false">sc-07535b6786947de7</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>39200 €/y · Part-time · On-site · Wien und Umgebung — via karriere.at. Original: https://www.karriere.at/jobs/10042497</description>
+    </item>
+</channel>
+</rss>

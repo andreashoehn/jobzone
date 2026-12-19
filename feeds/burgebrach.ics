@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Burgebrach jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-17cce3247d4509fa@jobzone.pages.dev
+DTSTAMP:20261219T192055Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fachberater für die Fachabteilung Gitarre & Bass (m/w/d) — Thoma
+ nn GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Burgebrach. Open: https:/
+ /jobzone.pages.dev/job/burgebrach-fachberater-fuer-die-fachabteilung-gitar
+ re-bass-m-w-d
+URL:https://jobzone.pages.dev/job/burgebrach-fachberater-fuer-die-fachabtei
+ lung-gitarre-bass-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1b46cdf6fddd318d@jobzone.pages.dev
+DTSTAMP:20261219T173153Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:LKW-Fahrer (m/w/d) für Gastronomiebelieferung – im Raum Bamberg 
+ — Sagasser-Vertriebs GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Burgebrach. Open: https:/
+ /jobzone.pages.dev/job/burgebrach-lkw-fahrer-m-w-d-fuer-gastronomiebeliefe
+ rung-im-raum-bamberg
+URL:https://jobzone.pages.dev/job/burgebrach-lkw-fahrer-m-w-d-fuer-gastrono
+ miebelieferung-im-raum-bamberg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4f2033ff6624fd27@jobzone.pages.dev
+DTSTAMP:20261218T134746Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fachberater für die Fachabteilung Gitarre & Bass (m/w/d) — Thoma
+ nn GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Burgebrach. Open: https:/
+ /jobzone.pages.dev/job/burgebrach-fachberater-fuer-die-fachabteilung-gitar
+ re-bass-m-w-d-2
+URL:https://jobzone.pages.dev/job/burgebrach-fachberater-fuer-die-fachabtei
+ lung-gitarre-bass-m-w-d-2
+END:VEVENT
+END:VCALENDAR

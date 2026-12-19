@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Payson</title>
+  <link>https://jobzone.pages.dev/city/payson</link>
+  <description>Live job listings in Payson. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/payson" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Caregiver for Veterans — Upscale Home Care (Payson)</title>
+      <link>https://jobzone.pages.dev/job/payson-caregiver-for-veterans</link>
+      <guid isPermaLink="false">sc-d14d4bc9f11c6b77</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>35360–38480 $/mo · Full-time · On-site · Payson — via Adzuna. Original: https://www.adzuna.com/details/6009619080?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

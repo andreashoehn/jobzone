@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Lünen</title>
+  <link>https://jobzone.pages.dev/city/luenen</link>
+  <description>Live job listings in Lünen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/luenen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegehelfer/In mit Behandlungsschein LG1/LG2 (m/w/d) in Dortmund-Mitte gesucht — Pflegebüro Bahrenberg Dortmund GmbH (Lünen)</title>
+      <link>https://jobzone.pages.dev/job/luenen-pflegehelfer-in-mit-behandlungsschein-lg1-lg2-m-w-d-in-dortmund-mitte-gesucht</link>
+      <guid isPermaLink="false">sc-5d568519da07f4dd</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Lünen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207593035-S</description>
+    </item>
+    <item>
+      <title>Maschinen- und Anlagenführer (m/w/d) in Dortmund gesucht — Office People Personalmanagment GmbH Dortmund (Lünen)</title>
+      <link>https://jobzone.pages.dev/job/luenen-maschinen-und-anlagenfuehrer-m-w-d-in-dortmund-gesucht</link>
+      <guid isPermaLink="false">sc-cf411b4867deec95</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Lünen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003748609-S</description>
+    </item>
+    <item>
+      <title>Maschinenbediener (m/w/d) in Dortmund gesucht — Office People Personalmanagment GmbH Dortmund (Lünen)</title>
+      <link>https://jobzone.pages.dev/job/luenen-maschinenbediener-m-w-d-in-dortmund-gesucht</link>
+      <guid isPermaLink="false">sc-f1c03127f6eccd90</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Lünen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003748578-S</description>
+    </item>
+</channel>
+</rss>

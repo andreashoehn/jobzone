@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Rotenburg (Wümme)</title>
+  <link>https://jobzone.pages.dev/city/rotenburg-wuemme</link>
+  <description>Live job listings in Rotenburg (Wümme). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/rotenburg-wuemme" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegefachkraft (m/w/d) in Bremen und Umgebung gesucht! — Impuls Personal GmbH Niederlassung Bremen (Rotenburg (Wümme))</title>
+      <link>https://jobzone.pages.dev/job/rotenburg-wuemme-pflegefachkraft-m-w-d-in-bremen-und-umgebung-gesucht</link>
+      <guid isPermaLink="false">sc-605abde3a757cc31</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Rotenburg (Wümme) — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/12086-0SZ4DAYBVZQMK6FV-S</description>
+    </item>
+    <item>
+      <title>Altenpfleger (m/w/d) im Ruhestand - Aktivrente in und um Bremen — House of Healthcare Professionals GmbH | Niederlassung Bremen (Rotenburg (Wümme))</title>
+      <link>https://jobzone.pages.dev/job/rotenburg-wuemme-altenpfleger-m-w-d-im-ruhestand-aktivrente-in-und-um-bremen</link>
+      <guid isPermaLink="false">sc-c997dbb1900f707e</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Rotenburg (Wümme) — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/12412-03533e7f_JB5302329-S</description>
+    </item>
+</channel>
+</rss>

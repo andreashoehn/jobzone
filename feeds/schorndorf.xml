@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Schorndorf</title>
+  <link>https://jobzone.pages.dev/city/schorndorf</link>
+  <description>Live job listings in Schorndorf. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/schorndorf" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Serviceberater (m/w/d) — Autohaus Walter Mulfinger GmbH (Schorndorf)</title>
+      <link>https://jobzone.pages.dev/job/schorndorf-serviceberater-m-w-d</link>
+      <guid isPermaLink="false">sc-db7cb917362d301a</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schorndorf — via jobs.de. Original: https://www.jobs.de/job/serviceberater-mwd-2306979</description>
+    </item>
+    <item>
+      <title>Mitarbeiter Tierheim (m/w/d) — Tierschutzverein Schorndorf und Umgebung e. V. (Schorndorf)</title>
+      <link>https://jobzone.pages.dev/job/schorndorf-mitarbeiter-tierheim-m-w-d</link>
+      <guid isPermaLink="false">sc-959571f967462b73</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schorndorf — via jobs.de. Original: https://www.jobs.de/job/mitarbeiter-tierheim-mwd-2306972</description>
+    </item>
+    <item>
+      <title>Steuerberater (m/w/d),Stuttgart,Schorndorf,München — Wirtschaftstreuhand GmbH (Schorndorf)</title>
+      <link>https://jobzone.pages.dev/job/schorndorf-steuerberater-m-w-d-stuttgart-schorndorf-muenchen</link>
+      <guid isPermaLink="false">sc-7066d82dbc1b28bb</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schorndorf — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Steuerberater-D-1028150?cp=BA</description>
+    </item>
+</channel>
+</rss>

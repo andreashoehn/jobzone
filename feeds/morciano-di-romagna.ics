@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Morciano di Romagna jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ca2f819f5553271a@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/A RSA MORCIANO DI ROMAGNA — Gruppo Coopselios
+DESCRIPTION:Negotiable · Full-time · On-site · Morciano di Romagna. Open
+ : https://jobzone.pages.dev/job/morciano-di-romagna-infermiere-a-rsa-morci
+ ano-di-romagna
+URL:https://jobzone.pages.dev/job/morciano-di-romagna-infermiere-a-rsa-morc
+ iano-di-romagna
+END:VEVENT
+END:VCALENDAR

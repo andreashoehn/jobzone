@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Strongsville jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7e5cf54b0ac82bb7@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CT Technologist-CT — MetroHealth
+DESCRIPTION:208567.95 $/mo · Full-time · On-site · Strongsville. Open: h
+ ttps://jobzone.pages.dev/job/strongsville-ct-technologist-ct
+URL:https://jobzone.pages.dev/job/strongsville-ct-technologist-ct
+END:VEVENT
+END:VCALENDAR

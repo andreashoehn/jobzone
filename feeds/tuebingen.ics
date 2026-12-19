@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Tübingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8a002dc8321935c1@jobzone.pages.dev
+DTSTAMP:20261219T050118Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrer (m/w/d) für Essen auf Rädern Touren im Landkreis Tübingen
+  — Johanniter-Unfall-Hilfe e.V. Landesverband Baden-Württemberg
+DESCRIPTION:Negotiable · Part-time · On-site · Tübingen. Open: https://
+ jobzone.pages.dev/job/tuebingen-fahrer-m-w-d-fuer-essen-auf-raedern-touren
+ -im-landkreis-tuebingen
+URL:https://jobzone.pages.dev/job/tuebingen-fahrer-m-w-d-fuer-essen-auf-rae
+ dern-touren-im-landkreis-tuebingen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e3501989948bdd6f@jobzone.pages.dev
+DTSTAMP:20261218T193819Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Koordinator Änderungsmanagement mit Schwerpunkt Elektrotechnik (m/
+ w/d) — Erbe Elektromedizin GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Tübingen. Open: https://
+ jobzone.pages.dev/job/tuebingen-koordinator-aenderungsmanagement-mit-schwe
+ rpunkt-elektrotechnik-m-w-d
+URL:https://jobzone.pages.dev/job/tuebingen-koordinator-aenderungsmanagemen
+ t-mit-schwerpunkt-elektrotechnik-m-w-d
+END:VEVENT
+END:VCALENDAR

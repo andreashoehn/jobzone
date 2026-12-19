@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Fürth jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-888c863cd6c5fc53@jobzone.pages.dev
+DTSTAMP:20261218T234747Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Quereinsteiger Finanz- und Versicherungsberater:in (m/w/d) — Kanz
+ lei Oum & Kollegen
+DESCRIPTION:Negotiable · Full-time · Remote · Fürth. Open: https://jobz
+ one.pages.dev/job/fuerth-quereinsteiger-finanz-und-versicherungsberater-in
+ -m-w-d
+URL:https://jobzone.pages.dev/job/fuerth-quereinsteiger-finanz-und-versiche
+ rungsberater-in-m-w-d
+END:VEVENT
+END:VCALENDAR

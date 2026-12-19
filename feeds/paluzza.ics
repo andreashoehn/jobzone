@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Paluzza jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-90d7b4b6a6cce009@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE | INFERMIERA CON ALLOGGIO GRATUITO — Orienta
+DESCRIPTION:19200–24000 €/mo · Full-time · On-site · Paluzza. Open: 
+ https://jobzone.pages.dev/job/paluzza-infermiere-infermiera-con-alloggio-g
+ ratuito
+URL:https://jobzone.pages.dev/job/paluzza-infermiere-infermiera-con-alloggi
+ o-gratuito
+END:VEVENT
+END:VCALENDAR

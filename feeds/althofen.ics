@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Althofen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-55aa4a22fef944e1@jobzone.pages.dev
+DTSTAMP:20261219T112113Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Project Manager Healthcare Design (m/f/d) — Flex Althofen
+DESCRIPTION:Negotiable · Full-time · On-site · Althofen. Open: https://j
+ obzone.pages.dev/job/althofen-senior-project-manager-healthcare-design-m-f
+ -d
+URL:https://jobzone.pages.dev/job/althofen-senior-project-manager-healthcar
+ e-design-m-f-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Traunreut</title>
+  <link>https://jobzone.pages.dev/city/traunreut</link>
+  <description>Live job listings in Traunreut. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/traunreut" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mitarbeiter/in Qualitätssicherung/Labor (m/w/d) — Königshof GmbH Lebensmitteladditive (Traunreut)</title>
+      <link>https://jobzone.pages.dev/job/traunreut-mitarbeiter-in-qualitaetssicherung-labor-m-w-d</link>
+      <guid isPermaLink="false">sc-216b8e7ecaa44398</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Traunreut — via jobs.de. Original: https://www.jobs.de/job/mitarbeiterin-qualitaetssicherunglabor-mwd-2307780</description>
+    </item>
+</channel>
+</rss>

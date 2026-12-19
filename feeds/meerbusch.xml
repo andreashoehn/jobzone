@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Meerbusch</title>
+  <link>https://jobzone.pages.dev/city/meerbusch</link>
+  <description>Live job listings in Meerbusch. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/meerbusch" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Alltagshelfer (m/w/d) - Kita Meerbusch Laacher Weg,Bonn,Meerbusch — kitea gGmbH (Meerbusch)</title>
+      <link>https://jobzone.pages.dev/job/meerbusch-alltagshelfer-m-w-d-kita-meerbusch-laacher-weg-bonn-meerbusch</link>
+      <guid isPermaLink="false">sc-7e3f5315a435806c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Meerbusch — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Alltagshelfer-D-Kita-Meerbusch-Laacher-Weg-1338813?cp=BA</description>
+    </item>
+</channel>
+</rss>

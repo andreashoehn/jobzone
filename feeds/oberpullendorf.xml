@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Oberpullendorf</title>
+  <link>https://jobzone.pages.dev/city/oberpullendorf</link>
+  <description>Live job listings in Oberpullendorf. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/oberpullendorf" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diätologie (all gender) — Gesundheit Burgenland - Burgenländische Krankenanstalten- Gesellschaft m.b.H. (Oberpullendorf)</title>
+      <link>https://jobzone.pages.dev/job/oberpullendorf-diaetologie-all-gender</link>
+      <guid isPermaLink="false">sc-c2a9c103f082e166</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>62990 €/y · Full-time · On-site · Oberpullendorf — via karriere.at. Original: https://www.karriere.at/jobs/10042442</description>
+    </item>
+</channel>
+</rss>

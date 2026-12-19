@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Padova jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a487cfd1c70844cd@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere | infermiera — Orienta filiale di mestre
+DESCRIPTION:Negotiable · Full-time · On-site · Padova. Open: https://job
+ zone.pages.dev/job/padova-infermiere-infermiera
+URL:https://jobzone.pages.dev/job/padova-infermiere-infermiera
+END:VEVENT
+END:VCALENDAR

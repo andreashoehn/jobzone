@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Jacksonville</title>
+  <link>https://jobzone.pages.dev/city/jacksonville</link>
+  <description>Live job listings in Jacksonville. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/jacksonville" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Divisional Director of Clinical Services — Vivo Healthcare (Jacksonville)</title>
+      <link>https://jobzone.pages.dev/job/jacksonville-divisional-director-of-clinical-services</link>
+      <guid isPermaLink="false">sc-60510edad6776ede</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>228742.03 $/mo · Full-time · On-site · Jacksonville — via Adzuna. Original: https://www.adzuna.com/details/6009619564?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

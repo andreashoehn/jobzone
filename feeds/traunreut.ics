@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Traunreut jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-216b8e7ecaa44398@jobzone.pages.dev
+DTSTAMP:20261219T064441Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter/in Qualitätssicherung/Labor (m/w/d) — Königshof Gmb
+ H Lebensmitteladditive
+DESCRIPTION:Negotiable · Full-time · On-site · Traunreut. Open: https://
+ jobzone.pages.dev/job/traunreut-mitarbeiter-in-qualitaetssicherung-labor-m
+ -w-d
+URL:https://jobzone.pages.dev/job/traunreut-mitarbeiter-in-qualitaetssicher
+ ung-labor-m-w-d
+END:VEVENT
+END:VCALENDAR

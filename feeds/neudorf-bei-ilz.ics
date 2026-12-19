@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Neudorf bei Ilz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a334b7f1e3d5b7d1@jobzone.pages.dev
+DTSTAMP:20261219T112115Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter/in Lager & Logistik (m/w/d) — NOISEGATE Eventtechnik 
+ GmbH
+DESCRIPTION:2620 €/mo · Full-time · On-site · Neudorf bei Ilz. Open: h
+ ttps://jobzone.pages.dev/job/neudorf-bei-ilz-mitarbeiter-in-lager-logistik
+ -m-w-d
+URL:https://jobzone.pages.dev/job/neudorf-bei-ilz-mitarbeiter-in-lager-logi
+ stik-m-w-d
+END:VEVENT
+END:VCALENDAR

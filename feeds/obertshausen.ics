@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Obertshausen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f33218877bda6cbd@jobzone.pages.dev
+DTSTAMP:20261219T064001Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Shopmitarbeiter in Teilzeit auf 20h Basis - gerne Quereinsteiger (m
+ /w/d) — Tipico
+DESCRIPTION:Negotiable · Part-time · On-site · Obertshausen. Open: https
+ ://jobzone.pages.dev/job/obertshausen-shopmitarbeiter-in-teilzeit-auf-20h-
+ basis-gerne-quereinsteiger-m-w-d
+URL:https://jobzone.pages.dev/job/obertshausen-shopmitarbeiter-in-teilzeit-
+ auf-20h-basis-gerne-quereinsteiger-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a9568c8674937e25@jobzone.pages.dev
+DTSTAMP:20261219T063921Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Studentische Aushilfe im Retail Bereich - gerne Quereinsteiger (m/w
+ /d) — Tipico
+DESCRIPTION:Negotiable · Part-time · On-site · Obertshausen. Open: https
+ ://jobzone.pages.dev/job/obertshausen-studentische-aushilfe-im-retail-bere
+ ich-gerne-quereinsteiger-m-w-d
+URL:https://jobzone.pages.dev/job/obertshausen-studentische-aushilfe-im-ret
+ ail-bereich-gerne-quereinsteiger-m-w-d
+END:VEVENT
+END:VCALENDAR

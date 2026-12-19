@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Essen (Oldenburg) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-445b59c41aa88f1b@jobzone.pages.dev
+DTSTAMP:20261219T050107Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer (m/w/d) - Essen (Oldenburg) — K+K Klaas & Kock B.V. & 
+ Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Essen (Oldenburg). Open: 
+ https://jobzone.pages.dev/job/essen-oldenburg-verkaeufer-m-w-d-essen-olden
+ burg
+URL:https://jobzone.pages.dev/job/essen-oldenburg-verkaeufer-m-w-d-essen-ol
+ denburg
+END:VEVENT
+END:VCALENDAR

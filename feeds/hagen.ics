@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hagen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-49553e6160a0061e@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fitnesstrainer (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Hagen. Open: https://jobz
+ one.pages.dev/job/hagen-fitnesstrainer-m-w-d
+URL:https://jobzone.pages.dev/job/hagen-fitnesstrainer-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-43ecc9e397c423f8@jobzone.pages.dev
+DTSTAMP:20261219T110605Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kfz-Mechatroniker (m/w/d) in Hagen\, Procar Automobile Wuppertal Gm
+ bH & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Hagen. Open: https://jobz
+ one.pages.dev/job/hagen-kfz-mechatroniker-m-w-d-in-hagen-procar-automobile
+ -wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/hagen-kfz-mechatroniker-m-w-d-in-hagen-pr
+ ocar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c6a5ddb1b42aa0b3@jobzone.pages.dev
+DTSTAMP:20261218T234005Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Autohäuser in Dortmund und Hagen suchen Fachkräfte — Empirie Pe
+ rsonal GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hagen. Open: https://jobz
+ one.pages.dev/job/hagen-autohaeuser-in-dortmund-und-hagen-suchen-fachkraef
+ te
+URL:https://jobzone.pages.dev/job/hagen-autohaeuser-in-dortmund-und-hagen-s
+ uchen-fachkraefte
+END:VEVENT
+END:VCALENDAR

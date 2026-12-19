@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Stuhr</title>
+  <link>https://jobzone.pages.dev/city/stuhr</link>
+  <description>Live job listings in Stuhr. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/stuhr" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mitarbeiter (m/w/d) im Außendienst für das Gebiet Bremen und Umgebung — CHEFS CULINAR Nord GmbH &amp; Co. KG (Stuhr)</title>
+      <link>https://jobzone.pages.dev/job/stuhr-mitarbeiter-m-w-d-im-aussendienst-fuer-das-gebiet-bremen-und-umgebung</link>
+      <guid isPermaLink="false">sc-105fc1c9d9c03e2b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Stuhr — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004107959-S</description>
+    </item>
+    <item>
+      <title>Reifenmonteur (m/w/d) Saisongeschäft, Bremen — reifencom GmbH (Stuhr)</title>
+      <link>https://jobzone.pages.dev/job/stuhr-reifenmonteur-m-w-d-saisongeschaeft-bremen</link>
+      <guid isPermaLink="false">sc-2d2ee45ab837f9df</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Stuhr — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Reifenmonteur-D-Saisongeschaeft-1329921?cp=BA</description>
+    </item>
+</channel>
+</rss>

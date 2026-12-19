@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Arnstadt</title>
+  <link>https://jobzone.pages.dev/city/arnstadt</link>
+  <description>Live job listings in Arnstadt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/arnstadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Verkäufer (m/w/d) in Arnstadt - Teilzeit — Sagasser-Vertriebs GmbH (Arnstadt)</title>
+      <link>https://jobzone.pages.dev/job/arnstadt-verkaeufer-m-w-d-in-arnstadt-teilzeit</link>
+      <guid isPermaLink="false">sc-f114ec8833899701</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Arnstadt — via jobs.de. Original: https://www.jobs.de/job/verkaeufer-mwd-arnstadt-teilzeit-2309613</description>
+    </item>
+    <item>
+      <title>Kfz Meister Werkstattleiter (m/w/d) Wechselprämie 2.000€ — A.T.U Auto-Teile-Unger (Arnstadt)</title>
+      <link>https://jobzone.pages.dev/job/arnstadt-kfz-meister-werkstattleiter-m-w-d-wechselpraemie-2-000</link>
+      <guid isPermaLink="false">sc-cb410fb6ee6e8a5e</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Arnstadt — via cleanjobdata. Original: https://cleanjobdata.com/apply/138280480</description>
+    </item>
+    <item>
+      <title>Verkäufer (m/w/d) in Arnstadt - Teilzeit — Sagasser-Vertriebs GmbH (Arnstadt)</title>
+      <link>https://jobzone.pages.dev/job/arnstadt-verkaeufer-m-w-d-in-arnstadt-teilzeit-2</link>
+      <guid isPermaLink="false">sc-038bf1ef92ccc9cc</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Arnstadt — via jobs.de. Original: https://www.jobs.de/job/verkaeufer-mwd-arnstadt-teilzeit-2309915</description>
+    </item>
+</channel>
+</rss>

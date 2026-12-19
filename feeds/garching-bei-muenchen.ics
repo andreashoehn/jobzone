@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Garching bei München jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d621cb6864448ae0@jobzone.pages.dev
+DTSTAMP:20261219T050251Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Founder's Associate GTM — Vetaion GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Garching bei München. Op
+ en: https://jobzone.pages.dev/job/garching-bei-muenchen-founder-s-associat
+ e-gtm
+URL:https://jobzone.pages.dev/job/garching-bei-muenchen-founder-s-associate
+ -gtm
+END:VEVENT
+END:VCALENDAR

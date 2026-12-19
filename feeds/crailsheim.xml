@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Crailsheim</title>
+  <link>https://jobzone.pages.dev/city/crailsheim</link>
+  <description>Live job listings in Crailsheim. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/crailsheim" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bezirksleiter:in Apotheke (m/w/d) im Raum Stuttgart - Crailsheim — Dr. Pfleger Arzneimittel GmbH (Crailsheim)</title>
+      <link>https://jobzone.pages.dev/job/crailsheim-bezirksleiter-in-apotheke-m-w-d-im-raum-stuttgart-crailsheim</link>
+      <guid isPermaLink="false">sc-159371fabebb1741</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Crailsheim — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209006079-S</description>
+    </item>
+</channel>
+</rss>

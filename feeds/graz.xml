@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Graz</title>
+  <link>https://jobzone.pages.dev/city/graz</link>
+  <description>Live job listings in Graz. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/graz" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GWH-Installateur für die technische Objektbetreuung — IFM Immobilien Facility Management und Development Gesellschaft m.b.H. (Graz)</title>
+      <link>https://jobzone.pages.dev/job/graz-gwh-installateur-fuer-die-technische-objektbetreuung</link>
+      <guid isPermaLink="false">sc-1e8b2cc7b34914d9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3200 €/mo · Full-time · On-site · Graz — via karriere.at. Original: https://www.karriere.at/jobs/10042446</description>
+    </item>
+    <item>
+      <title>Linux Administrator und Applikationsbetreuung (m/w/d) — GRAWE-IT GmbH (Graz)</title>
+      <link>https://jobzone.pages.dev/job/graz-linux-administrator-und-applikationsbetreuung-m-w-d</link>
+      <guid isPermaLink="false">sc-6ee8da7f6789ca4a</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>4060 €/mo · Full-time · On-site · Graz — via karriere.at. Original: https://www.karriere.at/jobs/10042518</description>
+    </item>
+    <item>
+      <title>Projektmanager*in für Einkauf und Logistik — PH - MFLOW GmbH (Graz)</title>
+      <link>https://jobzone.pages.dev/job/graz-projektmanager-in-fuer-einkauf-und-logistik</link>
+      <guid isPermaLink="false">sc-3df9d5af34fc6d0f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2710 €/mo · Full-time · On-site · Graz — via karriere.at. Original: https://www.karriere.at/jobs/10042554</description>
+    </item>
+</channel>
+</rss>

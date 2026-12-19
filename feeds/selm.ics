@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Selm jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-fc83af36a9ace3e7@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) —
+  96033632
+DESCRIPTION:Negotiable · Internship · On-site · Selm. Open: https://jobz
+ one.pages.dev/job/selm-duales-studium-fitnessoekonomie-fitnesswissenschaft
+ en-m-w-d
+URL:https://jobzone.pages.dev/job/selm-duales-studium-fitnessoekonomie-fitn
+ esswissenschaften-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d4d99e3ce6e579f7@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632
+DESCRIPTION:Negotiable · Internship · On-site · Selm. Open: https://jobz
+ one.pages.dev/job/selm-azubi-sport-und-fitnesskaufmann-frau-m-w-d-ist
+URL:https://jobzone.pages.dev/job/selm-azubi-sport-und-fitnesskaufmann-frau
+ -m-w-d-ist
+END:VEVENT
+END:VCALENDAR

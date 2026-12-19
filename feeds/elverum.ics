@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Elverum jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-31cbe20ffe015ee7@jobzone.pages.dev
+DTSTAMP:20261219T111758Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Salg- og servicemedarbeider — Obs Elverum Kasser
+DESCRIPTION:Negotiable · Part-time · On-site · Elverum. Open: https://jo
+ bzone.pages.dev/job/elverum-salg-og-servicemedarbeider
+URL:https://jobzone.pages.dev/job/elverum-salg-og-servicemedarbeider
+END:VEVENT
+END:VCALENDAR

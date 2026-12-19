@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gjøvik jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6337eb061c6b6700@jobzone.pages.dev
+DTSTAMP:20261219T142813Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Administrativ Montasjekoordinator til vår avd. Gjøvik — CERTEGO
+  Norge
+DESCRIPTION:Negotiable · Full-time · On-site · Gjøvik. Open: https://jo
+ bzone.pages.dev/job/gj-vik-administrativ-montasjekoordinator-til-var-avd-g
+ j-vik
+URL:https://jobzone.pages.dev/job/gj-vik-administrativ-montasjekoordinator-
+ til-var-avd-gj-vik
+END:VEVENT
+END:VCALENDAR

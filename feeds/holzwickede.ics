@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Holzwickede jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-bdba8d9a3e565d9f@jobzone.pages.dev
+DTSTAMP:20261218T234006Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Serviceberater / Service Advisor (m/w/d) - Dortmund-Holzwickede —
+  Tesla Germany GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Holzwickede. Open: https:
+ //jobzone.pages.dev/job/holzwickede-serviceberater-service-advisor-m-w-d-d
+ ortmund-holzwickede
+URL:https://jobzone.pages.dev/job/holzwickede-serviceberater-service-adviso
+ r-m-w-d-dortmund-holzwickede
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ab9a136b8f10f0a7@jobzone.pages.dev
+DTSTAMP:20261218T234001Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Customer Experience Specialist (m/w/d) Dortmund — Tesla Germany G
+ mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Holzwickede. Open: https:
+ //jobzone.pages.dev/job/holzwickede-customer-experience-specialist-m-w-d-d
+ ortmund
+URL:https://jobzone.pages.dev/job/holzwickede-customer-experience-specialis
+ t-m-w-d-dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f5c024d9b3cfbccb@jobzone.pages.dev
+DTSTAMP:20261218T233953Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegefachkräfte (m/w/d) Dortmund\, Kamen\, Holzwickede — Johann
+ eswerk proTeam gGmbH Dortmund
+DESCRIPTION:Negotiable · Full-time · On-site · Holzwickede. Open: https:
+ //jobzone.pages.dev/job/holzwickede-pflegefachkraefte-m-w-d-dortmund-kamen
+ -holzwickede
+URL:https://jobzone.pages.dev/job/holzwickede-pflegefachkraefte-m-w-d-dortm
+ und-kamen-holzwickede
+END:VEVENT
+END:VCALENDAR

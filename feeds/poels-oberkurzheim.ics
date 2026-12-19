@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Pöls-Oberkurzheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-16ae79dddf4a1912@jobzone.pages.dev
+DTSTAMP:20261219T112127Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Unternehmensjurist*in (m/w/d) — Zellstoff Pöls AG
+DESCRIPTION:70000 €/y · Part-time · On-site · Pöls-Oberkurzheim. Open
+ : https://jobzone.pages.dev/job/poels-oberkurzheim-unternehmensjurist-in-m
+ -w-d
+URL:https://jobzone.pages.dev/job/poels-oberkurzheim-unternehmensjurist-in-
+ m-w-d
+END:VEVENT
+END:VCALENDAR

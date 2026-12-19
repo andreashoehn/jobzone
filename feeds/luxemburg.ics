@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Luxemburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-bbcbf75c83318d8a@jobzone.pages.dev
+DTSTAMP:20261219T191935Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Jurist fir Kontrakter an ëffentlech Marchéen | LU — luxsearch®
+DESCRIPTION:Negotiable · Full-time · Remote · Luxemburg. Open: https://j
+ obzone.pages.dev/job/luxemburg-jurist-fir-kontrakter-an-effentlech-marchee
+ n-lu
+URL:https://jobzone.pages.dev/job/luxemburg-jurist-fir-kontrakter-an-effent
+ lech-marcheen-lu
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a82451ff60d2ccdb@jobzone.pages.dev
+DTSTAMP:20261219T191925Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Technischer Zeichner Elektrotechnik / Elektroplaner CAD | DE — lu
+ xsearch®
+DESCRIPTION:Negotiable · Full-time · Remote · Luxemburg. Open: https://j
+ obzone.pages.dev/job/luxemburg-technischer-zeichner-elektrotechnik-elektro
+ planer-cad-de
+URL:https://jobzone.pages.dev/job/luxemburg-technischer-zeichner-elektrotec
+ hnik-elektroplaner-cad-de
+END:VEVENT
+END:VCALENDAR

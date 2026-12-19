@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Eggolsheim</title>
+  <link>https://jobzone.pages.dev/city/eggolsheim</link>
+  <description>Live job listings in Eggolsheim. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/eggolsheim" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NEUERÖFFNUNG Eggolsheim (m/w/d) — Fuchs Bäckerei und Konditorei GmbH (Eggolsheim)</title>
+      <link>https://jobzone.pages.dev/job/eggolsheim-neueroeffnung-eggolsheim-m-w-d</link>
+      <guid isPermaLink="false">sc-015c6bab3f0f8165</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Eggolsheim — via jobs.de. Original: https://www.jobs.de/job/neueroeffnung-eggolsheim-mwd-2309956</description>
+    </item>
+</channel>
+</rss>

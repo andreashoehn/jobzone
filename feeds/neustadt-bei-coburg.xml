@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Neustadt bei Coburg</title>
+  <link>https://jobzone.pages.dev/city/neustadt-bei-coburg</link>
+  <description>Live job listings in Neustadt bei Coburg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/neustadt-bei-coburg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Marktleitung (m/w/d) in Neustadt b. Coburg — Sagasser-Vertriebs GmbH (Neustadt bei Coburg)</title>
+      <link>https://jobzone.pages.dev/job/neustadt-bei-coburg-marktleitung-m-w-d-in-neustadt-b-coburg</link>
+      <guid isPermaLink="false">sc-9c7fbd85ac34fa83</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Neustadt bei Coburg — via jobs.de. Original: https://www.jobs.de/job/marktleitung-mwd-neustadt-b-coburg-2309611</description>
+    </item>
+    <item>
+      <title>Marktleitung (m/w/d) in Neustadt b. Coburg — Sagasser-Vertriebs GmbH (Neustadt bei Coburg)</title>
+      <link>https://jobzone.pages.dev/job/neustadt-bei-coburg-marktleitung-m-w-d-in-neustadt-b-coburg-2</link>
+      <guid isPermaLink="false">sc-e3fca5106bce7710</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Neustadt bei Coburg — via jobs.de. Original: https://www.jobs.de/job/marktleitung-mwd-neustadt-b-coburg-2309913</description>
+    </item>
+</channel>
+</rss>

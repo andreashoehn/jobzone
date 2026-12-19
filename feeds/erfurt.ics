@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Erfurt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b9f4a71e90e5094c@jobzone.pages.dev
+DTSTAMP:20261219T142024Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Erfurt. Open: https://job
+ zone.pages.dev/job/erfurt-dualer-bachelor-bwl-m-w-d-spezialisierung-digita
+ l-business-b-a
+URL:https://jobzone.pages.dev/job/erfurt-dualer-bachelor-bwl-m-w-d-speziali
+ sierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-0de43bdbe580a331@jobzone.pages.dev
+DTSTAMP:20261219T050430Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Informationselektroniker im Außendienst (m/w/d) im PLZ-Gebiet 98-9
+ 9xxx/07xxx — Radio P.O.S.
+DESCRIPTION:Negotiable · Full-time · On-site · Erfurt. Open: https://job
+ zone.pages.dev/job/erfurt-informationselektroniker-im-aussendienst-m-w-d-i
+ m-plz-gebiet-98-99xxx-07xxx
+URL:https://jobzone.pages.dev/job/erfurt-informationselektroniker-im-aussen
+ dienst-m-w-d-im-plz-gebiet-98-99xxx-07xxx
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4759b685d69962e7@jobzone.pages.dev
+DTSTAMP:20261218T190427Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Erfurt. Open: https://job
+ zone.pages.dev/job/erfurt-dualer-bachelor-bwl-m-w-d-spezialisierung-untern
+ ehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/erfurt-dualer-bachelor-bwl-m-w-d-speziali
+ sierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ed72a7dade65c227@jobzone.pages.dev
+DTSTAMP:20261218T190027Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Erfurt. Open: https://job
+ zone.pages.dev/job/erfurt-dualer-bachelor-bwl-m-w-d-spezialisierung-projek
+ tmanagement-b-a
+URL:https://jobzone.pages.dev/job/erfurt-dualer-bachelor-bwl-m-w-d-speziali
+ sierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-99fab7f1c3b489c8@jobzone.pages.dev
+DTSTAMP:20261218T134156Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Alltagsbegleitung (w/m/d) Ambulante Dienste — CJD Baden-Württemb
+ erg
+DESCRIPTION:Negotiable · Full-time · On-site · Erfurt. Open: https://job
+ zone.pages.dev/job/erfurt-alltagsbegleitung-w-m-d-ambulante-dienste
+URL:https://jobzone.pages.dev/job/erfurt-alltagsbegleitung-w-m-d-ambulante-
+ dienste
+END:VEVENT
+END:VCALENDAR

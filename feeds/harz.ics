@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Harz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f2d45938df2ecf3d@jobzone.pages.dev
+DTSTAMP:20261219T110949Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Therapieexpert:in / Homecare Manager:in im Außendienst (m/w/d) —
+  Amacuro Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Harz. Open: https://jobzo
+ ne.pages.dev/job/harz-therapieexpert-in-homecare-manager-in-im-aussendiens
+ t-m-w-d
+URL:https://jobzone.pages.dev/job/harz-therapieexpert-in-homecare-manager-i
+ n-im-aussendienst-m-w-d
+END:VEVENT
+END:VCALENDAR

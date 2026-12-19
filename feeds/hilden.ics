@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hilden jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-90cd6f39f52604d0@jobzone.pages.dev
+DTSTAMP:20261219T141514Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:HR Generalist (m/w/d) – Schwerpunkt Operative Personalarbeit & Re
+ cruiting — PTR - Profi Talent Recruitment UG (haftungsbeschränkt)
+DESCRIPTION:Negotiable · Full-time · On-site · Hilden. Open: https://job
+ zone.pages.dev/job/hilden-hr-generalist-m-w-d-schwerpunkt-operative-person
+ alarbeit-recruiting
+URL:https://jobzone.pages.dev/job/hilden-hr-generalist-m-w-d-schwerpunkt-op
+ erative-personalarbeit-recruiting
+END:VEVENT
+END:VCALENDAR

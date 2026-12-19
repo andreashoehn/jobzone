@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Paterna jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-102f4332d23c796b@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Masaje relajante sueco de 60 minutos para 1 persona en centro profe
+ sional — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Paterna. Open: https://jo
+ bzone.pages.dev/job/paterna-masaje-relajante-sueco-de-60-minutos-para-1-pe
+ rsona-en-centro-profesional
+URL:https://jobzone.pages.dev/job/paterna-masaje-relajante-sueco-de-60-minu
+ tos-para-1-persona-en-centro-profesional
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c88810b2b2907e81@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Presupuesto para castrar dos cachorras de 6 a 10 kg — Cronoshare.
+ com
+DESCRIPTION:Negotiable · Full-time · On-site · Paterna. Open: https://jo
+ bzone.pages.dev/job/paterna-presupuesto-para-castrar-dos-cachorras-de-6-a-
+ 10-kg
+URL:https://jobzone.pages.dev/job/paterna-presupuesto-para-castrar-dos-cach
+ orras-de-6-a-10-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f9f1331e695d481f@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Analista de Ciberseguridad N1 — Nunsys
+DESCRIPTION:Negotiable · Full-time · On-site · Paterna. Open: https://jo
+ bzone.pages.dev/job/paterna-analista-de-ciberseguridad-n1
+URL:https://jobzone.pages.dev/job/paterna-analista-de-ciberseguridad-n1
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1f52c3e181524f1e@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Analista de Ciberseguridad N1: Detección y Respuesta — Nunsys
+DESCRIPTION:Negotiable · Full-time · On-site · Paterna. Open: https://jo
+ bzone.pages.dev/job/paterna-analista-de-ciberseguridad-n1-deteccion-y-resp
+ uesta
+URL:https://jobzone.pages.dev/job/paterna-analista-de-ciberseguridad-n1-det
+ eccion-y-respuesta
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-550d1b839cdb4acc@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Servicio Técnico para playstation 4 — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Paterna. Open: https://jo
+ bzone.pages.dev/job/paterna-servicio-tecnico-para-playstation-4
+URL:https://jobzone.pages.dev/job/paterna-servicio-tecnico-para-playstation
+ -4
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9874f9ae88f3d2f3@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Administrador/a de Sistemas Senior — Nunsys
+DESCRIPTION:Negotiable · Full-time · On-site · Paterna. Open: https://jo
+ bzone.pages.dev/job/paterna-administrador-a-de-sistemas-senior
+URL:https://jobzone.pages.dev/job/paterna-administrador-a-de-sistemas-senio
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b1ab5d9d1d7bb58d@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Jefe/a Mantenimiento Valencia (M/F/D) — TK ELEVADORES ESPAÑA\, S
+ .L.U.
+DESCRIPTION:Negotiable · Full-time · On-site · Paterna. Open: https://jo
+ bzone.pages.dev/job/paterna-jefe-a-mantenimiento-valencia-m-f-d
+URL:https://jobzone.pages.dev/job/paterna-jefe-a-mantenimiento-valencia-m-f
+ -d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-30950932b1f217f1@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Responsable de SAT y Calidad Operativa — Grupo Bunzl
+DESCRIPTION:Negotiable · Full-time · On-site · Paterna. Open: https://jo
+ bzone.pages.dev/job/paterna-responsable-de-sat-y-calidad-operativa
+URL:https://jobzone.pages.dev/job/paterna-responsable-de-sat-y-calidad-oper
+ ativa
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3d177812849d4aa2@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Líder de SAT y Calidad Operativa — Grupo Bunzl
+DESCRIPTION:Negotiable · Full-time · On-site · Paterna. Open: https://jo
+ bzone.pages.dev/job/paterna-lider-de-sat-y-calidad-operativa
+URL:https://jobzone.pages.dev/job/paterna-lider-de-sat-y-calidad-operativa
+END:VEVENT
+END:VCALENDAR

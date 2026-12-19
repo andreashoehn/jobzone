@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Reutlingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-27df267d2d4c5fad@jobzone.pages.dev
+DTSTAMP:20261218T234128Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Industriemechaniker (m/w/d) — Quantum Gesellschaft für beruflich
+ e Bildung mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Reutlingen. Open: https:/
+ /jobzone.pages.dev/job/reutlingen-industriemechaniker-m-w-d
+URL:https://jobzone.pages.dev/job/reutlingen-industriemechaniker-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-15a0a03b7467fa07@jobzone.pages.dev
+DTSTAMP:20261218T234118Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Produktionsmitarbeiter (m/w/d) für Quereinsteiger - Mehr als ein n
+ ormaler Job — Quantum Gesellschaft für berufliche Bildung mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Reutlingen. Open: https:/
+ /jobzone.pages.dev/job/reutlingen-produktionsmitarbeiter-m-w-d-fuer-querei
+ nsteiger-mehr-als-ein-normaler-job
+URL:https://jobzone.pages.dev/job/reutlingen-produktionsmitarbeiter-m-w-d-f
+ uer-quereinsteiger-mehr-als-ein-normaler-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d21cf7ab17a80865@jobzone.pages.dev
+DTSTAMP:20261218T234017Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Produktionsmitarbeiter (m/w/d) - Ihre Chance auf einen IHK-Berufsab
+ schluss — Quantum Gesellschaft für berufliche Bildung mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Reutlingen. Open: https:/
+ /jobzone.pages.dev/job/reutlingen-produktionsmitarbeiter-m-w-d-ihre-chance
+ -auf-einen-ihk-berufsabschluss
+URL:https://jobzone.pages.dev/job/reutlingen-produktionsmitarbeiter-m-w-d-i
+ hre-chance-auf-einen-ihk-berufsabschluss
+END:VEVENT
+END:VCALENDAR

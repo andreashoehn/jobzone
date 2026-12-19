@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Jacksonville jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-60510edad6776ede@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Divisional Director of Clinical Services — Vivo Healthcare
+DESCRIPTION:228742.03 $/mo · Full-time · On-site · Jacksonville. Open: h
+ ttps://jobzone.pages.dev/job/jacksonville-divisional-director-of-clinical-
+ services
+URL:https://jobzone.pages.dev/job/jacksonville-divisional-director-of-clini
+ cal-services
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kaufering jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5bc3cd343be9a100@jobzone.pages.dev
+DTSTAMP:20261218T193829Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Global Technical Support Specialist (m/w/d) — GS Elektromedizinis
+ che Geräte G. Stemple GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Kaufering. Open: https://
+ jobzone.pages.dev/job/kaufering-global-technical-support-specialist-m-w-d
+URL:https://jobzone.pages.dev/job/kaufering-global-technical-support-specia
+ list-m-w-d
+END:VEVENT
+END:VCALENDAR

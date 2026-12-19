@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Simmern/Hunsrück jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-53856ce93b086e57@jobzone.pages.dev
+DTSTAMP:20261219T110759Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Payroll Specialist (m/w/d) mit stellvertretender Teamleitungsfunkti
+ on — HR-Werkstatt GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Simmern/Hunsrück. Open: 
+ https://jobzone.pages.dev/job/simmern-hunsrueck-payroll-specialist-m-w-d-m
+ it-stellvertretender-teamleitungsfunktion
+URL:https://jobzone.pages.dev/job/simmern-hunsrueck-payroll-specialist-m-w-
+ d-mit-stellvertretender-teamleitungsfunktion
+END:VEVENT
+END:VCALENDAR

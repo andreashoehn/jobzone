@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Emmerthal jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-aa8ab9f6274e72cb@jobzone.pages.dev
+DTSTAMP:20261219T064421Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter/in (m/w/d) für Fahrdienst und Hausmeister-Service in e
+ iner Tagesgruppe — tibb Kinder- und Jugendhilfe
+DESCRIPTION:Negotiable · Full-time · On-site · Emmerthal. Open: https://
+ jobzone.pages.dev/job/emmerthal-mitarbeiter-in-m-w-d-fuer-fahrdienst-und-h
+ ausmeister-service-in-einer-tagesgruppe
+URL:https://jobzone.pages.dev/job/emmerthal-mitarbeiter-in-m-w-d-fuer-fahrd
+ ienst-und-hausmeister-service-in-einer-tagesgruppe
+END:VEVENT
+END:VCALENDAR

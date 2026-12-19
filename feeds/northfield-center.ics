@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Northfield Center jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ca7493e48be6a2a9@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Registered Nurse-Parma IP — MetroHealth
+DESCRIPTION:151598.56 $/mo · Full-time · On-site · Northfield Center. Op
+ en: https://jobzone.pages.dev/job/northfield-center-registered-nurse-parma
+ -ip
+URL:https://jobzone.pages.dev/job/northfield-center-registered-nurse-parma-
+ ip
+END:VEVENT
+END:VCALENDAR

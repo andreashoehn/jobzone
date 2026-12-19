@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gardermoen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c7d873ba958b2fb9@jobzone.pages.dev
+DTSTAMP:20261219T111716Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Trafikkleder — NOR-LOG AS
+DESCRIPTION:Negotiable · Full-time · On-site · Gardermoen. Open: https:/
+ /jobzone.pages.dev/job/gardermoen-trafikkleder
+URL:https://jobzone.pages.dev/job/gardermoen-trafikkleder
+END:VEVENT
+END:VCALENDAR

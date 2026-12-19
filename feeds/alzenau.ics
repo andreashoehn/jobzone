@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Alzenau jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5f1a3cc6389bd692@jobzone.pages.dev
+DTSTAMP:20261219T173313Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Berufspraktikant*in Erzieher*in (w/m/d) — Lebenshilfe Aschaffenbu
+ rg e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Alzenau. Open: https://jo
+ bzone.pages.dev/job/alzenau-berufspraktikant-in-erzieher-in-w-m-d
+URL:https://jobzone.pages.dev/job/alzenau-berufspraktikant-in-erzieher-in-w
+ -m-d
+END:VEVENT
+END:VCALENDAR

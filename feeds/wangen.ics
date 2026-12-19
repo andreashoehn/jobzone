@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wangen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0fed49d061b43fde@jobzone.pages.dev
+DTSTAMP:20261219T064300Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung 2027 Automobilkaufmann/-frau (m/w/d) Schwerpunkt Motorra
+ d — Limbächer & Limbächer GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Wangen. Open: https://job
+ zone.pages.dev/job/wangen-ausbildung-2027-automobilkaufmann-frau-m-w-d-sch
+ werpunkt-motorrad
+URL:https://jobzone.pages.dev/job/wangen-ausbildung-2027-automobilkaufmann-
+ frau-m-w-d-schwerpunkt-motorrad
+END:VEVENT
+END:VCALENDAR

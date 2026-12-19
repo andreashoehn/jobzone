@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Fürstenfeldbruck jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0772483130a70a4e@jobzone.pages.dev
+DTSTAMP:20261219T064521Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Finanzbuchhalter (m/w/d) — MY Humancapital GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Fürstenfeldbruck. Open: 
+ https://jobzone.pages.dev/job/fuerstenfeldbruck-finanzbuchhalter-m-w-d
+URL:https://jobzone.pages.dev/job/fuerstenfeldbruck-finanzbuchhalter-m-w-d
+END:VEVENT
+END:VCALENDAR

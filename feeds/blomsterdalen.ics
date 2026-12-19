@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Blomsterdalen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0ebd0530ad0aa278@jobzone.pages.dev
+DTSTAMP:20261219T174712Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Purchasing Specialist — Head Energy Consulting AS
+DESCRIPTION:Negotiable · Freelance · On-site · Blomsterdalen. Open: http
+ s://jobzone.pages.dev/job/blomsterdalen-purchasing-specialist
+URL:https://jobzone.pages.dev/job/blomsterdalen-purchasing-specialist
+END:VEVENT
+END:VCALENDAR

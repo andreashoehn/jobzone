@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wien 16. Bezirk (Ottakring) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-287fdcfeec6167d6@jobzone.pages.dev
+DTSTAMP:20261219T111957Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter:in Fakturierung & Administration - Karenzvertretung —
+  icm Immobilien Comfort Management GmbH
+DESCRIPTION:2880 €/mo · Full-time · On-site · Wien 16. Bezirk (Ottakri
+ ng). Open: https://jobzone.pages.dev/job/wien-16-bezirk-ottakring-mitarbei
+ ter-in-fakturierung-administration-karenzvertretung
+URL:https://jobzone.pages.dev/job/wien-16-bezirk-ottakring-mitarbeiter-in-f
+ akturierung-administration-karenzvertretung
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schwarzau am Steinfeld jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d273fb3eed1af019@jobzone.pages.dev
+DTSTAMP:20261219T112017Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Auftragsabwicklung Projekte — VANNOX GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Schwarzau am Steinfeld. O
+ pen: https://jobzone.pages.dev/job/schwarzau-am-steinfeld-auftragsabwicklu
+ ng-projekte
+URL:https://jobzone.pages.dev/job/schwarzau-am-steinfeld-auftragsabwicklung
+ -projekte
+END:VEVENT
+END:VCALENDAR

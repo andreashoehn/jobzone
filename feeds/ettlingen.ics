@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ettlingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a13081cde39f8c50@jobzone.pages.dev
+DTSTAMP:20261219T190801Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Staplerfahrer (m/w/d) für Karlsruhe / Ettlingen / Bruchsal — Ran
+ dstad Deutschland GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Ettlingen. Open: https://
+ jobzone.pages.dev/job/ettlingen-staplerfahrer-m-w-d-fuer-karlsruhe-ettling
+ en-bruchsal
+URL:https://jobzone.pages.dev/job/ettlingen-staplerfahrer-m-w-d-fuer-karlsr
+ uhe-ettlingen-bruchsal
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Seevetal jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-63664003bd69739d@jobzone.pages.dev
+DTSTAMP:20261219T063540Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bauleiter:in (m/w/d) schlüsselfertiger Hochbau - Süderelbe oder B
+ remen — ED. ZÜBLIN AG
+DESCRIPTION:Negotiable · Full-time · On-site · Seevetal. Open: https://j
+ obzone.pages.dev/job/seevetal-bauleiter-in-m-w-d-schluesselfertiger-hochba
+ u-suederelbe-oder-bremen
+URL:https://jobzone.pages.dev/job/seevetal-bauleiter-in-m-w-d-schluesselfer
+ tiger-hochbau-suederelbe-oder-bremen
+END:VEVENT
+END:VCALENDAR

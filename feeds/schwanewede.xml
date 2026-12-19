@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Schwanewede</title>
+  <link>https://jobzone.pages.dev/city/schwanewede</link>
+  <description>Live job listings in Schwanewede. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/schwanewede" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Monteur (m/w/d) in Bremen — Zeit &amp; Plan GmbH Gesellschaft für Personalmanagement (Schwanewede)</title>
+      <link>https://jobzone.pages.dev/job/schwanewede-monteur-m-w-d-in-bremen</link>
+      <guid isPermaLink="false">sc-7cacb7c2a2a3fe8b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schwanewede — via Arbeitsagentur. Original: https://www.europersonal.com/stelle/monteur-m-w-d-in-bremen-e3c9c2ff98c04a35a3457335b19508fa</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Laußig</title>
+  <link>https://jobzone.pages.dev/city/laussig</link>
+  <description>Live job listings in Laußig. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/laussig" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dein Praktikum und Ferienjob in der Pflege — AWO Kreisverband Nordsachsen e.V. (Laußig)</title>
+      <link>https://jobzone.pages.dev/job/laussig-dein-praktikum-und-ferienjob-in-der-pflege</link>
+      <guid isPermaLink="false">sc-5a7ed9a1531c6fa9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Laußig — via jobs.de. Original: https://www.jobs.de/job/dein-praktikum-und-ferienjob-der-pflege-2307309</description>
+    </item>
+    <item>
+      <title>Ausbildung zur Pflegefachfrau bzw. zum Pflegefachmann (m/w/d) ab Sommer 2027 — AWO Kreisverband Nordsachsen e.V. (Laußig)</title>
+      <link>https://jobzone.pages.dev/job/laussig-ausbildung-zur-pflegefachfrau-bzw-zum-pflegefachmann-m-w-d-ab-sommer-2027</link>
+      <guid isPermaLink="false">sc-841a7ff2e842edac</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Laußig — via jobs.de. Original: https://www.jobs.de/job/ausbildung-zur-pflegefachfrau-bzw-zum-pflegefachmann-mwd-ab-sommer-2027-2307306</description>
+    </item>
+    <item>
+      <title>Reinigungskraft/Springer (m/w/d) für unsere Einrichtungen - bis 20 Wochenstunden — AWO Kreisverband Nordsachsen e.V. (Laußig)</title>
+      <link>https://jobzone.pages.dev/job/laussig-reinigungskraft-springer-m-w-d-fuer-unsere-einrichtungen-bis-20-wochenstunden</link>
+      <guid isPermaLink="false">sc-c6d18f6dc1a38722</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Laußig — via jobs.de. Original: https://www.jobs.de/job/reinigungskraftspringer-mwd-fuer-unsere-einrichtungen-bis-20-wochenstunden-2307300</description>
+    </item>
+    <item>
+      <title>Pflegekraft (m/w/d) und Pflegefachkraft (m/w/d) für unser Pflege- und Betreuungszentrum — AWO Kreisverband Nordsachsen e.V. (Laußig)</title>
+      <link>https://jobzone.pages.dev/job/laussig-pflegekraft-m-w-d-und-pflegefachkraft-m-w-d-fuer-unser-pflege-und-betreuungszentrum</link>
+      <guid isPermaLink="false">sc-896073e6e212cee6</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Laußig — via jobs.de. Original: https://www.jobs.de/job/pflegekraft-mwd-und-pflegefachkraft-mwd-fuer-unser-pflege-und-betreuungszentrum-2307295</description>
+    </item>
+</channel>
+</rss>

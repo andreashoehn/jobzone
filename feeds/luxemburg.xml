@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Luxemburg</title>
+  <link>https://jobzone.pages.dev/city/luxemburg</link>
+  <description>Live job listings in Luxemburg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/luxemburg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Jurist fir Kontrakter an ëffentlech Marchéen | LU — luxsearch® (Luxemburg)</title>
+      <link>https://jobzone.pages.dev/job/luxemburg-jurist-fir-kontrakter-an-effentlech-marcheen-lu</link>
+      <guid isPermaLink="false">sc-bbcbf75c83318d8a</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Luxemburg — via jobs.de. Original: https://www.jobs.de/job/jurist-fir-kontrakter-effentlech-marcheen-lu-2309655</description>
+    </item>
+    <item>
+      <title>Technischer Zeichner Elektrotechnik / Elektroplaner CAD | DE — luxsearch® (Luxemburg)</title>
+      <link>https://jobzone.pages.dev/job/luxemburg-technischer-zeichner-elektrotechnik-elektroplaner-cad-de</link>
+      <guid isPermaLink="false">sc-a82451ff60d2ccdb</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Luxemburg — via jobs.de. Original: https://www.jobs.de/job/technischer-zeichner-elektrotechnik-elektroplaner-cad-de-2309654</description>
+    </item>
+</channel>
+</rss>

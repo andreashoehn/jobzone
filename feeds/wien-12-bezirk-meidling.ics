@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wien 12. Bezirk (Meidling) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c5bcd95c9f695dbd@jobzone.pages.dev
+DTSTAMP:20261219T112131Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter*in Netzwerkmanagement\, Events und Kommunikation — Au
+ stria Wirtschaftsservice Gesellschaft mbH
+DESCRIPTION:44500 €/y · Part-time · On-site · Wien 12. Bezirk (Meidlin
+ g). Open: https://jobzone.pages.dev/job/wien-12-bezirk-meidling-mitarbeite
+ r-in-netzwerkmanagement-events-und-kommunikation
+URL:https://jobzone.pages.dev/job/wien-12-bezirk-meidling-mitarbeiter-in-ne
+ tzwerkmanagement-events-und-kommunikation
+END:VEVENT
+END:VCALENDAR

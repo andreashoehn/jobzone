@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Catarroja</title>
+  <link>https://jobzone.pages.dev/city/catarroja</link>
+  <description>Live job listings in Catarroja. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/catarroja" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>EXPORT MANAGER — Grupo Noa’s (Catarroja)</title>
+      <link>https://jobzone.pages.dev/job/catarroja-export-manager</link>
+      <guid isPermaLink="false">sc-2027c54a8820b400</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>50000 €/mo · Full-time · On-site · Catarroja — via jooble. Original: https://es.jooble.org/away/-6609598759583216829?p=1&amp;pos=64&amp;rgn=7216&amp;cid=1013&amp;ckey=NONE&amp;jobAge=116&amp;brelb=10&amp;scr=5.525913&amp;bscr=5.525913&amp;aq=6280805590382502894&amp;elckey=6529354598288952253</description>
+    </item>
+</channel>
+</rss>

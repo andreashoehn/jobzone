@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Verona jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a6c082cca4525bcd@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Medico con Specializzazione in Psichiatra — Ospedale Santa Giulia
+ na
+DESCRIPTION:Negotiable · Full-time · On-site · Verona. Open: https://job
+ zone.pages.dev/job/verona-medico-con-specializzazione-in-psichiatra
+URL:https://jobzone.pages.dev/job/verona-medico-con-specializzazione-in-psi
+ chiatra
+END:VEVENT
+END:VCALENDAR

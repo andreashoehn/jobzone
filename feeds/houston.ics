@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Houston jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-501cb1b945be43e2@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Licensed Vocational Nurse (LVN) - Pediatric Days/ Nights — MedCar
+ e Pediatric
+DESCRIPTION:45760–54080 $/mo · Part-time · On-site · Houston. Open: ht
+ tps://jobzone.pages.dev/job/houston-licensed-vocational-nurse-lvn-pediatri
+ c-days-nights
+URL:https://jobzone.pages.dev/job/houston-licensed-vocational-nurse-lvn-ped
+ iatric-days-nights
+END:VEVENT
+END:VCALENDAR

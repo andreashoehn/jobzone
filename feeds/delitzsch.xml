@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Delitzsch</title>
+  <link>https://jobzone.pages.dev/city/delitzsch</link>
+  <description>Live job listings in Delitzsch. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/delitzsch" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegefachkraft (m/w/d) für unseren ambulanten Pflegedienst - 30 Wochenstunden — AWO Kreisverband Nordsachsen e.V. (Delitzsch)</title>
+      <link>https://jobzone.pages.dev/job/delitzsch-pflegefachkraft-m-w-d-fuer-unseren-ambulanten-pflegedienst-30-wochenstunden</link>
+      <guid isPermaLink="false">sc-11ffcfae799ade62</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Delitzsch — via jobs.de. Original: https://www.jobs.de/job/pflegefachkraft-mwd-fuer-unseren-ambulanten-pflegedienst-30-wochenstunden-2307298</description>
+    </item>
+    <item>
+      <title>Sozialpädagoge (m/w/d), Akademie Leipzig, Außenstelle — Fortbildungsakademie der Wirtschaft (faw) gemeinnützige Gesellschaft mbH (Delitzsch)</title>
+      <link>https://jobzone.pages.dev/job/delitzsch-sozialpaedagoge-m-w-d-akademie-leipzig-aussenstelle</link>
+      <guid isPermaLink="false">sc-32d7c86b87c7f182</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Delitzsch — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Sozialpaedagoge-D-1347234?cp=BA</description>
+    </item>
+</channel>
+</rss>

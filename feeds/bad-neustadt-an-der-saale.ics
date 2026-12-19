@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Neustadt an der Saale jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-fa977fa0c9be9521@jobzone.pages.dev
+DTSTAMP:20261219T173933Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Elektroniker:in — RGT Rhönland Gesundheitstechnik GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Neustadt an der Saale
+ . Open: https://jobzone.pages.dev/job/bad-neustadt-an-der-saale-elektronik
+ er-in
+URL:https://jobzone.pages.dev/job/bad-neustadt-an-der-saale-elektroniker-in
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1c3400603edbebc1@jobzone.pages.dev
+DTSTAMP:20261219T173913Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mechatroniker:in — RGT Rhönland Gesundheitstechnik GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Neustadt an der Saale
+ . Open: https://jobzone.pages.dev/job/bad-neustadt-an-der-saale-mechatroni
+ ker-in
+URL:https://jobzone.pages.dev/job/bad-neustadt-an-der-saale-mechatroniker-i
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9c25781912157eeb@jobzone.pages.dev
+DTSTAMP:20261218T135616Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Reinigungskraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Neustadt an der Saale
+ . Open: https://jobzone.pages.dev/job/bad-neustadt-an-der-saale-reinigungs
+ kraft-m-w-d
+URL:https://jobzone.pages.dev/job/bad-neustadt-an-der-saale-reinigungskraft
+ -m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-13b4e8643ec79083@jobzone.pages.dev
+DTSTAMP:20261218T135326Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegefachkraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Neustadt an der Saale
+ . Open: https://jobzone.pages.dev/job/bad-neustadt-an-der-saale-pflegefach
+ kraft-m-w-d
+URL:https://jobzone.pages.dev/job/bad-neustadt-an-der-saale-pflegefachkraft
+ -m-w-d
+END:VEVENT
+END:VCALENDAR

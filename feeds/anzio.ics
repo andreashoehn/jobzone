@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Anzio jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-674338df197faeea@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE — Gi Group
+DESCRIPTION:Negotiable · Full-time · On-site · Anzio. Open: https://jobz
+ one.pages.dev/job/anzio-infermiere
+URL:https://jobzone.pages.dev/job/anzio-infermiere
+END:VEVENT
+END:VCALENDAR

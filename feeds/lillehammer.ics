@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lillehammer jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1019eed91906bc45@jobzone.pages.dev
+DTSTAMP:20261219T111846Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Personlig Trener Lillehammer — MOVA AS
+DESCRIPTION:Negotiable · Full-time · On-site · Lillehammer. Open: https:
+ //jobzone.pages.dev/job/lillehammer-personlig-trener-lillehammer
+URL:https://jobzone.pages.dev/job/lillehammer-personlig-trener-lillehammer
+END:VEVENT
+END:VCALENDAR

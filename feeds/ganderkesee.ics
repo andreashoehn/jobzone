@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ganderkesee jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9d01fce1ec0b5d03@jobzone.pages.dev
+DTSTAMP:20261219T063539Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Küchenmonteur (m/w/d) – Region Bremen/Oldenburg — DETKEN GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Ganderkesee. Open: https:
+ //jobzone.pages.dev/job/ganderkesee-kuechenmonteur-m-w-d-region-bremen-old
+ enburg
+URL:https://jobzone.pages.dev/job/ganderkesee-kuechenmonteur-m-w-d-region-b
+ remen-oldenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d5cfa5430f44abda@jobzone.pages.dev
+DTSTAMP:20261219T063537Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Altenpfleger (m/w/d) in Bremen - ab 23€/Std.! — Impuls Personal
+  GmbH Niederlassung Bremen
+DESCRIPTION:Negotiable · Full-time · On-site · Ganderkesee. Open: https:
+ //jobzone.pages.dev/job/ganderkesee-altenpfleger-m-w-d-in-bremen-ab-23-std
+URL:https://jobzone.pages.dev/job/ganderkesee-altenpfleger-m-w-d-in-bremen-
+ ab-23-std
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Monheim am Rhein</title>
+  <link>https://jobzone.pages.dev/city/monheim-am-rhein</link>
+  <description>Live job listings in Monheim am Rhein. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/monheim-am-rhein" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Remote Sales Manager B2B (m/w/d) | 100% Homeoffice — Simplyright GmbH (Monheim am Rhein)</title>
+      <link>https://jobzone.pages.dev/job/monheim-am-rhein-remote-sales-manager-b2b-m-w-d-100-homeoffice</link>
+      <guid isPermaLink="false">sc-62c20737d413c548</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Monheim am Rhein — via jobs.de. Original: https://www.jobs.de/job/remote-sales-manager-b2b-mwd-100-homeoffice-2308677</description>
+    </item>
+    <item>
+      <title>B2B Vertrieb (m/w/d) | 100 % Remote | Top-Provisionen &amp; Fixum — Simplyright GmbH (Monheim am Rhein)</title>
+      <link>https://jobzone.pages.dev/job/monheim-am-rhein-b2b-vertrieb-m-w-d-100-remote-top-provisionen-fixum</link>
+      <guid isPermaLink="false">sc-dfef12a28fa2d643</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Monheim am Rhein — via jobs.de. Original: https://www.jobs.de/job/b2b-vertrieb-mwd-100-remote-top-provisionen-fixum-2308676</description>
+    </item>
+</channel>
+</rss>

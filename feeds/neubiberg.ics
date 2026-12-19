@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Neubiberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-edc47694856be7f6@jobzone.pages.dev
+DTSTAMP:20261218T193909Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kauffrau bzw. Kaufmann für Büromanagement (m/w/d) Am Energietechn
+ ischen Institut der Fakultät für Elektrische Energiesys — Universität
+  der Bundeswehr München
+DESCRIPTION:Negotiable · Part-time · On-site · Neubiberg. Open: https://
+ jobzone.pages.dev/job/neubiberg-kauffrau-bzw-kaufmann-fuer-bueromanagement
+ -m-w-d-am-energietechnischen-institut-der-fakultaet-fuer-elektrische-energ
+ iesys
+URL:https://jobzone.pages.dev/job/neubiberg-kauffrau-bzw-kaufmann-fuer-buer
+ omanagement-m-w-d-am-energietechnischen-institut-der-fakultaet-fuer-elektr
+ ische-energiesys
+END:VEVENT
+END:VCALENDAR

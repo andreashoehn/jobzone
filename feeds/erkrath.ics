@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Erkrath jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2864cd047180102f@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Wasser mit Perspektive. Deine Zukunft als Werkstudent (m/w/d) — 8
+ 32425113
+DESCRIPTION:Negotiable · Internship · On-site · Erkrath. Open: https://j
+ obzone.pages.dev/job/erkrath-wasser-mit-perspektive-deine-zukunft-als-werk
+ student-m-w-d
+URL:https://jobzone.pages.dev/job/erkrath-wasser-mit-perspektive-deine-zuku
+ nft-als-werkstudent-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8c0cb609a73992b8@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Wasser mit Perspektive. Deine Zukunft als Bauüberwacher (m/w/d) 
+ — 832425113
+DESCRIPTION:Negotiable · Full-time · On-site · Erkrath. Open: https://jo
+ bzone.pages.dev/job/erkrath-wasser-mit-perspektive-deine-zukunft-als-bauue
+ berwacher-m-w-d
+URL:https://jobzone.pages.dev/job/erkrath-wasser-mit-perspektive-deine-zuku
+ nft-als-bauueberwacher-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fb02d074ecbc0e2c@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Initiativbewerbungen — 832425113
+DESCRIPTION:Negotiable · Full-time · On-site · Erkrath. Open: https://jo
+ bzone.pages.dev/job/erkrath-initiativbewerbungen
+URL:https://jobzone.pages.dev/job/erkrath-initiativbewerbungen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7b95e863385c75c5@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Deine Zukunft als Projektingenieur (m/w/d) in der Objektplanung Sie
+ dlungswasserwirtschaft — 832425113
+DESCRIPTION:Negotiable · Full-time · On-site · Erkrath. Open: https://jo
+ bzone.pages.dev/job/erkrath-deine-zukunft-als-projektingenieur-m-w-d-in-de
+ r-objektplanung-siedlungswasserwirtschaft
+URL:https://jobzone.pages.dev/job/erkrath-deine-zukunft-als-projektingenieu
+ r-m-w-d-in-der-objektplanung-siedlungswasserwirtschaft
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-96391695be2ce1ed@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Deine Zukunft als Projektingenieur (M/W/D) Fachbereich Betrieb und 
+ in der Prüfstelle für Durchflussmesseinrichtungen — 832425113
+DESCRIPTION:Negotiable · Full-time · On-site · Erkrath. Open: https://jo
+ bzone.pages.dev/job/erkrath-deine-zukunft-als-projektingenieur-m-w-d-fachb
+ ereich-betrieb-und-in-der-pruefstelle-fuer-durchflussmesseinrichtungen
+URL:https://jobzone.pages.dev/job/erkrath-deine-zukunft-als-projektingenieu
+ r-m-w-d-fachbereich-betrieb-und-in-der-pruefstelle-fuer-durchflussmesseinr
+ ichtungen
+END:VEVENT
+END:VCALENDAR

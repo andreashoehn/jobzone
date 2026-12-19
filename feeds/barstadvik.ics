@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Barstadvik jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0b19c5ce5c4d3fa9@jobzone.pages.dev
+DTSTAMP:20261219T174718Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Driftsoperatør i vikariat — AquaGen AS
+DESCRIPTION:Negotiable · Freelance · On-site · Barstadvik. Open: https:/
+ /jobzone.pages.dev/job/barstadvik-driftsoperat-r-i-vikariat
+URL:https://jobzone.pages.dev/job/barstadvik-driftsoperat-r-i-vikariat
+END:VEVENT
+END:VCALENDAR

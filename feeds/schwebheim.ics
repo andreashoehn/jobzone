@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schwebheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0b5962098e1cf4ca@jobzone.pages.dev
+DTSTAMP:20261218T135436Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegefachkraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Schwebheim. Open: https:/
+ /jobzone.pages.dev/job/schwebheim-pflegefachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/schwebheim-pflegefachkraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-227a5b0456311b18@jobzone.pages.dev
+DTSTAMP:20261218T135426Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegehilfskraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Schwebheim. Open: https:/
+ /jobzone.pages.dev/job/schwebheim-pflegehilfskraft-m-w-d
+URL:https://jobzone.pages.dev/job/schwebheim-pflegehilfskraft-m-w-d
+END:VEVENT
+END:VCALENDAR

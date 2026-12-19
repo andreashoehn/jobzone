@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Honnef jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2fe7dedd197f332e@jobzone.pages.dev
+DTSTAMP:20261219T141425Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Leitender Tierarzt/Nachfolge (m/w/d) für Kleintiere - Bad Honnef b
+ ei Bonn (NRW) — Tierarzt Plus Bonn GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Honnef. Open: https:/
+ /jobzone.pages.dev/job/bad-honnef-leitender-tierarzt-nachfolge-m-w-d-fuer-
+ kleintiere-bad-honnef-bei-bonn-nrw
+URL:https://jobzone.pages.dev/job/bad-honnef-leitender-tierarzt-nachfolge-m
+ -w-d-fuer-kleintiere-bad-honnef-bei-bonn-nrw
+END:VEVENT
+END:VCALENDAR

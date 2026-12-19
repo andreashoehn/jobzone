@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kulmbach jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d0da6df0a708293a@jobzone.pages.dev
+DTSTAMP:20261218T134916Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Projektingenieur oder Projektleiter für Produktionstechnik von Gro
+ ßwärmepumpen (m/w/d) — AGO GmbH Energie + Anlagen
+DESCRIPTION:Negotiable · Full-time · On-site · Kulmbach. Open: https://j
+ obzone.pages.dev/job/kulmbach-projektingenieur-oder-projektleiter-fuer-pro
+ duktionstechnik-von-grosswaermepumpen-m-w-d
+URL:https://jobzone.pages.dev/job/kulmbach-projektingenieur-oder-projektlei
+ ter-fuer-produktionstechnik-von-grosswaermepumpen-m-w-d
+END:VEVENT
+END:VCALENDAR

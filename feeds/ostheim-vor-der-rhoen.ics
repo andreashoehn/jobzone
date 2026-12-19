@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ostheim vor der Rhön jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c135f2de20117395@jobzone.pages.dev
+DTSTAMP:20261218T135546Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegehilfskraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Ostheim vor der Rhön. Op
+ en: https://jobzone.pages.dev/job/ostheim-vor-der-rhoen-pflegehilfskraft-m
+ -w-d
+URL:https://jobzone.pages.dev/job/ostheim-vor-der-rhoen-pflegehilfskraft-m-
+ w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e35afe060d0d49da@jobzone.pages.dev
+DTSTAMP:20261218T135336Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegefachkraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Ostheim vor der Rhön. Op
+ en: https://jobzone.pages.dev/job/ostheim-vor-der-rhoen-pflegefachkraft-m-
+ w-d
+URL:https://jobzone.pages.dev/job/ostheim-vor-der-rhoen-pflegefachkraft-m-w
+ -d
+END:VEVENT
+END:VCALENDAR

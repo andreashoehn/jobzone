@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Maßbach jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6942612b8257fab3@jobzone.pages.dev
+DTSTAMP:20261218T135346Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegefachkraft (m/w/d — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Maßbach. Open: https://j
+ obzone.pages.dev/job/massbach-pflegefachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/massbach-pflegefachkraft-m-w-d
+END:VEVENT
+END:VCALENDAR

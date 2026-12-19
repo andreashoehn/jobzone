@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gaimersheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ed0a3a36b0b43efa@jobzone.pages.dev
+DTSTAMP:20261219T110122Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung - Fachinformatiker für Systemintegration (m/w/d) – ab
+  01.09.2027 — Kabel Sterner GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Gaimersheim. Open: https:
+ //jobzone.pages.dev/job/gaimersheim-ausbildung-fachinformatiker-fuer-syste
+ mintegration-m-w-d-ab-01-09-2027
+URL:https://jobzone.pages.dev/job/gaimersheim-ausbildung-fachinformatiker-f
+ uer-systemintegration-m-w-d-ab-01-09-2027
+END:VEVENT
+END:VCALENDAR

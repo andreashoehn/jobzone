@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Nebraska City</title>
+  <link>https://jobzone.pages.dev/city/nebraska-city</link>
+  <description>Live job listings in Nebraska City. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/nebraska-city" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RN Assistant Director of Nursing (ADON) / MDS Coordinator — Prestige Care Center of Nebraska City (Nebraska City)</title>
+      <link>https://jobzone.pages.dev/job/nebraska-city-rn-assistant-director-of-nursing-adon-mds-coordinator</link>
+      <guid isPermaLink="false">sc-2752655999abccad</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>85615.05 $/mo · Full-time · On-site · Nebraska City — via Adzuna. Original: https://www.adzuna.com/details/6009619342?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+    <item>
+      <title>Maintenance Assistant/Transportation Driver — Prestige Care Center of Nebraska City (Nebraska City)</title>
+      <link>https://jobzone.pages.dev/job/nebraska-city-maintenance-assistant-transportation-driver</link>
+      <guid isPermaLink="false">sc-8a8ffe2d4fdb0f4e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>33280–45760 $/mo · Full-time · On-site · Nebraska City — via Adzuna. Original: https://www.adzuna.com/details/6009619324?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

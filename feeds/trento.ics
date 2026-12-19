@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Trento jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3333d6eda2df73c3@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere casa circondariale trento (m/f/nb) — Randstad filiale 
+ nord-est medical
+DESCRIPTION:Negotiable · Full-time · On-site · Trento. Open: https://job
+ zone.pages.dev/job/trento-infermiere-casa-circondariale-trento-m-f-nb
+URL:https://jobzone.pages.dev/job/trento-infermiere-casa-circondariale-tren
+ to-m-f-nb
+END:VEVENT
+END:VCALENDAR

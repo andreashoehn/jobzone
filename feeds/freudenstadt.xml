@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Freudenstadt</title>
+  <link>https://jobzone.pages.dev/city/freudenstadt</link>
+  <description>Live job listings in Freudenstadt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/freudenstadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Maschinenbediener (m/w/d) - Mehr als ein normaler Job — Quantum Gesellschaft für berufliche Bildung mbH (Freudenstadt)</title>
+      <link>https://jobzone.pages.dev/job/freudenstadt-maschinenbediener-m-w-d-mehr-als-ein-normaler-job</link>
+      <guid isPermaLink="false">sc-f6ff2924e1a02ff0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Freudenstadt — via jobs.de. Original: https://www.jobs.de/job/maschinenbediener-mwd-mehr-als-ein-normaler-job-2306921</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lengerich jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-22a0077f2bf68ca5@jobzone.pages.dev
+DTSTAMP:20261219T172851Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werksstudent:in für die Personalentwicklung im Regionalen Netz Len
+ gerich/Münster — Landschaftsverband Westfalen- Lippe - LWL-Klinik Lenge
+ rich
+DESCRIPTION:Negotiable · Part-time · On-site · Lengerich. Open: https://
+ jobzone.pages.dev/job/lengerich-werksstudent-in-fuer-die-personalentwicklu
+ ng-im-regionalen-netz-lengerich-muenster
+URL:https://jobzone.pages.dev/job/lengerich-werksstudent-in-fuer-die-person
+ alentwicklung-im-regionalen-netz-lengerich-muenster
+END:VEVENT
+END:VCALENDAR

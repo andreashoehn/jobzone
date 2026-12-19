@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Memmingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8c8d61d27bd54c28@jobzone.pages.dev
+DTSTAMP:20261219T111439Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Innovation Manager Packaging & Product Experience (m/w/d) — BUZIL
+ -WERK Wagner GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Memmingen. Open: https://
+ jobzone.pages.dev/job/memmingen-innovation-manager-packaging-product-exper
+ ience-m-w-d
+URL:https://jobzone.pages.dev/job/memmingen-innovation-manager-packaging-pr
+ oduct-experience-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5cdaf188169e664c@jobzone.pages.dev
+DTSTAMP:20261218T234048Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Produktionsmitarbeiter (m/w/d) - Ihre Chance auf einen IHK-Berufsab
+ schluss — Quantum Gesellschaft für berufliche Bildung mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Memmingen. Open: https://
+ jobzone.pages.dev/job/memmingen-produktionsmitarbeiter-m-w-d-ihre-chance-a
+ uf-einen-ihk-berufsabschluss
+URL:https://jobzone.pages.dev/job/memmingen-produktionsmitarbeiter-m-w-d-ih
+ re-chance-auf-einen-ihk-berufsabschluss
+END:VEVENT
+END:VCALENDAR

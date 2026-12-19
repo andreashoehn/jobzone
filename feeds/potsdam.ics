@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Potsdam jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1213364f1e62306e@jobzone.pages.dev
+DTSTAMP:20261219T192804Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachbearbeiter:in Finanzbuchhaltung (w_m_d) - Inklusiver Job — GF
+ Z Helmholtz-Zentrum für Geoforschung
+DESCRIPTION:Negotiable · Part-time · On-site · Potsdam. Open: https://jo
+ bzone.pages.dev/job/potsdam-sachbearbeiter-in-finanzbuchhaltung-w-m-d-inkl
+ usiver-job
+URL:https://jobzone.pages.dev/job/potsdam-sachbearbeiter-in-finanzbuchhaltu
+ ng-w-m-d-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d35758cc3b412e6f@jobzone.pages.dev
+DTSTAMP:20261218T234518Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter Elektrotechnik (w/m/d) — PAUL Tech AG
+DESCRIPTION:Negotiable · Full-time · On-site · Potsdam. Open: https://jo
+ bzone.pages.dev/job/potsdam-bauleiter-elektrotechnik-w-m-d
+URL:https://jobzone.pages.dev/job/potsdam-bauleiter-elektrotechnik-w-m-d
+END:VEVENT
+END:VCALENDAR

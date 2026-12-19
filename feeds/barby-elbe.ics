@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Barby (Elbe) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4eceb5536989886b@jobzone.pages.dev
+DTSTAMP:20261219T050113Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrer Menüservice Essen auf Rädern — Philipp Pinkert
+DESCRIPTION:Negotiable · Part-time · On-site · Barby (Elbe). Open: https
+ ://jobzone.pages.dev/job/barby-elbe-fahrer-menueservice-essen-auf-raedern
+URL:https://jobzone.pages.dev/job/barby-elbe-fahrer-menueservice-essen-auf-
+ raedern
+END:VEVENT
+END:VCALENDAR

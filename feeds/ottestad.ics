@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ottestad jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3105e5fdbd823352@jobzone.pages.dev
+DTSTAMP:20261219T174722Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Regionsleder — Prima Assistanse
+DESCRIPTION:Negotiable · Full-time · On-site · Ottestad. Open: https://j
+ obzone.pages.dev/job/ottestad-regionsleder
+URL:https://jobzone.pages.dev/job/ottestad-regionsleder
+END:VEVENT
+END:VCALENDAR

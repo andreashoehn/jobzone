@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ostfildern jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c0651972e9d85ae1@jobzone.pages.dev
+DTSTAMP:20261218T185631Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Monteur (m/w/d) für Küchen- und Innenausbau | Raum Stuttgart — 
+ Executive-Staff HR-Management e.K. Inhaber Zafer Mendegüme
+DESCRIPTION:Negotiable · Full-time · On-site · Ostfildern. Open: https:/
+ /jobzone.pages.dev/job/ostfildern-monteur-m-w-d-fuer-kuechen-und-innenausb
+ au-raum-stuttgart
+URL:https://jobzone.pages.dev/job/ostfildern-monteur-m-w-d-fuer-kuechen-und
+ -innenausbau-raum-stuttgart
+END:VEVENT
+END:VCALENDAR

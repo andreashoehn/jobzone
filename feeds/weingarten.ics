@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Weingarten jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-34dc8c298b241c09@jobzone.pages.dev
+DTSTAMP:20261218T234038Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Maschinenbediener (m/w/d) - Mehr als ein normaler Job — Quantum G
+ esellschaft für berufliche Bildung mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Weingarten. Open: https:/
+ /jobzone.pages.dev/job/weingarten-maschinenbediener-m-w-d-mehr-als-ein-nor
+ maler-job
+URL:https://jobzone.pages.dev/job/weingarten-maschinenbediener-m-w-d-mehr-a
+ ls-ein-normaler-job
+END:VEVENT
+END:VCALENDAR

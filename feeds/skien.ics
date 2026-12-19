@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Skien jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8e15042228001e77@jobzone.pages.dev
+DTSTAMP:20261219T142543Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Salg- og Distriktsansvarlig for Meguiar´s bilpleieprogram og bilva
+ skekjemi for Vestfold \, Aust- og Vest Agder — Norsk Prol AS
+DESCRIPTION:Negotiable · Full-time · On-site · Skien. Open: https://jobz
+ one.pages.dev/job/skien-salg-og-distriktsansvarlig-for-meguiar-s-bilpleiep
+ rogram-og-bilvaskekjemi-for-vestfold-aust-og-vest-agder
+URL:https://jobzone.pages.dev/job/skien-salg-og-distriktsansvarlig-for-megu
+ iar-s-bilpleieprogram-og-bilvaskekjemi-for-vestfold-aust-og-vest-agder
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Elwood jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5dece7cbe24383cc@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:LPN/RN Unit Manager Assisted Living — Elwood Health and Living
+DESCRIPTION:48718.02 $/mo · Full-time · On-site · Elwood. Open: https://
+ jobzone.pages.dev/job/elwood-lpn-rn-unit-manager-assisted-living
+URL:https://jobzone.pages.dev/job/elwood-lpn-rn-unit-manager-assisted-livin
+ g
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Rodgau jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e88266deef2aa449@jobzone.pages.dev
+DTSTAMP:20261219T110919Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Qualitätsbeauftragte Pflegeheim (m/w/d) | freigestellt Volzeit —
+  Römergarten Residenzen
+DESCRIPTION:Negotiable · Full-time · On-site · Rodgau. Open: https://job
+ zone.pages.dev/job/rodgau-qualitaetsbeauftragte-pflegeheim-m-w-d-freigeste
+ llt-volzeit
+URL:https://jobzone.pages.dev/job/rodgau-qualitaetsbeauftragte-pflegeheim-m
+ -w-d-freigestellt-volzeit
+END:VEVENT
+END:VCALENDAR

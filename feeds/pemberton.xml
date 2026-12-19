@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Pemberton</title>
+  <link>https://jobzone.pages.dev/city/pemberton</link>
+  <description>Live job listings in Pemberton. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/pemberton" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Assistant Director of Nursing (ADON) — Aspen Hills/ Buttonwood (Pemberton)</title>
+      <link>https://jobzone.pages.dev/job/pemberton-assistant-director-of-nursing-adon</link>
+      <guid isPermaLink="false">sc-923d970ad387b50f</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>100000–110000 $/mo · Full-time · On-site · Pemberton — via Adzuna. Original: https://www.adzuna.com/details/6009619357?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

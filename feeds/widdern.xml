@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Widdern</title>
+  <link>https://jobzone.pages.dev/city/widdern</link>
+  <description>Live job listings in Widdern. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/widdern" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegefachkraft Pflegeheim (m/w/d) | Dauernachtwache — Almavita (Widdern)</title>
+      <link>https://jobzone.pages.dev/job/widdern-pflegefachkraft-pflegeheim-m-w-d-dauernachtwache</link>
+      <guid isPermaLink="false">sc-b8f24f7180bf7f17</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Widdern — via jobs.de. Original: https://www.jobs.de/job/pflegefachkraft-pflegeheim-mwd-dauernachtwache-2308796</description>
+    </item>
+</channel>
+</rss>

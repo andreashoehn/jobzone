@@ -1,0 +1,685 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bochum jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f7110f2571cb02e8@jobzone.pages.dev
+DTSTAMP:20261219T174315Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung zum Verkäufer (m/w/d) — REWE Markt GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-ausbildung-zum-verkaeufer-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-ausbildung-zum-verkaeufer-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-69333382230967e8@jobzone.pages.dev
+DTSTAMP:20261219T174243Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung Fachverkäufer Lebensmittelhandwerk - Schwerpunkt Fleisc
+ herei (m/w/d) — REWE Markt GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-ausbildung-fachverkaeufer-lebensmittelhandwerk-s
+ chwerpunkt-fleischerei-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-ausbildung-fachverkaeufer-lebensmi
+ ttelhandwerk-schwerpunkt-fleischerei-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f6efc9b8b4d82a6c@jobzone.pages.dev
+DTSTAMP:20261219T174233Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung zum Kaufmann im Einzelhandel (m/w/d) — REWE Markt GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-ausbildung-zum-kaufmann-im-einzelhandel-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-ausbildung-zum-kaufmann-im-einzelh
+ andel-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3f9b15c8254a8bf6@jobzone.pages.dev
+DTSTAMP:20261219T174223Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung zum Fleischer / Metzger (m/w/d) — REWE Markt GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-ausbildung-zum-fleischer-metzger-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-ausbildung-zum-fleischer-metzger-m
+ -w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3e0538664051e442@jobzone.pages.dev
+DTSTAMP:20261219T190804Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bauingenieur / Projektleiter Hochbau (m/w/d)\,Bochum\,Karlsruhe —
+  SOCOTEC Ingenieure AG
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-bauingenieur-projektleiter-hochbau-m-w-d-bochum-
+ karlsruhe
+URL:https://jobzone.pages.dev/job/bochum-bauingenieur-projektleiter-hochbau
+ -m-w-d-bochum-karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5d473d08d00963d0@jobzone.pages.dev
+DTSTAMP:20261219T190803Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Studentische Hilfskraft Tragwerksplanung (m/w/d)\,Bochum\,Karlsruhe
+  — SOCOTEC Ingenieure AG
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-studentische-hilfskraft-tragwerksplanung-m-w-d-b
+ ochum-karlsruhe
+URL:https://jobzone.pages.dev/job/bochum-studentische-hilfskraft-tragwerksp
+ lanung-m-w-d-bochum-karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a388d248e900c7c7@jobzone.pages.dev
+DTSTAMP:20261219T141428Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:MAG-Schweißer (m/w/d) – Bochum\, Bonn\, Köln — ReMak Personal
+ service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-mag-schweisser-m-w-d-bochum-bonn-koeln
+URL:https://jobzone.pages.dev/job/bochum-mag-schweisser-m-w-d-bochum-bonn-k
+ oeln
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7a2d9d041fa48391@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Zahntechniker (m/w/d) Edelmetall (m/w/d) in Bochum — zahneins Gmb
+ H
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-zahntechniker-m-w-d-edelmetall-m-w-d-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-zahntechniker-m-w-d-edelmetall-m-w
+ -d-in-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b3dae6f61449321e@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schichtleitung (m/w/d) Warehouse - Bochum — Kraftverkehr Nagel SE
+  & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-schichtleitung-m-w-d-warehouse-bochum
+URL:https://jobzone.pages.dev/job/bochum-schichtleitung-m-w-d-warehouse-boc
+ hum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-01463a2d92808237@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reifenmonteur m/w/d gesucht in Bochum ! — Meta Car Clean GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-reifenmonteur-m-w-d-gesucht-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-reifenmonteur-m-w-d-gesucht-in-boc
+ hum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8478a97ae6070e4d@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:IT-Systemelektroniker (m/w/d)\, Bochum — think about IT GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-it-systemelektroniker-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-it-systemelektroniker-m-w-d-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-44760152c221bdc6@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projektkaufmann für die kaufmännische Projektsteuerung - Bochum (
+ m/w/d) — Vonovia SE
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-projektkaufmann-fuer-die-kaufmaennische-projekts
+ teuerung-bochum-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-projektkaufmann-fuer-die-kaufmaenn
+ ische-projektsteuerung-bochum-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9f04b27a7eca08a3@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lkw Fahrer – Nahverkehr (m/w/d) in Bochum — DHL AG Zentrale
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-lkw-fahrer-nahverkehr-m-w-d-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-lkw-fahrer-nahverkehr-m-w-d-in-boc
+ hum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9681d67c98ee5ec4@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Warenhausdetektiv/in Bochum u. Umgebung — Detex Sicherheit\, Mano
+ lopoulos
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-warenhausdetektiv-in-bochum-u-umgebung
+URL:https://jobzone.pages.dev/job/bochum-warenhausdetektiv-in-bochum-u-umge
+ bung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3158d4750e672397@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachbearbeitung (m/w/d) Social Media Officer in der Leitstelle des 
+ Polizeipräsidiums Bochum — Polizeipräsidium Bochum
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-sachbearbeitung-m-w-d-social-media-officer-in-de
+ r-leitstelle-des-polizeipraesidiums-bochum
+URL:https://jobzone.pages.dev/job/bochum-sachbearbeitung-m-w-d-social-media
+ -officer-in-der-leitstelle-des-polizeipraesidiums-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-027e2cc84e2891de@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Baumpfleger - Bochum (m/w/d) — Vonovia Recruiting DE
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-baumpfleger-bochum-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-baumpfleger-bochum-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fc88e3ca34375e62@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:stellvertretende Marktleitung (m/w/d) - Bochum-Birkhuhnweg — denn
+ ree GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-stellvertretende-marktleitung-m-w-d-bochum-birkh
+ uhnweg
+URL:https://jobzone.pages.dev/job/bochum-stellvertretende-marktleitung-m-w-
+ d-bochum-birkhuhnweg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-aeedbf499f92a286@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Personalleitung m/w/d in Bochum gesucht — MAP Personal
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-personalleitung-m-w-d-in-bochum-gesucht
+URL:https://jobzone.pages.dev/job/bochum-personalleitung-m-w-d-in-bochum-ge
+ sucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6ee4ff3dbcd34126@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Elektriker (m/w/d) Schwerpunkt Industriemontage | in Bochum — WIS
+ AG Produktionsservice Hauptverwaltung GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-elektriker-m-w-d-schwerpunkt-industriemontage-in
+ -bochum
+URL:https://jobzone.pages.dev/job/bochum-elektriker-m-w-d-schwerpunkt-indus
+ triemontage-in-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9b297d4079a237be@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior IT-Administrator (m/w/d)\, Bochum — think about IT GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-senior-it-administrator-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-senior-it-administrator-m-w-d-boch
+ um
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-dc69b078ae794401@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:SAP-Anwendungsbetreuer (m/w/d)\, Bochum — think about IT GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-sap-anwendungsbetreuer-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-sap-anwendungsbetreuer-m-w-d-bochu
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-91d0c13af7aee157@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projektkaufmann für die kaufmännische Projektsteuerung - Bochum (
+ m/w/d) — Vonovia Recruiting DE
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-projektkaufmann-fuer-die-kaufmaennische-projekts
+ teuerung-bochum-m-w-d-2
+URL:https://jobzone.pages.dev/job/bochum-projektkaufmann-fuer-die-kaufmaenn
+ ische-projektsteuerung-bochum-m-w-d-2
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-380959b682ecea2d@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lagermitarbeiter (m/w/d)\, Bochum Logistikstandort — Neumann&Mül
+ ler Veranstaltungstechnik
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-lagermitarbeiter-m-w-d-bochum-logistikstandort
+URL:https://jobzone.pages.dev/job/bochum-lagermitarbeiter-m-w-d-bochum-logi
+ stikstandort
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2344abd7631f485b@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskräfte (m/w/d) in Teilzeit in Bochum — GRG Services Ha
+ mburg GmbH & Co. KG
+DESCRIPTION:Negotiable · Part-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-reinigungskraefte-m-w-d-in-teilzeit-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-reinigungskraefte-m-w-d-in-teilzei
+ t-in-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a96169e31390f1da@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachbearbeiter Rechnungseingang (m/w/d) D3032 Bochum — IndustrieA
+ lpine GmbH & Co KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-sachbearbeiter-rechnungseingang-m-w-d-d3032-boch
+ um
+URL:https://jobzone.pages.dev/job/bochum-sachbearbeiter-rechnungseingang-m-
+ w-d-d3032-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-aa5d0f6aa2440f43@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionsmitarbeiter (m/w/d) – Sonderfahrzeugbau in Bochum — 
+ Arbeitgeber: expertiv GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-produktionsmitarbeiter-m-w-d-sonderfahrzeugbau-i
+ n-bochum
+URL:https://jobzone.pages.dev/job/bochum-produktionsmitarbeiter-m-w-d-sonde
+ rfahrzeugbau-in-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-62a2dbcc5291232d@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Filialleiter Region Bochum (m/w/d) — Lidl Dienstleistung GmbH & C
+ o. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-filialleiter-region-bochum-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-filialleiter-region-bochum-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-77301183c5b32776@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Gärtner in der Instandhaltung - Bochum (m/w/d) — Vonovia SE
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-gaertner-in-der-instandhaltung-bochum-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-gaertner-in-der-instandhaltung-boc
+ hum-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-0fe8379a2d5361f3@jobzone.pages.dev
+DTSTAMP:20261219T110006Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lagermitarbeiter / Lagerhelfer (m/w/d) in Bochum — DHL AG Zentral
+ e
+DESCRIPTION:Negotiable · Part-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-lagermitarbeiter-lagerhelfer-m-w-d-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-lagermitarbeiter-lagerhelfer-m-w-d
+ -in-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-25cc1eba29a4abfd@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Maler (m/w/d) Bochum — ARWA Personaldienstleistungen GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-maler-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-maler-m-w-d-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-45245580894e913a@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Hausmeister (m/w/d)\, Bochum — Nils Bogdol GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-hausmeister-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-hausmeister-m-w-d-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ab103d0e76c260b5@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Florist (m/w/d) Bochum — BLUME2000 SE
+DESCRIPTION:Negotiable · Part-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-florist-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-florist-m-w-d-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4648c244b2ee1958@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer (m/w/d) Bochum — BLUME2000 SE
+DESCRIPTION:Negotiable · Part-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-verkaeufer-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-verkaeufer-m-w-d-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2ad3a6976f6a1b8f@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Detektiv (m/w/d) in Bochum — TMS Service GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-detektiv-m-w-d-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-detektiv-m-w-d-in-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-addecc4612d45069@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vertriebsinnendienstmitarbeiter (m/w/d) Bochum — ARWA Personaldie
+ nstleistungen GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-vertriebsinnendienstmitarbeiter-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-vertriebsinnendienstmitarbeiter-m-
+ w-d-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-88615f52625cdf70@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskraft (m/w/d)\, Bochum — Nils Bogdol GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-reinigungskraft-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-reinigungskraft-m-w-d-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-63c75b661a7474c2@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Justizbeschäftigte / Justizbeschäftigter (w/m/d) bei dem Landgeri
+ cht Bochum in Voll- oder Teilzeit ( — Landgericht Bochum
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-justizbeschaeftigte-justizbeschaeftigter-w-m-d-b
+ ei-dem-landgericht-bochum-in-voll-oder-teilzeit
+URL:https://jobzone.pages.dev/job/bochum-justizbeschaeftigte-justizbeschaef
+ tigter-w-m-d-bei-dem-landgericht-bochum-in-voll-oder-teilzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8b02517ee338620e@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Industrielackierer (m/w/d) - Bochum — Arbeitgeber: expertiv GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-industrielackierer-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-industrielackierer-m-w-d-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ff1d2bd21a7ea505@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:IT-Administrator (m/w/d) - Bochum — Triestram & Partner GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-it-administrator-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-it-administrator-m-w-d-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cd941ff2dbb5cadf@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schulbegleiter (m/w/d) Maischützenschule Bochum — SAB.Ruhr
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-schulbegleiter-m-w-d-maischuetzenschule-bochum
+URL:https://jobzone.pages.dev/job/bochum-schulbegleiter-m-w-d-maischuetzens
+ chule-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9638f22e3f064a8b@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schulungsmanager (m/w/d) in Bochum — IAL Institut für angewandte
+  Logistik GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-schulungsmanager-m-w-d-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-schulungsmanager-m-w-d-in-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5d9c2b072def29cf@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter (m/w/d) Vertriebsinnendienst - Bochum — Kraftverkehr 
+ Nagel SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-mitarbeiter-m-w-d-vertriebsinnendienst-bochum
+URL:https://jobzone.pages.dev/job/bochum-mitarbeiter-m-w-d-vertriebsinnendi
+ enst-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-70da6db6a834e706@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schlosser (m/w/d) Stahlbau  Bochum — expertum GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-schlosser-m-w-d-stahlbau-bochum
+URL:https://jobzone.pages.dev/job/bochum-schlosser-m-w-d-stahlbau-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-552c60fbf4652fcd@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent Autovermietung (m/w/d) in Bochum — SIXT SE
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-werkstudent-autovermietung-m-w-d-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-werkstudent-autovermietung-m-w-d-i
+ n-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-56aa857d30b0968e@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:ZFA (m/w/d) in Bochum in gesucht — Dr. Axel Vieler
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-zfa-m-w-d-in-bochum-in-gesucht
+URL:https://jobzone.pages.dev/job/bochum-zfa-m-w-d-in-bochum-in-gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-12004b863d50a068@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Security/Doorman (m/w/d) in Bochum — TMS Service GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-security-doorman-m-w-d-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-security-doorman-m-w-d-in-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cd8db23fcb88aaab@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sozialpädagoge*in (m/w/d) in Bochum — Grone-Bildungszentren Nord
+ rhein-Westfalen gGmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-sozialpaedagoge-in-m-w-d-in-bochum
+URL:https://jobzone.pages.dev/job/bochum-sozialpaedagoge-in-m-w-d-in-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-68e543766c0dc5db@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Team- und Projektassistenz (m/w/d)\, Bochum — SOCOTEC Ingenieure 
+ AG
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-team-und-projektassistenz-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-team-und-projektassistenz-m-w-d-bo
+ chum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-277e103562b4d3da@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrzeuglackierer (m/w/d) in Bochum gesucht ! — APS GmbH Tauberbi
+ schofsheim
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-fahrzeuglackierer-m-w-d-in-bochum-gesucht
+URL:https://jobzone.pages.dev/job/bochum-fahrzeuglackierer-m-w-d-in-bochum-
+ gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-37e71dff3cd30221@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Glas- und Gebäudereiniger (m/w/d) - Bochum — Pätzold GbR
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-glas-und-gebaeudereiniger-m-w-d-bochum
+URL:https://jobzone.pages.dev/job/bochum-glas-und-gebaeudereiniger-m-w-d-bo
+ chum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a238b1475242a8e4@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lagermitarbeiter (m/w/d) Warehouse - Bochum — Kraftverkehr Nagel 
+ SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-lagermitarbeiter-m-w-d-warehouse-bochum
+URL:https://jobzone.pages.dev/job/bochum-lagermitarbeiter-m-w-d-warehouse-b
+ ochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-42304cf17a18ee71@jobzone.pages.dev
+DTSTAMP:20261219T110005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Disponent (m/w/d) Fernverkehr - Bochum — Kraftverkehr Nagel SE & 
+ Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-disponent-m-w-d-fernverkehr-bochum
+URL:https://jobzone.pages.dev/job/bochum-disponent-m-w-d-fernverkehr-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2cd9253f3621b673@jobzone.pages.dev
+DTSTAMP:20261219T050118Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schulbegleitung - Teilzeit - (m/w/d) / Essen & Bochum — AiduWay G
+ mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-schulbegleitung-teilzeit-m-w-d-essen-bochum
+URL:https://jobzone.pages.dev/job/bochum-schulbegleitung-teilzeit-m-w-d-ess
+ en-bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a1d8b13986a63f14@jobzone.pages.dev
+DTSTAMP:20261219T050116Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Koch / Köchin (m/w/d) – Sushi und warme asiatische Küche in Ess
+ en/Bochum/Dortmund/Recklinghausen — Dui Sushi Essen GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-koch-koechin-m-w-d-sushi-und-warme-asiatische-ku
+ eche-in-essen-bochum-dortmund-recklinghausen
+URL:https://jobzone.pages.dev/job/bochum-koch-koechin-m-w-d-sushi-und-warme
+ -asiatische-kueche-in-essen-bochum-dortmund-recklinghausen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-98a3933071af55c8@jobzone.pages.dev
+DTSTAMP:20261219T050116Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Haushaltshilfe/Alltagsbegleiter für Essen und Bochum (m/w/d) — M
+ oni betreut GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-haushaltshilfe-alltagsbegleiter-fuer-essen-und-b
+ ochum-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-haushaltshilfe-alltagsbegleiter-fu
+ er-essen-und-bochum-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-60b1215917220e98@jobzone.pages.dev
+DTSTAMP:20261219T050108Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionshelfer (m/w/d) in Essen gesucht! — Office People GmbH 
+ Niederlassung Bochum Personaldienstleistungen
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-produktionshelfer-m-w-d-in-essen-gesucht
+URL:https://jobzone.pages.dev/job/bochum-produktionshelfer-m-w-d-in-essen-g
+ esucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-55a7495de941ebe4@jobzone.pages.dev
+DTSTAMP:20261218T234918Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mitarbeiter Customer Relations (m/w/d) — Gesundheit von Morgen Gm
+ bH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-mitarbeiter-customer-relations-m-w-d
+URL:https://jobzone.pages.dev/job/bochum-mitarbeiter-customer-relations-m-w
+ -d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-74dd3bf6aa14c889@jobzone.pages.dev
+DTSTAMP:20261218T233957Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Erzieher (m/w/d) für Kitas "kitea Dortmund" — kitea gGmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-erzieher-m-w-d-fuer-kitas-kitea-dortmund
+URL:https://jobzone.pages.dev/job/bochum-erzieher-m-w-d-fuer-kitas-kitea-do
+ rtmund
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-66bf6ea3e3b31de3@jobzone.pages.dev
+DTSTAMP:20261218T233950Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Schlosser (m/w/d) in Dortmund gesucht! — Office People Personalma
+ nagment GmbH Dortmund
+DESCRIPTION:Negotiable · Full-time · On-site · Bochum. Open: https://job
+ zone.pages.dev/job/bochum-schlosser-m-w-d-in-dortmund-gesucht
+URL:https://jobzone.pages.dev/job/bochum-schlosser-m-w-d-in-dortmund-gesuch
+ t
+END:VEVENT
+END:VCALENDAR

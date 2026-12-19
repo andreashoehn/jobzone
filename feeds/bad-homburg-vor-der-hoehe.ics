@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Homburg vor der Höhe jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1fb9fd24088fa2e9@jobzone.pages.dev
+DTSTAMP:20261219T142823Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bilanz- oder Finanzbuchhalter (m/w/d) / Assistant Finance Manager 
+ — Your Accountant
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Homburg vor der Höhe
+ . Open: https://jobzone.pages.dev/job/bad-homburg-vor-der-hoehe-bilanz-ode
+ r-finanzbuchhalter-m-w-d-assistant-finance-manager
+URL:https://jobzone.pages.dev/job/bad-homburg-vor-der-hoehe-bilanz-oder-fin
+ anzbuchhalter-m-w-d-assistant-finance-manager
+END:VEVENT
+END:VCALENDAR

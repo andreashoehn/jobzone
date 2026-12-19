@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lillesand jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a5fe6e382080c705@jobzone.pages.dev
+DTSTAMP:20261219T111953Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Seksjonssjef for internett og digitale tjenester — Nasjonal kommu
+ nikasjonsmyndighet (Nkom)
+DESCRIPTION:Negotiable · Full-time · On-site · Lillesand. Open: https://
+ jobzone.pages.dev/job/lillesand-seksjonssjef-for-internett-og-digitale-tje
+ nester
+URL:https://jobzone.pages.dev/job/lillesand-seksjonssjef-for-internett-og-d
+ igitale-tjenester
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-32449674a948c58b@jobzone.pages.dev
+DTSTAMP:20261219T111936Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Seksjonssjef - logisk sikkerhet — Nasjonal kommunikasjonsmyndighe
+ t (Nkom)
+DESCRIPTION:Negotiable · Full-time · On-site · Lillesand. Open: https://
+ jobzone.pages.dev/job/lillesand-seksjonssjef-logisk-sikkerhet
+URL:https://jobzone.pages.dev/job/lillesand-seksjonssjef-logisk-sikkerhet
+END:VEVENT
+END:VCALENDAR

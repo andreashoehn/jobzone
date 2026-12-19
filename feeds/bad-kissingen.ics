@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Kissingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-83a3bf7a59cd44dc@jobzone.pages.dev
+DTSTAMP:20261218T135526Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fachkraft im Gruppendienst (m/w/d) — Diakonisches Werk Schweinfur
+ t
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Kissingen. Open: http
+ s://jobzone.pages.dev/job/bad-kissingen-fachkraft-im-gruppendienst-m-w-d
+URL:https://jobzone.pages.dev/job/bad-kissingen-fachkraft-im-gruppendienst-
+ m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e090e75c3ac541e9@jobzone.pages.dev
+DTSTAMP:20261218T135516Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fachkraft oder Hilfskraft im Gruppendienst (m/w/d) — Diakonisches
+  Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Kissingen. Open: http
+ s://jobzone.pages.dev/job/bad-kissingen-fachkraft-oder-hilfskraft-im-grupp
+ endienst-m-w-d
+URL:https://jobzone.pages.dev/job/bad-kissingen-fachkraft-oder-hilfskraft-i
+ m-gruppendienst-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fa3cd8512213ed52@jobzone.pages.dev
+DTSTAMP:20261218T135156Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Erzieher*in / Heilerziehungspfleger*in oder engagierte Hilfskraft (
+ m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Kissingen. Open: http
+ s://jobzone.pages.dev/job/bad-kissingen-erzieher-in-heilerziehungspfleger-
+ in-oder-engagierte-hilfskraft-m-w-d
+URL:https://jobzone.pages.dev/job/bad-kissingen-erzieher-in-heilerziehungsp
+ fleger-in-oder-engagierte-hilfskraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-802622c0b9b4720a@jobzone.pages.dev
+DTSTAMP:20261218T135416Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Reinigungskraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Kissingen. Open: http
+ s://jobzone.pages.dev/job/bad-kissingen-reinigungskraft-m-w-d
+URL:https://jobzone.pages.dev/job/bad-kissingen-reinigungskraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fce865572767f962@jobzone.pages.dev
+DTSTAMP:20261218T135356Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegefachkraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Kissingen. Open: http
+ s://jobzone.pages.dev/job/bad-kissingen-pflegefachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/bad-kissingen-pflegefachkraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c62d250f7c64a962@jobzone.pages.dev
+DTSTAMP:20261218T135316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegehilfskraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Kissingen. Open: http
+ s://jobzone.pages.dev/job/bad-kissingen-pflegehilfskraft-m-w-d
+URL:https://jobzone.pages.dev/job/bad-kissingen-pflegehilfskraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9808f901d18e91d0@jobzone.pages.dev
+DTSTAMP:20261218T135116Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegedienstleitung (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Kissingen. Open: http
+ s://jobzone.pages.dev/job/bad-kissingen-pflegedienstleitung-m-w-d
+URL:https://jobzone.pages.dev/job/bad-kissingen-pflegedienstleitung-m-w-d
+END:VEVENT
+END:VCALENDAR

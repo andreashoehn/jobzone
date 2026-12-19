@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Barsinghausen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5c5ab12bad65d5c8@jobzone.pages.dev
+DTSTAMP:20261218T135716Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Medizinische:r Fachangestellte:r (m/w/d) — Gemeinschaftspraxis Ba
+ rsinghausen - Hausärztliche Gemeinschaftspraxis Dr. med. M
+DESCRIPTION:Negotiable · Full-time · On-site · Barsinghausen. Open: http
+ s://jobzone.pages.dev/job/barsinghausen-medizinische-r-fachangestellte-r-m
+ -w-d
+URL:https://jobzone.pages.dev/job/barsinghausen-medizinische-r-fachangestel
+ lte-r-m-w-d
+END:VEVENT
+END:VCALENDAR

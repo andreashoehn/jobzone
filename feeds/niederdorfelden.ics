@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Niederdorfelden jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-54d85eec7b1db3a0@jobzone.pages.dev
+DTSTAMP:20261219T111249Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Küchenhilfe (m/w/d) — LILIEN Pflege NDF GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Niederdorfelden. Open: ht
+ tps://jobzone.pages.dev/job/niederdorfelden-kuechenhilfe-m-w-d
+URL:https://jobzone.pages.dev/job/niederdorfelden-kuechenhilfe-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a296b2550c60cd1e@jobzone.pages.dev
+DTSTAMP:20261219T111049Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegehilfskraft (m/w/d) — LILIEN Pflege NDF GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Niederdorfelden. Open: ht
+ tps://jobzone.pages.dev/job/niederdorfelden-pflegehilfskraft-m-w-d
+URL:https://jobzone.pages.dev/job/niederdorfelden-pflegehilfskraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-60fe7271ff6c0c12@jobzone.pages.dev
+DTSTAMP:20261219T111029Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft (m/w/d) — LILIEN Pflege NDF GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Niederdorfelden. Open: ht
+ tps://jobzone.pages.dev/job/niederdorfelden-pflegefachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/niederdorfelden-pflegefachkraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-90b8c02a60d93a8d@jobzone.pages.dev
+DTSTAMP:20261219T050910Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegehilfskraft (m/w/d) in der Tagespflege\, Teilzeit — LILIEN P
+ flege NDF GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Niederdorfelden. Open: ht
+ tps://jobzone.pages.dev/job/niederdorfelden-pflegehilfskraft-m-w-d-in-der-
+ tagespflege-teilzeit
+URL:https://jobzone.pages.dev/job/niederdorfelden-pflegehilfskraft-m-w-d-in
+ -der-tagespflege-teilzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f26628453a373acd@jobzone.pages.dev
+DTSTAMP:20261218T234247Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Hausmeister (m/w/d) für modernes Seniorenzentrum — LILIEN Pflege
+  NDF GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Niederdorfelden. Open: ht
+ tps://jobzone.pages.dev/job/niederdorfelden-hausmeister-m-w-d-fuer-moderne
+ s-seniorenzentrum
+URL:https://jobzone.pages.dev/job/niederdorfelden-hausmeister-m-w-d-fuer-mo
+ dernes-seniorenzentrum
+END:VEVENT
+END:VCALENDAR

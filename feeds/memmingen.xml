@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Memmingen</title>
+  <link>https://jobzone.pages.dev/city/memmingen</link>
+  <description>Live job listings in Memmingen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/memmingen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Innovation Manager Packaging &amp; Product Experience (m/w/d) — BUZIL-WERK Wagner GmbH &amp; Co. KG (Memmingen)</title>
+      <link>https://jobzone.pages.dev/job/memmingen-innovation-manager-packaging-product-experience-m-w-d</link>
+      <guid isPermaLink="false">sc-8c8d61d27bd54c28</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Memmingen — via jobs.de. Original: https://www.jobs.de/job/innovation-manager-packaging-product-experience-mwd-2308811</description>
+    </item>
+    <item>
+      <title>Produktionsmitarbeiter (m/w/d) - Ihre Chance auf einen IHK-Berufsabschluss — Quantum Gesellschaft für berufliche Bildung mbH (Memmingen)</title>
+      <link>https://jobzone.pages.dev/job/memmingen-produktionsmitarbeiter-m-w-d-ihre-chance-auf-einen-ihk-berufsabschluss</link>
+      <guid isPermaLink="false">sc-5cdaf188169e664c</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Memmingen — via jobs.de. Original: https://www.jobs.de/job/produktionsmitarbeiter-mwd-ihre-chance-auf-einen-ihk-berufsabschluss-2306923</description>
+    </item>
+</channel>
+</rss>

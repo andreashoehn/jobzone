@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wesseling</title>
+  <link>https://jobzone.pages.dev/city/wesseling</link>
+  <description>Live job listings in Wesseling. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wesseling" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fliesenleger (m/w/d) - NL Bonn — POLYGON Deutschland GmbH (Wesseling)</title>
+      <link>https://jobzone.pages.dev/job/wesseling-fliesenleger-m-w-d-nl-bonn</link>
+      <guid isPermaLink="false">sc-865a03f3872ddaf9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Wesseling — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/18418-2026144-S</description>
+    </item>
+    <item>
+      <title>Kfz-Mechatroniker (m/w/d) in Wesseling, Procar Automobile Wuppertal GmbH &amp; Co. KG — Procar Automobile Wuppertal GmbH &amp; Co. KG (Wesseling)</title>
+      <link>https://jobzone.pages.dev/job/wesseling-kfz-mechatroniker-m-w-d-in-wesseling-procar-automobile-wuppertal-gmbh-co-kg</link>
+      <guid isPermaLink="false">sc-7587eda85606758c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Wesseling — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Kfz-Mechatroniker-D-In-Wesseling-1346397?cp=BA</description>
+    </item>
+    <item>
+      <title>Karosseriebauer (m/w/d) in Wesseling, Procar Automobile Wuppertal GmbH &amp; Co. KG — Procar Automobile Wuppertal GmbH &amp; Co. KG (Wesseling)</title>
+      <link>https://jobzone.pages.dev/job/wesseling-karosseriebauer-m-w-d-in-wesseling-procar-automobile-wuppertal-gmbh-co-kg</link>
+      <guid isPermaLink="false">sc-3a64d3042348608f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Wesseling — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Karosseriebauer-D-In-Wesseling-1346403?cp=BA</description>
+    </item>
+</channel>
+</rss>

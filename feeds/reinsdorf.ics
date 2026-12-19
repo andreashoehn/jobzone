@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Reinsdorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4666b7ea365c21f7@jobzone.pages.dev
+DTSTAMP:20261219T110649Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Bauingenieurwesen 2027 — OST BAU\; Osterburger Str
+ aßen-\,Tief- und Hochbau GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Reinsdorf. Open: https://
+ jobzone.pages.dev/job/reinsdorf-duales-studium-bauingenieurwesen-2027
+URL:https://jobzone.pages.dev/job/reinsdorf-duales-studium-bauingenieurwese
+ n-2027
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Strongsville</title>
+  <link>https://jobzone.pages.dev/city/strongsville</link>
+  <description>Live job listings in Strongsville. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/strongsville" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CT Technologist-CT — MetroHealth (Strongsville)</title>
+      <link>https://jobzone.pages.dev/job/strongsville-ct-technologist-ct</link>
+      <guid isPermaLink="false">sc-7e5cf54b0ac82bb7</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>208567.95 $/mo · Full-time · On-site · Strongsville — via Adzuna. Original: https://www.adzuna.com/land/ad/6009620149?se=bDE2yd368RGjks5RnmX__g&amp;utm_medium=api&amp;utm_source=3fc05b79&amp;v=1352151EDDBC243EF54612CDAAEF1E901A9CA3CB</description>
+    </item>
+</channel>
+</rss>

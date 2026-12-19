@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kronach</title>
+  <link>https://jobzone.pages.dev/city/kronach</link>
+  <description>Live job listings in Kronach. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kronach" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pädagogische Fachkraft // Quereinsteiger (m/w/d) für unsere Schulkinderbetreuung — Caritasverband für den Landkreis Kronach e. V. (Kronach)</title>
+      <link>https://jobzone.pages.dev/job/kronach-paedagogische-fachkraft-quereinsteiger-m-w-d-fuer-unsere-schulkinderbetreuung</link>
+      <guid isPermaLink="false">sc-5a95ea11e7097468</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kronach — via jobs.de. Original: https://www.jobs.de/job/paedagogische-fachkraft-quereinsteiger-mwd-fuer-unsere-schulkinderbetreuung-2309658</description>
+    </item>
+    <item>
+      <title>Pädagogische Fachkraft // Quereinsteiger (m/w/d) für unsere Schulkinderbetreuung — Caritasverband für den Landkreis Kronach e. V. (Kronach)</title>
+      <link>https://jobzone.pages.dev/job/kronach-paedagogische-fachkraft-quereinsteiger-m-w-d-fuer-unsere-schulkinderbetreuung-2</link>
+      <guid isPermaLink="false">sc-a36d64a197197037</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kronach — via jobs.de. Original: https://www.jobs.de/job/paedagogische-fachkraft-quereinsteiger-mwd-fuer-unsere-schulkinderbetreuung-2309573</description>
+    </item>
+    <item>
+      <title>Verkäufer Backwaren (m/w/d) — REWE Markt GmbH (Kronach)</title>
+      <link>https://jobzone.pages.dev/job/kronach-verkaeufer-backwaren-m-w-d</link>
+      <guid isPermaLink="false">sc-83a847216f788733</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kronach — via jobs.de. Original: https://www.jobs.de/job/verkaeufer-backwaren-mwd-2309903</description>
+    </item>
+</channel>
+</rss>

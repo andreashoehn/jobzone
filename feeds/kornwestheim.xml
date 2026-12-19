@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kornwestheim</title>
+  <link>https://jobzone.pages.dev/city/kornwestheim</link>
+  <description>Live job listings in Kornwestheim. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kornwestheim" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mitarbeiter Controlling in Vollzeit (m/w/d) — Kleeblatt Pflegeheime gGmbH (Kornwestheim)</title>
+      <link>https://jobzone.pages.dev/job/kornwestheim-mitarbeiter-controlling-in-vollzeit-m-w-d</link>
+      <guid isPermaLink="false">sc-ac583e5d9b35c1eb</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kornwestheim — via jobs.de. Original: https://www.jobs.de/job/mitarbeiter-controlling-vollzeit-mwd-2307283</description>
+    </item>
+    <item>
+      <title>Mitarbeiter Instandhaltung / Gartenbau (m/w/d) - Stuttgart — Vonovia SE (Kornwestheim)</title>
+      <link>https://jobzone.pages.dev/job/kornwestheim-mitarbeiter-instandhaltung-gartenbau-m-w-d-stuttgart</link>
+      <guid isPermaLink="false">sc-532c1b66baffd625</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kornwestheim — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/14763-44526566-1022-S</description>
+    </item>
+    <item>
+      <title>Veterinary Account Manager (w/m/d) - Stuttgart — Vet Med Labor GmbH (Kornwestheim)</title>
+      <link>https://jobzone.pages.dev/job/kornwestheim-veterinary-account-manager-w-m-d-stuttgart</link>
+      <guid isPermaLink="false">sc-2b7ea7cf011eb92a</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kornwestheim — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003915237-S</description>
+    </item>
+</channel>
+</rss>

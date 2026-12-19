@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Niederwerrn jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-28fa5032c9447cd1@jobzone.pages.dev
+DTSTAMP:20261218T135306Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegehilfskraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Niederwerrn. Open: https:
+ //jobzone.pages.dev/job/niederwerrn-pflegehilfskraft-m-w-d
+URL:https://jobzone.pages.dev/job/niederwerrn-pflegehilfskraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-555de14335b77ba7@jobzone.pages.dev
+DTSTAMP:20261218T135256Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegefachkraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Niederwerrn. Open: https:
+ //jobzone.pages.dev/job/niederwerrn-pflegefachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/niederwerrn-pflegefachkraft-m-w-d
+END:VEVENT
+END:VCALENDAR

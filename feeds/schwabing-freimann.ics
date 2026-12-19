@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schwabing-Freimann jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d4edaa3ed37ab2c5@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft Primary Nurse (m/w/d) in Führungsfunktion — MÜN
+ CHENSTIFT GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Schwabing-Freimann. Open:
+  https://jobzone.pages.dev/job/schwabing-freimann-pflegefachkraft-primary-
+ nurse-m-w-d-in-fuehrungsfunktion
+URL:https://jobzone.pages.dev/job/schwabing-freimann-pflegefachkraft-primar
+ y-nurse-m-w-d-in-fuehrungsfunktion
+END:VEVENT
+END:VCALENDAR

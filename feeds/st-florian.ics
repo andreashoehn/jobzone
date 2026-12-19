@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — St. Florian jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-bebf934c07536b50@jobzone.pages.dev
+DTSTAMP:20261219T112143Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:IT-Systemadministrator*in (Infrastruktur & Support) — Meinhart Ka
+ bel Österreich GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · St. Florian. Open: https:
+ //jobzone.pages.dev/job/st-florian-it-systemadministrator-in-infrastruktur
+ -support
+URL:https://jobzone.pages.dev/job/st-florian-it-systemadministrator-in-infr
+ astruktur-support
+END:VEVENT
+END:VCALENDAR

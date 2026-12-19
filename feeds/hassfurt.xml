@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Haßfurt</title>
+  <link>https://jobzone.pages.dev/city/hassfurt</link>
+  <description>Live job listings in Haßfurt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/hassfurt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Freigestellte*r Praxisanleiter*in (m/w/d) — Caritasverband für den Landkreis Haßberge e.V. (Haßfurt)</title>
+      <link>https://jobzone.pages.dev/job/hassfurt-freigestellte-r-praxisanleiter-in-m-w-d</link>
+      <guid isPermaLink="false">sc-c7fe381b38a3e255</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Haßfurt — via jobs.de. Original: https://www.jobs.de/job/freigestellter-praxisanleiterin-mwd-2309909</description>
+    </item>
+</channel>
+</rss>

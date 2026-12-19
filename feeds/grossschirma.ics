@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Großschirma jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8e24ee21809e9037@jobzone.pages.dev
+DTSTAMP:20261219T050118Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Unterwegs für gutes Essen – Menülieferant (m/w/d) — Kurier-u.
+  Servicedienste Hirche e.K.
+DESCRIPTION:Negotiable · Part-time · On-site · Großschirma. Open: https
+ ://jobzone.pages.dev/job/grossschirma-unterwegs-fuer-gutes-essen-menuelief
+ erant-m-w-d
+URL:https://jobzone.pages.dev/job/grossschirma-unterwegs-fuer-gutes-essen-m
+ enuelieferant-m-w-d
+END:VEVENT
+END:VCALENDAR

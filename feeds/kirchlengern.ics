@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kirchlengern jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-52aa5d4953f19ac2@jobzone.pages.dev
+DTSTAMP:20261219T142823Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent AfterSales&Service — 1076450691
+DESCRIPTION:Negotiable · Internship · On-site · Kirchlengern. Open: http
+ s://jobzone.pages.dev/job/kirchlengern-werkstudent-aftersales-service
+URL:https://jobzone.pages.dev/job/kirchlengern-werkstudent-aftersales-servi
+ ce
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6e1e6ba49aaff9be@jobzone.pages.dev
+DTSTAMP:20261219T142823Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teamleitung Logistik / Zoll — 1076450691
+DESCRIPTION:Negotiable · Full-time · On-site · Kirchlengern. Open: https
+ ://jobzone.pages.dev/job/kirchlengern-teamleitung-logistik-zoll
+URL:https://jobzone.pages.dev/job/kirchlengern-teamleitung-logistik-zoll
+END:VEVENT
+END:VCALENDAR

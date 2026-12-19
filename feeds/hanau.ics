@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hanau jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a16b20096f1da589@jobzone.pages.dev
+DTSTAMP:20261218T194040Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Data Center Manager / Technischer Leiter (m/w/d) für unser Rechenz
+ entrum — CBRE Global Workplace Solutions / Data Center Solutions
+DESCRIPTION:Negotiable · Full-time · On-site · Hanau. Open: https://jobz
+ one.pages.dev/job/hanau-data-center-manager-technischer-leiter-m-w-d-fuer-
+ unser-rechenzentrum
+URL:https://jobzone.pages.dev/job/hanau-data-center-manager-technischer-lei
+ ter-m-w-d-fuer-unser-rechenzentrum
+END:VEVENT
+END:VCALENDAR

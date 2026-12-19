@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kaiserslautern</title>
+  <link>https://jobzone.pages.dev/city/kaiserslautern</link>
+  <description>Live job listings in Kaiserslautern. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kaiserslautern" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fachkraft Oberbau / Fahrbahnmechaniker:in – Instandhaltung Oberbau — Deutsche Bahn (Kaiserslautern)</title>
+      <link>https://jobzone.pages.dev/job/kaiserslautern-fachkraft-oberbau-fahrbahnmechaniker-in-instandhaltung-oberbau</link>
+      <guid isPermaLink="false">sc-2cc29ccb092cc61a</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kaiserslautern — via jobs.de. Original: https://www.jobs.de/job/fachkraft-oberbau-fahrbahnmechanikerin-instandhaltung-oberbau-2309558</description>
+    </item>
+</channel>
+</rss>

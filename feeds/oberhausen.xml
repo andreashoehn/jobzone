@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Oberhausen</title>
+  <link>https://jobzone.pages.dev/city/oberhausen</link>
+  <description>Live job listings in Oberhausen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/oberhausen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Head of Supply Chain (m/f/d) — Eppowergrit (Oberhausen)</title>
+      <link>https://jobzone.pages.dev/job/oberhausen-head-of-supply-chain-m-f-d</link>
+      <guid isPermaLink="false">sc-84eb27fcab624b14</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oberhausen — via cleanjobdata. Original: https://cleanjobdata.com/apply/138264666</description>
+    </item>
+    <item>
+      <title>Anlagenmechaniker (m/w/d) -Essen, Leverkusen, Bonn, Köln — work InTime GmbH (Oberhausen)</title>
+      <link>https://jobzone.pages.dev/job/oberhausen-anlagenmechaniker-m-w-d-essen-leverkusen-bonn-koeln</link>
+      <guid isPermaLink="false">sc-a1da203090a86498</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oberhausen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004144247-S</description>
+    </item>
+    <item>
+      <title>Objektleitung (m/w/d) in Bonn — GEWA Gesellschaft für Gebäude reinigung und Wartung mbH (Oberhausen)</title>
+      <link>https://jobzone.pages.dev/job/oberhausen-objektleitung-m-w-d-in-bonn</link>
+      <guid isPermaLink="false">sc-889a770fcfc41d18</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oberhausen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004169346-S</description>
+    </item>
+    <item>
+      <title>Projektingenieur (m/w/d) Oberhausen/Duisburg — thyssenkrupp AG (Oberhausen)</title>
+      <link>https://jobzone.pages.dev/job/oberhausen-projektingenieur-m-w-d-oberhausen-duisburg</link>
+      <guid isPermaLink="false">sc-4412cc9e47846cb6</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oberhausen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-979538-008-S</description>
+    </item>
+    <item>
+      <title>Disponent Essen / Oberhausen (m/w/d) — Ludwig Meyer GmbH &amp; Co. KG (Oberhausen)</title>
+      <link>https://jobzone.pages.dev/job/oberhausen-disponent-essen-oberhausen-m-w-d</link>
+      <guid isPermaLink="false">sc-d09920271855e884</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oberhausen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/21183-75845510-S</description>
+    </item>
+</channel>
+</rss>

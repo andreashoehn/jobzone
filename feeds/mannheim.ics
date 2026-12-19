@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Mannheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2f0c72d6276e8fc6@jobzone.pages.dev
+DTSTAMP:20261219T190804Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Account Manager Special Care (m/w/d) Darmstadt\, Mannheim\, Karlsru
+ he — Viatris Germany GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Mannheim. Open: https://j
+ obzone.pages.dev/job/mannheim-account-manager-special-care-m-w-d-darmstadt
+ -mannheim-karlsruhe
+URL:https://jobzone.pages.dev/job/mannheim-account-manager-special-care-m-w
+ -d-darmstadt-mannheim-karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-234353301624f07c@jobzone.pages.dev
+DTSTAMP:20261219T190803Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachverständiger (m/w/d) für KFZ im Großraum Heidelberg/Karlsruh
+ e — AXA Konzern AG
+DESCRIPTION:Negotiable · Full-time · On-site · Mannheim. Open: https://j
+ obzone.pages.dev/job/mannheim-sachverstaendiger-m-w-d-fuer-kfz-im-grossrau
+ m-heidelberg-karlsruhe
+URL:https://jobzone.pages.dev/job/mannheim-sachverstaendiger-m-w-d-fuer-kfz
+ -im-grossraum-heidelberg-karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3de22decb30d3f2b@jobzone.pages.dev
+DTSTAMP:20261219T190802Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Immobilienmakler (m/w/d)\,Mannheim\,Heilbronn\,Karlsruhe — Schür
+ rer & Fleischer Immobilien GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Mannheim. Open: https://j
+ obzone.pages.dev/job/mannheim-immobilienmakler-m-w-d-mannheim-heilbronn-ka
+ rlsruhe
+URL:https://jobzone.pages.dev/job/mannheim-immobilienmakler-m-w-d-mannheim-
+ heilbronn-karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-41e3b5761193b718@jobzone.pages.dev
+DTSTAMP:20261219T142204Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mannheim. Open: https://j
+ obzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezialisierung-di
+ gital-business-b-a
+URL:https://jobzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f16e64e5b2774acc@jobzone.pages.dev
+DTSTAMP:20261219T141824Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Nachhaltigkeitsmana
+ gement (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mannheim. Open: https://j
+ obzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezialisierung-na
+ chhaltigkeitsmanagement-b-a
+URL:https://jobzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-nachhaltigkeitsmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f6f68cffff871f97@jobzone.pages.dev
+DTSTAMP:20261218T234438Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter Elektrotechnik (w/m/d) — PAUL Tech AG
+DESCRIPTION:Negotiable · Full-time · On-site · Mannheim. Open: https://j
+ obzone.pages.dev/job/mannheim-bauleiter-elektrotechnik-w-m-d
+URL:https://jobzone.pages.dev/job/mannheim-bauleiter-elektrotechnik-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5855fd152c3bea75@jobzone.pages.dev
+DTSTAMP:20261218T190547Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mannheim. Open: https://j
+ obzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezialisierung-un
+ ternehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7e85e1b452d2dd6b@jobzone.pages.dev
+DTSTAMP:20261218T190147Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mannheim. Open: https://j
+ obzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezialisierung-pr
+ ojektmanagement-b-a
+URL:https://jobzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-84ef859f70a3681e@jobzone.pages.dev
+DTSTAMP:20261218T185747Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Pflegemanagement (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mannheim. Open: https://j
+ obzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezialisierung-pf
+ legemanagement-b-a
+URL:https://jobzone.pages.dev/job/mannheim-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-pflegemanagement-b-a
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Offenbach am Main</title>
+  <link>https://jobzone.pages.dev/city/offenbach-am-main</link>
+  <description>Live job listings in Offenbach am Main. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/offenbach-am-main" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Straßenbauer / Tiefbaufacharbeiter (m/w/d) — ESO Servicegesellschaft mbH Offenbach (Offenbach am Main)</title>
+      <link>https://jobzone.pages.dev/job/offenbach-am-main-strassenbauer-tiefbaufacharbeiter-m-w-d</link>
+      <guid isPermaLink="false">sc-ba8bb2520665aa21</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Offenbach am Main — via jobs.de. Original: https://www.jobs.de/job/strassenbauer-tiefbaufacharbeiter-mwd-2308057</description>
+    </item>
+    <item>
+      <title>Shopmitarbeiter in Teilzeit auf 20h Basis - gerne Quereinsteiger (m/w/d) — Tipico (Offenbach am Main)</title>
+      <link>https://jobzone.pages.dev/job/offenbach-am-main-shopmitarbeiter-in-teilzeit-auf-20h-basis-gerne-quereinsteiger-m-w-d</link>
+      <guid isPermaLink="false">sc-a5ab86312f347eac</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Offenbach am Main — via jobs.de. Original: https://www.jobs.de/job/shopmitarbeiter-teilzeit-auf-20h-basis-gerne-quereinsteiger-mwd-2307754</description>
+    </item>
+    <item>
+      <title>Studentische Aushilfe im Retail Bereich - gerne Quereinsteiger (m/w/d) — Tipico (Offenbach am Main)</title>
+      <link>https://jobzone.pages.dev/job/offenbach-am-main-studentische-aushilfe-im-retail-bereich-gerne-quereinsteiger-m-w-d</link>
+      <guid isPermaLink="false">sc-4e3fcf48ad890a63</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Offenbach am Main — via jobs.de. Original: https://www.jobs.de/job/studentische-aushilfe-im-retail-bereich-gerne-quereinsteiger-mwd-2307753</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bayreuth</title>
+  <link>https://jobzone.pages.dev/city/bayreuth</link>
+  <description>Live job listings in Bayreuth. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bayreuth" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Account Manager regional Großkunden im Außendienst (w/m/d) — CWS Hygiene Deutschland GmbH &amp; Co. KG (Bayreuth)</title>
+      <link>https://jobzone.pages.dev/job/bayreuth-account-manager-regional-grosskunden-im-aussendienst-w-m-d</link>
+      <guid isPermaLink="false">sc-9b1d333fc3fa7438</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bayreuth — via jobs.de. Original: https://www.jobs.de/job/account-manager-regional-grosskunden-im-aussendienst-wmd-2309564</description>
+    </item>
+    <item>
+      <title>Bibliothekarin / Bibliothekar (m/w/d) — STADT BAYREUTH (Bayreuth)</title>
+      <link>https://jobzone.pages.dev/job/bayreuth-bibliothekarin-bibliothekar-m-w-d</link>
+      <guid isPermaLink="false">sc-565dbc5229b8ba61</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bayreuth — via jobs.de. Original: https://www.jobs.de/job/bibliothekarin-bibliothekar-mwd-2309906</description>
+    </item>
+</channel>
+</rss>

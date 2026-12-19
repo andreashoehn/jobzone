@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Mislata jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-57ad46715fce68eb@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Presupuestos de 1 espejo a medida para piso — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Mislata. Open: https://jo
+ bzone.pages.dev/job/mislata-presupuestos-de-1-espejo-a-medida-para-piso
+URL:https://jobzone.pages.dev/job/mislata-presupuestos-de-1-espejo-a-medida
+ -para-piso
+END:VEVENT
+END:VCALENDAR

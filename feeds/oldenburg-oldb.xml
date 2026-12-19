@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Oldenburg (Oldb)</title>
+  <link>https://jobzone.pages.dev/city/oldenburg-oldb</link>
+  <description>Live job listings in Oldenburg (Oldb). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/oldenburg-oldb" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Finanz- oder Bilanzbuchhalter*in (m/w/d) | bis 2 Tage Homeoffice/Woche | attraktives Jahresgehalt — QTalents - Real Estate Recruiting (Oldenburg (Oldb))</title>
+      <link>https://jobzone.pages.dev/job/oldenburg-oldb-finanz-oder-bilanzbuchhalter-in-m-w-d-bis-2-tage-homeoffice-woche-attraktives-jahresgehalt</link>
+      <guid isPermaLink="false">sc-5b58246852b04dfa</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Oldenburg (Oldb) — via jobs.de. Original: https://www.jobs.de/job/finanz-oder-bilanzbuchhalterin-mwd-bis-2-tage-homeofficewoche-attraktives-jahresgehalt-2309120</description>
+    </item>
+    <item>
+      <title>Elektroniker:in für Betriebstechnik (m/w/d) — AI Robotic (Oldenburg (Oldb))</title>
+      <link>https://jobzone.pages.dev/job/oldenburg-oldb-elektroniker-in-fuer-betriebstechnik-m-w-d</link>
+      <guid isPermaLink="false">sc-f99fed5d6d3ef946</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oldenburg (Oldb) — via jobs.de. Original: https://www.jobs.de/job/elektronikerin-fuer-betriebstechnik-mwd-2308710</description>
+    </item>
+    <item>
+      <title>Mechatroniker / Elektroniker für Inbetriebnahme (m/w/d) — SmarAct Automation GmbH &amp; Co. KG (Oldenburg (Oldb))</title>
+      <link>https://jobzone.pages.dev/job/oldenburg-oldb-mechatroniker-elektroniker-fuer-inbetriebnahme-m-w-d</link>
+      <guid isPermaLink="false">sc-9622aa685e94b25d</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oldenburg (Oldb) — via jobs.de. Original: https://www.jobs.de/job/mechatroniker-elektroniker-fuer-inbetriebnahme-mwd-2306717</description>
+    </item>
+</channel>
+</rss>

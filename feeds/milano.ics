@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Milano jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b22a0f977291ab48@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermieri/e Area Riabilitazione — Lavoropiù
+DESCRIPTION:25–27 €/mo · Full-time · On-site · Milano. Open: https:/
+ /jobzone.pages.dev/job/milano-infermieri-e-area-riabilitazione
+URL:https://jobzone.pages.dev/job/milano-infermieri-e-area-riabilitazione
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f5bb1f1699f10f41@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/A a Milano — Gi Group
+DESCRIPTION:28266 €/mo · Full-time · On-site · Milano. Open: https://j
+ obzone.pages.dev/job/milano-infermiere-a-a-milano
+URL:https://jobzone.pages.dev/job/milano-infermiere-a-a-milano
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5a2748622ba7b045@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere a Milano — Gi Group
+DESCRIPTION:28266 €/mo · Full-time · On-site · Milano. Open: https://j
+ obzone.pages.dev/job/milano-infermiere-a-milano
+URL:https://jobzone.pages.dev/job/milano-infermiere-a-milano
+END:VEVENT
+END:VCALENDAR

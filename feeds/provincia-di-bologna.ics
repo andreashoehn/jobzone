@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Provincia di Bologna jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c723554ef5a1a5d8@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/A — LAVOROPIÙ S.P.A. - AGENZIA PER IL LAVORO
+DESCRIPTION:Negotiable · Full-time · On-site · Provincia di Bologna. Ope
+ n: https://jobzone.pages.dev/job/provincia-di-bologna-infermiere-a
+URL:https://jobzone.pages.dev/job/provincia-di-bologna-infermiere-a
+END:VEVENT
+END:VCALENDAR

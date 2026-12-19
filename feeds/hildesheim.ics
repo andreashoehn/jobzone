@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hildesheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ec867545994b3b8a@jobzone.pages.dev
+DTSTAMP:20261219T110022Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Autismusspezifische Förderung in Hildesheim - Pädagogische Fachkr
+ aft (m/w/d) zum 1. Januar 2027 — AutHilde GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Hildesheim. Open: https:/
+ /jobzone.pages.dev/job/hildesheim-autismusspezifische-foerderung-in-hildes
+ heim-paedagogische-fachkraft-m-w-d-zum-1-januar-2027
+URL:https://jobzone.pages.dev/job/hildesheim-autismusspezifische-foerderung
+ -in-hildesheim-paedagogische-fachkraft-m-w-d-zum-1-januar-2027
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Reichenhall jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9700681e09c487d1@jobzone.pages.dev
+DTSTAMP:20261219T112025Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktfotograf/in (m/w/d) — Heinrich Sieber & Co. GmbH & Co. KG
+DESCRIPTION:3200 €/mo · Part-time · On-site · Bad Reichenhall. Open: h
+ ttps://jobzone.pages.dev/job/bad-reichenhall-produktfotograf-in-m-w-d
+URL:https://jobzone.pages.dev/job/bad-reichenhall-produktfotograf-in-m-w-d
+END:VEVENT
+END:VCALENDAR

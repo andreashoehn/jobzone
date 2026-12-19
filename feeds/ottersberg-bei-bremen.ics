@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ottersberg bei Bremen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-777e04f8fb96ea3c@jobzone.pages.dev
+DTSTAMP:20261219T063534Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:KFZ-Mechatroniker / Automechaniker (m/w/d) - Bremen — Tesla Germa
+ ny GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Ottersberg bei Bremen. Op
+ en: https://jobzone.pages.dev/job/ottersberg-bei-bremen-kfz-mechatroniker-
+ automechaniker-m-w-d-bremen
+URL:https://jobzone.pages.dev/job/ottersberg-bei-bremen-kfz-mechatroniker-a
+ utomechaniker-m-w-d-bremen
+END:VEVENT
+END:VCALENDAR

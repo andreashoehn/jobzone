@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Weingarten (Baden) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cf2652f5f56a5d5c@jobzone.pages.dev
+DTSTAMP:20261219T190759Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft (m/w/d) für unser FLEX-TEAM im Großraum Karlsruhe
+  — Haus Edelberg Holding GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Weingarten (Baden). Open:
+  https://jobzone.pages.dev/job/weingarten-baden-pflegefachkraft-m-w-d-fuer
+ -unser-flex-team-im-grossraum-karlsruhe
+URL:https://jobzone.pages.dev/job/weingarten-baden-pflegefachkraft-m-w-d-fu
+ er-unser-flex-team-im-grossraum-karlsruhe
+END:VEVENT
+END:VCALENDAR

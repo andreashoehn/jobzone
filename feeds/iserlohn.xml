@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Iserlohn</title>
+  <link>https://jobzone.pages.dev/city/iserlohn</link>
+  <description>Live job listings in Iserlohn. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/iserlohn" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Weiterbildungsassistent Nephrologie (m/w/d) – Iserlohn — DaVita Deutschland AG (Iserlohn)</title>
+      <link>https://jobzone.pages.dev/job/iserlohn-weiterbildungsassistent-nephrologie-m-w-d-iserlohn</link>
+      <guid isPermaLink="false">sc-0c17ee593ad6b35a</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Iserlohn — via jobs.de. Original: https://www.jobs.de/job/weiterbildungsassistent-nephrologie-mwd-iserlohn-2307275</description>
+    </item>
+    <item>
+      <title>Servicemitarbeiter - Essen/Getränke (m/w/d) — Internationales Bildungs- u. Sozialwerk e.V. Haus St. Martin (Iserlohn)</title>
+      <link>https://jobzone.pages.dev/job/iserlohn-servicemitarbeiter-essen-getraenke-m-w-d</link>
+      <guid isPermaLink="false">sc-d753baf5cfa1f269</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Iserlohn — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207366096-S</description>
+    </item>
+</channel>
+</rss>

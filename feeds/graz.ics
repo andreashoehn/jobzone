@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Graz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1e8b2cc7b34914d9@jobzone.pages.dev
+DTSTAMP:20261219T112147Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:GWH-Installateur für die technische Objektbetreuung — IFM Immobi
+ lien Facility Management und Development Gesellschaft m.b.H.
+DESCRIPTION:3200 €/mo · Full-time · On-site · Graz. Open: https://jobz
+ one.pages.dev/job/graz-gwh-installateur-fuer-die-technische-objektbetreuun
+ g
+URL:https://jobzone.pages.dev/job/graz-gwh-installateur-fuer-die-technische
+ -objektbetreuung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6ee8da7f6789ca4a@jobzone.pages.dev
+DTSTAMP:20261219T112023Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Linux Administrator und Applikationsbetreuung (m/w/d) — GRAWE-IT 
+ GmbH
+DESCRIPTION:4060 €/mo · Full-time · On-site · Graz. Open: https://jobz
+ one.pages.dev/job/graz-linux-administrator-und-applikationsbetreuung-m-w-d
+URL:https://jobzone.pages.dev/job/graz-linux-administrator-und-applikations
+ betreuung-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3df9d5af34fc6d0f@jobzone.pages.dev
+DTSTAMP:20261219T112007Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projektmanager*in für Einkauf und Logistik — PH - MFLOW GmbH
+DESCRIPTION:2710 €/mo · Full-time · On-site · Graz. Open: https://jobz
+ one.pages.dev/job/graz-projektmanager-in-fuer-einkauf-und-logistik
+URL:https://jobzone.pages.dev/job/graz-projektmanager-in-fuer-einkauf-und-l
+ ogistik
+END:VEVENT
+END:VCALENDAR

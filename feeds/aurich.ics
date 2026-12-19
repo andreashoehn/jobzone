@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Aurich jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8327e2b76cb818e4@jobzone.pages.dev
+DTSTAMP:20261219T050400Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bauingenieur/in (m/w/d) oder Architekt/in (m/w/d) im Baumanagement 
+ — ULPTS Architekten GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Aurich. Open: https://job
+ zone.pages.dev/job/aurich-bauingenieur-in-m-w-d-oder-architekt-in-m-w-d-im
+ -baumanagement
+URL:https://jobzone.pages.dev/job/aurich-bauingenieur-in-m-w-d-oder-archite
+ kt-in-m-w-d-im-baumanagement
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1d600fbe775c646c@jobzone.pages.dev
+DTSTAMP:20261219T050310Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Architekt:in (m/w/d) Schwerpunkt LP 1-5 — ULPTS Architekten GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Aurich. Open: https://job
+ zone.pages.dev/job/aurich-architekt-in-m-w-d-schwerpunkt-lp-1-5
+URL:https://jobzone.pages.dev/job/aurich-architekt-in-m-w-d-schwerpunkt-lp-
+ 1-5
+END:VEVENT
+END:VCALENDAR

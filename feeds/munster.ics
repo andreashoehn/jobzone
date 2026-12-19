@@ -1,0 +1,202 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Munster jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-630be1c354a78140@jobzone.pages.dev
+DTSTAMP:20261219T173345Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sicherheitsmitarbeiter (m/w/d) im Objektschutz in Munster — TMS S
+ ervice GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-sicherheitsmitarbeiter-m-w-d-im-objektschutz-i
+ n-munster
+URL:https://jobzone.pages.dev/job/munster-sicherheitsmitarbeiter-m-w-d-im-o
+ bjektschutz-in-munster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-86b3732e2ef8f389@jobzone.pages.dev
+DTSTAMP:20261219T172852Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachbearbeitung Fahrzeuge (m/w/d) in Munster Teilzeit 20 Std/Woche 
+ — BwFuhrparkService GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-sachbearbeitung-fahrzeuge-m-w-d-in-munster-tei
+ lzeit-20-std-woche
+URL:https://jobzone.pages.dev/job/munster-sachbearbeitung-fahrzeuge-m-w-d-i
+ n-munster-teilzeit-20-std-woche
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e4875ebfa7764028@jobzone.pages.dev
+DTSTAMP:20261219T172851Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Küchenhilfskräfte (m/w/d) in 29633 Munster dringend gesucht — T
+ EMPORA Zeitarbeit GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-kuechenhilfskraefte-m-w-d-in-29633-munster-dri
+ ngend-gesucht
+URL:https://jobzone.pages.dev/job/munster-kuechenhilfskraefte-m-w-d-in-2963
+ 3-munster-dringend-gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4da2790bb025fb5e@jobzone.pages.dev
+DTSTAMP:20261219T172850Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:STELLVERTRETENDE/R FILIALLEITER/IN (M/W/D) - Munster (30 Std) — J
+ YSK SE
+DESCRIPTION:Negotiable · Part-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-stellvertretende-r-filialleiter-in-m-w-d-munst
+ er-30-std
+URL:https://jobzone.pages.dev/job/munster-stellvertretende-r-filialleiter-i
+ n-m-w-d-munster-30-std
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3f147892fb973d40@jobzone.pages.dev
+DTSTAMP:20261219T172850Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskraft (m/w/d) - Teilzeit oder Minijob in 29633 Munster 
+ — JTO Gebäudemanagement GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-reinigungskraft-m-w-d-teilzeit-oder-minijob-in
+ -29633-munster
+URL:https://jobzone.pages.dev/job/munster-reinigungskraft-m-w-d-teilzeit-od
+ er-minijob-in-29633-munster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ac5014133725bf9f@jobzone.pages.dev
+DTSTAMP:20261219T172850Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter Service und Logistik (w/m/d) Munster — Bw Bekleidungs
+ management GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-mitarbeiter-service-und-logistik-w-m-d-munster
+URL:https://jobzone.pages.dev/job/munster-mitarbeiter-service-und-logistik-
+ w-m-d-munster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-57b21c2fd276ae7d@jobzone.pages.dev
+DTSTAMP:20261219T172847Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Postbote für Pakete und Briefe (m/w/d) Munster — DHL AG Zentrale
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-postbote-fuer-pakete-und-briefe-m-w-d-munster
+URL:https://jobzone.pages.dev/job/munster-postbote-fuer-pakete-und-briefe-m
+ -w-d-munster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-01f087010bf95b37@jobzone.pages.dev
+DTSTAMP:20261219T172847Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fachkraft (m/w/d) Frischetheke Fleisch / Wurst - Munster — Bartel
+ s-Langness Handelsgesellschaft mbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-fachkraft-m-w-d-frischetheke-fleisch-wurst-mun
+ ster
+URL:https://jobzone.pages.dev/job/munster-fachkraft-m-w-d-frischetheke-flei
+ sch-wurst-munster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9ca650c579bbbb9f@jobzone.pages.dev
+DTSTAMP:20261219T172847Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer (m/w/d) Frischetheke Fleisch / Wurst - Munster — Barte
+ ls-Langness Handelsgesellschaft mbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-verkaeufer-m-w-d-frischetheke-fleisch-wurst-mu
+ nster
+URL:https://jobzone.pages.dev/job/munster-verkaeufer-m-w-d-frischetheke-fle
+ isch-wurst-munster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-80cf9391ce6960f7@jobzone.pages.dev
+DTSTAMP:20261219T172843Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskraft (m/w/d) 29633 Munster - Teilzeit — Clean Excellen
+ ce GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-reinigungskraft-m-w-d-29633-munster-teilzeit
+URL:https://jobzone.pages.dev/job/munster-reinigungskraft-m-w-d-29633-munst
+ er-teilzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-033b2c2db675f87a@jobzone.pages.dev
+DTSTAMP:20261219T172845Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pförtner (w/w/d) in Munster — TMS Service GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-pfoertner-w-w-d-in-munster
+URL:https://jobzone.pages.dev/job/munster-pfoertner-w-w-d-in-munster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-671b7b8dcb4888e6@jobzone.pages.dev
+DTSTAMP:20261219T172843Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:KFZ-Mechatroniker (m/w/d) Stützpunkt Munster — HIL Heeresinstand
+ setzungslogistik GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-kfz-mechatroniker-m-w-d-stuetzpunkt-munster
+URL:https://jobzone.pages.dev/job/munster-kfz-mechatroniker-m-w-d-stuetzpun
+ kt-munster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-15cfc1aaf2cd0b2d@jobzone.pages.dev
+DTSTAMP:20261219T172843Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fachkraft für Arbeitssicherheit Munster (m/w/d) — Bundesamt für
+  das Personalmanagement der Bundeswehr Servicezentrum Nord
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-fachkraft-fuer-arbeitssicherheit-munster-m-w-d
+URL:https://jobzone.pages.dev/job/munster-fachkraft-fuer-arbeitssicherheit-
+ munster-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-93f45f2042b05aa5@jobzone.pages.dev
+DTSTAMP:20261219T172843Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskraft (m/w/d) 29633 Munster - Vollzeit — Clean Excellen
+ ce GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-reinigungskraft-m-w-d-29633-munster-vollzeit
+URL:https://jobzone.pages.dev/job/munster-reinigungskraft-m-w-d-29633-munst
+ er-vollzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-073e6be0d98d85e6@jobzone.pages.dev
+DTSTAMP:20261219T172843Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Postbote – Aushilfe (m/w/d) Munster — DHL AG Zentrale
+DESCRIPTION:Negotiable · Full-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-postbote-aushilfe-m-w-d-munster
+URL:https://jobzone.pages.dev/job/munster-postbote-aushilfe-m-w-d-munster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-0cf17770d5c37655@jobzone.pages.dev
+DTSTAMP:20261219T172843Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskräfte (m/w/d) 29633 Munster *Minijob* — Gebäudeservi
+ ce Dietrich Nord GmbH&Co.KG
+DESCRIPTION:Negotiable · Part-time · On-site · Munster. Open: https://jo
+ bzone.pages.dev/job/munster-reinigungskraefte-m-w-d-29633-munster-minijob
+URL:https://jobzone.pages.dev/job/munster-reinigungskraefte-m-w-d-29633-mun
+ ster-minijob
+END:VEVENT
+END:VCALENDAR

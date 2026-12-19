@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Holmestrand jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-87e9b2711b4221c2@jobzone.pages.dev
+DTSTAMP:20261219T142542Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Avdelingsleder Rema 1000 Toppen — REMA 1000 TOPPEN
+DESCRIPTION:Negotiable · Full-time · On-site · Holmestrand. Open: https:
+ //jobzone.pages.dev/job/holmestrand-avdelingsleder-rema-1000-toppen
+URL:https://jobzone.pages.dev/job/holmestrand-avdelingsleder-rema-1000-topp
+ en
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Markkleeberg</title>
+  <link>https://jobzone.pages.dev/city/markkleeberg</link>
+  <description>Live job listings in Markkleeberg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/markkleeberg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bauüberwacher / Bauleiter (m/w/d) Versorgungstechnik, Leipzig — Sehlhoff GmbH Leipzig (Markkleeberg)</title>
+      <link>https://jobzone.pages.dev/job/markkleeberg-bauueberwacher-bauleiter-m-w-d-versorgungstechnik-leipzig</link>
+      <guid isPermaLink="false">sc-8a7684e286e37250</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Markkleeberg — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Bauueberwacher-Bauleiter-D-Versorgungstechnik-1191617?cp=BA</description>
+    </item>
+    <item>
+      <title>Key User (m/w/d) in Leipzig — Schmitt + Sohn Aufzüge GmbH &amp; Co. KG (Markkleeberg)</title>
+      <link>https://jobzone.pages.dev/job/markkleeberg-key-user-m-w-d-in-leipzig</link>
+      <guid isPermaLink="false">sc-9534838d9c341abc</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Markkleeberg — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003902850-S</description>
+    </item>
+</channel>
+</rss>

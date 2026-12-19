@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wien und Umgebung jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-21f525390a18f91f@jobzone.pages.dev
+DTSTAMP:20261219T112117Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sicherheitsfachkraft (SFK) 20–40 Wochenstunden — HelmCare Arbei
+ tsmedizinisches Zentrum
+DESCRIPTION:3450 €/mo · Part-time · On-site · Wien und Umgebung. Open:
+  https://jobzone.pages.dev/job/wien-und-umgebung-sicherheitsfachkraft-sfk-
+ 20-40-wochenstunden
+URL:https://jobzone.pages.dev/job/wien-und-umgebung-sicherheitsfachkraft-sf
+ k-20-40-wochenstunden
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-07535b6786947de7@jobzone.pages.dev
+DTSTAMP:20261219T112043Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Front Office Mitarbeiter (w/m/d) — SEW-EURODRIVE GesmbH
+DESCRIPTION:39200 €/y · Part-time · On-site · Wien und Umgebung. Open:
+  https://jobzone.pages.dev/job/wien-und-umgebung-front-office-mitarbeiter-
+ w-m-d
+URL:https://jobzone.pages.dev/job/wien-und-umgebung-front-office-mitarbeite
+ r-w-m-d
+END:VEVENT
+END:VCALENDAR

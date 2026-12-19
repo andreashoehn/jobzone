@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kulmain jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a169fe57fb143c14@jobzone.pages.dev
+DTSTAMP:20261219T192145Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teamassistenz (m/w/d) in Voll- oder Teilzeit — W. MARKGRAF GmbH &
+  Co KG
+DESCRIPTION:Negotiable · Part-time · On-site · Kulmain. Open: https://jo
+ bzone.pages.dev/job/kulmain-teamassistenz-m-w-d-in-voll-oder-teilzeit
+URL:https://jobzone.pages.dev/job/kulmain-teamassistenz-m-w-d-in-voll-oder-
+ teilzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6df38a605f504443@jobzone.pages.dev
+DTSTAMP:20261218T134906Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Teamassistenz (m/w/d) in Voll- oder Teilzeit — W. MARKGRAF GmbH &
+  Co KG
+DESCRIPTION:Negotiable · Part-time · On-site · Kulmain. Open: https://jo
+ bzone.pages.dev/job/kulmain-teamassistenz-m-w-d-in-voll-oder-teilzeit-2
+URL:https://jobzone.pages.dev/job/kulmain-teamassistenz-m-w-d-in-voll-oder-
+ teilzeit-2
+END:VEVENT
+END:VCALENDAR

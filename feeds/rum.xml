@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Rum</title>
+  <link>https://jobzone.pages.dev/city/rum</link>
+  <description>Live job listings in Rum. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/rum" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kaufmännischer Mitarbeiter Kundenservice/ Stammdatenmanagement (m/w/d) — Techem Messtechnik GmbH (Rum)</title>
+      <link>https://jobzone.pages.dev/job/rum-kaufmaennischer-mitarbeiter-kundenservice-stammdatenmanagement-m-w-d</link>
+      <guid isPermaLink="false">sc-3f63f34f1808c9fa</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>35000 €/y · Full-time · On-site · Rum — via karriere.at. Original: https://www.karriere.at/jobs/10042506</description>
+    </item>
+</channel>
+</rss>

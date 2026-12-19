@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Warsaw jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-380ac03a82b4cf7e@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Hospice RN Case Manager — Cherish Hospice
+DESCRIPTION:40407.72 $/mo · Full-time · On-site · Warsaw. Open: https://
+ jobzone.pages.dev/job/warsaw-hospice-rn-case-manager
+URL:https://jobzone.pages.dev/job/warsaw-hospice-rn-case-manager
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1b936affdb969014@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Hospice LPN — Cherish Hospice
+DESCRIPTION:58614.02 $/mo · Full-time · On-site · Warsaw. Open: https://
+ jobzone.pages.dev/job/warsaw-hospice-lpn
+URL:https://jobzone.pages.dev/job/warsaw-hospice-lpn
+END:VEVENT
+END:VCALENDAR

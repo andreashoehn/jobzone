@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Freiburg im Breisgau jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5ff9b6954b7ce124@jobzone.pages.dev
+DTSTAMP:20261219T193025Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent:in (d/m/w) - Storytelling & AI Content - Inklusiver Job
+  — Haufe Group
+DESCRIPTION:Negotiable · Part-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-werkstudent-in-d-m-w
+ -storytelling-ai-content-inklusiver-job
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-werkstudent-in-d-m-w
+ -storytelling-ai-content-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8f362fdb6e375d9f@jobzone.pages.dev
+DTSTAMP:20261219T192935Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teamlead SAP Consulting (d/m/w) - Inklusiver Job — Haufe Group
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-teamlead-sap-consult
+ ing-d-m-w-inklusiver-job
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-teamlead-sap-consult
+ ing-d-m-w-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-476e5335d8e349ee@jobzone.pages.dev
+DTSTAMP:20261219T192924Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Full Stack Entwickler:in (d/m/w) - Digital Banking - Inklusiver Job
+  — Haufe Group
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-full-stack-entwickle
+ r-in-d-m-w-digital-banking-inklusiver-job
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-full-stack-entwickle
+ r-in-d-m-w-digital-banking-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-831fb930f1ba07f0@jobzone.pages.dev
+DTSTAMP:20261219T192915Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schulpraktikum (15.03.-19.03.2027): Haufe Group Future Week (d/m/w)
+  - Inklusiver Job — Haufe Group
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-schulpraktikum-15-03
+ -19-03-2027-haufe-group-future-week-d-m-w-inklusiver-job
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-schulpraktikum-15-03
+ -19-03-2027-haufe-group-future-week-d-m-w-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8512c14b3e4bee68@jobzone.pages.dev
+DTSTAMP:20261219T192904Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Full Stack Entwickler:in (d/m/w) - Digital Banking - Inklusi
+ ver Job — Haufe Group
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-senior-full-stack-en
+ twickler-in-d-m-w-digital-banking-inklusiver-job
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-senior-full-stack-en
+ twickler-in-d-m-w-digital-banking-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-be2281e76cad7075@jobzone.pages.dev
+DTSTAMP:20261219T192045Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:IT Security Engineer/ IT-Sicherheitsadministrator (100 %) — Katho
+ lische Hochschule Freiburg gGmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-it-security-engineer
+ -it-sicherheitsadministrator-100
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-it-security-engineer
+ -it-sicherheitsadministrator-100
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-49e77e4e32cda9d7@jobzone.pages.dev
+DTSTAMP:20261219T190802Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projektkoordinator:in Inbetriebnahme im Großprojekt Karlsruhe-Base
+ l — Deutsche Bahn AG
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-projektkoordinator-i
+ n-inbetriebnahme-im-grossprojekt-karlsruhe-basel
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-projektkoordinator-i
+ n-inbetriebnahme-im-grossprojekt-karlsruhe-basel
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ebc25d4cf15dad9a@jobzone.pages.dev
+DTSTAMP:20261219T064511Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Techniker für Smartphone-\, Tablet- & Notebook-Reparaturen (m/w/d)
+  – Teilzeit — repairNstore
+DESCRIPTION:Negotiable · Part-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-techniker-fuer-smart
+ phone-tablet-notebook-reparaturen-m-w-d-teilzeit
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-techniker-fuer-smart
+ phone-tablet-notebook-reparaturen-m-w-d-teilzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a207b3963cea8b0b@jobzone.pages.dev
+DTSTAMP:20261219T050850Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Außendienstmitarbeiter im Handel / Gebietsverkaufsleiter - Sindelf
+ ingen / Freiburg (m/w/d) — yfood Labs GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-aussendienstmitarbei
+ ter-im-handel-gebietsverkaufsleiter-sindelfingen-freiburg-m-w-d
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-aussendienstmitarbei
+ ter-im-handel-gebietsverkaufsleiter-sindelfingen-freiburg-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5b8cb0f5ebd243ac@jobzone.pages.dev
+DTSTAMP:20261219T050240Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Servicetechniker:in / Systemelektroniker:in Funk- und Sicherheitste
+ chnik — MEDER CommTech GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-servicetechniker-in-
+ systemelektroniker-in-funk-und-sicherheitstechnik
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-servicetechniker-in-
+ systemelektroniker-in-funk-und-sicherheitstechnik
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3169e1f7d2c3be73@jobzone.pages.dev
+DTSTAMP:20261218T234238Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Physiotherapeut*in (m/w/d) - Rheinhausen mit Perspektive in Freibur
+ g — Körperwerk Südbaden GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-physiotherapeut-in-m
+ -w-d-rheinhausen-mit-perspektive-in-freiburg
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-physiotherapeut-in-m
+ -w-d-rheinhausen-mit-perspektive-in-freiburg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b79acf639b11b912@jobzone.pages.dev
+DTSTAMP:20261218T134246Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Support Specialist Buchhaltung (d/m/w) - Lexware Office - Inklusive
+ r Job — Haufe Group
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-support-specialist-b
+ uchhaltung-d-m-w-lexware-office-inklusiver-job
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-support-specialist-b
+ uchhaltung-d-m-w-lexware-office-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-02bbd636a83337c9@jobzone.pages.dev
+DTSTAMP:20261218T134226Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:x - Inklusiver Job — Haufe Group
+DESCRIPTION:Negotiable · Full-time · On-site · Freiburg im Breisgau. Ope
+ n: https://jobzone.pages.dev/job/freiburg-im-breisgau-x-inklusiver-job
+URL:https://jobzone.pages.dev/job/freiburg-im-breisgau-x-inklusiver-job
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Halberstadt</title>
+  <link>https://jobzone.pages.dev/city/halberstadt</link>
+  <description>Live job listings in Halberstadt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/halberstadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632 (Halberstadt)</title>
+      <link>https://jobzone.pages.dev/job/halberstadt-azubi-sport-und-fitnesskaufmann-frau-m-w-d-ist</link>
+      <guid isPermaLink="false">sc-cfd2a34b88a887cb</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Internship · On-site · Halberstadt — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257064</description>
+    </item>
+    <item>
+      <title>Kurstrainer (m/w/d) — 96033632 (Halberstadt)</title>
+      <link>https://jobzone.pages.dev/job/halberstadt-kurstrainer-m-w-d</link>
+      <guid isPermaLink="false">sc-16dc769c82393f02</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Halberstadt — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257356</description>
+    </item>
+    <item>
+      <title>Fitnesstrainer (m/w/d) — 96033632 (Halberstadt)</title>
+      <link>https://jobzone.pages.dev/job/halberstadt-fitnesstrainer-m-w-d</link>
+      <guid isPermaLink="false">sc-45a693bb4f6bd640</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Halberstadt — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257270</description>
+    </item>
+    <item>
+      <title>Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) — 96033632 (Halberstadt)</title>
+      <link>https://jobzone.pages.dev/job/halberstadt-duales-studium-fitnessoekonomie-fitnesswissenschaften-m-w-d</link>
+      <guid isPermaLink="false">sc-c384949af0c2f91f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Internship · On-site · Halberstadt — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257127</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Picassent jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d3d13fb3b5f89004@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reforma semi-Integral de vivienda en Picassent — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Picassent. Open: https://
+ jobzone.pages.dev/job/picassent-reforma-semi-integral-de-vivienda-en-picas
+ sent
+URL:https://jobzone.pages.dev/job/picassent-reforma-semi-integral-de-vivien
+ da-en-picassent
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fb5b8864073a1935@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Presupuesto para embrague\, diagnosis\, frenos de un bmw e46 ci 200
+ 4 — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Picassent. Open: https://
+ jobzone.pages.dev/job/picassent-presupuesto-para-embrague-diagnosis-frenos
+ -de-un-bmw-e46-ci-2004
+URL:https://jobzone.pages.dev/job/picassent-presupuesto-para-embrague-diagn
+ osis-frenos-de-un-bmw-e46-ci-2004
+END:VEVENT
+END:VCALENDAR

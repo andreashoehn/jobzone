@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kronach jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5a95ea11e7097468@jobzone.pages.dev
+DTSTAMP:20261219T192005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pädagogische Fachkraft // Quereinsteiger (m/w/d) für unsere Schul
+ kinderbetreuung — Caritasverband für den Landkreis Kronach e. V.
+DESCRIPTION:Negotiable · Full-time · On-site · Kronach. Open: https://jo
+ bzone.pages.dev/job/kronach-paedagogische-fachkraft-quereinsteiger-m-w-d-f
+ uer-unsere-schulkinderbetreuung
+URL:https://jobzone.pages.dev/job/kronach-paedagogische-fachkraft-quereinst
+ eiger-m-w-d-fuer-unsere-schulkinderbetreuung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a36d64a197197037@jobzone.pages.dev
+DTSTAMP:20261219T173203Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pädagogische Fachkraft // Quereinsteiger (m/w/d) für unsere Schul
+ kinderbetreuung — Caritasverband für den Landkreis Kronach e. V.
+DESCRIPTION:Negotiable · Full-time · On-site · Kronach. Open: https://jo
+ bzone.pages.dev/job/kronach-paedagogische-fachkraft-quereinsteiger-m-w-d-f
+ uer-unsere-schulkinderbetreuung-2
+URL:https://jobzone.pages.dev/job/kronach-paedagogische-fachkraft-quereinst
+ eiger-m-w-d-fuer-unsere-schulkinderbetreuung-2
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-83a847216f788733@jobzone.pages.dev
+DTSTAMP:20261218T134756Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Verkäufer Backwaren (m/w/d) — REWE Markt GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Kronach. Open: https://jo
+ bzone.pages.dev/job/kronach-verkaeufer-backwaren-m-w-d
+URL:https://jobzone.pages.dev/job/kronach-verkaeufer-backwaren-m-w-d
+END:VEVENT
+END:VCALENDAR

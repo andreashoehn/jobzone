@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Frankenthal (Pfalz) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e8d96e56fc5d92ee@jobzone.pages.dev
+DTSTAMP:20261218T193859Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sachbearbeiter/in Innendienst (m/w/d) Teilzeit (20-25 Stunden) — 
+ Von Guttenberg GmbH Frankenthal
+DESCRIPTION:Negotiable · Part-time · On-site · Frankenthal (Pfalz). Open
+ : https://jobzone.pages.dev/job/frankenthal-pfalz-sachbearbeiter-in-innend
+ ienst-m-w-d-teilzeit-20-25-stunden
+URL:https://jobzone.pages.dev/job/frankenthal-pfalz-sachbearbeiter-in-innen
+ dienst-m-w-d-teilzeit-20-25-stunden
+END:VEVENT
+END:VCALENDAR

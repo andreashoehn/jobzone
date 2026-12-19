@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Obertshausen</title>
+  <link>https://jobzone.pages.dev/city/obertshausen</link>
+  <description>Live job listings in Obertshausen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/obertshausen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Shopmitarbeiter in Teilzeit auf 20h Basis - gerne Quereinsteiger (m/w/d) — Tipico (Obertshausen)</title>
+      <link>https://jobzone.pages.dev/job/obertshausen-shopmitarbeiter-in-teilzeit-auf-20h-basis-gerne-quereinsteiger-m-w-d</link>
+      <guid isPermaLink="false">sc-f33218877bda6cbd</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Obertshausen — via jobs.de. Original: https://www.jobs.de/job/shopmitarbeiter-teilzeit-auf-20h-basis-gerne-quereinsteiger-mwd-2307752</description>
+    </item>
+    <item>
+      <title>Studentische Aushilfe im Retail Bereich - gerne Quereinsteiger (m/w/d) — Tipico (Obertshausen)</title>
+      <link>https://jobzone.pages.dev/job/obertshausen-studentische-aushilfe-im-retail-bereich-gerne-quereinsteiger-m-w-d</link>
+      <guid isPermaLink="false">sc-a9568c8674937e25</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Obertshausen — via jobs.de. Original: https://www.jobs.de/job/studentische-aushilfe-im-retail-bereich-gerne-quereinsteiger-mwd-2307748</description>
+    </item>
+</channel>
+</rss>

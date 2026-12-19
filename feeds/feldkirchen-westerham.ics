@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Feldkirchen-Westerham jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-fc8527862bf96025@jobzone.pages.dev
+DTSTAMP:20261219T110719Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Leitung Qualitätsmanagement (m/w/d) — Höhenrainer Delikatessen 
+ GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Feldkirchen-Westerham. Op
+ en: https://jobzone.pages.dev/job/feldkirchen-westerham-leitung-qualitaets
+ management-m-w-d
+URL:https://jobzone.pages.dev/job/feldkirchen-westerham-leitung-qualitaetsm
+ anagement-m-w-d
+END:VEVENT
+END:VCALENDAR

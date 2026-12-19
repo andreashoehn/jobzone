@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Cottbus jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3e38005aaa5cb9ff@jobzone.pages.dev
+DTSTAMP:20261219T111109Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter*in Finanzen\, Verwaltung und Vereinsmanagement (m/w/d) 
+ — Landesfachverband Medienbildung Brandenburg (lmb e.V.)
+DESCRIPTION:Negotiable · Full-time · On-site · Cottbus. Open: https://jo
+ bzone.pages.dev/job/cottbus-mitarbeiter-in-finanzen-verwaltung-und-vereins
+ management-m-w-d
+URL:https://jobzone.pages.dev/job/cottbus-mitarbeiter-in-finanzen-verwaltun
+ g-und-vereinsmanagement-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fa7431c360da1d65@jobzone.pages.dev
+DTSTAMP:20261219T110849Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Therapieexpert:in / Homecare Manager:in im Außendienst (m/w/d) —
+  Amacuro Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Cottbus. Open: https://jo
+ bzone.pages.dev/job/cottbus-therapieexpert-in-homecare-manager-in-im-ausse
+ ndienst-m-w-d
+URL:https://jobzone.pages.dev/job/cottbus-therapieexpert-in-homecare-manage
+ r-in-im-aussendienst-m-w-d
+END:VEVENT
+END:VCALENDAR

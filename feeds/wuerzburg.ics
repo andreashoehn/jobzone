@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Würzburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5fd1383d01abb246@jobzone.pages.dev
+DTSTAMP:20261219T191945Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verwaltungs- bzw. IT-prüfer/in (m/w/d) — Stadt Würzburg
+DESCRIPTION:Negotiable · Full-time · On-site · Würzburg. Open: https://
+ jobzone.pages.dev/job/wuerzburg-verwaltungs-bzw-it-pruefer-in-m-w-d
+URL:https://jobzone.pages.dev/job/wuerzburg-verwaltungs-bzw-it-pruefer-in-m
+ -w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4707fe5daf7b5a45@jobzone.pages.dev
+DTSTAMP:20261219T173409Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:SAP PM Prozess- und Produktmanager (m/w/d) — WVV - Würzburger Ve
+ rsorgungs- und Verkehrs-GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Würzburg. Open: https://
+ jobzone.pages.dev/job/wuerzburg-sap-pm-prozess-und-produktmanager-m-w-d
+URL:https://jobzone.pages.dev/job/wuerzburg-sap-pm-prozess-und-produktmanag
+ er-m-w-d
+END:VEVENT
+END:VCALENDAR

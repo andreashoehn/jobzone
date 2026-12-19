@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Jackson jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-711cc0d56cd24b1a@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Charge Nurse | $46.00-$51.00 | GDCP (Prison) | 32 hours a week | Da
+ y shift (83535) — Centurion Health
+DESCRIPTION:95680–106080 $/mo · Full-time · On-site · Jackson. Open: h
+ ttps://jobzone.pages.dev/job/jackson-charge-nurse-46-00-51-00-gdcp-prison-
+ 32-hours-a-week-day-shift-83535
+URL:https://jobzone.pages.dev/job/jackson-charge-nurse-46-00-51-00-gdcp-pri
+ son-32-hours-a-week-day-shift-83535
+END:VEVENT
+END:VCALENDAR

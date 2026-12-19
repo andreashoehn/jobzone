@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kassel</title>
+  <link>https://jobzone.pages.dev/city/kassel</link>
+  <description>Live job listings in Kassel. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kassel" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Standortleiter (m/w/d) — PANGEA GmbH (Kassel)</title>
+      <link>https://jobzone.pages.dev/job/kassel-standortleiter-m-w-d</link>
+      <guid isPermaLink="false">sc-3e2075e6386453ac</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kassel — via jobs.de. Original: https://www.jobs.de/job/standortleiter-mwd-2309081</description>
+    </item>
+    <item>
+      <title>Junior Intrapreneur / Business Developer (all genders) - 100% Home Office — fino digital GmbH (Kassel)</title>
+      <link>https://jobzone.pages.dev/job/kassel-junior-intrapreneur-business-developer-all-genders-100-home-office</link>
+      <guid isPermaLink="false">sc-428c34676fd33cea</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Kassel — via jobs.de. Original: https://www.jobs.de/job/junior-intrapreneur-business-developer-all-genders-100-home-office-2307766</description>
+    </item>
+    <item>
+      <title>Nachtportier / Night Audit (m/w/d) (Teilzeit, Aushilfe) — Hotel Gude GmbH &amp; Co. KG (Kassel)</title>
+      <link>https://jobzone.pages.dev/job/kassel-nachtportier-night-audit-m-w-d-teilzeit-aushilfe</link>
+      <guid isPermaLink="false">sc-ab73053085c72746</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Kassel — via jobs.de. Original: https://www.jobs.de/job/nachtportier-night-audit-mwd-teilzeit-aushilfe-2307762</description>
+    </item>
+    <item>
+      <title>Büromanagement &amp; Teamassistenz (all genders) - Hybrid — fino data services GmbH (Kassel)</title>
+      <link>https://jobzone.pages.dev/job/kassel-bueromanagement-teamassistenz-all-genders-hybrid</link>
+      <guid isPermaLink="false">sc-bced6d4707667df9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Kassel — via jobs.de. Original: https://www.jobs.de/job/bueromanagement-teamassistenz-all-genders-hybrid-2307737</description>
+    </item>
+    <item>
+      <title>Anlagenelektroniker (m/w/d) Wasserlöschanlagen,Essen,Magdeburg,Hanno... — Minimax GmbH (Kassel)</title>
+      <link>https://jobzone.pages.dev/job/kassel-anlagenelektroniker-m-w-d-wasserloeschanlagen-essen-magdeburg-hanno</link>
+      <guid isPermaLink="false">sc-6233ae58df649676</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kassel — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Anlagenelektroniker-D-Wasserloeschanlagen-1349306?cp=BA</description>
+    </item>
+</channel>
+</rss>

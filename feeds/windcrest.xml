@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Windcrest</title>
+  <link>https://jobzone.pages.dev/city/windcrest</link>
+  <description>Live job listings in Windcrest. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/windcrest" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Physical Therapy Assistant San Antonio TX — Continuum Rehab Group (Windcrest)</title>
+      <link>https://jobzone.pages.dev/job/windcrest-physical-therapy-assistant-san-antonio-tx</link>
+      <guid isPermaLink="false">sc-aa464001b0f6fd57</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>70720–81120 $/mo · Full-time · On-site · Windcrest — via Adzuna. Original: https://www.adzuna.com/details/6009619415?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

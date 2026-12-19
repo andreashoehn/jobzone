@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gelsenkirchen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a678a4446ba4e98d@jobzone.pages.dev
+DTSTAMP:20261219T141814Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Supply Chain Manager (m/w/d) — Culami GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Gelsenkirchen. Open: http
+ s://jobzone.pages.dev/job/gelsenkirchen-supply-chain-manager-m-w-d
+URL:https://jobzone.pages.dev/job/gelsenkirchen-supply-chain-manager-m-w-d
+END:VEVENT
+END:VCALENDAR

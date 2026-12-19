@@ -1,0 +1,503 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — München jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e6738dc85fd8e983@jobzone.pages.dev
+DTSTAMP:20261219T192825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kundenberater Inbound Automotive (w/m/d) - Inklusiver Job — Redio
+ n Germany Services GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-kundenberater-inbound-automotive-w-m-d-inklu
+ siver-job
+URL:https://jobzone.pages.dev/job/muenchen-kundenberater-inbound-automotive
+ -w-m-d-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7436270baa158b9f@jobzone.pages.dev
+DTSTAMP:20261219T192815Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Team Lead Debitorenbuchhaltung (m/w/d) - Inklusiver Job — Redion 
+ Germany Services GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-team-lead-debitorenbuchhaltung-m-w-d-inklusi
+ ver-job
+URL:https://jobzone.pages.dev/job/muenchen-team-lead-debitorenbuchhaltung-m
+ -w-d-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-861a0a2fcfd44fba@jobzone.pages.dev
+DTSTAMP:20261219T142214Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezialisierung-di
+ gital-business-b-a
+URL:https://jobzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-985924fe57094f17@jobzone.pages.dev
+DTSTAMP:20261219T141854Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Nachhaltigkeitsmana
+ gement (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezialisierung-na
+ chhaltigkeitsmanagement-b-a
+URL:https://jobzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-nachhaltigkeitsmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-36d4533967a2fc5e@jobzone.pages.dev
+DTSTAMP:20261219T141734Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lead Developer Fullstack (m/w/d) — ABALON Group
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-lead-developer-fullstack-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-lead-developer-fullstack-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-784af732b5cd7cff@jobzone.pages.dev
+DTSTAMP:20261219T141724Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Technical Support Engineer / Technical Account Manager – Customer
+  Success (m/w/d) — ABALON Group
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-technical-support-engineer-technical-account
+ -manager-customer-success-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-technical-support-engineer-techn
+ ical-account-manager-customer-success-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5e0b0844a8acc854@jobzone.pages.dev
+DTSTAMP:20261219T141714Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Softwareentwickler Angular Web-GUI (m/w/d) — ABALON Group
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-senior-softwareentwickler-angular-web-gui-m-
+ w-d
+URL:https://jobzone.pages.dev/job/muenchen-senior-softwareentwickler-angula
+ r-web-gui-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1141703ee52690b4@jobzone.pages.dev
+DTSTAMP:20261219T141704Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:IT Systems Engineer (m/w/d) — ABALON Group
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-it-systems-engineer-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-it-systems-engineer-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-bbcf4d5aa16a8b61@jobzone.pages.dev
+DTSTAMP:20261219T141644Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Head of Creator Management (m/w/d) — hubside - Die Recruitingwerk
+ statt
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-head-of-creator-management-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-head-of-creator-management-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fd7603a9fb5a3ee8@jobzone.pages.dev
+DTSTAMP:20261219T141614Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:DevOps Engineer (m/w/d) — Alphapet Ventures GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · München. Open: https://jo
+ bzone.pages.dev/job/muenchen-devops-engineer-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-devops-engineer-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f77d772d9c1647cf@jobzone.pages.dev
+DTSTAMP:20261219T111609Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Finanzbuchhalter (m/w/d) — MY Humancapital GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-finanzbuchhalter-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-finanzbuchhalter-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-444aeefa78e669a0@jobzone.pages.dev
+DTSTAMP:20261219T111219Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Founding Business Development Representative — nexwise GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-founding-business-development-representative
+URL:https://jobzone.pages.dev/job/muenchen-founding-business-development-re
+ presentative
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-943d6ad53ec6aa99@jobzone.pages.dev
+DTSTAMP:20261219T111119Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrer / Chauffeur (m/w/d) – Personenbeförderung — AK Limousin
+ e Service & Consulting
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-fahrer-chauffeur-m-w-d-personenbefoerderung
+URL:https://jobzone.pages.dev/job/muenchen-fahrer-chauffeur-m-w-d-personenb
+ efoerderung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-bf5e326785d2f049@jobzone.pages.dev
+DTSTAMP:20261219T105713Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Immobilienverwalter (m/w/d) — OPUS ONE Recruitment GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-immobilienverwalter-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-immobilienverwalter-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-71f0d093e2b11d72@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent Einkauf (m/w/d) — Obermeyer GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-werkstudent-einkauf-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-werkstudent-einkauf-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d081d44ed1bf0885@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Business & Medical Operations Coordinator (m/w/d) — Academic Work
+  Germany GmbH München
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-business-medical-operations-coordinator-m-w-
+ d
+URL:https://jobzone.pages.dev/job/muenchen-business-medical-operations-coor
+ dinator-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ce7293f0c18dbd60@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft Primary Nurse (m/w/d) in Führungsfunktion — MÜN
+ CHENSTIFT GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-pflegefachkraft-primary-nurse-m-w-d-in-fuehr
+ ungsfunktion
+URL:https://jobzone.pages.dev/job/muenchen-pflegefachkraft-primary-nurse-m-
+ w-d-in-fuehrungsfunktion
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8d3be38c18ddc40e@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegehelfer/in (m/w/d) — Patrick Troidl Ambulante Pflege Herzbla
+ tt
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-pflegehelfer-in-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-pflegehelfer-in-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b00aa2b1512b2133@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft (m/w/d) als Assistenz der Heimleitung — Tertianum
+  Premium Residences
+DESCRIPTION:41600–45760 €/mo · Full-time · On-site · München. Open:
+  https://jobzone.pages.dev/job/muenchen-pflegefachkraft-m-w-d-als-assisten
+ z-der-heimleitung
+URL:https://jobzone.pages.dev/job/muenchen-pflegefachkraft-m-w-d-als-assist
+ enz-der-heimleitung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cd7f400c2d4850a9@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vertriebsinnendienstmitarbeiter Entsorgungswirtschaft (m/w/d) — B
+ LUES Bay. Logistik Umwelt und Entsorgungs Systeme GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-vertriebsinnendienstmitarbeiter-entsorgungsw
+ irtschaft-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-vertriebsinnendienstmitarbeiter-
+ entsorgungswirtschaft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-59ea8e719d0e9a49@jobzone.pages.dev
+DTSTAMP:20261219T064531Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sales Manager (m/w/d) - Technischer Vertrieb — MY Humancapital Gm
+ bH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-sales-manager-m-w-d-technischer-vertrieb
+URL:https://jobzone.pages.dev/job/muenchen-sales-manager-m-w-d-technischer-
+ vertrieb
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2b4f143f74773ecd@jobzone.pages.dev
+DTSTAMP:20261219T064401Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Praktikant (m/w/d) Multi-Agent Orchestration & AI Engineering — C
+ oncept Reply GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · München. Open: https://jo
+ bzone.pages.dev/job/muenchen-praktikant-m-w-d-multi-agent-orchestration-ai
+ -engineering
+URL:https://jobzone.pages.dev/job/muenchen-praktikant-m-w-d-multi-agent-orc
+ hestration-ai-engineering
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-72096657ecb7cd0c@jobzone.pages.dev
+DTSTAMP:20261219T064031Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Group Accountant (m/w/d) — MY Humancapital GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-group-accountant-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-group-accountant-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-0a0ba3c71850d945@jobzone.pages.dev
+DTSTAMP:20261219T063611Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Technische*r Einkäufer*in — greentech corporate solutions GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-technische-r-einkaeufer-in
+URL:https://jobzone.pages.dev/job/muenchen-technische-r-einkaeufer-in
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-04f27788bb87d1ca@jobzone.pages.dev
+DTSTAMP:20261219T051000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Head of Tech & Operations (m/w/d) — LOTARO
+DESCRIPTION:Negotiable · Full-time · Remote · München. Open: https://jo
+ bzone.pages.dev/job/muenchen-head-of-tech-operations-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-head-of-tech-operations-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-183607b7548571fb@jobzone.pages.dev
+DTSTAMP:20261219T050500Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Koch (m/w/d) – Vollzeit | – brutto | Geregelte Arbeitszeiten 
+ — Grace Catering Service
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-koch-m-w-d-vollzeit-brutto-geregelte-arbeits
+ zeiten
+URL:https://jobzone.pages.dev/job/muenchen-koch-m-w-d-vollzeit-brutto-gereg
+ elte-arbeitszeiten
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-acf2d40566c9f489@jobzone.pages.dev
+DTSTAMP:20261219T050200Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Steuerberater*in / Tax Advisor — ADVICON AG
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-steuerberater-in-tax-advisor
+URL:https://jobzone.pages.dev/job/muenchen-steuerberater-in-tax-advisor
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-498dbd6f837d8814@jobzone.pages.dev
+DTSTAMP:20261219T050150Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Staff Robot Control Software Engineer (f/m/d) — Magazino GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · München. Open: https://jo
+ bzone.pages.dev/job/muenchen-staff-robot-control-software-engineer-f-m-d
+URL:https://jobzone.pages.dev/job/muenchen-staff-robot-control-software-eng
+ ineer-f-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-46a277d8076ee1d7@jobzone.pages.dev
+DTSTAMP:20261219T050141Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Robot Control Software Engineer (w/m/d) — Magazino GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · München. Open: https://jo
+ bzone.pages.dev/job/muenchen-senior-robot-control-software-engineer-w-m-d
+URL:https://jobzone.pages.dev/job/muenchen-senior-robot-control-software-en
+ gineer-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7c640e1d76d8d186@jobzone.pages.dev
+DTSTAMP:20261219T050130Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Staff Robotics Software Engineer (w/m/d) — Magazino GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · München. Open: https://jo
+ bzone.pages.dev/job/muenchen-staff-robotics-software-engineer-w-m-d
+URL:https://jobzone.pages.dev/job/muenchen-staff-robotics-software-engineer
+ -w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-58fa4eda237f0a20@jobzone.pages.dev
+DTSTAMP:20261218T234928Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:ErzieherIn/ päd. Fachkraft — Bambini Family Kitas GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-erzieherin-paed-fachkraft
+URL:https://jobzone.pages.dev/job/muenchen-erzieherin-paed-fachkraft
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a08c51ddf58ca8fa@jobzone.pages.dev
+DTSTAMP:20261218T234158Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Legal Engineer (Jurist:in) – Legal AI Scaleup — Silvernova GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-legal-engineer-jurist-in-legal-ai-scaleup
+URL:https://jobzone.pages.dev/job/muenchen-legal-engineer-jurist-in-legal-a
+ i-scaleup
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6c23bf95a32fcb18@jobzone.pages.dev
+DTSTAMP:20261218T234148Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Forward Deployed Robotics Engineer – Hardware\, Software & Custom
+ er Installations (m/f/d) — Batch Robotics GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-forward-deployed-robotics-engineer-hardware-
+ software-customer-installations-m-f-d
+URL:https://jobzone.pages.dev/job/muenchen-forward-deployed-robotics-engine
+ er-hardware-software-customer-installations-m-f-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d68ceeac950a5fbf@jobzone.pages.dev
+DTSTAMP:20261218T193929Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Beamten/Beamtin (m/w/d) der 3. Qualifikationsebene — Bayerisches 
+ Staatsministerium für Wirtschaft\, Landesentwicklung und Energie
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-beamten-beamtin-m-w-d-der-3-qualifikationseb
+ ene
+URL:https://jobzone.pages.dev/job/muenchen-beamten-beamtin-m-w-d-der-3-qual
+ ifikationsebene
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f4b596f3b2695eec@jobzone.pages.dev
+DTSTAMP:20261218T193919Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sachbearbeiter/Sachbearbeiterin (m/w/d) — Bayerisches Staatsminis
+ terium für Wirtschaft\, Landesentwicklung und Energie
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-sachbearbeiter-sachbearbeiterin-m-w-d
+URL:https://jobzone.pages.dev/job/muenchen-sachbearbeiter-sachbearbeiterin-
+ m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-20d4fde8640f48d0@jobzone.pages.dev
+DTSTAMP:20261218T193629Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Senior Social Media Manager (m/w/d) Automotive - Inklusiver Job —
+  Bertelsmann Marketing Services
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-senior-social-media-manager-m-w-d-automotive
+ -inklusiver-job
+URL:https://jobzone.pages.dev/job/muenchen-senior-social-media-manager-m-w-
+ d-automotive-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-05a9a267731e399b@jobzone.pages.dev
+DTSTAMP:20261218T193549Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Praktikum (m/w/d) im Lektorat Penguin Belletristik - Inklusiver Job
+  — Penguin Random House Verlage
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-praktikum-m-w-d-im-lektorat-penguin-belletri
+ stik-inklusiver-job
+URL:https://jobzone.pages.dev/job/muenchen-praktikum-m-w-d-im-lektorat-peng
+ uin-belletristik-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-887f9d9565ceeac2@jobzone.pages.dev
+DTSTAMP:20261218T193539Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Social Advertising Manager (m/w/d) - Inklusiver Job — Bertelsmann
+  Marketing Services
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-social-advertising-manager-m-w-d-inklusiver-
+ job
+URL:https://jobzone.pages.dev/job/muenchen-social-advertising-manager-m-w-d
+ -inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cb776391b0add619@jobzone.pages.dev
+DTSTAMP:20261218T190557Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezialisierung-un
+ ternehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fcf9bbec6679b7f7@jobzone.pages.dev
+DTSTAMP:20261218T190157Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezialisierung-pr
+ ojektmanagement-b-a
+URL:https://jobzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c129b3d2da8cf201@jobzone.pages.dev
+DTSTAMP:20261218T185757Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Pflegemanagement (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezialisierung-pf
+ legemanagement-b-a
+URL:https://jobzone.pages.dev/job/muenchen-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-pflegemanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-776281a27901cde4@jobzone.pages.dev
+DTSTAMP:20261218T135656Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Project Manager (w/m/d) Pension Accounting & Controlling - Inklusiv
+ er Job — Omterra
+DESCRIPTION:Negotiable · Part-time · On-site · München. Open: https://j
+ obzone.pages.dev/job/muenchen-project-manager-w-m-d-pension-accounting-con
+ trolling-inklusiver-job
+URL:https://jobzone.pages.dev/job/muenchen-project-manager-w-m-d-pension-ac
+ counting-controlling-inklusiver-job
+END:VEVENT
+END:VCALENDAR

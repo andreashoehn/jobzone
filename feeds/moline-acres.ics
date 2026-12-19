@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Moline Acres jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-26568688b7db2393@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CNA Certified Nursing Assistant — The Estates of Spanish Lake
+DESCRIPTION:34320–41600 $/mo · Part-time · On-site · Moline Acres. Ope
+ n: https://jobzone.pages.dev/job/moline-acres-cna-certified-nursing-assist
+ ant
+URL:https://jobzone.pages.dev/job/moline-acres-cna-certified-nursing-assist
+ ant
+END:VEVENT
+END:VCALENDAR

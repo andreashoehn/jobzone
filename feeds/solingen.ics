@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Solingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0cbdc3e30f5cc0c1@jobzone.pages.dev
+DTSTAMP:20261219T110606Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Juniorverkäufer BMW (m/w/d) in Solingen\, Procar Automobile Wupper
+ tal GmbH & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Solingen. Open: https://j
+ obzone.pages.dev/job/solingen-juniorverkaeufer-bmw-m-w-d-in-solingen-proca
+ r-automobile-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/solingen-juniorverkaeufer-bmw-m-w-d-in-so
+ lingen-procar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wien 12. Bezirk (Meidling)</title>
+  <link>https://jobzone.pages.dev/city/wien-12-bezirk-meidling</link>
+  <description>Live job listings in Wien 12. Bezirk (Meidling). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wien-12-bezirk-meidling" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mitarbeiter*in Netzwerkmanagement, Events und Kommunikation — Austria Wirtschaftsservice Gesellschaft mbH (Wien 12. Bezirk (Meidling))</title>
+      <link>https://jobzone.pages.dev/job/wien-12-bezirk-meidling-mitarbeiter-in-netzwerkmanagement-events-und-kommunikation</link>
+      <guid isPermaLink="false">sc-c5bcd95c9f695dbd</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>44500 €/y · Part-time · On-site · Wien 12. Bezirk (Meidling) — via karriere.at. Original: https://www.karriere.at/jobs/10042460</description>
+    </item>
+</channel>
+</rss>

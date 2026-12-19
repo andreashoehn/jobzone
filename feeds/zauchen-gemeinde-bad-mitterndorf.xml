@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Zauchen (Gemeinde Bad Mitterndorf)</title>
+  <link>https://jobzone.pages.dev/city/zauchen-gemeinde-bad-mitterndorf</link>
+  <description>Live job listings in Zauchen (Gemeinde Bad Mitterndorf). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/zauchen-gemeinde-bad-mitterndorf" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sozialpädagogische Fachkraft für die Wohngemeinschaft (m./w./d.) — Pro Juventute (Zauchen (Gemeinde Bad Mitterndorf))</title>
+      <link>https://jobzone.pages.dev/job/zauchen-gemeinde-bad-mitterndorf-sozialpaedagogische-fachkraft-fuer-die-wohngemeinschaft-m-w-d</link>
+      <guid isPermaLink="false">sc-07a971cfeb7e5c77</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3350 €/mo · Full-time · On-site · Zauchen (Gemeinde Bad Mitterndorf) — via karriere.at. Original: https://www.karriere.at/jobs/10042447</description>
+    </item>
+</channel>
+</rss>

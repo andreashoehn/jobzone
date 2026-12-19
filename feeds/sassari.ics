@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Sassari jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1333da1fd4cfb091@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/A — Gi Group
+DESCRIPTION:Negotiable · Full-time · On-site · Sassari. Open: https://jo
+ bzone.pages.dev/job/sassari-infermiere-a
+URL:https://jobzone.pages.dev/job/sassari-infermiere-a
+END:VEVENT
+END:VCALENDAR

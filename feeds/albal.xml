@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Albal</title>
+  <link>https://jobzone.pages.dev/city/albal</link>
+  <description>Live job listings in Albal. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/albal" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI-First Front-End Engineer — Hybrid — arsys EN (Albal)</title>
+      <link>https://jobzone.pages.dev/job/albal-ai-first-front-end-engineer-hybrid</link>
+      <guid isPermaLink="false">sc-7728cdd2c682b18f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Albal — via jooble. Original: https://es.jooble.org/away/-2726495476178472855?p=1&amp;pos=61&amp;rgn=7216&amp;cid=1013&amp;ckey=NONE&amp;jobAge=20&amp;brelb=10&amp;scr=5.525913&amp;bscr=5.525913&amp;aq=6280805590382502894&amp;elckey=6529354598288952253</description>
+    </item>
+    <item>
+      <title>AI-Integrated Front-End Developer — arsys EN (Albal)</title>
+      <link>https://jobzone.pages.dev/job/albal-ai-integrated-front-end-developer</link>
+      <guid isPermaLink="false">sc-3ed705fcaad3b417</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Albal — via jooble. Original: https://es.jooble.org/away/5044474607330793732?p=1&amp;pos=77&amp;rgn=7216&amp;cid=1013&amp;ckey=NONE&amp;jobAge=44&amp;brelb=10&amp;scr=5.525913&amp;bscr=5.525913&amp;aq=6280805590382502894&amp;elckey=6529354598288952253</description>
+    </item>
+</channel>
+</rss>

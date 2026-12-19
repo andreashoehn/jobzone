@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Annone Veneto jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c74382dbba1e4f48@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/A CSA MEOLO — Gruppo Coopselios
+DESCRIPTION:Negotiable · Full-time · On-site · Annone Veneto. Open: http
+ s://jobzone.pages.dev/job/annone-veneto-infermiere-a-csa-meolo
+URL:https://jobzone.pages.dev/job/annone-veneto-infermiere-a-csa-meolo
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hamar jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-64a1075ff4b353a6@jobzone.pages.dev
+DTSTAMP:20261219T142759Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Salgskonsulent for næringsmiddelindustrien — SGS NORWAY AS
+DESCRIPTION:Negotiable · Full-time · On-site · Hamar. Open: https://jobz
+ one.pages.dev/job/hamar-salgskonsulent-for-n-ringsmiddelindustrien
+URL:https://jobzone.pages.dev/job/hamar-salgskonsulent-for-n-ringsmiddelind
+ ustrien
+END:VEVENT
+END:VCALENDAR

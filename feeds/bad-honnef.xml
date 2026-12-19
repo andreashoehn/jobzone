@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bad Honnef</title>
+  <link>https://jobzone.pages.dev/city/bad-honnef</link>
+  <description>Live job listings in Bad Honnef. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bad-honnef" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Leitender Tierarzt/Nachfolge (m/w/d) für Kleintiere - Bad Honnef bei Bonn (NRW) — Tierarzt Plus Bonn GmbH (Bad Honnef)</title>
+      <link>https://jobzone.pages.dev/job/bad-honnef-leitender-tierarzt-nachfolge-m-w-d-fuer-kleintiere-bad-honnef-bei-bonn-nrw</link>
+      <guid isPermaLink="false">sc-2fe7dedd197f332e</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bad Honnef — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207045606-S</description>
+    </item>
+</channel>
+</rss>

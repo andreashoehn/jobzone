@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kiel jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a8a3774dca13f902@jobzone.pages.dev
+DTSTAMP:20261219T063532Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachbearbeitung Kreditorenbuchhaltung (m/w/d) in Bremen oder Kiel 
+ — TKMS GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Kiel. Open: https://jobzo
+ ne.pages.dev/job/kiel-sachbearbeitung-kreditorenbuchhaltung-m-w-d-in-breme
+ n-oder-kiel
+URL:https://jobzone.pages.dev/job/kiel-sachbearbeitung-kreditorenbuchhaltun
+ g-m-w-d-in-bremen-oder-kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f11674d87198c85c@jobzone.pages.dev
+DTSTAMP:20261218T234527Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter Elektrotechnik (w/m/d) — PAUL Tech AG
+DESCRIPTION:Negotiable · Full-time · On-site · Kiel. Open: https://jobzo
+ ne.pages.dev/job/kiel-bauleiter-elektrotechnik-w-m-d
+URL:https://jobzone.pages.dev/job/kiel-bauleiter-elektrotechnik-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-11b53fb90b835293@jobzone.pages.dev
+DTSTAMP:20261218T194109Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mitarbeiter/in (m/w/d) Cafeteria - Kasse\, Ausgabe\, Produktion & S
+ pülküche — Studentenwerk Schleswig-Holstein
+DESCRIPTION:Negotiable · Part-time · On-site · Kiel. Open: https://jobzo
+ ne.pages.dev/job/kiel-mitarbeiter-in-m-w-d-cafeteria-kasse-ausgabe-produkt
+ ion-spuelkueche
+URL:https://jobzone.pages.dev/job/kiel-mitarbeiter-in-m-w-d-cafeteria-kasse
+ -ausgabe-produktion-spuelkueche
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Silla jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-51351c0839555786@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Empresas de catering para boda — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Silla. Open: https://jobz
+ one.pages.dev/job/silla-empresas-de-catering-para-boda
+URL:https://jobzone.pages.dev/job/silla-empresas-de-catering-para-boda
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-eb2822ee00e8898d@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reforma de cocina en Silla — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Silla. Open: https://jobz
+ one.pages.dev/job/silla-reforma-de-cocina-en-silla
+URL:https://jobzone.pages.dev/job/silla-reforma-de-cocina-en-silla
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-169c6000fa66664f@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lidera un Hospital Veterinario de Alta Especialización — AniCura
+  Iberia
+DESCRIPTION:Negotiable · Full-time · On-site · Silla. Open: https://jobz
+ one.pages.dev/job/silla-lidera-un-hospital-veterinario-de-alta-especializa
+ cion
+URL:https://jobzone.pages.dev/job/silla-lidera-un-hospital-veterinario-de-a
+ lta-especializacion
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Trondheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-166d09630fbf6d7f@jobzone.pages.dev
+DTSTAMP:20261219T193130Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fysioterapeut/ Manuell terapeut/ Kiropraktor/ Personlig trener — 
+ Helseklinikken AS
+DESCRIPTION:Negotiable · Full-time · On-site · Trondheim. Open: https://
+ jobzone.pages.dev/job/trondheim-fysioterapeut-manuell-terapeut-kiropraktor
+ -personlig-trener
+URL:https://jobzone.pages.dev/job/trondheim-fysioterapeut-manuell-terapeut-
+ kiropraktor-personlig-trener
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5e8919448b376da8@jobzone.pages.dev
+DTSTAMP:20261219T111921Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teknisk supportspesialist — F24 Norge AS
+DESCRIPTION:Negotiable · Full-time · On-site · Trondheim. Open: https://
+ jobzone.pages.dev/job/trondheim-teknisk-supportspesialist
+URL:https://jobzone.pages.dev/job/trondheim-teknisk-supportspesialist
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9b590a53dc37d2cf@jobzone.pages.dev
+DTSTAMP:20261219T111827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Miljøterapeut – ekstravakter i barnevernet — UWORK AS
+DESCRIPTION:Negotiable · Part-time · On-site · Trondheim. Open: https://
+ jobzone.pages.dev/job/trondheim-milj-terapeut-ekstravakter-i-barnevernet
+URL:https://jobzone.pages.dev/job/trondheim-milj-terapeut-ekstravakter-i-ba
+ rnevernet
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-79507f7d9a0013cf@jobzone.pages.dev
+DTSTAMP:20261219T111800Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Rådgiver — Trondheim kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Trondheim. Open: https://
+ jobzone.pages.dev/job/trondheim-radgiver
+URL:https://jobzone.pages.dev/job/trondheim-radgiver
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-03a993847d5e4170@jobzone.pages.dev
+DTSTAMP:20261219T111736Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Butikkmedarbeider — Coop Prix Kvål avd. 43
+DESCRIPTION:Negotiable · Part-time · On-site · Trondheim. Open: https://
+ jobzone.pages.dev/job/trondheim-butikkmedarbeider
+URL:https://jobzone.pages.dev/job/trondheim-butikkmedarbeider
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9ef9aebebc9b88ab@jobzone.pages.dev
+DTSTAMP:20261219T111713Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Security & Compliance Manager — F24 Nordics As
+DESCRIPTION:Negotiable · Full-time · On-site · Trondheim. Open: https://
+ jobzone.pages.dev/job/trondheim-security-compliance-manager
+URL:https://jobzone.pages.dev/job/trondheim-security-compliance-manager
+END:VEVENT
+END:VCALENDAR

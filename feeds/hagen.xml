@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Hagen</title>
+  <link>https://jobzone.pages.dev/city/hagen</link>
+  <description>Live job listings in Hagen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/hagen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fitnesstrainer (m/w/d) — 96033632 (Hagen)</title>
+      <link>https://jobzone.pages.dev/job/hagen-fitnesstrainer-m-w-d</link>
+      <guid isPermaLink="false">sc-49553e6160a0061e</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Hagen — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257273</description>
+    </item>
+    <item>
+      <title>Kfz-Mechatroniker (m/w/d) in Hagen, Procar Automobile Wuppertal GmbH &amp; Co. KG — Procar Automobile Wuppertal GmbH &amp; Co. KG (Hagen)</title>
+      <link>https://jobzone.pages.dev/job/hagen-kfz-mechatroniker-m-w-d-in-hagen-procar-automobile-wuppertal-gmbh-co-kg</link>
+      <guid isPermaLink="false">sc-43ecc9e397c423f8</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Hagen — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Kfz-Mechatroniker-D-In-Hagen-1306349?cp=BA</description>
+    </item>
+    <item>
+      <title>Autohäuser in Dortmund und Hagen suchen Fachkräfte — Empirie Personal GmbH (Hagen)</title>
+      <link>https://jobzone.pages.dev/job/hagen-autohaeuser-in-dortmund-und-hagen-suchen-fachkraefte</link>
+      <guid isPermaLink="false">sc-c6a5ddb1b42aa0b3</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Hagen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003996090-S</description>
+    </item>
+</channel>
+</rss>

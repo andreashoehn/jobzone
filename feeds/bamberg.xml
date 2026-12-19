@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bamberg</title>
+  <link>https://jobzone.pages.dev/city/bamberg</link>
+  <description>Live job listings in Bamberg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bamberg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Finanzbuchhalter (m/w/d) gesucht — Becker, Zeiler &amp; Partner Steuerberatungsgesellschaft mbB (Bamberg)</title>
+      <link>https://jobzone.pages.dev/job/bamberg-finanzbuchhalter-m-w-d-gesucht</link>
+      <guid isPermaLink="false">sc-d7759eed77d5c871</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bamberg — via jobs.de. Original: https://www.jobs.de/job/finanzbuchhalter-mwd-gesucht-2308801</description>
+    </item>
+    <item>
+      <title>Zentrale Praxisanleitung (m/w/d) für die Neurochirurgie 10 EH — Sozialstiftung Bamberg (Bamberg)</title>
+      <link>https://jobzone.pages.dev/job/bamberg-zentrale-praxisanleitung-m-w-d-fuer-die-neurochirurgie-10-eh</link>
+      <guid isPermaLink="false">sc-d890c79cdcf6b7fa</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bamberg — via jobs.de. Original: https://www.jobs.de/job/zentrale-praxisanleitung-mwd-fuer-die-neurochirurgie-10-eh-2309912</description>
+    </item>
+    <item>
+      <title>Elektromonteur (m,w,d) in Vollzeit gesucht! — Dotterweich GmbH (Bamberg)</title>
+      <link>https://jobzone.pages.dev/job/bamberg-elektromonteur-m-w-d-in-vollzeit-gesucht</link>
+      <guid isPermaLink="false">sc-f55f74d8163c761f</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bamberg — via jobs.de. Original: https://www.jobs.de/job/elektromonteur-mwd-vollzeit-gesucht-2309904</description>
+    </item>
+</channel>
+</rss>

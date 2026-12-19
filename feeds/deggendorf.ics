@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Deggendorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a0aba03c12fe8eb3@jobzone.pages.dev
+DTSTAMP:20261219T063641Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Außendienstmitarbeiter (m/w/d) Haustechnik/SHK — Nerlich & Lesse
+ r KG
+DESCRIPTION:Negotiable · Full-time · On-site · Deggendorf. Open: https:/
+ /jobzone.pages.dev/job/deggendorf-aussendienstmitarbeiter-m-w-d-haustechni
+ k-shk
+URL:https://jobzone.pages.dev/job/deggendorf-aussendienstmitarbeiter-m-w-d-
+ haustechnik-shk
+END:VEVENT
+END:VCALENDAR

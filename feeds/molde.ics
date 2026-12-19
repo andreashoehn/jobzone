@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Molde jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cbd13cb6ec440535@jobzone.pages.dev
+DTSTAMP:20261219T142658Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Christie Nordang søker prosjektledere\, anleggsledere og prosjekte
+ ringsledere — Christie Nordang
+DESCRIPTION:Negotiable · Full-time · On-site · Molde. Open: https://jobz
+ one.pages.dev/job/molde-christie-nordang-s-ker-prosjektledere-anleggsleder
+ e-og-prosjekteringsledere
+URL:https://jobzone.pages.dev/job/molde-christie-nordang-s-ker-prosjektlede
+ re-anleggsledere-og-prosjekteringsledere
+END:VEVENT
+END:VCALENDAR

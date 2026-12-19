@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Schüttorf</title>
+  <link>https://jobzone.pages.dev/city/schuettorf</link>
+  <description>Live job listings in Schüttorf. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/schuettorf" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Servicetechniker Außendienst (m/w/d) - Raum Münster/Borken — LIEBHERR-Baumaschinen Vertrieb s- und Service GmbH (Schüttorf)</title>
+      <link>https://jobzone.pages.dev/job/schuettorf-servicetechniker-aussendienst-m-w-d-raum-muenster-borken</link>
+      <guid isPermaLink="false">sc-3ba0d5412c90f2af</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schüttorf — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/14005-44613088-124-S</description>
+    </item>
+    <item>
+      <title>Servicetechniker Außendienst (m/w/d) - Raum Münster/Borken — Liebherr-Baumaschinen Vertriebs- und Service GmbH (Schüttorf)</title>
+      <link>https://jobzone.pages.dev/job/schuettorf-servicetechniker-aussendienst-m-w-d-raum-muenster-borken-2</link>
+      <guid isPermaLink="false">sc-3a30f3fa95bfb6c8</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schüttorf — via Arbeitsagentur. Original: https://www.persy.jobs/persy/l/job-jzg5z-b</description>
+    </item>
+</channel>
+</rss>

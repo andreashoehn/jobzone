@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Lochen am See</title>
+  <link>https://jobzone.pages.dev/city/lochen-am-see</link>
+  <description>Live job listings in Lochen am See. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/lochen-am-see" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SALES Manager/in Aussendienst — GISCON GmbH (Lochen am See)</title>
+      <link>https://jobzone.pages.dev/job/lochen-am-see-sales-manager-in-aussendienst</link>
+      <guid isPermaLink="false">sc-77fd99d439483813</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>4500 €/mo · Full-time · On-site · Lochen am See — via karriere.at. Original: https://www.karriere.at/jobs/10042514</description>
+    </item>
+</channel>
+</rss>

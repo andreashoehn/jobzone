@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Chemnitz</title>
+  <link>https://jobzone.pages.dev/city/chemnitz</link>
+  <description>Live job listings in Chemnitz. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/chemnitz" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mitarbeiter Kundenbetreuung (m/w/d) — SASKIA Informations-Systeme GmbH (Chemnitz)</title>
+      <link>https://jobzone.pages.dev/job/chemnitz-mitarbeiter-kundenbetreuung-m-w-d</link>
+      <guid isPermaLink="false">sc-b32e163375d40a3b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Chemnitz — via jobs.de. Original: https://www.jobs.de/job/mitarbeiter-kundenbetreuung-mwd-2309568</description>
+    </item>
+    <item>
+      <title>Therapieexpert:in / Homecare Manager:in im Außendienst (m/w/d) — Amacuro Service GmbH (Chemnitz)</title>
+      <link>https://jobzone.pages.dev/job/chemnitz-therapieexpert-in-homecare-manager-in-im-aussendienst-m-w-d</link>
+      <guid isPermaLink="false">sc-e1b7023ac1f51fe8</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Chemnitz — via jobs.de. Original: https://www.jobs.de/job/therapieexpertin-homecare-managerin-im-aussendienst-mwd-2308780</description>
+    </item>
+    <item>
+      <title>Reinigungskraft (w/m/d) I Leipzig I JLDZAT — Peter Schneider Gebäudedienstleistungen GmbH &amp; Co. KG (Chemnitz)</title>
+      <link>https://jobzone.pages.dev/job/chemnitz-reinigungskraft-w-m-d-i-leipzig-i-jldzat</link>
+      <guid isPermaLink="false">sc-1a2b612cc7afabd6</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Chemnitz — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004172000-S</description>
+    </item>
+</channel>
+</rss>

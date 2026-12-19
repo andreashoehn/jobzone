@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Traunstein jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a834c31e93a1e237@jobzone.pages.dev
+DTSTAMP:20261219T111409Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Karrierewechsel mit Sinn Kundenberatung - Hörakustik Quereinstieg 
+ 30-38h — audibene GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Traunstein. Open: https:/
+ /jobzone.pages.dev/job/traunstein-karrierewechsel-mit-sinn-kundenberatung-
+ hoerakustik-quereinstieg-30-38h
+URL:https://jobzone.pages.dev/job/traunstein-karrierewechsel-mit-sinn-kunde
+ nberatung-hoerakustik-quereinstieg-30-38h
+END:VEVENT
+END:VCALENDAR

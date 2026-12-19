@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Magdeburg</title>
+  <link>https://jobzone.pages.dev/city/magdeburg</link>
+  <description>Live job listings in Magdeburg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/magdeburg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Therapieexpert:in / Homecare Manager:in im Außendienst (m/w/d) — Amacuro Service GmbH (Magdeburg)</title>
+      <link>https://jobzone.pages.dev/job/magdeburg-therapieexpert-in-homecare-manager-in-im-aussendienst-m-w-d</link>
+      <guid isPermaLink="false">sc-256744cacde266ec</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Magdeburg — via jobs.de. Original: https://www.jobs.de/job/therapieexpertin-homecare-managerin-im-aussendienst-mwd-2308775</description>
+    </item>
+    <item>
+      <title>Marketing Manager (m/w/d) — SelectLine Group (Magdeburg)</title>
+      <link>https://jobzone.pages.dev/job/magdeburg-marketing-manager-m-w-d</link>
+      <guid isPermaLink="false">sc-bf573b87991d6046</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Magdeburg — via jobs.de. Original: https://www.jobs.de/job/marketing-manager-mwd-2308679</description>
+    </item>
+    <item>
+      <title>Ausbildung zum Industriemechaniker 2027 m/w/d - Inklusiver Job — ENERCON GmbH (Magdeburg)</title>
+      <link>https://jobzone.pages.dev/job/magdeburg-ausbildung-zum-industriemechaniker-2027-m-w-d-inklusiver-job</link>
+      <guid isPermaLink="false">sc-c8061c97f76708f2</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Magdeburg — via jobs.de. Original: https://www.jobs.de/job/ausbildung-zum-industriemechaniker-2027-mwd-inklusiver-job-2304672</description>
+    </item>
+</channel>
+</rss>

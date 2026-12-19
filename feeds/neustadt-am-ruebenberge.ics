@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Neustadt am Rübenberge jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-49e89f8d88c63c03@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) —
+  96033632
+DESCRIPTION:Negotiable · Internship · On-site · Neustadt am Rübenberge.
+  Open: https://jobzone.pages.dev/job/neustadt-am-ruebenberge-duales-studiu
+ m-fitnessoekonomie-fitnesswissenschaften-m-w-d
+URL:https://jobzone.pages.dev/job/neustadt-am-ruebenberge-duales-studium-fi
+ tnessoekonomie-fitnesswissenschaften-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ad45c8dcdd256401@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632
+DESCRIPTION:Negotiable · Internship · On-site · Neustadt am Rübenberge.
+  Open: https://jobzone.pages.dev/job/neustadt-am-ruebenberge-azubi-sport-u
+ nd-fitnesskaufmann-frau-m-w-d-ist
+URL:https://jobzone.pages.dev/job/neustadt-am-ruebenberge-azubi-sport-und-f
+ itnesskaufmann-frau-m-w-d-ist
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-dcc8928c3b0fdac4@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Hannover Fitnesstrainer (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Neustadt am Rübenberge. 
+ Open: https://jobzone.pages.dev/job/neustadt-am-ruebenberge-hannover-fitne
+ sstrainer-m-w-d
+URL:https://jobzone.pages.dev/job/neustadt-am-ruebenberge-hannover-fitnesst
+ rainer-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4df0cc1d136f2250@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Hannover | Studioleitung (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Neustadt am Rübenberge. 
+ Open: https://jobzone.pages.dev/job/neustadt-am-ruebenberge-hannover-studi
+ oleitung-m-w-d
+URL:https://jobzone.pages.dev/job/neustadt-am-ruebenberge-hannover-studiole
+ itung-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b00a3a05c4ef998e@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fitnesstrainer (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Neustadt am Rübenberge. 
+ Open: https://jobzone.pages.dev/job/neustadt-am-ruebenberge-fitnesstrainer
+ -m-w-d
+URL:https://jobzone.pages.dev/job/neustadt-am-ruebenberge-fitnesstrainer-m-
+ w-d
+END:VEVENT
+END:VCALENDAR

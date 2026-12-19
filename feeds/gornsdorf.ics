@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gornsdorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9725ff2e46f82e32@jobzone.pages.dev
+DTSTAMP:20261219T110629Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Operativer Einkäufer (m/w/d) — Amphenol Sachsenkabel
+DESCRIPTION:Negotiable · Full-time · On-site · Gornsdorf. Open: https://
+ jobzone.pages.dev/job/gornsdorf-operativer-einkaeufer-m-w-d
+URL:https://jobzone.pages.dev/job/gornsdorf-operativer-einkaeufer-m-w-d
+END:VEVENT
+END:VCALENDAR

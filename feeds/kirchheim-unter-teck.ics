@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kirchheim unter Teck jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-708f31b82b7f88ab@jobzone.pages.dev
+DTSTAMP:20261218T185629Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Projektleitung Komplettbau (m/w/d) in Stuttgart — TM Ausbau GmbH 
+ Hauptverwaltung
+DESCRIPTION:Negotiable · Full-time · On-site · Kirchheim unter Teck. Ope
+ n: https://jobzone.pages.dev/job/kirchheim-unter-teck-projektleitung-kompl
+ ettbau-m-w-d-in-stuttgart
+URL:https://jobzone.pages.dev/job/kirchheim-unter-teck-projektleitung-kompl
+ ettbau-m-w-d-in-stuttgart
+END:VEVENT
+END:VCALENDAR

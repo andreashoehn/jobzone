@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Hörsching</title>
+  <link>https://jobzone.pages.dev/city/hoersching</link>
+  <description>Live job listings in Hörsching. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/hoersching" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Branchencontroller (m/w/d) — Schachinger Logistik (Hörsching)</title>
+      <link>https://jobzone.pages.dev/job/hoersching-branchencontroller-m-w-d</link>
+      <guid isPermaLink="false">sc-a2a45fc09e20862d</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>65000–70000 €/y · Full-time · On-site · Hörsching — via karriere.at. Original: https://www.karriere.at/jobs/10042454</description>
+    </item>
+</channel>
+</rss>

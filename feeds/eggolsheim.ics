@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Eggolsheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-015c6bab3f0f8165@jobzone.pages.dev
+DTSTAMP:20261218T135646Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:NEUERÖFFNUNG Eggolsheim (m/w/d) — Fuchs Bäckerei und Konditorei
+  GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Eggolsheim. Open: https:/
+ /jobzone.pages.dev/job/eggolsheim-neueroeffnung-eggolsheim-m-w-d
+URL:https://jobzone.pages.dev/job/eggolsheim-neueroeffnung-eggolsheim-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Konz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c2ce84c83ee34cd0@jobzone.pages.dev
+DTSTAMP:20261219T190753Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionshelfer (m/w/d) | Vollzeit | Karlsruhe — Manpower GmbH 
+ & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Konz. Open: https://jobzo
+ ne.pages.dev/job/konz-produktionshelfer-m-w-d-vollzeit-karlsruhe
+URL:https://jobzone.pages.dev/job/konz-produktionshelfer-m-w-d-vollzeit-kar
+ lsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-54af3d9520193a58@jobzone.pages.dev
+DTSTAMP:20261219T190751Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionshelfer (m/w/d) | Vollzeit | Karlsruhe — MANPOWER GmbH 
+ & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Konz. Open: https://jobzo
+ ne.pages.dev/job/konz-produktionshelfer-m-w-d-vollzeit-karlsruhe-2
+URL:https://jobzone.pages.dev/job/konz-produktionshelfer-m-w-d-vollzeit-kar
+ lsruhe-2
+END:VEVENT
+END:VCALENDAR

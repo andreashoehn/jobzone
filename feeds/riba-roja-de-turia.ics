@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Riba-roja de Túria jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-84f19820eba6a514@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Traductor jurado ámbito académico — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Riba-roja de Túria. Open
+ : https://jobzone.pages.dev/job/riba-roja-de-turia-traductor-jurado-ambito
+ -academico
+URL:https://jobzone.pages.dev/job/riba-roja-de-turia-traductor-jurado-ambit
+ o-academico
+END:VEVENT
+END:VCALENDAR

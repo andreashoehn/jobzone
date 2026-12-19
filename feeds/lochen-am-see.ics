@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lochen am See jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-77fd99d439483813@jobzone.pages.dev
+DTSTAMP:20261219T112027Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:SALES Manager/in Aussendienst — GISCON GmbH
+DESCRIPTION:4500 €/mo · Full-time · On-site · Lochen am See. Open: htt
+ ps://jobzone.pages.dev/job/lochen-am-see-sales-manager-in-aussendienst
+URL:https://jobzone.pages.dev/job/lochen-am-see-sales-manager-in-aussendien
+ st
+END:VEVENT
+END:VCALENDAR

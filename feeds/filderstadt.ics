@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Filderstadt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d22ced922dcb80ac@jobzone.pages.dev
+DTSTAMP:20261218T185635Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Geräteführer / Bohrmeister (m/w/d) – Horizontalbohrtechnik & Mi
+ crotunneling – Stuttgart — Marti GmbH Deutschland
+DESCRIPTION:Negotiable · Full-time · On-site · Filderstadt. Open: https:
+ //jobzone.pages.dev/job/filderstadt-geraetefuehrer-bohrmeister-m-w-d-horiz
+ ontalbohrtechnik-microtunneling-stuttgart
+URL:https://jobzone.pages.dev/job/filderstadt-geraetefuehrer-bohrmeister-m-
+ w-d-horizontalbohrtechnik-microtunneling-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-548f01226699a7b0@jobzone.pages.dev
+DTSTAMP:20261218T185630Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter (m/w/d) – Horizontalbohrtechnik & Microtunneling – St
+ uttgart — Marti GmbH Deutschland
+DESCRIPTION:Negotiable · Full-time · On-site · Filderstadt. Open: https:
+ //jobzone.pages.dev/job/filderstadt-bauleiter-m-w-d-horizontalbohrtechnik-
+ microtunneling-stuttgart
+URL:https://jobzone.pages.dev/job/filderstadt-bauleiter-m-w-d-horizontalboh
+ rtechnik-microtunneling-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4dd0e6bdf832f28a@jobzone.pages.dev
+DTSTAMP:20261218T185630Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Spezialtiefbaufacharbeiter (m/w/d) – Horizontalbohrtechnik & Micr
+ otunneling – Stuttgart — Marti GmbH Deutschland
+DESCRIPTION:Negotiable · Full-time · On-site · Filderstadt. Open: https:
+ //jobzone.pages.dev/job/filderstadt-spezialtiefbaufacharbeiter-m-w-d-horiz
+ ontalbohrtechnik-microtunneling-stuttgart
+URL:https://jobzone.pages.dev/job/filderstadt-spezialtiefbaufacharbeiter-m-
+ w-d-horizontalbohrtechnik-microtunneling-stuttgart
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Reichersberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d3208d567a386784@jobzone.pages.dev
+DTSTAMP:20261219T112051Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Betriebsleitung Produktion — Nußbaumer Familienholding GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Reichersberg. Open: https
+ ://jobzone.pages.dev/job/reichersberg-betriebsleitung-produktion
+URL:https://jobzone.pages.dev/job/reichersberg-betriebsleitung-produktion
+END:VEVENT
+END:VCALENDAR

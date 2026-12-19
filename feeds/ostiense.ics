@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ostiense jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-96506798fdbae63f@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/I PEDIATRICHE CON ESPERIENZA ALTA INTENSITA' RM1-ZONA LA
+ BARO — A.D.I. Gruppo Sanimedica srl
+DESCRIPTION:Negotiable · Full-time · On-site · Ostiense. Open: https://j
+ obzone.pages.dev/job/ostiense-infermiere-i-pediatriche-con-esperienza-alta
+ -intensita-rm1-zona-labaro
+URL:https://jobzone.pages.dev/job/ostiense-infermiere-i-pediatriche-con-esp
+ erienza-alta-intensita-rm1-zona-labaro
+END:VEVENT
+END:VCALENDAR

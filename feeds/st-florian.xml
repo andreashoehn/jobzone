@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in St. Florian</title>
+  <link>https://jobzone.pages.dev/city/st-florian</link>
+  <description>Live job listings in St. Florian. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/st-florian" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>IT-Systemadministrator*in (Infrastruktur &amp; Support) — Meinhart Kabel Österreich GmbH (St. Florian)</title>
+      <link>https://jobzone.pages.dev/job/st-florian-it-systemadministrator-in-infrastruktur-support</link>
+      <guid isPermaLink="false">sc-bebf934c07536b50</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · St. Florian — via karriere.at. Original: https://www.karriere.at/jobs/10042448</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Göppingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c17e405c029db16a@jobzone.pages.dev
+DTSTAMP:20261219T190804Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Erfahrener Kalkulator Konstruktiver Ingenieurbau (m/w/d)\, Karlsruh
+ e Göppingen München — LEONHARD WEISS GmbH & Co. KG BAUUNTERNEHMUNG / C
+ ONSTRUCTION COMPANY
+DESCRIPTION:Negotiable · Full-time · On-site · Göppingen. Open: https:/
+ /jobzone.pages.dev/job/goeppingen-erfahrener-kalkulator-konstruktiver-inge
+ nieurbau-m-w-d-karlsruhe-goeppingen-muenchen
+URL:https://jobzone.pages.dev/job/goeppingen-erfahrener-kalkulator-konstruk
+ tiver-ingenieurbau-m-w-d-karlsruhe-goeppingen-muenchen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-dedaeb2b621cbc6a@jobzone.pages.dev
+DTSTAMP:20261218T185632Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kooperatives Bachelorstudium Maschinenbau an der Universität Stutt
+ gart — KLEEMANN GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Göppingen. Open: https:/
+ /jobzone.pages.dev/job/goeppingen-kooperatives-bachelorstudium-maschinenba
+ u-an-der-universitaet-stuttgart
+URL:https://jobzone.pages.dev/job/goeppingen-kooperatives-bachelorstudium-m
+ aschinenbau-an-der-universitaet-stuttgart
+END:VEVENT
+END:VCALENDAR

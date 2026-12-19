@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Linz</title>
+  <link>https://jobzone.pages.dev/city/linz</link>
+  <description>Live job listings in Linz. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/linz" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ausstattungsberatung &amp; Bemusterung Wohnbau (m/w/d) — Wimberger Gruppe (Linz)</title>
+      <link>https://jobzone.pages.dev/job/linz-ausstattungsberatung-bemusterung-wohnbau-m-w-d</link>
+      <guid isPermaLink="false">sc-a84550908e597cd5</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3660 €/mo · Part-time · On-site · Linz — via karriere.at. Original: https://www.karriere.at/jobs/10042468</description>
+    </item>
+    <item>
+      <title>Teamplayer Service Helpdesk (m/w/d) — EDUCATION GROUP GmbH (Linz)</title>
+      <link>https://jobzone.pages.dev/job/linz-teamplayer-service-helpdesk-m-w-d</link>
+      <guid isPermaLink="false">sc-07e0f6b2a189d7a8</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2700 €/mo · Full-time · On-site · Linz — via karriere.at. Original: https://www.karriere.at/jobs/10042509</description>
+    </item>
+    <item>
+      <title>Marketing Manager:in B2B — XEOMETRIC GmbH / ELITECAD (Linz)</title>
+      <link>https://jobzone.pages.dev/job/linz-marketing-manager-in-b2b</link>
+      <guid isPermaLink="false">sc-d06d9ddc24146da0</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Linz — via karriere.at. Original: https://www.karriere.at/jobs/10042570</description>
+    </item>
+</channel>
+</rss>

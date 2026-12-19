@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Randaberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f56b486772a40894@jobzone.pages.dev
+DTSTAMP:20261219T174711Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pedagogisk leder — RYGGSTRANDEN BARNEHAGE SA
+DESCRIPTION:Negotiable · Full-time · On-site · Randaberg. Open: https://
+ jobzone.pages.dev/job/randaberg-pedagogisk-leder
+URL:https://jobzone.pages.dev/job/randaberg-pedagogisk-leder
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Essen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e98c9249722081ce@jobzone.pages.dev
+DTSTAMP:20261219T050112Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionsmitarbeiter (gn) in Bad Essen — Buss NetworkPartner Gm
+ bH
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Essen. Open: https://
+ jobzone.pages.dev/job/bad-essen-produktionsmitarbeiter-gn-in-bad-essen
+URL:https://jobzone.pages.dev/job/bad-essen-produktionsmitarbeiter-gn-in-ba
+ d-essen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-411ed9e6cf101750@jobzone.pages.dev
+DTSTAMP:20261219T050111Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer für die Frischetheke (m/w/d) - Bad Essen — K+K Klaas 
+ & Kock B.V. & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Essen. Open: https://
+ jobzone.pages.dev/job/bad-essen-verkaeufer-fuer-die-frischetheke-m-w-d-bad
+ -essen
+URL:https://jobzone.pages.dev/job/bad-essen-verkaeufer-fuer-die-frischethek
+ e-m-w-d-bad-essen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-62d1655cd5ce0585@jobzone.pages.dev
+DTSTAMP:20261219T050107Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer (m/w/d) - Bad Essen — K+K Klaas & Kock B.V. & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Essen. Open: https://
+ jobzone.pages.dev/job/bad-essen-verkaeufer-m-w-d-bad-essen
+URL:https://jobzone.pages.dev/job/bad-essen-verkaeufer-m-w-d-bad-essen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-0ae69cd5684bc7ed@jobzone.pages.dev
+DTSTAMP:20261219T050107Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter/in für die Tourist-Information Bad Essen (w/m/d) — G
+ emeindeverwaltung Bad Essen
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Essen. Open: https://
+ jobzone.pages.dev/job/bad-essen-mitarbeiter-in-fuer-die-tourist-informatio
+ n-bad-essen-w-m-d
+URL:https://jobzone.pages.dev/job/bad-essen-mitarbeiter-in-fuer-die-tourist
+ -information-bad-essen-w-m-d
+END:VEVENT
+END:VCALENDAR

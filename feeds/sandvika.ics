@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Sandvika jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-97cc94d07fe18be6@jobzone.pages.dev
+DTSTAMP:20261219T142815Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Utvikler – plattform for beslutningsstøtte — Norconsult
+DESCRIPTION:Negotiable · Full-time · On-site · Sandvika. Open: https://j
+ obzone.pages.dev/job/sandvika-utvikler-plattform-for-beslutningsst-tte
+URL:https://jobzone.pages.dev/job/sandvika-utvikler-plattform-for-beslutnin
+ gsst-tte
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wals-Siezenheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-71a1c7bc136b50d4@jobzone.pages.dev
+DTSTAMP:20261219T112009Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitartbeiter/in im Clubsekretariat — Golf & Country Club Salzburg
+ -Klessheim
+DESCRIPTION:Negotiable · Part-time · On-site · Wals-Siezenheim. Open: ht
+ tps://jobzone.pages.dev/job/wals-siezenheim-mitartbeiter-in-im-clubsekreta
+ riat
+URL:https://jobzone.pages.dev/job/wals-siezenheim-mitartbeiter-in-im-clubse
+ kretariat
+END:VEVENT
+END:VCALENDAR

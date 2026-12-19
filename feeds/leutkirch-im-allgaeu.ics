@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Leutkirch im Allgäu jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cb383fd608b4a8f5@jobzone.pages.dev
+DTSTAMP:20261219T174413Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schulbegleitung (m/w/d) mit pädagogischer Ausbildung für die Grun
+ dschule Missen — Caritasverband Kempten-Oberallgäu e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Leutkirch im Allgäu. Ope
+ n: https://jobzone.pages.dev/job/leutkirch-im-allgaeu-schulbegleitung-m-w-
+ d-mit-paedagogischer-ausbildung-fuer-die-grundschule-missen
+URL:https://jobzone.pages.dev/job/leutkirch-im-allgaeu-schulbegleitung-m-w-
+ d-mit-paedagogischer-ausbildung-fuer-die-grundschule-missen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kassel jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3e2075e6386453ac@jobzone.pages.dev
+DTSTAMP:20261219T141444Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Standortleiter (m/w/d) — PANGEA GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Kassel. Open: https://job
+ zone.pages.dev/job/kassel-standortleiter-m-w-d
+URL:https://jobzone.pages.dev/job/kassel-standortleiter-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-428c34676fd33cea@jobzone.pages.dev
+DTSTAMP:20261219T064221Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Junior Intrapreneur / Business Developer (all genders) - 100% Home 
+ Office — fino digital GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · Kassel. Open: https://jobz
+ one.pages.dev/job/kassel-junior-intrapreneur-business-developer-all-gender
+ s-100-home-office
+URL:https://jobzone.pages.dev/job/kassel-junior-intrapreneur-business-devel
+ oper-all-genders-100-home-office
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ab73053085c72746@jobzone.pages.dev
+DTSTAMP:20261219T064141Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Nachtportier / Night Audit (m/w/d) (Teilzeit\, Aushilfe) — Hotel 
+ Gude GmbH & Co. KG
+DESCRIPTION:Negotiable · Part-time · On-site · Kassel. Open: https://job
+ zone.pages.dev/job/kassel-nachtportier-night-audit-m-w-d-teilzeit-aushilfe
+URL:https://jobzone.pages.dev/job/kassel-nachtportier-night-audit-m-w-d-tei
+ lzeit-aushilfe
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-bced6d4707667df9@jobzone.pages.dev
+DTSTAMP:20261219T063731Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Büromanagement & Teamassistenz (all genders) - Hybrid — fino dat
+ a services GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · Kassel. Open: https://jobz
+ one.pages.dev/job/kassel-bueromanagement-teamassistenz-all-genders-hybrid
+URL:https://jobzone.pages.dev/job/kassel-bueromanagement-teamassistenz-all-
+ genders-hybrid
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6233ae58df649676@jobzone.pages.dev
+DTSTAMP:20261219T050115Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Anlagenelektroniker (m/w/d) Wasserlöschanlagen\,Essen\,Magdeburg\,
+ Hanno... — Minimax GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Kassel. Open: https://job
+ zone.pages.dev/job/kassel-anlagenelektroniker-m-w-d-wasserloeschanlagen-es
+ sen-magdeburg-hanno
+URL:https://jobzone.pages.dev/job/kassel-anlagenelektroniker-m-w-d-wasserlo
+ eschanlagen-essen-magdeburg-hanno
+END:VEVENT
+END:VCALENDAR

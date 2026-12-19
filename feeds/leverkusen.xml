@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Leverkusen</title>
+  <link>https://jobzone.pages.dev/city/leverkusen</link>
+  <description>Live job listings in Leverkusen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/leverkusen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>IT-Mitarbeiter (m/w/d) | IT-Support, Rollout &amp; Servicetechnik in Münster — Akkodis Germany Tech Experts GmbH (Leverkusen)</title>
+      <link>https://jobzone.pages.dev/job/leverkusen-it-mitarbeiter-m-w-d-it-support-rollout-servicetechnik-in-muenster</link>
+      <guid isPermaLink="false">sc-ae38241263f17e00</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Leverkusen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/12634-BB-648272-7878-9947-S</description>
+    </item>
+    <item>
+      <title>Gesundheits- und Krankenpflegehelfer /in (m/w/d)- Essen, Leverkusen, Bonn, Köln — work InTime GmbH (Leverkusen)</title>
+      <link>https://jobzone.pages.dev/job/leverkusen-gesundheits-und-krankenpflegehelfer-in-m-w-d-essen-leverkusen-bonn-koeln</link>
+      <guid isPermaLink="false">sc-9947573398a09bc0</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Leverkusen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004144346-S</description>
+    </item>
+    <item>
+      <title>Schweißer (m/w/d) – Essen, Leverkusen, Bonn, Köln — work InTime GmbH (Leverkusen)</title>
+      <link>https://jobzone.pages.dev/job/leverkusen-schweisser-m-w-d-essen-leverkusen-bonn-koeln</link>
+      <guid isPermaLink="false">sc-f2da1b892c795d0b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Leverkusen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004144215-S</description>
+    </item>
+    <item>
+      <title>Elektrohelfer (m/w/d) in Essen, Leverkusen, Bonn, Köln — work InTime GmbH (Leverkusen)</title>
+      <link>https://jobzone.pages.dev/job/leverkusen-elektrohelfer-m-w-d-in-essen-leverkusen-bonn-koeln</link>
+      <guid isPermaLink="false">sc-453e99fa4c8ee9eb</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Leverkusen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004144237-S</description>
+    </item>
+</channel>
+</rss>

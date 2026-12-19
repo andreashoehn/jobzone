@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Salzburg</title>
+  <link>https://jobzone.pages.dev/city/salzburg</link>
+  <description>Live job listings in Salzburg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/salzburg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mitarbeiter (m/w/d) Verkaufsinnendienst / Auftragsbearbeitung — Wein Wolf Import GmbH &amp; Co Vertriebs KG (Salzburg)</title>
+      <link>https://jobzone.pages.dev/job/salzburg-mitarbeiter-m-w-d-verkaufsinnendienst-auftragsbearbeitung</link>
+      <guid isPermaLink="false">sc-b8cf4b58a2744d16</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3100 €/mo · Full-time · On-site · Salzburg — via karriere.at. Original: https://www.karriere.at/jobs/10042568</description>
+    </item>
+</channel>
+</rss>

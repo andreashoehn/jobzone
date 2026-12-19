@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Velbert</title>
+  <link>https://jobzone.pages.dev/city/velbert</link>
+  <description>Live job listings in Velbert. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/velbert" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Montagehelfer (m/w/d) in Wuppertal - 2-Schicht-System 15,33 EUR pro Stunde + Leistungsprämie bis 17, — Piening GmbH (Wuppertal) (Velbert)</title>
+      <link>https://jobzone.pages.dev/job/velbert-montagehelfer-m-w-d-in-wuppertal-2-schicht-system-15-33-eur-pro-stunde-leistungspraemie-bis-17</link>
+      <guid isPermaLink="false">sc-bdeb03172564a4b9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Velbert — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/12826-SA0152523_JB5312069-S</description>
+    </item>
+    <item>
+      <title>Pflegehelfer/-in (m/w/d) in Essen &amp; Umgebung gesucht! — Absolut Personal Management (Velbert)</title>
+      <link>https://jobzone.pages.dev/job/velbert-pflegehelfer-in-m-w-d-in-essen-umgebung-gesucht</link>
+      <guid isPermaLink="false">sc-373b4f11a722e79c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Velbert — via Arbeitsagentur. Original: https://www.aktuelle-jobs.de/stellenangebote.php?eid=1001-906616-460344&amp;mtm_campaign=ba</description>
+    </item>
+</channel>
+</rss>

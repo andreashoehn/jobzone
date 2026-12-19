@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Markgröningen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cf6ac078c166f1aa@jobzone.pages.dev
+DTSTAMP:20261218T185637Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kalkulator:in/ Projektleiter:in (m/w/d) Stuttgart/ Dortmund/ Hambur
+ g — Züblin Umwelttechnik GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Markgröningen. Open: htt
+ ps://jobzone.pages.dev/job/markgroeningen-kalkulator-in-projektleiter-in-m
+ -w-d-stuttgart-dortmund-hamburg
+URL:https://jobzone.pages.dev/job/markgroeningen-kalkulator-in-projektleite
+ r-in-m-w-d-stuttgart-dortmund-hamburg
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kissing jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-86b255bfd8173aa6@jobzone.pages.dev
+DTSTAMP:20261219T110659Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Regulatory Affairs Manager\, Qualitätsmanagement & PRRC (m/w/d) 
+ — BTT Health GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Kissing. Open: https://jo
+ bzone.pages.dev/job/kissing-regulatory-affairs-manager-qualitaetsmanagemen
+ t-prrc-m-w-d
+URL:https://jobzone.pages.dev/job/kissing-regulatory-affairs-manager-qualit
+ aetsmanagement-prrc-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Haan jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4e9e072ede288bfe@jobzone.pages.dev
+DTSTAMP:20261219T110606Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kfz-Mechatroniker / Karosseriebauer (w/m/d) am Standort Haan\, RMP 
+ Wuppertal - Haan — Rameder Anhängerkupplungen und Autoteile GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Haan. Open: https://jobzo
+ ne.pages.dev/job/haan-kfz-mechatroniker-karosseriebauer-w-m-d-am-standort-
+ haan-rmp-wuppertal-haan
+URL:https://jobzone.pages.dev/job/haan-kfz-mechatroniker-karosseriebauer-w-
+ m-d-am-standort-haan-rmp-wuppertal-haan
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e1dc446c14c2f052@jobzone.pages.dev
+DTSTAMP:20261219T110605Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Maschinen- und Anlagenführer (m/w/d) – 2-Schichtbetrieb in Wuppe
+ rtal — Kausch Personal Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Haan. Open: https://jobzo
+ ne.pages.dev/job/haan-maschinen-und-anlagenfuehrer-m-w-d-2-schichtbetrieb-
+ in-wuppertal
+URL:https://jobzone.pages.dev/job/haan-maschinen-und-anlagenfuehrer-m-w-d-2
+ -schichtbetrieb-in-wuppertal
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2299a842134eab9e@jobzone.pages.dev
+DTSTAMP:20261219T110600Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lagermitarbeiter (m/w/d) mit Gabelstaplerschein / Erfahrung in Wupp
+ ertal — Kausch Personal Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Haan. Open: https://jobzo
+ ne.pages.dev/job/haan-lagermitarbeiter-m-w-d-mit-gabelstaplerschein-erfahr
+ ung-in-wuppertal
+URL:https://jobzone.pages.dev/job/haan-lagermitarbeiter-m-w-d-mit-gabelstap
+ lerschein-erfahrung-in-wuppertal
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ed92211d7942bb98@jobzone.pages.dev
+DTSTAMP:20261219T110556Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lagerhelfer (m/w/d) – Containerentladung in Wuppertal — Kausch 
+ Personal Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Haan. Open: https://jobzo
+ ne.pages.dev/job/haan-lagerhelfer-m-w-d-containerentladung-in-wuppertal
+URL:https://jobzone.pages.dev/job/haan-lagerhelfer-m-w-d-containerentladung
+ -in-wuppertal
+END:VEVENT
+END:VCALENDAR

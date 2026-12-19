@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Fürstenwalde/Spree jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b1856dc3b1b0f1c2@jobzone.pages.dev
+DTSTAMP:20261218T234458Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter Elektrotechnik (w/m/d) — PAUL Tech AG
+DESCRIPTION:Negotiable · Full-time · On-site · Fürstenwalde/Spree. Open
+ : https://jobzone.pages.dev/job/fuerstenwalde-spree-bauleiter-elektrotechn
+ ik-w-m-d
+URL:https://jobzone.pages.dev/job/fuerstenwalde-spree-bauleiter-elektrotech
+ nik-w-m-d
+END:VEVENT
+END:VCALENDAR

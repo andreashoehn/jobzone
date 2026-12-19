@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Krefeld jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-57348eb9320cc711@jobzone.pages.dev
+DTSTAMP:20261219T111419Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Praktikant oder Werkstudent Online-Marketing (m/w/d) — KF Design 
+ GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Krefeld. Open: https://jo
+ bzone.pages.dev/job/krefeld-praktikant-oder-werkstudent-online-marketing-m
+ -w-d
+URL:https://jobzone.pages.dev/job/krefeld-praktikant-oder-werkstudent-onlin
+ e-marketing-m-w-d
+END:VEVENT
+END:VCALENDAR

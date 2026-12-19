@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ålesund jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0614acd9ffce92a5@jobzone.pages.dev
+DTSTAMP:20261219T111731Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Head of IT Governance & Architecture — Vard Group AS
+DESCRIPTION:Negotiable · Full-time · On-site · Ålesund. Open: https://j
+ obzone.pages.dev/job/alesund-head-of-it-governance-architecture
+URL:https://jobzone.pages.dev/job/alesund-head-of-it-governance-architectur
+ e
+END:VEVENT
+END:VCALENDAR

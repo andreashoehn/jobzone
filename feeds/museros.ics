@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Museros jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-32f7511ab4fba520@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Quality Technician — CrowdFarming Group
+DESCRIPTION:Negotiable · Full-time · On-site · Museros. Open: https://jo
+ bzone.pages.dev/job/museros-quality-technician
+URL:https://jobzone.pages.dev/job/museros-quality-technician
+END:VEVENT
+END:VCALENDAR

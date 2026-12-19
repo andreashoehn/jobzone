@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hallbergmoos jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b180439f761faf56@jobzone.pages.dev
+DTSTAMP:20261219T141454Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bauleiter / Projektleiter TGA - Lüftungstechnik (m/w/d) — Rivers
+ tate Premium Recruiting
+DESCRIPTION:Negotiable · Full-time · Remote · Hallbergmoos. Open: https:
+ //jobzone.pages.dev/job/hallbergmoos-bauleiter-projektleiter-tga-lueftungs
+ technik-m-w-d
+URL:https://jobzone.pages.dev/job/hallbergmoos-bauleiter-projektleiter-tga-
+ lueftungstechnik-m-w-d
+END:VEVENT
+END:VCALENDAR

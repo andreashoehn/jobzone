@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Tübingen</title>
+  <link>https://jobzone.pages.dev/city/tuebingen</link>
+  <description>Live job listings in Tübingen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/tuebingen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fahrer (m/w/d) für Essen auf Rädern Touren im Landkreis Tübingen — Johanniter-Unfall-Hilfe e.V. Landesverband Baden-Württemberg (Tübingen)</title>
+      <link>https://jobzone.pages.dev/job/tuebingen-fahrer-m-w-d-fuer-essen-auf-raedern-touren-im-landkreis-tuebingen</link>
+      <guid isPermaLink="false">sc-8a002dc8321935c1</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Tübingen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/14271-1662131-1-S</description>
+    </item>
+    <item>
+      <title>Koordinator Änderungsmanagement mit Schwerpunkt Elektrotechnik (m/w/d) — Erbe Elektromedizin GmbH (Tübingen)</title>
+      <link>https://jobzone.pages.dev/job/tuebingen-koordinator-aenderungsmanagement-mit-schwerpunkt-elektrotechnik-m-w-d</link>
+      <guid isPermaLink="false">sc-e3501989948bdd6f</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Tübingen — via jobs.de. Original: https://www.jobs.de/job/koordinator-aenderungsmanagement-mit-schwerpunkt-elektrotechnik-mwd-2305017</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Erlensee jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cec8fff3e26f8a09@jobzone.pages.dev
+DTSTAMP:20261219T192955Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vertriebsmitarbeiter (m/w/d) Außendienst - Inklusiver Job — DACH
+ SER SE
+DESCRIPTION:Negotiable · Full-time · On-site · Erlensee. Open: https://j
+ obzone.pages.dev/job/erlensee-vertriebsmitarbeiter-m-w-d-aussendienst-inkl
+ usiver-job
+URL:https://jobzone.pages.dev/job/erlensee-vertriebsmitarbeiter-m-w-d-ausse
+ ndienst-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d71e14bdf01d94b1@jobzone.pages.dev
+DTSTAMP:20261219T051030Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskraft (m/w/d) — GONDER Group
+DESCRIPTION:Negotiable · Full-time · On-site · Erlensee. Open: https://j
+ obzone.pages.dev/job/erlensee-reinigungskraft-m-w-d
+URL:https://jobzone.pages.dev/job/erlensee-reinigungskraft-m-w-d
+END:VEVENT
+END:VCALENDAR

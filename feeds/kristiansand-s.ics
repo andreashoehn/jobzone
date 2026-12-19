@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kristiansand S jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f6a8a5a496f05aae@jobzone.pages.dev
+DTSTAMP:20261219T111724Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Montør – glass og fasade — CG Glass&Fasade AS
+DESCRIPTION:Negotiable · Full-time · On-site · Kristiansand S. Open: htt
+ ps://jobzone.pages.dev/job/kristiansand-s-mont-r-glass-og-fasade
+URL:https://jobzone.pages.dev/job/kristiansand-s-mont-r-glass-og-fasade
+END:VEVENT
+END:VCALENDAR

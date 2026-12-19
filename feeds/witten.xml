@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Witten</title>
+  <link>https://jobzone.pages.dev/city/witten</link>
+  <description>Live job listings in Witten. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/witten" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Schulbegleiter / Integrationshelfer (m/w/d) in Dortmund Hombruch - 32 Stunden/Woche — Schulbegleiter PRO NRW GmbH (Witten)</title>
+      <link>https://jobzone.pages.dev/job/witten-schulbegleiter-integrationshelfer-m-w-d-in-dortmund-hombruch-32-stunden-woche</link>
+      <guid isPermaLink="false">sc-0292037296665af1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Witten — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004180113-S</description>
+    </item>
+</channel>
+</rss>

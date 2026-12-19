@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Trondheim</title>
+  <link>https://jobzone.pages.dev/city/trondheim</link>
+  <description>Live job listings in Trondheim. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/trondheim" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fysioterapeut/ Manuell terapeut/ Kiropraktor/ Personlig trener — Helseklinikken AS (Trondheim)</title>
+      <link>https://jobzone.pages.dev/job/trondheim-fysioterapeut-manuell-terapeut-kiropraktor-personlig-trener</link>
+      <guid isPermaLink="false">sc-166d09630fbf6d7f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Trondheim — via finn.no. Original: https://www.finn.no/483128470</description>
+    </item>
+    <item>
+      <title>Teknisk supportspesialist — F24 Norge AS (Trondheim)</title>
+      <link>https://jobzone.pages.dev/job/trondheim-teknisk-supportspesialist</link>
+      <guid isPermaLink="false">sc-5e8919448b376da8</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Trondheim — via finn.no. Original: https://www.finn.no/483046344</description>
+    </item>
+    <item>
+      <title>Miljøterapeut – ekstravakter i barnevernet — UWORK AS (Trondheim)</title>
+      <link>https://jobzone.pages.dev/job/trondheim-milj-terapeut-ekstravakter-i-barnevernet</link>
+      <guid isPermaLink="false">sc-9b590a53dc37d2cf</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Trondheim — via finn.no. Original: https://www.finn.no/483089391</description>
+    </item>
+    <item>
+      <title>Rådgiver — Trondheim kommune (Trondheim)</title>
+      <link>https://jobzone.pages.dev/job/trondheim-radgiver</link>
+      <guid isPermaLink="false">sc-79507f7d9a0013cf</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Trondheim — via finn.no. Original: https://www.finn.no/483055078</description>
+    </item>
+    <item>
+      <title>Butikkmedarbeider — Coop Prix Kvål avd. 43 (Trondheim)</title>
+      <link>https://jobzone.pages.dev/job/trondheim-butikkmedarbeider</link>
+      <guid isPermaLink="false">sc-03a993847d5e4170</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Trondheim — via finn.no. Original: https://www.finn.no/483096969</description>
+    </item>
+    <item>
+      <title>Security &amp; Compliance Manager — F24 Nordics As (Trondheim)</title>
+      <link>https://jobzone.pages.dev/job/trondheim-security-compliance-manager</link>
+      <guid isPermaLink="false">sc-9ef9aebebc9b88ab</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Trondheim — via finn.no. Original: https://www.finn.no/483076772</description>
+    </item>
+</channel>
+</rss>

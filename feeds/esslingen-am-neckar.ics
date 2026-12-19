@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Esslingen am Neckar jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1fefbd82d054946e@jobzone.pages.dev
+DTSTAMP:20261219T192835Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung zum/​r Industriekaufmann/​-frau (m/w/divers) mit Zus
+ atzqualifikation 2027 [Z01] - Inklusiver Job — TK Elevator
+DESCRIPTION:Negotiable · Full-time · On-site · Esslingen am Neckar. Open
+ : https://jobzone.pages.dev/job/esslingen-am-neckar-ausbildung-zum-r-indus
+ triekaufmann-frau-m-w-divers-mit-zusatzqualifikation-2027-z01-inklusiver-j
+ ob
+URL:https://jobzone.pages.dev/job/esslingen-am-neckar-ausbildung-zum-r-indu
+ striekaufmann-frau-m-w-divers-mit-zusatzqualifikation-2027-z01-inklusiver-
+ job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-0c08ab88d362a944@jobzone.pages.dev
+DTSTAMP:20261219T173419Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fachkraft Oberbau / Fahrbahnmechaniker:in – Instandhaltung Oberba
+ u — Deutsche Bahn
+DESCRIPTION:Negotiable · Full-time · On-site · Esslingen am Neckar. Open
+ : https://jobzone.pages.dev/job/esslingen-am-neckar-fachkraft-oberbau-fahr
+ bahnmechaniker-in-instandhaltung-oberbau
+URL:https://jobzone.pages.dev/job/esslingen-am-neckar-fachkraft-oberbau-fah
+ rbahnmechaniker-in-instandhaltung-oberbau
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-966c4950b064a50c@jobzone.pages.dev
+DTSTAMP:20261218T185631Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Erzieher (m/w/d) für die Landkreise Esslingen und Stuttgart — De
+ nk mit! Kinderbetreuungseinrichtungen GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Esslingen am Neckar. Open
+ : https://jobzone.pages.dev/job/esslingen-am-neckar-erzieher-m-w-d-fuer-di
+ e-landkreise-esslingen-und-stuttgart
+URL:https://jobzone.pages.dev/job/esslingen-am-neckar-erzieher-m-w-d-fuer-d
+ ie-landkreise-esslingen-und-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f4fe045b6c7982f5@jobzone.pages.dev
+DTSTAMP:20261218T185628Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fahrer (m/w/d) mit Führerscheinklasse C1\, Niederlassung Stuttgart
+  — MAX WEISHAUPT SE Niederlassung Stuttgart
+DESCRIPTION:Negotiable · Full-time · On-site · Esslingen am Neckar. Open
+ : https://jobzone.pages.dev/job/esslingen-am-neckar-fahrer-m-w-d-mit-fuehr
+ erscheinklasse-c1-niederlassung-stuttgart
+URL:https://jobzone.pages.dev/job/esslingen-am-neckar-fahrer-m-w-d-mit-fueh
+ rerscheinklasse-c1-niederlassung-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5508ac2f090571fa@jobzone.pages.dev
+DTSTAMP:20261218T185626Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Rezeptionsmitarbeiter (m/w/d) in Stuttgart — Deutsches Jugendherb
+ ergswerk Landesverband Baden-Württemberg e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Esslingen am Neckar. Open
+ : https://jobzone.pages.dev/job/esslingen-am-neckar-rezeptionsmitarbeiter-
+ m-w-d-in-stuttgart
+URL:https://jobzone.pages.dev/job/esslingen-am-neckar-rezeptionsmitarbeiter
+ -m-w-d-in-stuttgart
+END:VEVENT
+END:VCALENDAR

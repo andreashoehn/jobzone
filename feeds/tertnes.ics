@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Tertnes jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8cd1d5f6e96826e2@jobzone.pages.dev
+DTSTAMP:20261219T142741Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Engasjert leder med erfaring fra psykisk helsearbeid søkes til Ås
+ ane bosenter — Bergen kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Tertnes. Open: https://jo
+ bzone.pages.dev/job/tertnes-engasjert-leder-med-erfaring-fra-psykisk-helse
+ arbeid-s-kes-til-asane-bosenter
+URL:https://jobzone.pages.dev/job/tertnes-engasjert-leder-med-erfaring-fra-
+ psykisk-helsearbeid-s-kes-til-asane-bosenter
+END:VEVENT
+END:VCALENDAR

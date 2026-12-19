@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Roma jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-397cf3b6e093f461@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere Casal Palocco — Consorzio Gruppo La Meridiana Soc. Coo
+ p.
+DESCRIPTION:Negotiable · Full-time · On-site · Roma. Open: https://jobzo
+ ne.pages.dev/job/roma-infermiere-casal-palocco
+URL:https://jobzone.pages.dev/job/roma-infermiere-casal-palocco
+END:VEVENT
+END:VCALENDAR

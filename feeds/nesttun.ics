@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Nesttun jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0a1ad137d21f9769@jobzone.pages.dev
+DTSTAMP:20261219T111755Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sommervikariat for sykepleiere — Bergen kommune
+DESCRIPTION:Negotiable · Freelance · On-site · Nesttun. Open: https://jo
+ bzone.pages.dev/job/nesttun-sommervikariat-for-sykepleiere
+URL:https://jobzone.pages.dev/job/nesttun-sommervikariat-for-sykepleiere
+END:VEVENT
+END:VCALENDAR

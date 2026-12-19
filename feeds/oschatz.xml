@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Oschatz</title>
+  <link>https://jobzone.pages.dev/city/oschatz</link>
+  <description>Live job listings in Oschatz. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/oschatz" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Schulsozialarbeiter (m/w/d), Akademie Leipzig, Außenstelle — Fortbildungsakademie der Wirtschaft (faw) gemeinnützige Gesellschaft mbH (Oschatz)</title>
+      <link>https://jobzone.pages.dev/job/oschatz-schulsozialarbeiter-m-w-d-akademie-leipzig-aussenstelle</link>
+      <guid isPermaLink="false">sc-10aede93d030bb48</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oschatz — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Schulsozialarbeiter-D-1347225?cp=BA</description>
+    </item>
+</channel>
+</rss>

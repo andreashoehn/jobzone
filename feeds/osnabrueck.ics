@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Osnabrück jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-23fe3d12b1d75c54@jobzone.pages.dev
+DTSTAMP:20261219T112644Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Service Manager – IT Service Management (w/m/d) — Right Search
+DESCRIPTION:Negotiable · Full-time · Remote · Osnabrück. Open: https://
+ jobzone.pages.dev/job/osnabrueck-service-manager-it-service-management-w-m
+ -d
+URL:https://jobzone.pages.dev/job/osnabrueck-service-manager-it-service-man
+ agement-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f22524ba29ec1b26@jobzone.pages.dev
+DTSTAMP:20261219T110619Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung Kaufmann/-frau für Büromanagement (m/w/d) — Gehrmeye
+ r Orthopädie und Rehatechnik GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Osnabrück. Open: https:/
+ /jobzone.pages.dev/job/osnabrueck-ausbildung-kaufmann-frau-fuer-bueromanag
+ ement-m-w-d
+URL:https://jobzone.pages.dev/job/osnabrueck-ausbildung-kaufmann-frau-fuer-
+ bueromanagement-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4d1e5c3f1afe2515@jobzone.pages.dev
+DTSTAMP:20261219T063537Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:**Arena Bremen sucht Industrieelektriker (m/w/d) - Betriebstechnik*
+ * — ARENA Personal Mgmt. GmbH Bremen
+DESCRIPTION:Negotiable · Full-time · On-site · Osnabrück. Open: https:/
+ /jobzone.pages.dev/job/osnabrueck-arena-bremen-sucht-industrieelektriker-m
+ -w-d-betriebstechnik
+URL:https://jobzone.pages.dev/job/osnabrueck-arena-bremen-sucht-industrieel
+ ektriker-m-w-d-betriebstechnik
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-faaff82acc81e551@jobzone.pages.dev
+DTSTAMP:20261219T063536Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vertriebsmitarbeiter im Außendienst (m/w/d) für Osnabrück und Br
+ emen — Robert Schiessl GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Osnabrück. Open: https:/
+ /jobzone.pages.dev/job/osnabrueck-vertriebsmitarbeiter-im-aussendienst-m-w
+ -d-fuer-osnabrueck-und-bremen
+URL:https://jobzone.pages.dev/job/osnabrueck-vertriebsmitarbeiter-im-aussen
+ dienst-m-w-d-fuer-osnabrueck-und-bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5de91ed613802deb@jobzone.pages.dev
+DTSTAMP:20261218T193939Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Assistenz der Heimleitung / Einrichtungsleitung — SenVital Senior
+ en- und Pflegezentrum Osnabrück-Haste
+DESCRIPTION:Negotiable · Part-time · On-site · Osnabrück. Open: https:/
+ /jobzone.pages.dev/job/osnabrueck-assistenz-der-heimleitung-einrichtungsle
+ itung
+URL:https://jobzone.pages.dev/job/osnabrueck-assistenz-der-heimleitung-einr
+ ichtungsleitung
+END:VEVENT
+END:VCALENDAR

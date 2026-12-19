@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Brückenau jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-dffb5e0e872c46e2@jobzone.pages.dev
+DTSTAMP:20261219T173303Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter im Medizinischen Schreibdienst (m/w/d) — HESCURO
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Brückenau. Open: htt
+ ps://jobzone.pages.dev/job/bad-brueckenau-mitarbeiter-im-medizinischen-sch
+ reibdienst-m-w-d
+URL:https://jobzone.pages.dev/job/bad-brueckenau-mitarbeiter-im-medizinisch
+ en-schreibdienst-m-w-d
+END:VEVENT
+END:VCALENDAR

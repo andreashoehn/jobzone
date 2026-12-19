@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Heilsbronn jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-fb326bdf7221a404@jobzone.pages.dev
+DTSTAMP:20261219T192135Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Erzieher (m/w/d) für den Städtischen Hort in Teilzeit (15 Std.) 
+ — Stadt Heilsbronn
+DESCRIPTION:Negotiable · Part-time · On-site · Heilsbronn. Open: https:/
+ /jobzone.pages.dev/job/heilsbronn-erzieher-m-w-d-fuer-den-staedtischen-hor
+ t-in-teilzeit-15-std
+URL:https://jobzone.pages.dev/job/heilsbronn-erzieher-m-w-d-fuer-den-staedt
+ ischen-hort-in-teilzeit-15-std
+END:VEVENT
+END:VCALENDAR

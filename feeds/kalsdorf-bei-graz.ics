@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kalsdorf bei Graz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4ececee6197b27aa@jobzone.pages.dev
+DTSTAMP:20261219T112151Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktions- & Anlagenexperte – Serienfertigung (w/m/d) — Roto 
+ Frank Austria GmbH
+DESCRIPTION:49000 €/y · Full-time · On-site · Kalsdorf bei Graz. Open:
+  https://jobzone.pages.dev/job/kalsdorf-bei-graz-produktions-anlagenexpert
+ e-serienfertigung-w-m-d
+URL:https://jobzone.pages.dev/job/kalsdorf-bei-graz-produktions-anlagenexpe
+ rte-serienfertigung-w-m-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Neuss jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e344be5d04ddd0da@jobzone.pages.dev
+DTSTAMP:20261219T105703Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Alltagshelfer / Alltagshelferin für Senioren — Nelva GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Neuss. Open: https://jobz
+ one.pages.dev/job/neuss-alltagshelfer-alltagshelferin-fuer-senioren
+URL:https://jobzone.pages.dev/job/neuss-alltagshelfer-alltagshelferin-fuer-
+ senioren
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a13197597b268def@jobzone.pages.dev
+DTSTAMP:20261219T105653Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Minijob/Teilzeitposition als Alltagshelfer*in oder Fachkraft für S
+ enioren — Nelva GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Neuss. Open: https://jobz
+ one.pages.dev/job/neuss-minijob-teilzeitposition-als-alltagshelfer-in-oder
+ -fachkraft-fuer-senioren
+URL:https://jobzone.pages.dev/job/neuss-minijob-teilzeitposition-als-alltag
+ shelfer-in-oder-fachkraft-fuer-senioren
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d20e8ae79736876b@jobzone.pages.dev
+DTSTAMP:20261218T135706Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Ergotherapeut:in (m/w/d) Schwerpunkt Handtherapie — medicoreha Dr
+ . Welsink Rehabilitation GmbH Niederlassung Neuss
+DESCRIPTION:Negotiable · Full-time · On-site · Neuss. Open: https://jobz
+ one.pages.dev/job/neuss-ergotherapeut-in-m-w-d-schwerpunkt-handtherapie
+URL:https://jobzone.pages.dev/job/neuss-ergotherapeut-in-m-w-d-schwerpunkt-
+ handtherapie
+END:VEVENT
+END:VCALENDAR

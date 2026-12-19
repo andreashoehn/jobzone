@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Faßberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-47581fc681d355fb@jobzone.pages.dev
+DTSTAMP:20261218T134236Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fluggerätmechaniker (m/w/d) in Faßberg - Inklusiver Job — Airbu
+ s
+DESCRIPTION:Negotiable · Full-time · On-site · Faßberg. Open: https://j
+ obzone.pages.dev/job/fassberg-fluggeraetmechaniker-m-w-d-in-fassberg-inklu
+ siver-job
+URL:https://jobzone.pages.dev/job/fassberg-fluggeraetmechaniker-m-w-d-in-fa
+ ssberg-inklusiver-job
+END:VEVENT
+END:VCALENDAR

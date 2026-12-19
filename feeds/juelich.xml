@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Jülich</title>
+  <link>https://jobzone.pages.dev/city/juelich</link>
+  <description>Live job listings in Jülich. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/juelich" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sachbearbeiter:in für den Gesamtbetriebsrat / Betriebsrat (19,5 Std./Woche) (w/m/d) - Inklusiver Job — Forschungszentrum Jülich (Jülich)</title>
+      <link>https://jobzone.pages.dev/job/juelich-sachbearbeiter-in-fuer-den-gesamtbetriebsrat-betriebsrat-19-5-std-woche-w-m-d-inklusiver-job</link>
+      <guid isPermaLink="false">sc-2e00a05c77caeb49</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Jülich — via jobs.de. Original: https://www.jobs.de/job/sachbearbeiterin-fuer-den-gesamtbetriebsrat-betriebsrat-195-stdwoche-wmd-inklusiver-job-2304671</description>
+    </item>
+    <item>
+      <title>Beamline- und Instrumentierungsingenieur:in (w/m/d) - Inklusiver Job — Forschungszentrum Jülich (Jülich)</title>
+      <link>https://jobzone.pages.dev/job/juelich-beamline-und-instrumentierungsingenieur-in-w-m-d-inklusiver-job</link>
+      <guid isPermaLink="false">sc-81e962d40e01b003</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Jülich — via jobs.de. Original: https://www.jobs.de/job/beamline-und-instrumentierungsingenieurin-wmd-inklusiver-job-2304665</description>
+    </item>
+    <item>
+      <title>Masterarbeit – Modellierung und Optimierung zukünftiger Strommärkte und des Engpassmanagements in Übertragungsnetzen - I — Forschungszentrum Jülich (Jülich)</title>
+      <link>https://jobzone.pages.dev/job/juelich-masterarbeit-modellierung-und-optimierung-zukuenftiger-strommaerkte-und-des-engpassmanagements-in-uebertragungsnetzen-i</link>
+      <guid isPermaLink="false">sc-1ae2f8e1d0d66746</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Jülich — via jobs.de. Original: https://www.jobs.de/job/masterarbeit-modellierung-und-optimierung-zukuenftiger-strommaerkte-und-des-engpassmanagements-2304658</description>
+    </item>
+    <item>
+      <title>Fachkraft für Wasserversorgungstechnik (w/m/d) - Inklusiver Job — Forschungszentrum Jülich (Jülich)</title>
+      <link>https://jobzone.pages.dev/job/juelich-fachkraft-fuer-wasserversorgungstechnik-w-m-d-inklusiver-job</link>
+      <guid isPermaLink="false">sc-e2105fde61c27f58</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Jülich — via jobs.de. Original: https://www.jobs.de/job/fachkraft-fuer-wasserversorgungstechnik-wmd-inklusiver-job-2304656</description>
+    </item>
+</channel>
+</rss>

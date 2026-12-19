@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Osnabrück</title>
+  <link>https://jobzone.pages.dev/city/osnabrueck</link>
+  <description>Live job listings in Osnabrück. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/osnabrueck" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Service Manager – IT Service Management (w/m/d) — Right Search (Osnabrück)</title>
+      <link>https://jobzone.pages.dev/job/osnabrueck-service-manager-it-service-management-w-m-d</link>
+      <guid isPermaLink="false">sc-23fe3d12b1d75c54</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Osnabrück — via jobs.de. Original: https://www.jobs.de/job/service-manager-it-service-management-wmd-2309054</description>
+    </item>
+    <item>
+      <title>Ausbildung Kaufmann/-frau für Büromanagement (m/w/d) — Gehrmeyer Orthopädie und Rehatechnik GmbH (Osnabrück)</title>
+      <link>https://jobzone.pages.dev/job/osnabrueck-ausbildung-kaufmann-frau-fuer-bueromanagement-m-w-d</link>
+      <guid isPermaLink="false">sc-f22524ba29ec1b26</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Osnabrück — via jobs.de. Original: https://www.jobs.de/job/ausbildung-kaufmann-frau-fuer-bueromanagement-mwd-2308761</description>
+    </item>
+    <item>
+      <title>**Arena Bremen sucht Industrieelektriker (m/w/d) - Betriebstechnik** — ARENA Personal Mgmt. GmbH Bremen (Osnabrück)</title>
+      <link>https://jobzone.pages.dev/job/osnabrueck-arena-bremen-sucht-industrieelektriker-m-w-d-betriebstechnik</link>
+      <guid isPermaLink="false">sc-4d1e5c3f1afe2515</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Osnabrück — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003488662-S</description>
+    </item>
+    <item>
+      <title>Vertriebsmitarbeiter im Außendienst (m/w/d) für Osnabrück und Bremen — Robert Schiessl GmbH (Osnabrück)</title>
+      <link>https://jobzone.pages.dev/job/osnabrueck-vertriebsmitarbeiter-im-aussendienst-m-w-d-fuer-osnabrueck-und-bremen</link>
+      <guid isPermaLink="false">sc-faaff82acc81e551</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Osnabrück — via Arbeitsagentur. Original: https://www.yourfirm.de/job/detail/YF-55732/?utm_source=bundesagentur&amp;utm_medium=unpaid-partner&amp;utm_campaign=000</description>
+    </item>
+    <item>
+      <title>Assistenz der Heimleitung / Einrichtungsleitung — SenVital Senioren- und Pflegezentrum Osnabrück-Haste (Osnabrück)</title>
+      <link>https://jobzone.pages.dev/job/osnabrueck-assistenz-der-heimleitung-einrichtungsleitung</link>
+      <guid isPermaLink="false">sc-5de91ed613802deb</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Osnabrück — via jobs.de. Original: https://www.jobs.de/job/assistenz-der-heimleitung-einrichtungsleitung-2305738</description>
+    </item>
+</channel>
+</rss>

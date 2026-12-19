@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wien 1. Bezirk (Innere Stadt)</title>
+  <link>https://jobzone.pages.dev/city/wien-1-bezirk-innere-stadt</link>
+  <description>Live job listings in Wien 1. Bezirk (Innere Stadt). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wien-1-bezirk-innere-stadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>R&amp;D Technologist (m/w/d) — Hain Celestial (Wien 1. Bezirk (Innere Stadt))</title>
+      <link>https://jobzone.pages.dev/job/wien-1-bezirk-innere-stadt-r-d-technologist-m-w-d</link>
+      <guid isPermaLink="false">sc-6e41cd79ff17124a</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>41300 €/y · Full-time · On-site · Wien 1. Bezirk (Innere Stadt) — via karriere.at. Original: https://www.karriere.at/jobs/10042505</description>
+    </item>
+</channel>
+</rss>

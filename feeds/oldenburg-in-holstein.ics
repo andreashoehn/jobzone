@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Oldenburg in Holstein jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4e4534c9c2cd8b5a@jobzone.pages.dev
+DTSTAMP:20261219T050600Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Betriebswirtschaftliche Begleitung (m/w/d) 20 - 30 Std. / wtl. — 
+ Kastanienhof Oldenburg in Holstein / Paritätischer Wohlfahrtsverband
+DESCRIPTION:Negotiable · Full-time · On-site · Oldenburg in Holstein. Op
+ en: https://jobzone.pages.dev/job/oldenburg-in-holstein-betriebswirtschaft
+ liche-begleitung-m-w-d-20-30-std-wtl
+URL:https://jobzone.pages.dev/job/oldenburg-in-holstein-betriebswirtschaftl
+ iche-begleitung-m-w-d-20-30-std-wtl
+END:VEVENT
+END:VCALENDAR

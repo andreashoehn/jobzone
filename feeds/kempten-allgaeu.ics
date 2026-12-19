@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kempten (Allgäu) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3a89332393774ae5@jobzone.pages.dev
+DTSTAMP:20261218T185629Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter (m/w/d) - Allgäu und Raum Stuttgart — WeberHaus GmbH &
+  Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Kempten (Allgäu). Open: 
+ https://jobzone.pages.dev/job/kempten-allgaeu-bauleiter-m-w-d-allgaeu-und-
+ raum-stuttgart
+URL:https://jobzone.pages.dev/job/kempten-allgaeu-bauleiter-m-w-d-allgaeu-u
+ nd-raum-stuttgart
+END:VEVENT
+END:VCALENDAR

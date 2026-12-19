@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ochtrup jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1f80199021f82e74@jobzone.pages.dev
+DTSTAMP:20261219T050420Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkaufsberater (m/w/d) — Samsonite GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Ochtrup. Open: https://jo
+ bzone.pages.dev/job/ochtrup-verkaufsberater-m-w-d
+URL:https://jobzone.pages.dev/job/ochtrup-verkaufsberater-m-w-d
+END:VEVENT
+END:VCALENDAR

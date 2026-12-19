@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Roma</title>
+  <link>https://jobzone.pages.dev/city/roma</link>
+  <description>Live job listings in Roma. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/roma" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Infermiere Casal Palocco — Consorzio Gruppo La Meridiana Soc. Coop. (Roma)</title>
+      <link>https://jobzone.pages.dev/job/roma-infermiere-casal-palocco</link>
+      <guid isPermaLink="false">sc-397cf3b6e093f461</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Roma — via Adzuna. Original: https://www.adzuna.it/details/6008640554?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

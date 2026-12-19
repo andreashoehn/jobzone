@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Feldmoching-Hasenbergl jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8fc705b0f8ad4522@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Augenoptikermeister (gn) — Apollo-Optik Holding GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Feldmoching-Hasenbergl. O
+ pen: https://jobzone.pages.dev/job/feldmoching-hasenbergl-augenoptikermeis
+ ter-gn
+URL:https://jobzone.pages.dev/job/feldmoching-hasenbergl-augenoptikermeiste
+ r-gn
+END:VEVENT
+END:VCALENDAR

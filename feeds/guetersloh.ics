@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gütersloh jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4ec8ba2a08e3c10a@jobzone.pages.dev
+DTSTAMP:20261218T193559Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Praktikant:in Strategic Finance and Investments (m/w/d) - Inklusive
+ r Job — Bertelsmann SE & Co. KGaA
+DESCRIPTION:Negotiable · Full-time · On-site · Gütersloh. Open: https:/
+ /jobzone.pages.dev/job/guetersloh-praktikant-in-strategic-finance-and-inve
+ stments-m-w-d-inklusiver-job
+URL:https://jobzone.pages.dev/job/guetersloh-praktikant-in-strategic-financ
+ e-and-investments-m-w-d-inklusiver-job
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bremerhaven</title>
+  <link>https://jobzone.pages.dev/city/bremerhaven</link>
+  <description>Live job listings in Bremerhaven. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bremerhaven" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vertriebsmitarbeiter (m/w/d) Außendienst,Bremen,Bremerhaven — SHK Handels GmbH (Bremerhaven)</title>
+      <link>https://jobzone.pages.dev/job/bremerhaven-vertriebsmitarbeiter-m-w-d-aussendienst-bremen-bremerhaven</link>
+      <guid isPermaLink="false">sc-d232367a4db1f986</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bremerhaven — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Vertriebsmitarbeiter-D-Aussendienst-1347461?cp=BA</description>
+    </item>
+    <item>
+      <title>Qualitätsmanager (m/w/d) Bremen in Direkteinstellung — DEKRA Arbeit GmbH (Bremerhaven)</title>
+      <link>https://jobzone.pages.dev/job/bremerhaven-qualitaetsmanager-m-w-d-bremen-in-direkteinstellung</link>
+      <guid isPermaLink="false">sc-d0d69450d6265203</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bremerhaven — via Arbeitsagentur. Original: https://jobboard.compleet.com/?externalId=5010465862</description>
+    </item>
+    <item>
+      <title>Bauleiter Elektrotechnik (w/m/d) — PAUL Tech AG (Bremerhaven)</title>
+      <link>https://jobzone.pages.dev/job/bremerhaven-bauleiter-elektrotechnik-w-m-d</link>
+      <guid isPermaLink="false">sc-5f90c3de5d070b21</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bremerhaven — via jobs.de. Original: https://www.jobs.de/job/bauleiter-elektrotechnik-wmd-2306949</description>
+    </item>
+</channel>
+</rss>

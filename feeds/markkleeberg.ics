@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Markkleeberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8a7684e286e37250@jobzone.pages.dev
+DTSTAMP:20261218T193144Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauüberwacher / Bauleiter (m/w/d) Versorgungstechnik\, Leipzig —
+  Sehlhoff GmbH Leipzig
+DESCRIPTION:Negotiable · Full-time · On-site · Markkleeberg. Open: https
+ ://jobzone.pages.dev/job/markkleeberg-bauueberwacher-bauleiter-m-w-d-verso
+ rgungstechnik-leipzig
+URL:https://jobzone.pages.dev/job/markkleeberg-bauueberwacher-bauleiter-m-w
+ -d-versorgungstechnik-leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9534838d9c341abc@jobzone.pages.dev
+DTSTAMP:20261218T193135Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Key User (m/w/d) in Leipzig — Schmitt + Sohn Aufzüge GmbH & Co. 
+ KG
+DESCRIPTION:Negotiable · Full-time · On-site · Markkleeberg. Open: https
+ ://jobzone.pages.dev/job/markkleeberg-key-user-m-w-d-in-leipzig
+URL:https://jobzone.pages.dev/job/markkleeberg-key-user-m-w-d-in-leipzig
+END:VEVENT
+END:VCALENDAR

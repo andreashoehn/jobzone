@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Heidelberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-271235ae01a2036b@jobzone.pages.dev
+DTSTAMP:20261219T111519Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Wirtschaftsingenieur (m/w/d) mit chemischem Profil in Teilzeit als 
+ Vertriebsassistent — Reichelt Chemietechnik GmbH & Co.
+DESCRIPTION:Negotiable · Part-time · On-site · Heidelberg. Open: https:/
+ /jobzone.pages.dev/job/heidelberg-wirtschaftsingenieur-m-w-d-mit-chemische
+ m-profil-in-teilzeit-als-vertriebsassistent
+URL:https://jobzone.pages.dev/job/heidelberg-wirtschaftsingenieur-m-w-d-mit
+ -chemischem-profil-in-teilzeit-als-vertriebsassistent
+END:VEVENT
+END:VCALENDAR

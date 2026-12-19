@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Satteldorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2109d6bb389a736d@jobzone.pages.dev
+DTSTAMP:20261219T191605Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Staplerfahrer / Verlader (m/w/d) im Umschlagslager — Geis Gruppe
+DESCRIPTION:Negotiable · Full-time · On-site · Satteldorf. Open: https:/
+ /jobzone.pages.dev/job/satteldorf-staplerfahrer-verlader-m-w-d-im-umschlag
+ slager
+URL:https://jobzone.pages.dev/job/satteldorf-staplerfahrer-verlader-m-w-d-i
+ m-umschlagslager
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b6985be42af67ff4@jobzone.pages.dev
+DTSTAMP:20261218T135046Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Staplerfahrer / Verlader (m/w/d) im Umschlagslager — Geis Gruppe
+DESCRIPTION:Negotiable · Full-time · On-site · Satteldorf. Open: https:/
+ /jobzone.pages.dev/job/satteldorf-staplerfahrer-verlader-m-w-d-im-umschlag
+ slager-2
+URL:https://jobzone.pages.dev/job/satteldorf-staplerfahrer-verlader-m-w-d-i
+ m-umschlagslager-2
+END:VEVENT
+END:VCALENDAR

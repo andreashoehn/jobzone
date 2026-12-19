@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Trento</title>
+  <link>https://jobzone.pages.dev/city/trento</link>
+  <description>Live job listings in Trento. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/trento" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Infermiere casa circondariale trento (m/f/nb) — Randstad filiale nord-est medical (Trento)</title>
+      <link>https://jobzone.pages.dev/job/trento-infermiere-casa-circondariale-trento-m-f-nb</link>
+      <guid isPermaLink="false">sc-3333d6eda2df73c3</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Trento — via Adzuna. Original: https://www.adzuna.it/details/6009080612?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

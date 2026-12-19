@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Baden-Wuerttemberg</title>
+  <link>https://jobzone.pages.dev/city/baden-wuerttemberg</link>
+  <description>Live job listings in Baden-Wuerttemberg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/baden-wuerttemberg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mobiler Kundenberater Fahrzeugbewertung &amp; Ankauf - Raum Karlsruhe (m/w/d) — AUTO1 Group SE (Baden-Wuerttemberg)</title>
+      <link>https://jobzone.pages.dev/job/baden-wuerttemberg-mobiler-kundenberater-fahrzeugbewertung-ankauf-raum-karlsruhe-m-w-d</link>
+      <guid isPermaLink="false">sc-6ab8cc31ccf9f59c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Baden-Wuerttemberg — via Arbeitsagentur. Original: https://www.oberrheinischer-jobanzeiger.de/job/detail/REG-48598/?utm_source=bundesagentur&amp;utm_medium=unpaid-partner&amp;utm_campaign=000</description>
+    </item>
+    <item>
+      <title>Vertriebsmitarbeiter im Außendienst (m/w/d) Großraum Karlsruhe — HANS HENGLEIN &amp; SOHN GmbH (Baden-Wuerttemberg)</title>
+      <link>https://jobzone.pages.dev/job/baden-wuerttemberg-vertriebsmitarbeiter-im-aussendienst-m-w-d-grossraum-karlsruhe</link>
+      <guid isPermaLink="false">sc-8a30d9ff6384309b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Baden-Wuerttemberg — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003966680-S</description>
+    </item>
+</channel>
+</rss>

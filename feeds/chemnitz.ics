@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Chemnitz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b32e163375d40a3b@jobzone.pages.dev
+DTSTAMP:20261219T173113Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter Kundenbetreuung (m/w/d) — SASKIA Informations-Systeme
+  GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Chemnitz. Open: https://j
+ obzone.pages.dev/job/chemnitz-mitarbeiter-kundenbetreuung-m-w-d
+URL:https://jobzone.pages.dev/job/chemnitz-mitarbeiter-kundenbetreuung-m-w-
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e1b7023ac1f51fe8@jobzone.pages.dev
+DTSTAMP:20261219T110929Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Therapieexpert:in / Homecare Manager:in im Außendienst (m/w/d) —
+  Amacuro Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Chemnitz. Open: https://j
+ obzone.pages.dev/job/chemnitz-therapieexpert-in-homecare-manager-in-im-aus
+ sendienst-m-w-d
+URL:https://jobzone.pages.dev/job/chemnitz-therapieexpert-in-homecare-manag
+ er-in-im-aussendienst-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1a2b612cc7afabd6@jobzone.pages.dev
+DTSTAMP:20261218T193135Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Reinigungskraft (w/m/d) I Leipzig I JLDZAT — Peter Schneider Geb
+ äudedienstleistungen GmbH & Co. KG
+DESCRIPTION:Negotiable · Part-time · On-site · Chemnitz. Open: https://j
+ obzone.pages.dev/job/chemnitz-reinigungskraft-w-m-d-i-leipzig-i-jldzat
+URL:https://jobzone.pages.dev/job/chemnitz-reinigungskraft-w-m-d-i-leipzig-
+ i-jldzat
+END:VEVENT
+END:VCALENDAR

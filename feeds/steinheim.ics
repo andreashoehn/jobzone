@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Steinheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3b3fe81ac9140621@jobzone.pages.dev
+DTSTAMP:20261219T050119Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Küchenleiter (m/w/d) Schwerpunkt Service\, Cafeterien und Essen au
+ f Rädern — KWE Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Steinheim. Open: https://
+ jobzone.pages.dev/job/steinheim-kuechenleiter-m-w-d-schwerpunkt-service-ca
+ feterien-und-essen-auf-raedern
+URL:https://jobzone.pages.dev/job/steinheim-kuechenleiter-m-w-d-schwerpunkt
+ -service-cafeterien-und-essen-auf-raedern
+END:VEVENT
+END:VCALENDAR

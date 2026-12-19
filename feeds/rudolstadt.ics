@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Rudolstadt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-def534a980742f68@jobzone.pages.dev
+DTSTAMP:20261219T191555Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Standortleiter (m/w/d) — Geis Gruppe
+DESCRIPTION:Negotiable · Full-time · On-site · Rudolstadt. Open: https:/
+ /jobzone.pages.dev/job/rudolstadt-standortleiter-m-w-d
+URL:https://jobzone.pages.dev/job/rudolstadt-standortleiter-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9b482bdf9ffc4951@jobzone.pages.dev
+DTSTAMP:20261218T135037Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Standortleiter (m/w/d) — Geis Gruppe
+DESCRIPTION:Negotiable · Full-time · On-site · Rudolstadt. Open: https:/
+ /jobzone.pages.dev/job/rudolstadt-standortleiter-m-w-d-2
+URL:https://jobzone.pages.dev/job/rudolstadt-standortleiter-m-w-d-2
+END:VEVENT
+END:VCALENDAR

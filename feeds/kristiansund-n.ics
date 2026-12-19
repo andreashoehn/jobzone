@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kristiansund N jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e1362a3e18bf5a1c@jobzone.pages.dev
+DTSTAMP:20261219T142757Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lufthavnbetjent — Avinor AS
+DESCRIPTION:Negotiable · Full-time · On-site · Kristiansund N. Open: htt
+ ps://jobzone.pages.dev/job/kristiansund-n-lufthavnbetjent
+URL:https://jobzone.pages.dev/job/kristiansund-n-lufthavnbetjent
+END:VEVENT
+END:VCALENDAR

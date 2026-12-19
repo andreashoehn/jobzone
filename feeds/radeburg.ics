@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Radeburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-80a75718a4e57a03@jobzone.pages.dev
+DTSTAMP:20261219T050105Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Auslieferungsfahrer (m/w/d) für das Essen — Rollendes Gastmahl S
+ teffen Bischoff
+DESCRIPTION:Negotiable · Part-time · On-site · Radeburg. Open: https://j
+ obzone.pages.dev/job/radeburg-auslieferungsfahrer-m-w-d-fuer-das-essen
+URL:https://jobzone.pages.dev/job/radeburg-auslieferungsfahrer-m-w-d-fuer-d
+ as-essen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a168057d5c3bf5f3@jobzone.pages.dev
+DTSTAMP:20261218T193142Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Filialhandwerker (m/w/d)\, Region Leipzig / Chemnitz — Lidl Diens
+ tleistung GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Radeburg. Open: https://j
+ obzone.pages.dev/job/radeburg-filialhandwerker-m-w-d-region-leipzig-chemni
+ tz
+URL:https://jobzone.pages.dev/job/radeburg-filialhandwerker-m-w-d-region-le
+ ipzig-chemnitz
+END:VEVENT
+END:VCALENDAR

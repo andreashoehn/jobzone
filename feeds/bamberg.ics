@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bamberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d7759eed77d5c871@jobzone.pages.dev
+DTSTAMP:20261219T111259Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Finanzbuchhalter (m/w/d) gesucht — Becker\, Zeiler & Partner Steu
+ erberatungsgesellschaft mbB
+DESCRIPTION:Negotiable · Full-time · On-site · Bamberg. Open: https://jo
+ bzone.pages.dev/job/bamberg-finanzbuchhalter-m-w-d-gesucht
+URL:https://jobzone.pages.dev/job/bamberg-finanzbuchhalter-m-w-d-gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d890c79cdcf6b7fa@jobzone.pages.dev
+DTSTAMP:20261218T134926Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Zentrale Praxisanleitung (m/w/d) für die Neurochirurgie 10 EH — 
+ Sozialstiftung Bamberg
+DESCRIPTION:Negotiable · Full-time · On-site · Bamberg. Open: https://jo
+ bzone.pages.dev/job/bamberg-zentrale-praxisanleitung-m-w-d-fuer-die-neuroc
+ hirurgie-10-eh
+URL:https://jobzone.pages.dev/job/bamberg-zentrale-praxisanleitung-m-w-d-fu
+ er-die-neurochirurgie-10-eh
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f55f74d8163c761f@jobzone.pages.dev
+DTSTAMP:20261218T134806Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Elektromonteur (m\,w\,d) in Vollzeit gesucht! — Dotterweich GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bamberg. Open: https://jo
+ bzone.pages.dev/job/bamberg-elektromonteur-m-w-d-in-vollzeit-gesucht
+URL:https://jobzone.pages.dev/job/bamberg-elektromonteur-m-w-d-in-vollzeit-
+ gesucht
+END:VEVENT
+END:VCALENDAR

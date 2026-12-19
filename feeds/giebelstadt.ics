@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Giebelstadt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f826a83ea3c0dd34@jobzone.pages.dev
+DTSTAMP:20261218T185637Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Praktikum Automatisierungstechnik (w/m/d) im Raum Stuttgart — SSI
+  SCHÄFER Automation GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Giebelstadt. Open: https:
+ //jobzone.pages.dev/job/giebelstadt-praktikum-automatisierungstechnik-w-m-
+ d-im-raum-stuttgart
+URL:https://jobzone.pages.dev/job/giebelstadt-praktikum-automatisierungstec
+ hnik-w-m-d-im-raum-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f29282badd89dfd4@jobzone.pages.dev
+DTSTAMP:20261218T185632Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Praktikum Automatisierungstechnik (w/m/d) im Raum Stuttgart — SSI
+  Schäfer Automation GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · Giebelstadt. Open: https:/
+ /jobzone.pages.dev/job/giebelstadt-praktikum-automatisierungstechnik-w-m-d
+ -im-raum-stuttgart-2
+URL:https://jobzone.pages.dev/job/giebelstadt-praktikum-automatisierungstec
+ hnik-w-m-d-im-raum-stuttgart-2
+END:VEVENT
+END:VCALENDAR

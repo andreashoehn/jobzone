@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Erlangen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-89b5f2596824ad3f@jobzone.pages.dev
+DTSTAMP:20261219T193014Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Working Student (f/m/d) Communications for Grid Software - Inklusiv
+ er Job — Siemens AG
+DESCRIPTION:Negotiable · Part-time · On-site · Erlangen. Open: https://j
+ obzone.pages.dev/job/erlangen-working-student-f-m-d-communications-for-gri
+ d-software-inklusiver-job
+URL:https://jobzone.pages.dev/job/erlangen-working-student-f-m-d-communicat
+ ions-for-grid-software-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c28712d97025b23c@jobzone.pages.dev
+DTSTAMP:20261218T193529Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Senior Public Funding Professional (f/m/d) - Inklusiver Job — Omt
+ erra
+DESCRIPTION:Negotiable · Full-time · On-site · Erlangen. Open: https://j
+ obzone.pages.dev/job/erlangen-senior-public-funding-professional-f-m-d-ink
+ lusiver-job
+URL:https://jobzone.pages.dev/job/erlangen-senior-public-funding-profession
+ al-f-m-d-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a4f7cd383321d763@jobzone.pages.dev
+DTSTAMP:20261218T193309Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Talent Acquisition Service Manager (f/m/d) - Inklusiver Job — Omt
+ erra
+DESCRIPTION:Negotiable · Full-time · On-site · Erlangen. Open: https://j
+ obzone.pages.dev/job/erlangen-talent-acquisition-service-manager-f-m-d-ink
+ lusiver-job
+URL:https://jobzone.pages.dev/job/erlangen-talent-acquisition-service-manag
+ er-f-m-d-inklusiver-job
+END:VEVENT
+END:VCALENDAR

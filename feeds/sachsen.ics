@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Sachsen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4b9c3d4bf53b9d80@jobzone.pages.dev
+DTSTAMP:20261218T193135Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Servicetechniker (m/w/d) für die NL Leipzig — Viertel Motoren Gm
+ bH
+DESCRIPTION:Negotiable · Full-time · On-site · Sachsen. Open: https://jo
+ bzone.pages.dev/job/sachsen-servicetechniker-m-w-d-fuer-die-nl-leipzig
+URL:https://jobzone.pages.dev/job/sachsen-servicetechniker-m-w-d-fuer-die-n
+ l-leipzig
+END:VEVENT
+END:VCALENDAR

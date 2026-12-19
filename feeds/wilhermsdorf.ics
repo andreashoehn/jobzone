@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wilhermsdorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7930dc3dd0b89e6b@jobzone.pages.dev
+DTSTAMP:20261219T192125Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer Schließfunktion (m/w/d) — REWE Markt GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Wilhermsdorf. Open: https
+ ://jobzone.pages.dev/job/wilhermsdorf-verkaeufer-schliessfunktion-m-w-d
+URL:https://jobzone.pages.dev/job/wilhermsdorf-verkaeufer-schliessfunktion-
+ m-w-d
+END:VEVENT
+END:VCALENDAR

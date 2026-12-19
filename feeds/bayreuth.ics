@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bayreuth jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9b1d333fc3fa7438@jobzone.pages.dev
+DTSTAMP:20261219T173033Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Account Manager regional Großkunden im Außendienst (w/m/d) — CW
+ S Hygiene Deutschland GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bayreuth. Open: https://j
+ obzone.pages.dev/job/bayreuth-account-manager-regional-grosskunden-im-auss
+ endienst-w-m-d
+URL:https://jobzone.pages.dev/job/bayreuth-account-manager-regional-grossku
+ nden-im-aussendienst-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-565dbc5229b8ba61@jobzone.pages.dev
+DTSTAMP:20261218T134826Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bibliothekarin / Bibliothekar (m/w/d) — STADT BAYREUTH
+DESCRIPTION:Negotiable · Full-time · On-site · Bayreuth. Open: https://j
+ obzone.pages.dev/job/bayreuth-bibliothekarin-bibliothekar-m-w-d
+URL:https://jobzone.pages.dev/job/bayreuth-bibliothekarin-bibliothekar-m-w-
+ d
+END:VEVENT
+END:VCALENDAR

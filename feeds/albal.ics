@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Albal jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7728cdd2c682b18f@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:AI-First Front-End Engineer — Hybrid — arsys EN
+DESCRIPTION:Negotiable · Full-time · On-site · Albal. Open: https://jobz
+ one.pages.dev/job/albal-ai-first-front-end-engineer-hybrid
+URL:https://jobzone.pages.dev/job/albal-ai-first-front-end-engineer-hybrid
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3ed705fcaad3b417@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:AI-Integrated Front-End Developer — arsys EN
+DESCRIPTION:Negotiable · Full-time · On-site · Albal. Open: https://jobz
+ one.pages.dev/job/albal-ai-integrated-front-end-developer
+URL:https://jobzone.pages.dev/job/albal-ai-integrated-front-end-developer
+END:VEVENT
+END:VCALENDAR

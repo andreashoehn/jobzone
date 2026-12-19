@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bremervörde</title>
+  <link>https://jobzone.pages.dev/city/bremervoerde</link>
+  <description>Live job listings in Bremervörde. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bremervoerde" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632 (Bremervörde)</title>
+      <link>https://jobzone.pages.dev/job/bremervoerde-azubi-sport-und-fitnesskaufmann-frau-m-w-d-ist</link>
+      <guid isPermaLink="false">sc-eec6abf9a8787ace</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Internship · On-site · Bremervörde — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257067</description>
+    </item>
+    <item>
+      <title>Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) — 96033632 (Bremervörde)</title>
+      <link>https://jobzone.pages.dev/job/bremervoerde-duales-studium-fitnessoekonomie-fitnesswissenschaften-m-w-d</link>
+      <guid isPermaLink="false">sc-db5dd7d289063325</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Internship · On-site · Bremervörde — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257235</description>
+    </item>
+    <item>
+      <title>Pflegehelfer (m/w/d) in und um Bremen — House of Healthcare Professionals GmbH | Niederlassung Bremen (Bremervörde)</title>
+      <link>https://jobzone.pages.dev/job/bremervoerde-pflegehelfer-m-w-d-in-und-um-bremen</link>
+      <guid isPermaLink="false">sc-cd388dc71ac1ddaf</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bremervörde — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/12412-ec8d8037_JB5220263-S</description>
+    </item>
+</channel>
+</rss>

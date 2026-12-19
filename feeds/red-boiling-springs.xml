@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Red Boiling Springs</title>
+  <link>https://jobzone.pages.dev/city/red-boiling-springs</link>
+  <description>Live job listings in Red Boiling Springs. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/red-boiling-springs" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>LPN/RN MDS Coordinator — The Palace Healthcare and Rehabilitation Center (Red Boiling Springs)</title>
+      <link>https://jobzone.pages.dev/job/red-boiling-springs-lpn-rn-mds-coordinator</link>
+      <guid isPermaLink="false">sc-c8f0de21fc545bdc</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>61778.76 $/mo · Full-time · On-site · Red Boiling Springs — via Adzuna. Original: https://www.adzuna.com/details/6009619196?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Ditzingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-32f613c0ea27250e@jobzone.pages.dev
+DTSTAMP:20261218T185636Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Empfangsmitarbeiter (m/w/d) in Stuttgart-Feuerbach\, Minijob oder T
+ eilzeit — H.E. Keller GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Ditzingen. Open: https://
+ jobzone.pages.dev/job/ditzingen-empfangsmitarbeiter-m-w-d-in-stuttgart-feu
+ erbach-minijob-oder-teilzeit
+URL:https://jobzone.pages.dev/job/ditzingen-empfangsmitarbeiter-m-w-d-in-st
+ uttgart-feuerbach-minijob-oder-teilzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-75d93d9ed91e17fa@jobzone.pages.dev
+DTSTAMP:20261218T185626Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mitarbeiter Housekeeping m/w/d in Stuttgart Ditzingen — PLAZA INN
+  Stuttgart-Ditzingen
+DESCRIPTION:Negotiable · Part-time · On-site · Ditzingen. Open: https://
+ jobzone.pages.dev/job/ditzingen-mitarbeiter-housekeeping-m-w-d-in-stuttgar
+ t-ditzingen
+URL:https://jobzone.pages.dev/job/ditzingen-mitarbeiter-housekeeping-m-w-d-
+ in-stuttgart-ditzingen
+END:VEVENT
+END:VCALENDAR

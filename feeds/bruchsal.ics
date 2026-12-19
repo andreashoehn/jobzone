@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bruchsal jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c822022ddfa7c389@jobzone.pages.dev
+DTSTAMP:20261219T190802Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionsmitarbeiter (m/w/d) für Karlsruhe / Ettlingen / Bruchsa
+ l — Randstad Deutschland GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Bruchsal. Open: https://j
+ obzone.pages.dev/job/bruchsal-produktionsmitarbeiter-m-w-d-fuer-karlsruhe-
+ ettlingen-bruchsal
+URL:https://jobzone.pages.dev/job/bruchsal-produktionsmitarbeiter-m-w-d-fue
+ r-karlsruhe-ettlingen-bruchsal
+END:VEVENT
+END:VCALENDAR

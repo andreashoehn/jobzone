@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lier jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a8999efced0bbc25@jobzone.pages.dev
+DTSTAMP:20261219T174701Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lærer — Lier kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Lier. Open: https://jobzo
+ ne.pages.dev/job/lier-l-rer
+URL:https://jobzone.pages.dev/job/lier-l-rer
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6a9dc10662c30cc0@jobzone.pages.dev
+DTSTAMP:20261219T142709Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Villa Skaar Frogner søker bestyrer (daglig leder) i Lier — Villa
+  Skaar Frogner
+DESCRIPTION:Negotiable · Full-time · On-site · Lier. Open: https://jobzo
+ ne.pages.dev/job/lier-villa-skaar-frogner-s-ker-bestyrer-daglig-leder-i-li
+ er
+URL:https://jobzone.pages.dev/job/lier-villa-skaar-frogner-s-ker-bestyrer-d
+ aglig-leder-i-lier
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a4149a00bbfd3c42@jobzone.pages.dev
+DTSTAMP:20261219T111825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Rådgiver — OKVIKEN OPPLÆRINGSKONTOR FOR OFFENTLIG OG PRIVAT SEK
+ TOR
+DESCRIPTION:59590–65240 €/y · Full-time · On-site · Lier. Open: http
+ s://jobzone.pages.dev/job/lier-radgiver
+URL:https://jobzone.pages.dev/job/lier-radgiver
+END:VEVENT
+END:VCALENDAR

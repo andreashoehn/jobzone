@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Frechen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-45af54db916b45b3@jobzone.pages.dev
+DTSTAMP:20261219T141421Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teamleiter Grünpflege - Bonn (m/w/d) — Vonovia Recruiting DE
+DESCRIPTION:Negotiable · Full-time · On-site · Frechen. Open: https://jo
+ bzone.pages.dev/job/frechen-teamleiter-gruenpflege-bonn-m-w-d
+URL:https://jobzone.pages.dev/job/frechen-teamleiter-gruenpflege-bonn-m-w-d
+END:VEVENT
+END:VCALENDAR

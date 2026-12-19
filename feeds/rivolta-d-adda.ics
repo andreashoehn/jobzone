@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Rivolta d'Adda jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b08ac6953ed7d502@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/A PER GESTIONE RSD E FARMACI - RIVOLTA D'ADDA (CR) — E
+ tjca S.p.a.
+DESCRIPTION:Negotiable · Full-time · On-site · Rivolta d'Adda. Open: htt
+ ps://jobzone.pages.dev/job/rivolta-d-adda-infermiere-a-per-gestione-rsd-e-
+ farmaci-rivolta-d-adda-cr
+URL:https://jobzone.pages.dev/job/rivolta-d-adda-infermiere-a-per-gestione-
+ rsd-e-farmaci-rivolta-d-adda-cr
+END:VEVENT
+END:VCALENDAR

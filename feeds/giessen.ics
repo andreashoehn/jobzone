@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gießen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b89ba255db32a92d@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kurstrainer Yoga/Pilates (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Gießen. Open: https://jo
+ bzone.pages.dev/job/giessen-kurstrainer-yoga-pilates-m-w-d
+URL:https://jobzone.pages.dev/job/giessen-kurstrainer-yoga-pilates-m-w-d
+END:VEVENT
+END:VCALENDAR

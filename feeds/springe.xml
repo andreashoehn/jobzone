@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Springe</title>
+  <link>https://jobzone.pages.dev/city/springe</link>
+  <description>Live job listings in Springe. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/springe" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegefachkraft Pflegeheim (m/w/d) (m/w/d) — Nordik-Care Unternehmensgruppe (Springe)</title>
+      <link>https://jobzone.pages.dev/job/springe-pflegefachkraft-pflegeheim-m-w-d-m-w-d</link>
+      <guid isPermaLink="false">sc-531d9bed725414a7</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Springe — via jobs.de. Original: https://www.jobs.de/job/pflegefachkraft-pflegeheim-mwd-mwd-2308781</description>
+    </item>
+</channel>
+</rss>

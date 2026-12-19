@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Geratal jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-697a2cf671c4cfd3@jobzone.pages.dev
+DTSTAMP:20261218T193949Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Residenzberatung — Pro Seniore Residenz Rosental\, Gräfenroda
+DESCRIPTION:Negotiable · Full-time · On-site · Geratal. Open: https://jo
+ bzone.pages.dev/job/geratal-residenzberatung
+URL:https://jobzone.pages.dev/job/geratal-residenzberatung
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Cesano Maderno jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-caf4f8df0dc78baf@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere Infermiera in libera professione — Relizont
+DESCRIPTION:24000–33600 €/mo · Full-time · On-site · Cesano Maderno.
+  Open: https://jobzone.pages.dev/job/cesano-maderno-infermiere-infermiera-
+ in-libera-professione
+URL:https://jobzone.pages.dev/job/cesano-maderno-infermiere-infermiera-in-l
+ ibera-professione
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schwanewede jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7cacb7c2a2a3fe8b@jobzone.pages.dev
+DTSTAMP:20261219T063530Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Monteur (m/w/d) in Bremen — Zeit & Plan GmbH Gesellschaft für Pe
+ rsonalmanagement
+DESCRIPTION:Negotiable · Full-time · On-site · Schwanewede. Open: https:
+ //jobzone.pages.dev/job/schwanewede-monteur-m-w-d-in-bremen
+URL:https://jobzone.pages.dev/job/schwanewede-monteur-m-w-d-in-bremen
+END:VEVENT
+END:VCALENDAR

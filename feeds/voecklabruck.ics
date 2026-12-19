@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Vöcklabruck jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a3fbd70cd41cf842@jobzone.pages.dev
+DTSTAMP:20261219T112141Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Techn. Verkaufsberater/Projektbetreuer Innendienst (m/w/d) — Sch
+ ütter GmbH
+DESCRIPTION:35000 €/y · Full-time · On-site · Vöcklabruck. Open: http
+ s://jobzone.pages.dev/job/voecklabruck-techn-verkaufsberater-projektbetreu
+ er-innendienst-m-w-d
+URL:https://jobzone.pages.dev/job/voecklabruck-techn-verkaufsberater-projek
+ tbetreuer-innendienst-m-w-d
+END:VEVENT
+END:VCALENDAR

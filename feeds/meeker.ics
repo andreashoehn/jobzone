@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Meeker jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a7b7bbf426fe10d0@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CNA - Long Term Care (LTC) - CNA — Pioneers Medical Center
+DESCRIPTION:58188 $/mo · Full-time · On-site · Meeker. Open: https://job
+ zone.pages.dev/job/meeker-cna-long-term-care-ltc-cna
+URL:https://jobzone.pages.dev/job/meeker-cna-long-term-care-ltc-cna
+END:VEVENT
+END:VCALENDAR

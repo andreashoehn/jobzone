@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Loddefjord jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c78dfd9f656b0d63@jobzone.pages.dev
+DTSTAMP:20261219T111830Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fagleder i sykepleierteam — Bergen kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Loddefjord. Open: https:/
+ /jobzone.pages.dev/job/loddefjord-fagleder-i-sykepleierteam
+URL:https://jobzone.pages.dev/job/loddefjord-fagleder-i-sykepleierteam
+END:VEVENT
+END:VCALENDAR

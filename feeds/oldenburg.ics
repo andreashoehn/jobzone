@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Oldenburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4d7cfbcbf93a2965@jobzone.pages.dev
+DTSTAMP:20261218T193759Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Ingenieur / Physiker (m/w/d) im technischen Vertrieb für Hightech-
+ Anwendungen im Bereich Halbleiter & Photonik — SmarAct GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Oldenburg. Open: https://
+ jobzone.pages.dev/job/oldenburg-ingenieur-physiker-m-w-d-im-technischen-ve
+ rtrieb-fuer-hightech-anwendungen-im-bereich-halbleiter-photonik
+URL:https://jobzone.pages.dev/job/oldenburg-ingenieur-physiker-m-w-d-im-tec
+ hnischen-vertrieb-fuer-hightech-anwendungen-im-bereich-halbleiter-photonik
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-530459015a8b71bf@jobzone.pages.dev
+DTSTAMP:20261218T193749Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Technischer Produktmanager (m/w/d) Steuergeräte / Controller — S
+ marAct GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Oldenburg. Open: https://
+ jobzone.pages.dev/job/oldenburg-technischer-produktmanager-m-w-d-steuerger
+ aete-controller
+URL:https://jobzone.pages.dev/job/oldenburg-technischer-produktmanager-m-w-
+ d-steuergeraete-controller
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-95d8fbe82f9c361e@jobzone.pages.dev
+DTSTAMP:20261218T193739Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sachbearbeiter (m/w/d) kaufmännische Administration / Rechnungswes
+ en — SmarAct Metrology GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Oldenburg. Open: https://
+ jobzone.pages.dev/job/oldenburg-sachbearbeiter-m-w-d-kaufmaennische-admini
+ stration-rechnungswesen
+URL:https://jobzone.pages.dev/job/oldenburg-sachbearbeiter-m-w-d-kaufmaenni
+ sche-administration-rechnungswesen
+END:VEVENT
+END:VCALENDAR

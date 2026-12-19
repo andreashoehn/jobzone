@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kitzingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4aa764ef94d97b92@jobzone.pages.dev
+DTSTAMP:20261219T173223Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium zum Diplom-Verwaltungswirt (FH) (m/w/d) - 01.09.2027
+  — Landratsamt Kitzingen
+DESCRIPTION:Negotiable · Full-time · On-site · Kitzingen. Open: https://
+ jobzone.pages.dev/job/kitzingen-duales-studium-zum-diplom-verwaltungswirt-
+ fh-m-w-d-01-09-2027
+URL:https://jobzone.pages.dev/job/kitzingen-duales-studium-zum-diplom-verwa
+ ltungswirt-fh-m-w-d-01-09-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-292f5466f019f132@jobzone.pages.dev
+DTSTAMP:20261218T135056Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegefachkraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Kitzingen. Open: https://
+ jobzone.pages.dev/job/kitzingen-pflegefachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/kitzingen-pflegefachkraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1e5074a8154be580@jobzone.pages.dev
+DTSTAMP:20261218T135246Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegehilfskraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Kitzingen. Open: https://
+ jobzone.pages.dev/job/kitzingen-pflegehilfskraft-m-w-d
+URL:https://jobzone.pages.dev/job/kitzingen-pflegehilfskraft-m-w-d
+END:VEVENT
+END:VCALENDAR

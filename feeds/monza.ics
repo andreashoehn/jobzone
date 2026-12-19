@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Monza jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-da32e48c1a32f5b8@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere Infermiera in libera professione — Relizont
+DESCRIPTION:Negotiable · Full-time · On-site · Monza. Open: https://jobz
+ one.pages.dev/job/monza-infermiere-infermiera-in-libera-professione
+URL:https://jobzone.pages.dev/job/monza-infermiere-infermiera-in-libera-pro
+ fessione
+END:VEVENT
+END:VCALENDAR

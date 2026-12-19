@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Harz</title>
+  <link>https://jobzone.pages.dev/city/harz</link>
+  <description>Live job listings in Harz. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/harz" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Therapieexpert:in / Homecare Manager:in im Außendienst (m/w/d) — Amacuro Service GmbH (Harz)</title>
+      <link>https://jobzone.pages.dev/job/harz-therapieexpert-in-homecare-manager-in-im-aussendienst-m-w-d</link>
+      <guid isPermaLink="false">sc-f2d45938df2ecf3d</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Harz — via jobs.de. Original: https://www.jobs.de/job/therapieexpertin-homecare-managerin-im-aussendienst-mwd-2308782</description>
+    </item>
+</channel>
+</rss>

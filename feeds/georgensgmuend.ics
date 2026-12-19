@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Georgensgmünd jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-99b52e03f7c2027e@jobzone.pages.dev
+DTSTAMP:20261218T234318Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sachbearbeiter Qualitätssicherung\, stellvertretender QMB (m/w/d) 
+ — DEMA Präzisionsteile GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Georgensgmünd. Open: htt
+ ps://jobzone.pages.dev/job/georgensgmuend-sachbearbeiter-qualitaetssicheru
+ ng-stellvertretender-qmb-m-w-d
+URL:https://jobzone.pages.dev/job/georgensgmuend-sachbearbeiter-qualitaetss
+ icherung-stellvertretender-qmb-m-w-d
+END:VEVENT
+END:VCALENDAR

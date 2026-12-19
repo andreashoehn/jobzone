@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Ettlingen</title>
+  <link>https://jobzone.pages.dev/city/ettlingen</link>
+  <description>Live job listings in Ettlingen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/ettlingen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Staplerfahrer (m/w/d) für Karlsruhe / Ettlingen / Bruchsal — Randstad Deutschland GmbH &amp; Co. KG (Ettlingen)</title>
+      <link>https://jobzone.pages.dev/job/ettlingen-staplerfahrer-m-w-d-fuer-karlsruhe-ettlingen-bruchsal</link>
+      <guid isPermaLink="false">sc-a13081cde39f8c50</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Ettlingen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003394080-S</description>
+    </item>
+</channel>
+</rss>

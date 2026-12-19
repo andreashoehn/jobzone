@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Geesthacht jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-86553eeae805eeb1@jobzone.pages.dev
+DTSTAMP:20261219T050116Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrer:in (m/w/d) im Menüservice „Essen auf Rädern“\, ASB Gee
+ sthacht — ASB Landesgeschäftsstelle Kiel e.V.
+DESCRIPTION:Negotiable · Part-time · On-site · Geesthacht. Open: https:/
+ /jobzone.pages.dev/job/geesthacht-fahrer-in-m-w-d-im-menueservice-essen-au
+ f-raedern-asb-geesthacht
+URL:https://jobzone.pages.dev/job/geesthacht-fahrer-in-m-w-d-im-menueservic
+ e-essen-auf-raedern-asb-geesthacht
+END:VEVENT
+END:VCALENDAR

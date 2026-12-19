@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Leverkusen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ae38241263f17e00@jobzone.pages.dev
+DTSTAMP:20261219T172852Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:IT-Mitarbeiter (m/w/d) | IT-Support\, Rollout & Servicetechnik in M
+ ünster — Akkodis Germany Tech Experts GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Leverkusen. Open: https:/
+ /jobzone.pages.dev/job/leverkusen-it-mitarbeiter-m-w-d-it-support-rollout-
+ servicetechnik-in-muenster
+URL:https://jobzone.pages.dev/job/leverkusen-it-mitarbeiter-m-w-d-it-suppor
+ t-rollout-servicetechnik-in-muenster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9947573398a09bc0@jobzone.pages.dev
+DTSTAMP:20261219T141433Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Gesundheits- und Krankenpflegehelfer /in (m/w/d)- Essen\, Leverkuse
+ n\, Bonn\, Köln — work InTime GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Leverkusen. Open: https:/
+ /jobzone.pages.dev/job/leverkusen-gesundheits-und-krankenpflegehelfer-in-m
+ -w-d-essen-leverkusen-bonn-koeln
+URL:https://jobzone.pages.dev/job/leverkusen-gesundheits-und-krankenpflegeh
+ elfer-in-m-w-d-essen-leverkusen-bonn-koeln
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f2da1b892c795d0b@jobzone.pages.dev
+DTSTAMP:20261219T050115Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schweißer (m/w/d) – Essen\, Leverkusen\, Bonn\, Köln — work I
+ nTime GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Leverkusen. Open: https:/
+ /jobzone.pages.dev/job/leverkusen-schweisser-m-w-d-essen-leverkusen-bonn-k
+ oeln
+URL:https://jobzone.pages.dev/job/leverkusen-schweisser-m-w-d-essen-leverku
+ sen-bonn-koeln
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-453e99fa4c8ee9eb@jobzone.pages.dev
+DTSTAMP:20261219T050115Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Elektrohelfer (m/w/d) in Essen\, Leverkusen\, Bonn\, Köln — work
+  InTime GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Leverkusen. Open: https:/
+ /jobzone.pages.dev/job/leverkusen-elektrohelfer-m-w-d-in-essen-leverkusen-
+ bonn-koeln
+URL:https://jobzone.pages.dev/job/leverkusen-elektrohelfer-m-w-d-in-essen-l
+ everkusen-bonn-koeln
+END:VEVENT
+END:VCALENDAR

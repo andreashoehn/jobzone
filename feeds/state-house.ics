@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — State House jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-677fee6189aca1f5@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Wound Nurse — Emerald Nursing & Rehab Lancaster
+DESCRIPTION:66838.72 $/mo · Part-time · On-site · State House. Open: htt
+ ps://jobzone.pages.dev/job/state-house-wound-nurse
+URL:https://jobzone.pages.dev/job/state-house-wound-nurse
+END:VEVENT
+END:VCALENDAR

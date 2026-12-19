@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Hanau</title>
+  <link>https://jobzone.pages.dev/city/hanau</link>
+  <description>Live job listings in Hanau. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/hanau" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Data Center Manager / Technischer Leiter (m/w/d) für unser Rechenzentrum — CBRE Global Workplace Solutions / Data Center Solutions (Hanau)</title>
+      <link>https://jobzone.pages.dev/job/hanau-data-center-manager-technischer-leiter-m-w-d-fuer-unser-rechenzentrum</link>
+      <guid isPermaLink="false">sc-a16b20096f1da589</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Hanau — via jobs.de. Original: https://www.jobs.de/job/data-center-manager-technischer-leiter-mwd-fuer-unser-rechenzentrum-2306716</description>
+    </item>
+</channel>
+</rss>

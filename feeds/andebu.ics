@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Andebu jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-41c8fe2bbb69f4ed@jobzone.pages.dev
+DTSTAMP:20261219T142801Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pedagogisk leder 100% — Gravdal barnehage\, Sandefjord kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Andebu. Open: https://job
+ zone.pages.dev/job/andebu-pedagogisk-leder-100
+URL:https://jobzone.pages.dev/job/andebu-pedagogisk-leder-100
+END:VEVENT
+END:VCALENDAR

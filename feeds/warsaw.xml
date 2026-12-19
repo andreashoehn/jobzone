@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Warsaw</title>
+  <link>https://jobzone.pages.dev/city/warsaw</link>
+  <description>Live job listings in Warsaw. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/warsaw" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hospice RN Case Manager — Cherish Hospice (Warsaw)</title>
+      <link>https://jobzone.pages.dev/job/warsaw-hospice-rn-case-manager</link>
+      <guid isPermaLink="false">sc-380ac03a82b4cf7e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>40407.72 $/mo · Full-time · On-site · Warsaw — via Adzuna. Original: https://www.adzuna.com/details/6009619337?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+    <item>
+      <title>Hospice LPN — Cherish Hospice (Warsaw)</title>
+      <link>https://jobzone.pages.dev/job/warsaw-hospice-lpn</link>
+      <guid isPermaLink="false">sc-1b936affdb969014</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>58614.02 $/mo · Full-time · On-site · Warsaw — via Adzuna. Original: https://www.adzuna.com/details/6009619289?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

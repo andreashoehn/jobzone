@@ -1,0 +1,333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hamburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1e0e83fb43699138@jobzone.pages.dev
+DTSTAMP:20261219T193005Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Manufacturing Engineer (d/m/w) - Inklusiver Job — Airbus
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-manufacturing-engineer-d-m-w-inklusiver-job
+URL:https://jobzone.pages.dev/job/hamburg-manufacturing-engineer-d-m-w-inkl
+ usiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-db813e3e753af619@jobzone.pages.dev
+DTSTAMP:20261219T173459Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Digital Marketing Consultant — Clue One Digital GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-senior-digital-marketing-consultant
+URL:https://jobzone.pages.dev/job/hamburg-senior-digital-marketing-consulta
+ nt
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-76862a700756572d@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Community Manager*in (w/m/d) — Justaddsugar
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-senior-community-manager-in-w-m-d
+URL:https://jobzone.pages.dev/job/hamburg-senior-community-manager-in-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f7e90d3f2eb98a18@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Junior Community Manager*in (w/m/d) — Justaddsugar
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-junior-community-manager-in-w-m-d
+URL:https://jobzone.pages.dev/job/hamburg-junior-community-manager-in-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c15ac8ac272acb79@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sachbearbeiter Innendienst / Auftragsannahme (m/w/d) — Buhck
+DESCRIPTION:Negotiable · Contract · On-site · Hamburg. Open: https://job
+ zone.pages.dev/job/hamburg-sachbearbeiter-innendienst-auftragsannahme-m-w-
+ d
+URL:https://jobzone.pages.dev/job/hamburg-sachbearbeiter-innendienst-auftra
+ gsannahme-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-88f4039cfc695577@jobzone.pages.dev
+DTSTAMP:20261219T142045Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-dualer-bachelor-bwl-m-w-d-spezialisierung-digi
+ tal-business-b-a
+URL:https://jobzone.pages.dev/job/hamburg-dualer-bachelor-bwl-m-w-d-spezial
+ isierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-85d1d486af5b8291@jobzone.pages.dev
+DTSTAMP:20261219T111359Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Head of Reformer Pilates - YTTP (m/w/d) — YTTP
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-head-of-reformer-pilates-yttp-m-w-d
+URL:https://jobzone.pages.dev/job/hamburg-head-of-reformer-pilates-yttp-m-w
+ -d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-0f37fe38a936124a@jobzone.pages.dev
+DTSTAMP:20261219T111339Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Social Media & Content Producer (m/w/d) — talenthafen GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-social-media-content-producer-m-w-d
+URL:https://jobzone.pages.dev/job/hamburg-social-media-content-producer-m-w
+ -d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-42e8625d6127a4ab@jobzone.pages.dev
+DTSTAMP:20261219T111020Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sales Manager (m/w/d) IT-Dienstleistungen — group24 AG
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-sales-manager-m-w-d-it-dienstleistungen
+URL:https://jobzone.pages.dev/job/hamburg-sales-manager-m-w-d-it-dienstleis
+ tungen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5e4b8c812f124416@jobzone.pages.dev
+DTSTAMP:20261219T110829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bildungsreferent_in für das Projekt mbt — Arbeit und Leben DGB \
+ \ VHS Hamburg e. V.
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-bildungsreferent-in-fuer-das-projekt-mbt
+URL:https://jobzone.pages.dev/job/hamburg-bildungsreferent-in-fuer-das-proj
+ ekt-mbt
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8afee1940de251a0@jobzone.pages.dev
+DTSTAMP:20261219T110112Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Praktikum Creative Graphic Design (m/w/d) in Fußballmarketingagent
+ ur — 11+
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-praktikum-creative-graphic-design-m-w-d-in-fus
+ sballmarketingagentur
+URL:https://jobzone.pages.dev/job/hamburg-praktikum-creative-graphic-design
+ -m-w-d-in-fussballmarketingagentur
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-dbc38a360ec8a988@jobzone.pages.dev
+DTSTAMP:20261219T110102Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Creative & Concept Manager Fußballmarketing (m/w/d) | Duales Studi
+ um MA — 11+
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-creative-concept-manager-fussballmarketing-m-w
+ -d-duales-studium-ma
+URL:https://jobzone.pages.dev/job/hamburg-creative-concept-manager-fussball
+ marketing-m-w-d-duales-studium-ma
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-428c7147054c929e@jobzone.pages.dev
+DTSTAMP:20261219T064331Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:(Junior-) Projektmanager Messdienstleistung - Commercial Properties
+  (m/w/d) — AssetEnergy GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · Hamburg. Open: https://job
+ zone.pages.dev/job/hamburg-junior-projektmanager-messdienstleistung-commer
+ cial-properties-m-w-d
+URL:https://jobzone.pages.dev/job/hamburg-junior-projektmanager-messdienstl
+ eistung-commercial-properties-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2f138c144ab96f2f@jobzone.pages.dev
+DTSTAMP:20261219T064101Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Berater:in für das Projekt "handicap" als Elternzeitvertretung —
+  Arbeit und Leben DGB \\ VHS Hamburg e. V.
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-berater-in-fuer-das-projekt-handicap-als-elter
+ nzeitvertretung
+URL:https://jobzone.pages.dev/job/hamburg-berater-in-fuer-das-projekt-handi
+ cap-als-elternzeitvertretung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-50c5669754db675a@jobzone.pages.dev
+DTSTAMP:20261219T051010Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Social Media Marketing Manager:in (m/w/d) - Vollzeit (Vor Ort\, Hom
+ e-Office möglich) — Inkster GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-social-media-marketing-manager-in-m-w-d-vollze
+ it-vor-ort-home-office-moeglich
+URL:https://jobzone.pages.dev/job/hamburg-social-media-marketing-manager-in
+ -m-w-d-vollzeit-vor-ort-home-office-moeglich
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ca0388f9353c323f@jobzone.pages.dev
+DTSTAMP:20261219T050520Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Process Automation & AI Specialist (m/w/d) — BusinessPilot GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-process-automation-ai-specialist-m-w-d
+URL:https://jobzone.pages.dev/job/hamburg-process-automation-ai-specialist-
+ m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-346bfa88be79b19c@jobzone.pages.dev
+DTSTAMP:20261219T050450Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Exportsachbearbeiter (m/w/d) — Port of Work Personalservice GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-exportsachbearbeiter-m-w-d
+URL:https://jobzone.pages.dev/job/hamburg-exportsachbearbeiter-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e170960b5919cd38@jobzone.pages.dev
+DTSTAMP:20261219T050410Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Customer Service & Office Operations Assistant (m/w/d) in Teilzeit 
+ — Ogaenics
+DESCRIPTION:Negotiable · Part-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-customer-service-office-operations-assistant-m
+ -w-d-in-teilzeit
+URL:https://jobzone.pages.dev/job/hamburg-customer-service-office-operation
+ s-assistant-m-w-d-in-teilzeit
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c4211aed8f5788cf@jobzone.pages.dev
+DTSTAMP:20261219T050300Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Consultant Digital Measurement & Privacy Tech (m/w/d) — A-
+ LEVEL
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-senior-consultant-digital-measurement-privacy-
+ tech-m-w-d
+URL:https://jobzone.pages.dev/job/hamburg-senior-consultant-digital-measure
+ ment-privacy-tech-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cc9ccf5cddd817b7@jobzone.pages.dev
+DTSTAMP:20261219T050220Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Forward Deployed Engineer - Integrations & Customer Success (f/m/d)
+  — VOIDS Technology GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · Hamburg. Open: https://job
+ zone.pages.dev/job/hamburg-forward-deployed-engineer-integrations-customer
+ -success-f-m-d
+URL:https://jobzone.pages.dev/job/hamburg-forward-deployed-engineer-integra
+ tions-customer-success-f-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d3d71af471272d41@jobzone.pages.dev
+DTSTAMP:20261218T234407Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter Elektrotechnik (w/m/d) — PAUL Tech AG
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-bauleiter-elektrotechnik-w-m-d
+URL:https://jobzone.pages.dev/job/hamburg-bauleiter-elektrotechnik-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-095769c4b75af92b@jobzone.pages.dev
+DTSTAMP:20261218T193509Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Werkstudent (d/m/w) Energiemanagement & Klimawandel - Inklusiver Jo
+ b — Airbus
+DESCRIPTION:Negotiable · Part-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-werkstudent-d-m-w-energiemanagement-klimawande
+ l-inklusiver-job
+URL:https://jobzone.pages.dev/job/hamburg-werkstudent-d-m-w-energiemanageme
+ nt-klimawandel-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d5f8e744c9d16e55@jobzone.pages.dev
+DTSTAMP:20261218T193429Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Technical Data Illustrations and Graphics Engineer 2D/3D (d/f/m) - 
+ Inklusiver Job — Airbus
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-technical-data-illustrations-and-graphics-engi
+ neer-2d-3d-d-f-m-inklusiver-job
+URL:https://jobzone.pages.dev/job/hamburg-technical-data-illustrations-and-
+ graphics-engineer-2d-3d-d-f-m-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c19cc69558b1385c@jobzone.pages.dev
+DTSTAMP:20261218T193249Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sozialarbeiter/Sozialpädagoge (m/w/d) im Berufsanerkennungsjahr - 
+ Inklusiver Job — BG Kliniken
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-sozialarbeiter-sozialpaedagoge-m-w-d-im-berufs
+ anerkennungsjahr-inklusiver-job
+URL:https://jobzone.pages.dev/job/hamburg-sozialarbeiter-sozialpaedagoge-m-
+ w-d-im-berufsanerkennungsjahr-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-edb3ccace81408c7@jobzone.pages.dev
+DTSTAMP:20261218T190447Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-dualer-bachelor-bwl-m-w-d-spezialisierung-unte
+ rnehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/hamburg-dualer-bachelor-bwl-m-w-d-spezial
+ isierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e63d00ca22ae0924@jobzone.pages.dev
+DTSTAMP:20261218T190047Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-dualer-bachelor-bwl-m-w-d-spezialisierung-proj
+ ektmanagement-b-a
+URL:https://jobzone.pages.dev/job/hamburg-dualer-bachelor-bwl-m-w-d-spezial
+ isierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-50a92b579a2f7630@jobzone.pages.dev
+DTSTAMP:20261218T185657Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Pflegemanagement (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Hamburg. Open: https://jo
+ bzone.pages.dev/job/hamburg-dualer-bachelor-bwl-m-w-d-spezialisierung-pfle
+ gemanagement-b-a
+URL:https://jobzone.pages.dev/job/hamburg-dualer-bachelor-bwl-m-w-d-spezial
+ isierung-pflegemanagement-b-a
+END:VEVENT
+END:VCALENDAR

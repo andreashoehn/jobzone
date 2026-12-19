@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Neu-Ulm jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6ec1ff1ace00048b@jobzone.pages.dev
+DTSTAMP:20261219T111229Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrer für die Geschäftsführung (m/w/d) — unitex GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Neu-Ulm. Open: https://jo
+ bzone.pages.dev/job/neu-ulm-fahrer-fuer-die-geschaeftsfuehrung-m-w-d
+URL:https://jobzone.pages.dev/job/neu-ulm-fahrer-fuer-die-geschaeftsfuehrun
+ g-m-w-d
+END:VEVENT
+END:VCALENDAR

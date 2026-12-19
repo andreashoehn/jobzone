@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Eilenburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d775a1202e9fc67d@jobzone.pages.dev
+DTSTAMP:20261219T050810Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskraft/Springer (m/w/d) für unsere AWO Einrichtungen - Mi
+ nijob — AWO Kreisverband Nordsachsen e.V.
+DESCRIPTION:Negotiable · Part-time · On-site · Eilenburg. Open: https://
+ jobzone.pages.dev/job/eilenburg-reinigungskraft-springer-m-w-d-fuer-unsere
+ -awo-einrichtungen-minijob
+URL:https://jobzone.pages.dev/job/eilenburg-reinigungskraft-springer-m-w-d-
+ fuer-unsere-awo-einrichtungen-minijob
+END:VEVENT
+END:VCALENDAR

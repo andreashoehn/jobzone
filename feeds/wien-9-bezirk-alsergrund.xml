@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wien 9. Bezirk (Alsergrund)</title>
+  <link>https://jobzone.pages.dev/city/wien-9-bezirk-alsergrund</link>
+  <description>Live job listings in Wien 9. Bezirk (Alsergrund). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wien-9-bezirk-alsergrund" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bilanzbuchhalter*in m/w/d — Pharmazeutische Gehaltskasse für Österreich (Wien 9. Bezirk (Alsergrund))</title>
+      <link>https://jobzone.pages.dev/job/wien-9-bezirk-alsergrund-bilanzbuchhalter-in-m-w-d</link>
+      <guid isPermaLink="false">sc-86533241b9693414</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3630 €/mo · Full-time · On-site · Wien 9. Bezirk (Alsergrund) — via karriere.at. Original: https://www.karriere.at/jobs/10042478</description>
+    </item>
+    <item>
+      <title>Produktmanager:in Softwareprodukte (m/w/d) — Österreichische Apotheker-Verlagsgesellschaft m.b.H. (Wien 9. Bezirk (Alsergrund))</title>
+      <link>https://jobzone.pages.dev/job/wien-9-bezirk-alsergrund-produktmanager-in-softwareprodukte-m-w-d</link>
+      <guid isPermaLink="false">sc-522424b9a34d7103</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3800 €/mo · Full-time · On-site · Wien 9. Bezirk (Alsergrund) — via karriere.at. Original: https://www.karriere.at/jobs/10042486</description>
+    </item>
+</channel>
+</rss>

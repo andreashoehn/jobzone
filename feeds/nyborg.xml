@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Nyborg</title>
+  <link>https://jobzone.pages.dev/city/nyborg</link>
+  <description>Live job listings in Nyborg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/nyborg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Salgsmedarbeider med grøntfaglig kompetanse — Plantasjen (Nyborg)</title>
+      <link>https://jobzone.pages.dev/job/nyborg-salgsmedarbeider-med-gr-ntfaglig-kompetanse</link>
+      <guid isPermaLink="false">sc-db67e3bc4969d1f8</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Nyborg — via finn.no. Original: https://www.finn.no/483076053</description>
+    </item>
+    <item>
+      <title>Nybilselger — Møller Bil Åsane (Nyborg)</title>
+      <link>https://jobzone.pages.dev/job/nyborg-nybilselger</link>
+      <guid isPermaLink="false">sc-406294a5d895f2b1</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Nyborg — via finn.no. Original: https://www.finn.no/483083706</description>
+    </item>
+    <item>
+      <title>Sykepleier - Helsetjenesteteam i Åsane — Bergen kommune (Nyborg)</title>
+      <link>https://jobzone.pages.dev/job/nyborg-sykepleier-helsetjenesteteam-i-asane</link>
+      <guid isPermaLink="false">sc-deb32065d89eb81c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>47450–56470 €/y · Full-time · On-site · Nyborg — via finn.no. Original: https://www.finn.no/483022777</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kirtland jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6f0ed9204e7fc5d9@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Registered Nurse- Ortho/Spine Physical Rehab 6N OBC — MetroHealth
+DESCRIPTION:69168.08 $/mo · Full-time · On-site · Kirtland. Open: https:
+ //jobzone.pages.dev/job/kirtland-registered-nurse-ortho-spine-physical-reh
+ ab-6n-obc
+URL:https://jobzone.pages.dev/job/kirtland-registered-nurse-ortho-spine-phy
+ sical-rehab-6n-obc
+END:VEVENT
+END:VCALENDAR

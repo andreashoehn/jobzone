@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Leonberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-28424c9a93164dcc@jobzone.pages.dev
+DTSTAMP:20261218T185635Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Monteur (m/w/d) für Werksmontagen im Großraum Stuttgart — SCHOL
+ PP GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Leonberg. Open: https://j
+ obzone.pages.dev/job/leonberg-monteur-m-w-d-fuer-werksmontagen-im-grossrau
+ m-stuttgart
+URL:https://jobzone.pages.dev/job/leonberg-monteur-m-w-d-fuer-werksmontagen
+ -im-grossraum-stuttgart
+END:VEVENT
+END:VCALENDAR

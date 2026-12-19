@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Koblenz</title>
+  <link>https://jobzone.pages.dev/city/koblenz</link>
+  <description>Live job listings in Koblenz. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/koblenz" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pädagogische Fachkräfte/ Integrationshilfe (m/w/d) — GFBI GmbH (Koblenz)</title>
+      <link>https://jobzone.pages.dev/job/koblenz-paedagogische-fachkraefte-integrationshilfe-m-w-d</link>
+      <guid isPermaLink="false">sc-d196472270cc0ff5</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Koblenz — via cleanjobdata. Original: https://cleanjobdata.com/apply/138354966</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Dresden jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ab72ecc049b899a3@jobzone.pages.dev
+DTSTAMP:20261219T142414Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Nachhaltigkeitsmana
+ gement (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Dresden. Open: https://jo
+ bzone.pages.dev/job/dresden-dualer-bachelor-bwl-m-w-d-spezialisierung-nach
+ haltigkeitsmanagement-b-a
+URL:https://jobzone.pages.dev/job/dresden-dualer-bachelor-bwl-m-w-d-spezial
+ isierung-nachhaltigkeitsmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-99d56f74a4527964@jobzone.pages.dev
+DTSTAMP:20261219T141954Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Dresden. Open: https://jo
+ bzone.pages.dev/job/dresden-dualer-bachelor-bwl-m-w-d-spezialisierung-digi
+ tal-business-b-a
+URL:https://jobzone.pages.dev/job/dresden-dualer-bachelor-bwl-m-w-d-spezial
+ isierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-56f5f0c7a1f0f070@jobzone.pages.dev
+DTSTAMP:20261219T064431Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Night Audit (m/w/d) Hotel als studentische Aushilfe — AURUM Perso
+ naldienstleistungen GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Dresden. Open: https://jo
+ bzone.pages.dev/job/dresden-night-audit-m-w-d-hotel-als-studentische-aushi
+ lfe
+URL:https://jobzone.pages.dev/job/dresden-night-audit-m-w-d-hotel-als-stude
+ ntische-aushilfe
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-21894648334d8dcd@jobzone.pages.dev
+DTSTAMP:20261218T190357Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Dresden. Open: https://jo
+ bzone.pages.dev/job/dresden-dualer-bachelor-bwl-m-w-d-spezialisierung-unte
+ rnehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/dresden-dualer-bachelor-bwl-m-w-d-spezial
+ isierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4c36b6006939483b@jobzone.pages.dev
+DTSTAMP:20261218T185957Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Dresden. Open: https://jo
+ bzone.pages.dev/job/dresden-dualer-bachelor-bwl-m-w-d-spezialisierung-proj
+ ektmanagement-b-a
+URL:https://jobzone.pages.dev/job/dresden-dualer-bachelor-bwl-m-w-d-spezial
+ isierung-projektmanagement-b-a
+END:VEVENT
+END:VCALENDAR

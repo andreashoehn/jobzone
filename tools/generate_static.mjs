@@ -192,6 +192,8 @@ function chrome(title, desc, body, canonical, jsonldList, ogtype = 'website') {
 <link rel="apple-touch-icon" href="${BASE}/apple-touch-icon.png">
 ${jsonldTags}
 <link rel="stylesheet" href="/css/seo.css">
+<link rel="alternate" type="application/rss+xml" title="JobZone jobs (RSS)" href="/feed.xml">
+<script src="/vendor/share.js" defer></script>
 </head>
 <body>
 <div class="top"><a class="brand" href="${BASE}/">\ud83d\udcbc <b>JobZone</b></a><nav><a href="${BASE}/#jobs">Jobs</a><a href="${BASE}/cities">Cities</a><a href="${BASE}/for-employers">For employers</a></nav></div>
@@ -255,7 +257,7 @@ ${crumb([['Home', BASE + '/'], [`Jobs in ${j.city}`, cityUrl[j.city]], [j.title,
 ${meta}
 <div class="card"><h2 class="mt-0">About this job</h2><p>${esc(j.desc)}</p></div>
 ${j.reqs && j.reqs.length ? `<div class="card"><h2 class="mt-0">Requirements</h2><ul>${j.reqs.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : ''}
-<p>${safeUrl(j.url) ? `<a class="cta" href="${esc(safeUrl(j.url))}" rel="noopener nofollow" target="_blank">\u2197 Apply on ${esc(sourceLabel(j))} (original listing)</a>` : ''}<a class="cta ghost" href="${BASE}/">\ud83d\uddfa See all jobs on the map</a></p>
+<p>${safeUrl(j.url) ? `<a class="cta" href="${esc(safeUrl(j.url))}" rel="noopener nofollow" target="_blank">\u2197 Apply on ${esc(sourceLabel(j))} (original listing)</a>` : ''}<a class="cta ghost" href="${BASE}/">\ud83d\uddfa See all jobs on the map</a> <button class="cta ghost" data-share data-title="${esc(j.title)} \u2014 ${esc(j.company)} (${esc(j.city)})" data-text="${esc(salText(j) + ' \u00b7 ' + j.type + ' \u00b7 ' + remoteText(j))}" data-url="${esc(url)}">\u2934 Share this job</button></p>
 ${moreCity.length ? `<h2>More jobs in ${esc(j.city)}</h2>${moreCity.map(row).join('')}` : ''}
 ${moreCat.length ? `<h2>More ${esc(catName(j.cat))} jobs</h2>${moreCat.map(row).join('')}
 <p><a href="${catUrl[j.cat]}">All ${esc(catName(j.cat))} jobs \u2192</a></p>` : ''}
@@ -352,4 +354,80 @@ fs.writeFileSync(path.join(ROOT, 'data', 'jobs.json'), JSON.stringify({ generate
   }
 }
 
-console.log('done: data/jobs.json, job/, city/, c/, cities.html, sitemap.xml');
+/* ---------- feeds: RSS 2.0 + ICS (global + per city) ---------- */
+const FEED_CAP_XML = 100, FEED_CAP_ICS = 500, FEED_CAP_CITY = 300;
+const dateKey = j => String(j.postedDate || j.scrapedAt || '').slice(0, 10);
+const byDateDesc = (a, b) => dateKey(b).localeCompare(dateKey(a));
+const rfc822 = d => { const t = new Date(d); return isNaN(t) ? TODAY.toUTCString() : t.toUTCString(); };
+
+function rssFeed(list, title, link, desc) {
+  const items = list.map(j => `    <item>
+      <title>${esc(j.title + ' \u2014 ' + j.company + ' (' + j.city + ')')}</title>
+      <link>${esc(jobUrl[j.id])}</link>
+      <guid isPermaLink="false">${esc(j.id)}</guid>
+      <pubDate>${rfc822(j.postedDate || j.scrapedAt || TODAY)}</pubDate>
+      <description>${esc(`${salText(j)} \u00b7 ${j.type} \u00b7 ${remoteText(j)} \u00b7 ${j.city}${j.district ? ', ' + j.district : ''} \u2014 via ${sourceLabel(j)}. Original: ${j.url}`)}</description>
+    </item>`).join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>${esc(title)}</title>
+  <link>${esc(link)}</link>
+  <description>${esc(desc)}</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>${TODAY.toUTCString()}</lastBuildDate>
+  <atom:link href="${esc(link)}" rel="self" type="application/rss+xml"/>
+${items}
+</channel>
+</rss>
+`;
+}
+
+const icsEsc = s => String(s ?? '').replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+function icsFold(line) {
+  const out = []; let cur = '', bytes = 0, first = true;
+  for (const ch of line) {
+    const b = Buffer.byteLength(ch, 'utf8');
+    if (bytes + b > (first ? 75 : 74)) { out.push(first ? cur : ' ' + cur); first = false; cur = ch; bytes = b; }
+    else { cur += ch; bytes += b; }
+  }
+  if (cur) out.push(first ? cur : ' ' + cur);
+  return out.join('\r\n');
+}
+const icsDate = j => { const d = dateKey(j); return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d.replace(/-/g, '') : todayISO.replace(/-/g, ''); };
+const icsNextDay = ymd => { const d = new Date(ymd.slice(0, 4) + '-' + ymd.slice(4, 6) + '-' + ymd.slice(6, 8) + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10).replace(/-/g, ''); };
+const icsStamp = j => { const d = new Date(j.scrapedAt || TODAY); return (isNaN(d) ? TODAY : d).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
+
+function icsFeed(list, calName) {
+  const lines = [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JobZone//Job Feed 1.0//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    'X-WR-CALNAME:' + icsEsc(calName), 'X-WR-TIMEZONE:UTC'
+  ];
+  for (const j of list) {
+    const dt = icsDate(j), url = jobUrl[j.id];
+    lines.push('BEGIN:VEVENT',
+      'UID:' + String(j.id).replace(/[^a-zA-Z0-9_-]/g, '') + '@jobzone.pages.dev',
+      'DTSTAMP:' + icsStamp(j),
+      'DTSTART;VALUE=DATE:' + dt,
+      'DTEND;VALUE=DATE:' + icsNextDay(dt),
+      'SUMMARY:' + icsEsc(j.title + ' \u2014 ' + j.company),
+      'DESCRIPTION:' + icsEsc(`${salText(j)} \u00b7 ${j.type} \u00b7 ${remoteText(j)} \u00b7 ${j.city}. Open: ${url}`),
+      'URL:' + url,
+      'END:VEVENT');
+  }
+  lines.push('END:VCALENDAR');
+  return lines.map(icsFold).join('\r\n') + '\r\n';
+}
+
+fs.mkdirSync(path.join(ROOT, 'feeds'), { recursive: true });
+const sorted = [...jobs].sort(byDateDesc);
+fs.writeFileSync(path.join(ROOT, 'feed.xml'), rssFeed(sorted.slice(0, FEED_CAP_XML), 'JobZone \u2014 new jobs (EU)', BASE + '/feed.xml', 'Latest job listings across JobZone: trades, care, retail, tech and more. Updated daily.'));
+fs.writeFileSync(path.join(ROOT, 'feed.ics'), icsFeed(sorted.slice(0, FEED_CAP_ICS), 'JobZone \u2014 all jobs'));
+for (const c of cities) {
+  const cl = jobsIn(c).sort(byDateDesc);
+  fs.writeFileSync(path.join(ROOT, 'feeds', citySlug(c) + '.xml'), rssFeed(cl.slice(0, FEED_CAP_CITY), `JobZone \u2014 jobs in ${c}`, cityUrl[c], `Live job listings in ${c}. Updated daily.`));
+  fs.writeFileSync(path.join(ROOT, 'feeds', citySlug(c) + '.ics'), icsFeed(cl.slice(0, FEED_CAP_CITY), `JobZone \u2014 ${c} jobs`));
+}
+console.log('feeds: feed.xml, feed.ics, feeds/' + cities.length + ' cities x2');
+console.log('done: data/jobs.json, job/, city/, c/, cities.html, sitemap.xml, feeds');

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Harstad jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6abd96ea7930ca70@jobzone.pages.dev
+DTSTAMP:20261219T111931Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Prosjektledere og anleggsledere til Peab Bygg i Nord-Norge — Peab
+  Norge
+DESCRIPTION:Negotiable · Full-time · On-site · Harstad. Open: https://jo
+ bzone.pages.dev/job/harstad-prosjektledere-og-anleggsledere-til-peab-bygg-
+ i-nord-norge
+URL:https://jobzone.pages.dev/job/harstad-prosjektledere-og-anleggsledere-t
+ il-peab-bygg-i-nord-norge
+END:VEVENT
+END:VCALENDAR

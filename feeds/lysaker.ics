@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lysaker jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3a7e6e03f5d206ed@jobzone.pages.dev
+DTSTAMP:20261219T111754Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bedriftsrådgiver Salg — Storebrand
+DESCRIPTION:Negotiable · Full-time · On-site · Lysaker. Open: https://jo
+ bzone.pages.dev/job/lysaker-bedriftsradgiver-salg
+URL:https://jobzone.pages.dev/job/lysaker-bedriftsradgiver-salg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5be9908e787c4528@jobzone.pages.dev
+DTSTAMP:20261219T111752Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Investor Relations Manager — Storebrand
+DESCRIPTION:Negotiable · Full-time · On-site · Lysaker. Open: https://jo
+ bzone.pages.dev/job/lysaker-investor-relations-manager
+URL:https://jobzone.pages.dev/job/lysaker-investor-relations-manager
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — San Quirino jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3498ba8c2161668f@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/A CASA DI RIPOSO SAN QUIRINO - PN — Proges Cooperativa
+  Sociale
+DESCRIPTION:Negotiable · Part-time · On-site · San Quirino. Open: https:
+ //jobzone.pages.dev/job/san-quirino-infermiere-a-casa-di-riposo-san-quirin
+ o-pn
+URL:https://jobzone.pages.dev/job/san-quirino-infermiere-a-casa-di-riposo-s
+ an-quirino-pn
+END:VEVENT
+END:VCALENDAR

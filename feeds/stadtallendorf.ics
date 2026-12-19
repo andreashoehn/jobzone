@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Stadtallendorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e6cbdb72c5f54cf5@jobzone.pages.dev
+DTSTAMP:20261219T063533Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:** Arena Bremen sucht - Staplerfahrer (m/w/d) — ARENA Personal Mg
+ mt. GmbH Bremen
+DESCRIPTION:Negotiable · Full-time · On-site · Stadtallendorf. Open: htt
+ ps://jobzone.pages.dev/job/stadtallendorf-arena-bremen-sucht-staplerfahrer
+ -m-w-d
+URL:https://jobzone.pages.dev/job/stadtallendorf-arena-bremen-sucht-stapler
+ fahrer-m-w-d
+END:VEVENT
+END:VCALENDAR

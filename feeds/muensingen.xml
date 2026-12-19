@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Münsingen</title>
+  <link>https://jobzone.pages.dev/city/muensingen</link>
+  <description>Live job listings in Münsingen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/muensingen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ingenieure SiWa (Planung) gesucht! (Bachelor / Master / Bautechniker) (m/w/d) — pirker + pfeiffer ingenieure GmbH (Münsingen)</title>
+      <link>https://jobzone.pages.dev/job/muensingen-ingenieure-siwa-planung-gesucht-bachelor-master-bautechniker-m-w-d</link>
+      <guid isPermaLink="false">sc-aa865ea3d0816241</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Münsingen — via jobs.de. Original: https://www.jobs.de/job/ingenieure-siwa-planung-gesucht-bachelor-master-bautechniker-mwd-2307771</description>
+    </item>
+</channel>
+</rss>

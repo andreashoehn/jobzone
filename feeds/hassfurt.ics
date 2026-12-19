@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Haßfurt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c7fe381b38a3e255@jobzone.pages.dev
+DTSTAMP:20261218T134856Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Freigestellte*r Praxisanleiter*in (m/w/d) — Caritasverband für d
+ en Landkreis Haßberge e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Haßfurt. Open: https://j
+ obzone.pages.dev/job/hassfurt-freigestellte-r-praxisanleiter-in-m-w-d
+URL:https://jobzone.pages.dev/job/hassfurt-freigestellte-r-praxisanleiter-i
+ n-m-w-d
+END:VEVENT
+END:VCALENDAR

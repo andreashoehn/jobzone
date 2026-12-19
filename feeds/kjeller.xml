@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kjeller</title>
+  <link>https://jobzone.pages.dev/city/kjeller</link>
+  <description>Live job listings in Kjeller. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kjeller" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Markedsansvarlig — SensorNordic AS (Kjeller)</title>
+      <link>https://jobzone.pages.dev/job/kjeller-markedsansvarlig</link>
+      <guid isPermaLink="false">sc-2730ee59c9e5bd3c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>55580–64130 €/y · Full-time · On-site · Kjeller — via finn.no. Original: https://www.finn.no/483059164</description>
+    </item>
+</channel>
+</rss>

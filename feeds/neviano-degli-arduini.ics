@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Neviano degli Arduini jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-99efa76fbb8c9d2b@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermieri/Infermiere per Casa Residenza per Anziani "Villa Matilde
+ " Bazzano ( Neviano Arduini- PR) — Proges Cooperativa Sociale
+DESCRIPTION:Negotiable · Full-time · On-site · Neviano degli Arduini. Op
+ en: https://jobzone.pages.dev/job/neviano-degli-arduini-infermieri-infermi
+ ere-per-casa-residenza-per-anziani-villa-matilde-bazzano-neviano-arduini-p
+ r
+URL:https://jobzone.pages.dev/job/neviano-degli-arduini-infermieri-infermie
+ re-per-casa-residenza-per-anziani-villa-matilde-bazzano-neviano-arduini-pr
+END:VEVENT
+END:VCALENDAR

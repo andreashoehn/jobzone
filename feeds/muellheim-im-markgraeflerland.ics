@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Müllheim im Markgräflerland jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c8c058be13891018@jobzone.pages.dev
+DTSTAMP:20261219T064151Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter HausNotruf-Hintergrunddienst (m/w/d) — Deutsches Rote
+ s Kreuz Kreisverband Müllheim
+DESCRIPTION:Negotiable · Full-time · Remote · Müllheim im Markgräflerl
+ and. Open: https://jobzone.pages.dev/job/muellheim-im-markgraeflerland-mit
+ arbeiter-hausnotruf-hintergrunddienst-m-w-d
+URL:https://jobzone.pages.dev/job/muellheim-im-markgraeflerland-mitarbeiter
+ -hausnotruf-hintergrunddienst-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-10ef80de10bcdd71@jobzone.pages.dev
+DTSTAMP:20261219T064130Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:FSJ beim DRK Kreisverband Müllheim — Deutsches Rotes Kreuz Kreis
+ verband Müllheim
+DESCRIPTION:Negotiable · Full-time · On-site · Müllheim im Markgräfler
+ land. Open: https://jobzone.pages.dev/job/muellheim-im-markgraeflerland-fs
+ j-beim-drk-kreisverband-muellheim
+URL:https://jobzone.pages.dev/job/muellheim-im-markgraeflerland-fsj-beim-dr
+ k-kreisverband-muellheim
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fe4be7d46ffa4da4@jobzone.pages.dev
+DTSTAMP:20261219T064111Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft (m/w/d) für die ambulante Pflege 50-80% — Deutsc
+ hes Rotes Kreuz Kreisverband Müllheim
+DESCRIPTION:Negotiable · Full-time · On-site · Müllheim im Markgräfler
+ land. Open: https://jobzone.pages.dev/job/muellheim-im-markgraeflerland-pf
+ legefachkraft-m-w-d-fuer-die-ambulante-pflege-50-80
+URL:https://jobzone.pages.dev/job/muellheim-im-markgraeflerland-pflegefachk
+ raft-m-w-d-fuer-die-ambulante-pflege-50-80
+END:VEVENT
+END:VCALENDAR

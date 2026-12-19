@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Maria Alm am Steinernen Meer jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-dc93c932d7d1de02@jobzone.pages.dev
+DTSTAMP:20261219T112021Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Personalverrechner (m/w/d) — Aberg - Hinterthal - Bergbahnen AG
+DESCRIPTION:2710 €/mo · Part-time · On-site · Maria Alm am Steinernen 
+ Meer. Open: https://jobzone.pages.dev/job/maria-alm-am-steinernen-meer-per
+ sonalverrechner-m-w-d
+URL:https://jobzone.pages.dev/job/maria-alm-am-steinernen-meer-personalverr
+ echner-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Oldesloe jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d0d58f96b6f894f7@jobzone.pages.dev
+DTSTAMP:20261218T192401Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sozialpädagogin\, Sozialarbeiterin oder sozialpsychiatrische Fachk
+ raft (w/d) — Evangelische Stiftung Alsterdorf - klaarnoord gGmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Oldesloe. Open: https
+ ://jobzone.pages.dev/job/bad-oldesloe-sozialpaedagogin-sozialarbeiterin-od
+ er-sozialpsychiatrische-fachkraft-w-d
+URL:https://jobzone.pages.dev/job/bad-oldesloe-sozialpaedagogin-sozialarbei
+ terin-oder-sozialpsychiatrische-fachkraft-w-d
+END:VEVENT
+END:VCALENDAR

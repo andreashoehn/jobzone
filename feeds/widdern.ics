@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Widdern jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b8f24f7180bf7f17@jobzone.pages.dev
+DTSTAMP:20261219T111209Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft Pflegeheim (m/w/d) | Dauernachtwache — Almavita
+DESCRIPTION:Negotiable · Full-time · On-site · Widdern. Open: https://jo
+ bzone.pages.dev/job/widdern-pflegefachkraft-pflegeheim-m-w-d-dauernachtwac
+ he
+URL:https://jobzone.pages.dev/job/widdern-pflegefachkraft-pflegeheim-m-w-d-
+ dauernachtwache
+END:VEVENT
+END:VCALENDAR

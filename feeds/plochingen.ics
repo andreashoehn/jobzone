@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Plochingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-64cfcc1a59307b15@jobzone.pages.dev
+DTSTAMP:20261218T192321Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Ausbildung Lokführer:in im Regionalverkehr 2027 — Deutsche Bahn
+DESCRIPTION:Negotiable · Full-time · On-site · Plochingen. Open: https:/
+ /jobzone.pages.dev/job/plochingen-ausbildung-lokfuehrer-in-im-regionalverk
+ ehr-2027
+URL:https://jobzone.pages.dev/job/plochingen-ausbildung-lokfuehrer-in-im-re
+ gionalverkehr-2027
+END:VEVENT
+END:VCALENDAR

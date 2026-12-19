@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Cambiano</title>
+  <link>https://jobzone.pages.dev/city/cambiano</link>
+  <description>Live job listings in Cambiano. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/cambiano" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>INFERMIERE - INFERMIERA per Azienda Pubblica Sanitaria — Gi Group (Cambiano)</title>
+      <link>https://jobzone.pages.dev/job/cambiano-infermiere-infermiera-per-azienda-pubblica-sanitaria</link>
+      <guid isPermaLink="false">sc-8e2e5678db7be999</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>28266 €/mo · Full-time · On-site · Cambiano — via Adzuna. Original: https://www.adzuna.it/details/6009604852?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

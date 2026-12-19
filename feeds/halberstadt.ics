@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Halberstadt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cfd2a34b88a887cb@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632
+DESCRIPTION:Negotiable · Internship · On-site · Halberstadt. Open: https
+ ://jobzone.pages.dev/job/halberstadt-azubi-sport-und-fitnesskaufmann-frau-
+ m-w-d-ist
+URL:https://jobzone.pages.dev/job/halberstadt-azubi-sport-und-fitnesskaufma
+ nn-frau-m-w-d-ist
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-16dc769c82393f02@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kurstrainer (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Halberstadt. Open: https:
+ //jobzone.pages.dev/job/halberstadt-kurstrainer-m-w-d
+URL:https://jobzone.pages.dev/job/halberstadt-kurstrainer-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-45a693bb4f6bd640@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fitnesstrainer (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Halberstadt. Open: https:
+ //jobzone.pages.dev/job/halberstadt-fitnesstrainer-m-w-d
+URL:https://jobzone.pages.dev/job/halberstadt-fitnesstrainer-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c384949af0c2f91f@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) —
+  96033632
+DESCRIPTION:Negotiable · Internship · On-site · Halberstadt. Open: https
+ ://jobzone.pages.dev/job/halberstadt-duales-studium-fitnessoekonomie-fitne
+ sswissenschaften-m-w-d
+URL:https://jobzone.pages.dev/job/halberstadt-duales-studium-fitnessoekonom
+ ie-fitnesswissenschaften-m-w-d
+END:VEVENT
+END:VCALENDAR

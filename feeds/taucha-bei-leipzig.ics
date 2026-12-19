@@ -1,0 +1,176 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Taucha bei Leipzig jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-84c2b15c70517433@jobzone.pages.dev
+DTSTAMP:20261218T193148Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter Rohrleitungsbau und Tiefbau (m/w/d) in Leipzig — Kuhlma
+ nn Leitungsbau GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-bauleiter-rohrleitungsba
+ u-und-tiefbau-m-w-d-in-leipzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-bauleiter-rohrleitungs
+ bau-und-tiefbau-m-w-d-in-leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5f69543b164a5e7c@jobzone.pages.dev
+DTSTAMP:20261218T193141Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:KoLa Leipzig eG sucht Agrartechniker (m/w/d) — KoLa Leipzig eG
+DESCRIPTION:Negotiable · Part-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-kola-leipzig-eg-sucht-ag
+ rartechniker-m-w-d
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-kola-leipzig-eg-sucht-
+ agrartechniker-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4e7274ce71bbffde@jobzone.pages.dev
+DTSTAMP:20261218T193139Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter - Elektrotechnik (m/w/d) in Leipzig — Kuhlmann Leitungs
+ bau GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-bauleiter-elektrotechnik
+ -m-w-d-in-leipzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-bauleiter-elektrotechn
+ ik-m-w-d-in-leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7e826d204ac3254a@jobzone.pages.dev
+DTSTAMP:20261218T193139Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Koordinator Elektrotechnik (m/w/d) in Leipzig — Kuhlmann Leitungs
+ bau GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-koordinator-elektrotechn
+ ik-m-w-d-in-leipzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-koordinator-elektrotec
+ hnik-m-w-d-in-leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-51985b5417e59c78@jobzone.pages.dev
+DTSTAMP:20261218T193137Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:PE-Schweißer (m/w/d) in Leipzig — Kuhlmann Leitungsbau GmbH & Co
+ . KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-pe-schweisser-m-w-d-in-l
+ eipzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-pe-schweisser-m-w-d-in
+ -leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-bd1c8b13c6bf7c77@jobzone.pages.dev
+DTSTAMP:20261218T193131Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Werkpolier (m/w/d) in Leipzig — Kuhlmann Leitungsbau GmbH & Co. K
+ G
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-werkpolier-m-w-d-in-leip
+ zig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-werkpolier-m-w-d-in-le
+ ipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-82aab35f3d4d957c@jobzone.pages.dev
+DTSTAMP:20261218T193131Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Vorarbeiter (m/w/d) in Leipzig — Kuhlmann Leitungsbau GmbH & Co. 
+ KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-vorarbeiter-m-w-d-in-lei
+ pzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-vorarbeiter-m-w-d-in-l
+ eipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7a8611c0dde0a625@jobzone.pages.dev
+DTSTAMP:20261218T193131Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Tiefbaufacharbeiter (m/w/d) in Leipzig — Kuhlmann Leitungsbau Gmb
+ H & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-tiefbaufacharbeiter-m-w-
+ d-in-leipzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-tiefbaufacharbeiter-m-
+ w-d-in-leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-dd4f351727434d58@jobzone.pages.dev
+DTSTAMP:20261218T193129Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Rohrleitungsbauer (m/w/d) in Leipzig — Kuhlmann Leitungsbau GmbH 
+ & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-rohrleitungsbauer-m-w-d-
+ in-leipzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-rohrleitungsbauer-m-w-
+ d-in-leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a3919fcf4c33a1bc@jobzone.pages.dev
+DTSTAMP:20261218T193129Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Elektromonteur (m/w/d) in Leipzig — Kuhlmann Leitungsbau GmbH & C
+ o. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-elektromonteur-m-w-d-in-
+ leipzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-elektromonteur-m-w-d-i
+ n-leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4d6214498aff2040@jobzone.pages.dev
+DTSTAMP:20261218T193129Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Baggerfahrer (m/w/d) in Leipzig — Kuhlmann Leitungsbau GmbH & Co.
+  KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-baggerfahrer-m-w-d-in-le
+ ipzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-baggerfahrer-m-w-d-in-
+ leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b63f352bea5e7445@jobzone.pages.dev
+DTSTAMP:20261218T193129Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kanalbauer (m/w/d) in Leipzig — Kuhlmann Leitungsbau GmbH & Co. K
+ G
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-kanalbauer-m-w-d-in-leip
+ zig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-kanalbauer-m-w-d-in-le
+ ipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-692a7c3b821e37ed@jobzone.pages.dev
+DTSTAMP:20261218T193128Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Stahlschweißer (m/w/d) in Leipzig — Kuhlmann Leitungsbau GmbH & 
+ Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Taucha bei Leipzig. Open:
+  https://jobzone.pages.dev/job/taucha-bei-leipzig-stahlschweisser-m-w-d-in
+ -leipzig
+URL:https://jobzone.pages.dev/job/taucha-bei-leipzig-stahlschweisser-m-w-d-
+ in-leipzig
+END:VEVENT
+END:VCALENDAR

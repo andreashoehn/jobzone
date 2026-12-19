@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Menden (Sauerland) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-838f2d172cb744e4@jobzone.pages.dev
+DTSTAMP:20261219T173103Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:ERP-Systembetreuer / ERP-Administrator Proalpha (m/w/d) — BEGA GA
+ NTENBRINK-LEUCHTEN KG
+DESCRIPTION:Negotiable · Full-time · On-site · Menden (Sauerland). Open:
+  https://jobzone.pages.dev/job/menden-sauerland-erp-systembetreuer-erp-adm
+ inistrator-proalpha-m-w-d
+URL:https://jobzone.pages.dev/job/menden-sauerland-erp-systembetreuer-erp-a
+ dministrator-proalpha-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Haan</title>
+  <link>https://jobzone.pages.dev/city/haan</link>
+  <description>Live job listings in Haan. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/haan" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kfz-Mechatroniker / Karosseriebauer (w/m/d) am Standort Haan, RMP Wuppertal - Haan — Rameder Anhängerkupplungen und Autoteile GmbH (Haan)</title>
+      <link>https://jobzone.pages.dev/job/haan-kfz-mechatroniker-karosseriebauer-w-m-d-am-standort-haan-rmp-wuppertal-haan</link>
+      <guid isPermaLink="false">sc-4e9e072ede288bfe</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Haan — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Kfz-Mechatroniker-Karosseriebauer-D-Am-Standort-Ha-1273757?cp=BA</description>
+    </item>
+    <item>
+      <title>Maschinen- und Anlagenführer (m/w/d) – 2-Schichtbetrieb in Wuppertal — Kausch Personal Service GmbH (Haan)</title>
+      <link>https://jobzone.pages.dev/job/haan-maschinen-und-anlagenfuehrer-m-w-d-2-schichtbetrieb-in-wuppertal</link>
+      <guid isPermaLink="false">sc-e1dc446c14c2f052</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Haan — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003857456-S</description>
+    </item>
+    <item>
+      <title>Lagermitarbeiter (m/w/d) mit Gabelstaplerschein / Erfahrung in Wuppertal — Kausch Personal Service GmbH (Haan)</title>
+      <link>https://jobzone.pages.dev/job/haan-lagermitarbeiter-m-w-d-mit-gabelstaplerschein-erfahrung-in-wuppertal</link>
+      <guid isPermaLink="false">sc-2299a842134eab9e</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Haan — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003857427-S</description>
+    </item>
+    <item>
+      <title>Lagerhelfer (m/w/d) – Containerentladung in Wuppertal — Kausch Personal Service GmbH (Haan)</title>
+      <link>https://jobzone.pages.dev/job/haan-lagerhelfer-m-w-d-containerentladung-in-wuppertal</link>
+      <guid isPermaLink="false">sc-ed92211d7942bb98</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Haan — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003857083-S</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Memmelsdorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-837222b9d30306ce@jobzone.pages.dev
+DTSTAMP:20261218T135026Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Verkäufer (m/w/d) — REWE Markt GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Memmelsdorf. Open: https:
+ //jobzone.pages.dev/job/memmelsdorf-verkaeufer-m-w-d
+URL:https://jobzone.pages.dev/job/memmelsdorf-verkaeufer-m-w-d
+END:VEVENT
+END:VCALENDAR

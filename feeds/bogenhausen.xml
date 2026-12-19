@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bogenhausen</title>
+  <link>https://jobzone.pages.dev/city/bogenhausen</link>
+  <description>Live job listings in Bogenhausen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bogenhausen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegefachkraft Primary Nurse (m/w/d) in Führungsfunktion — MÜNCHENSTIFT GmbH (Bogenhausen)</title>
+      <link>https://jobzone.pages.dev/job/bogenhausen-pflegefachkraft-primary-nurse-m-w-d-in-fuehrungsfunktion</link>
+      <guid isPermaLink="false">sc-729c9ad8509468bf</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bogenhausen — via Adzuna. Original: https://www.adzuna.de/details/6001840285?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

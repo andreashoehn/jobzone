@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Barby (Elbe)</title>
+  <link>https://jobzone.pages.dev/city/barby-elbe</link>
+  <description>Live job listings in Barby (Elbe). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/barby-elbe" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fahrer Menüservice Essen auf Rädern — Philipp Pinkert (Barby (Elbe))</title>
+      <link>https://jobzone.pages.dev/job/barby-elbe-fahrer-menueservice-essen-auf-raedern</link>
+      <guid isPermaLink="false">sc-4eceb5536989886b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Barby (Elbe) — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003946756-S</description>
+    </item>
+</channel>
+</rss>

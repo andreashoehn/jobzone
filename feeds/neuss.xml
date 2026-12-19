@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Neuss</title>
+  <link>https://jobzone.pages.dev/city/neuss</link>
+  <description>Live job listings in Neuss. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/neuss" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Alltagshelfer / Alltagshelferin für Senioren — Nelva GmbH (Neuss)</title>
+      <link>https://jobzone.pages.dev/job/neuss-alltagshelfer-alltagshelferin-fuer-senioren</link>
+      <guid isPermaLink="false">sc-e344be5d04ddd0da</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Neuss — via jobs.de. Original: https://www.jobs.de/job/alltagshelfer-alltagshelferin-fuer-senioren-2308681</description>
+    </item>
+    <item>
+      <title>Minijob/Teilzeitposition als Alltagshelfer*in oder Fachkraft für Senioren — Nelva GmbH (Neuss)</title>
+      <link>https://jobzone.pages.dev/job/neuss-minijob-teilzeitposition-als-alltagshelfer-in-oder-fachkraft-fuer-senioren</link>
+      <guid isPermaLink="false">sc-a13197597b268def</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Neuss — via jobs.de. Original: https://www.jobs.de/job/minijobteilzeitposition-als-alltagshelferin-oder-fachkraft-fuer-senioren-2308680</description>
+    </item>
+    <item>
+      <title>Ergotherapeut:in (m/w/d) Schwerpunkt Handtherapie — medicoreha Dr. Welsink Rehabilitation GmbH Niederlassung Neuss (Neuss)</title>
+      <link>https://jobzone.pages.dev/job/neuss-ergotherapeut-in-m-w-d-schwerpunkt-handtherapie</link>
+      <guid isPermaLink="false">sc-d20e8ae79736876b</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Neuss — via jobs.de. Original: https://www.jobs.de/job/ergotherapeutin-mwd-schwerpunkt-handtherapie-2309958</description>
+    </item>
+</channel>
+</rss>

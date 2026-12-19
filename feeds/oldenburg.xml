@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Oldenburg</title>
+  <link>https://jobzone.pages.dev/city/oldenburg</link>
+  <description>Live job listings in Oldenburg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/oldenburg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ingenieur / Physiker (m/w/d) im technischen Vertrieb für Hightech-Anwendungen im Bereich Halbleiter &amp; Photonik — SmarAct GmbH (Oldenburg)</title>
+      <link>https://jobzone.pages.dev/job/oldenburg-ingenieur-physiker-m-w-d-im-technischen-vertrieb-fuer-hightech-anwendungen-im-bereich-halbleiter-photonik</link>
+      <guid isPermaLink="false">sc-4d7cfbcbf93a2965</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oldenburg — via jobs.de. Original: https://www.jobs.de/job/ingenieur-physiker-mwd-im-technischen-vertrieb-fuer-hightech-anwendungen-im-bereich-halbleiter-2305015</description>
+    </item>
+    <item>
+      <title>Technischer Produktmanager (m/w/d) Steuergeräte / Controller — SmarAct GmbH (Oldenburg)</title>
+      <link>https://jobzone.pages.dev/job/oldenburg-technischer-produktmanager-m-w-d-steuergeraete-controller</link>
+      <guid isPermaLink="false">sc-530459015a8b71bf</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oldenburg — via jobs.de. Original: https://www.jobs.de/job/technischer-produktmanager-mwd-steuergeraete-controller-2305014</description>
+    </item>
+    <item>
+      <title>Sachbearbeiter (m/w/d) kaufmännische Administration / Rechnungswesen — SmarAct Metrology GmbH &amp; Co. KG (Oldenburg)</title>
+      <link>https://jobzone.pages.dev/job/oldenburg-sachbearbeiter-m-w-d-kaufmaennische-administration-rechnungswesen</link>
+      <guid isPermaLink="false">sc-95d8fbe82f9c361e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Oldenburg — via jobs.de. Original: https://www.jobs.de/job/sachbearbeiter-mwd-kaufmaennische-administration-rechnungswesen-2305013</description>
+    </item>
+</channel>
+</rss>

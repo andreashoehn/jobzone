@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Rostock jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7196b2d0ccdff27b@jobzone.pages.dev
+DTSTAMP:20261219T111449Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sales Consultant (m/w/d) — Synergie Personal Deutschland GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Rostock. Open: https://jo
+ bzone.pages.dev/job/rostock-sales-consultant-m-w-d
+URL:https://jobzone.pages.dev/job/rostock-sales-consultant-m-w-d
+END:VEVENT
+END:VCALENDAR

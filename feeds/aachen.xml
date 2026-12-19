@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Aachen</title>
+  <link>https://jobzone.pages.dev/city/aachen</link>
+  <description>Live job listings in Aachen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/aachen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mitarbeiter (w/m/d) für den Apotheken-Außendienst für den Raum Köln, Bonn, Aachen — EurimPharm Verwaltungs-GmbH &amp; Co Beteiligungs-KG (Aachen)</title>
+      <link>https://jobzone.pages.dev/job/aachen-mitarbeiter-w-m-d-fuer-den-apotheken-aussendienst-fuer-den-raum-koeln-bonn-aachen</link>
+      <guid isPermaLink="false">sc-9010d55e993645cc</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Aachen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004162481-S</description>
+    </item>
+    <item>
+      <title>Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführung (B.A.) — Duales Studium – IU Internationale Hochschule (Aachen)</title>
+      <link>https://jobzone.pages.dev/job/aachen-dualer-bachelor-bwl-m-w-d-spezialisierung-unternehmensfuehrung-b-a</link>
+      <guid isPermaLink="false">sc-81673bd32f53be64</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Aachen — via jobs.de. Original: https://www.jobs.de/job/dualer-bachelor-bwl-mwd-spezialisierung-unternehmensfuehrung-ba-2310186</description>
+    </item>
+    <item>
+      <title>Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (B.A.) — Duales Studium – IU Internationale Hochschule (Aachen)</title>
+      <link>https://jobzone.pages.dev/job/aachen-dualer-bachelor-bwl-m-w-d-spezialisierung-projektmanagement-b-a</link>
+      <guid isPermaLink="false">sc-71eb27f7963d7cc1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Aachen — via jobs.de. Original: https://www.jobs.de/job/dualer-bachelor-bwl-mwd-spezialisierung-projektmanagement-ba-2310162</description>
+    </item>
+</channel>
+</rss>

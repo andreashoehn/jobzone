@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bergen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-88c3bbab618fc2be@jobzone.pages.dev
+DTSTAMP:20261219T174654Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Operasjonssykepleier — Haraldsplass diakonale sykehus
+DESCRIPTION:Negotiable · Full-time · On-site · Bergen. Open: https://job
+ zone.pages.dev/job/bergen-operasjonssykepleier
+URL:https://jobzone.pages.dev/job/bergen-operasjonssykepleier
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7086d13c7c5ccda7@jobzone.pages.dev
+DTSTAMP:20261219T111935Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:DevOps infrastrukturingeniør (overingeniør/senioringeniør) ved I
+ T-avdelinga - Sensitive data og Lab — Universitetet i Bergen
+DESCRIPTION:Negotiable · Full-time · On-site · Bergen. Open: https://job
+ zone.pages.dev/job/bergen-devops-infrastrukturingeni-r-overingeni-r-senior
+ ingeni-r-ved-it-avdelinga-sensitive-data-og-lab
+URL:https://jobzone.pages.dev/job/bergen-devops-infrastrukturingeni-r-overi
+ ngeni-r-senioringeni-r-ved-it-avdelinga-sensitive-data-og-lab
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-417e83ad5efd5c26@jobzone.pages.dev
+DTSTAMP:20261219T111930Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Jobbveileder — Adaptor Pluss AS
+DESCRIPTION:Negotiable · Part-time · On-site · Bergen. Open: https://job
+ zone.pages.dev/job/bergen-jobbveileder
+URL:https://jobzone.pages.dev/job/bergen-jobbveileder
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5d0da488020e52bb@jobzone.pages.dev
+DTSTAMP:20261219T111908Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ingeniør — Folk AS
+DESCRIPTION:Negotiable · Freelance · On-site · Bergen. Open: https://job
+ zone.pages.dev/job/bergen-ingeni-r
+URL:https://jobzone.pages.dev/job/bergen-ingeni-r
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fa06bbb28fdcef1e@jobzone.pages.dev
+DTSTAMP:20261219T111848Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Booking-\, kurs- og konferansevert — Fløyen
+DESCRIPTION:Negotiable · Full-time · On-site · Bergen. Open: https://job
+ zone.pages.dev/job/bergen-booking-kurs-og-konferansevert
+URL:https://jobzone.pages.dev/job/bergen-booking-kurs-og-konferansevert
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a43b0e7379dba435@jobzone.pages.dev
+DTSTAMP:20261219T111833Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fysioterapeut / osteopat / annen helsebehandler — One Body Klinik
+ k
+DESCRIPTION:Negotiable · Part-time · On-site · Bergen. Open: https://job
+ zone.pages.dev/job/bergen-fysioterapeut-osteopat-annen-helsebehandler
+URL:https://jobzone.pages.dev/job/bergen-fysioterapeut-osteopat-annen-helse
+ behandler
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7d651f0c94bf8e1b@jobzone.pages.dev
+DTSTAMP:20261219T111822Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Advisor — Randstad Norway AS
+DESCRIPTION:Negotiable · Full-time · On-site · Bergen. Open: https://job
+ zone.pages.dev/job/bergen-advisor
+URL:https://jobzone.pages.dev/job/bergen-advisor
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5422917ecd01b6cf@jobzone.pages.dev
+DTSTAMP:20261219T111801Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vernepleier/sykepleier søkes til Stoltzen bosenter — Bergen komm
+ une
+DESCRIPTION:Negotiable · Full-time · On-site · Bergen. Open: https://job
+ zone.pages.dev/job/bergen-vernepleier-sykepleier-s-kes-til-stoltzen-bosent
+ er
+URL:https://jobzone.pages.dev/job/bergen-vernepleier-sykepleier-s-kes-til-s
+ toltzen-bosenter
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Stuhr jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-105fc1c9d9c03e2b@jobzone.pages.dev
+DTSTAMP:20261219T063540Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter (m/w/d) im Außendienst für das Gebiet Bremen und Umge
+ bung — CHEFS CULINAR Nord GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Stuhr. Open: https://jobz
+ one.pages.dev/job/stuhr-mitarbeiter-m-w-d-im-aussendienst-fuer-das-gebiet-
+ bremen-und-umgebung
+URL:https://jobzone.pages.dev/job/stuhr-mitarbeiter-m-w-d-im-aussendienst-f
+ uer-das-gebiet-bremen-und-umgebung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2d2ee45ab837f9df@jobzone.pages.dev
+DTSTAMP:20261219T063539Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reifenmonteur (m/w/d) Saisongeschäft\, Bremen — reifencom GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Stuhr. Open: https://jobz
+ one.pages.dev/job/stuhr-reifenmonteur-m-w-d-saisongeschaeft-bremen
+URL:https://jobzone.pages.dev/job/stuhr-reifenmonteur-m-w-d-saisongeschaeft
+ -bremen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Nebraska City jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2752655999abccad@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:RN Assistant Director of Nursing (ADON) / MDS Coordinator — Prest
+ ige Care Center of Nebraska City
+DESCRIPTION:85615.05 $/mo · Full-time · On-site · Nebraska City. Open: h
+ ttps://jobzone.pages.dev/job/nebraska-city-rn-assistant-director-of-nursin
+ g-adon-mds-coordinator
+URL:https://jobzone.pages.dev/job/nebraska-city-rn-assistant-director-of-nu
+ rsing-adon-mds-coordinator
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8a8ffe2d4fdb0f4e@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Maintenance Assistant/Transportation Driver — Prestige Care Cente
+ r of Nebraska City
+DESCRIPTION:33280–45760 $/mo · Full-time · On-site · Nebraska City. Op
+ en: https://jobzone.pages.dev/job/nebraska-city-maintenance-assistant-tran
+ sportation-driver
+URL:https://jobzone.pages.dev/job/nebraska-city-maintenance-assistant-trans
+ portation-driver
+END:VEVENT
+END:VCALENDAR

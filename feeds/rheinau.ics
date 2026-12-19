@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Rheinau jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f2c76d61480f59e4@jobzone.pages.dev
+DTSTAMP:20261219T050630Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fitnesstrainer im Therapiezentrum (m/w/d) — Medefiteum
+DESCRIPTION:Negotiable · Full-time · On-site · Rheinau. Open: https://jo
+ bzone.pages.dev/job/rheinau-fitnesstrainer-im-therapiezentrum-m-w-d
+URL:https://jobzone.pages.dev/job/rheinau-fitnesstrainer-im-therapiezentrum
+ -m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d2ab433b26bf1aa3@jobzone.pages.dev
+DTSTAMP:20261219T050620Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Sport- und Bewegungstherapie (m/w/d) — Medefiteum
+DESCRIPTION:Negotiable · Full-time · On-site · Rheinau. Open: https://jo
+ bzone.pages.dev/job/rheinau-duales-studium-sport-und-bewegungstherapie-m-w
+ -d
+URL:https://jobzone.pages.dev/job/rheinau-duales-studium-sport-und-bewegung
+ stherapie-m-w-d
+END:VEVENT
+END:VCALENDAR

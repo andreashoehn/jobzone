@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Zusmarshausen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-4a7f4ad2e55e0ca2@jobzone.pages.dev
+DTSTAMP:20261219T050230Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Quality Manger (m/w/d) — BS Systems GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Zusmarshausen. Open: http
+ s://jobzone.pages.dev/job/zusmarshausen-senior-quality-manger-m-w-d
+URL:https://jobzone.pages.dev/job/zusmarshausen-senior-quality-manger-m-w-d
+END:VEVENT
+END:VCALENDAR

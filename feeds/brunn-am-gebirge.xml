@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Brunn am Gebirge</title>
+  <link>https://jobzone.pages.dev/city/brunn-am-gebirge</link>
+  <description>Live job listings in Brunn am Gebirge. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/brunn-am-gebirge" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Produktionsmitarbeiter*in Präzisionsmontage (m/w/d) — Space-Lock GmbH (Brunn am Gebirge)</title>
+      <link>https://jobzone.pages.dev/job/brunn-am-gebirge-produktionsmitarbeiter-in-praezisionsmontage-m-w-d</link>
+      <guid isPermaLink="false">sc-095a9277c4c5684c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3460 €/mo · Part-time · On-site · Brunn am Gebirge — via karriere.at. Original: https://www.karriere.at/jobs/10042567</description>
+    </item>
+</channel>
+</rss>

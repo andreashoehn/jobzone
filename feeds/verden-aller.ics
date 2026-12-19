@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Verden (Aller) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8895572532618441@jobzone.pages.dev
+DTSTAMP:20261219T192855Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Arbeitsvermittler*in (w/m/d) in der Agentur für Arbeit Nienburg-Ve
+ rden (Arbeitsort: Syke)\, befristet für 1 Jahr - Inklus — Bundesagentur
+  für Arbeit
+DESCRIPTION:Negotiable · Part-time · On-site · Verden (Aller). Open: htt
+ ps://jobzone.pages.dev/job/verden-aller-arbeitsvermittler-in-w-m-d-in-der-
+ agentur-fuer-arbeit-nienburg-verden-arbeitsort-syke-befristet-fuer-1-jahr-
+ inklus
+URL:https://jobzone.pages.dev/job/verden-aller-arbeitsvermittler-in-w-m-d-i
+ n-der-agentur-fuer-arbeit-nienburg-verden-arbeitsort-syke-befristet-fuer-1
+ -jahr-inklus
+END:VEVENT
+END:VCALENDAR

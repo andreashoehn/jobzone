@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Nersingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-13c99df223d65178@jobzone.pages.dev
+DTSTAMP:20261218T234328Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Technische Assistenz (m/w/d) — Taguss GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Nersingen. Open: https://
+ jobzone.pages.dev/job/nersingen-technische-assistenz-m-w-d
+URL:https://jobzone.pages.dev/job/nersingen-technische-assistenz-m-w-d
+END:VEVENT
+END:VCALENDAR

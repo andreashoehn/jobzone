@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Horten</title>
+  <link>https://jobzone.pages.dev/city/horten</link>
+  <description>Live job listings in Horten. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/horten" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Operasjonsleder — Torghatten (Horten)</title>
+      <link>https://jobzone.pages.dev/job/horten-operasjonsleder</link>
+      <guid isPermaLink="false">sc-f1a880097849d80c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Horten — via finn.no. Original: https://www.finn.no/483075870</description>
+    </item>
+    <item>
+      <title>Test &amp; Dev.Ops Engineer — Kongsberg Norcontrol (Horten)</title>
+      <link>https://jobzone.pages.dev/job/horten-test-dev-ops-engineer</link>
+      <guid isPermaLink="false">sc-9e5b764eeec7597f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Horten — via finn.no. Original: https://www.finn.no/483077888</description>
+    </item>
+    <item>
+      <title>Software Engineer — Kongsberg Norcontrol (Horten)</title>
+      <link>https://jobzone.pages.dev/job/horten-software-engineer</link>
+      <guid isPermaLink="false">sc-e95c5e0b35d42830</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Horten — via finn.no. Original: https://www.finn.no/483078128</description>
+    </item>
+</channel>
+</rss>

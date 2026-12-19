@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Chicago</title>
+  <link>https://jobzone.pages.dev/city/chicago</link>
+  <description>Live job listings in Chicago. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/chicago" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Operating Room Nurse, General- Full-Time, Days — University of Chicago (Chicago)</title>
+      <link>https://jobzone.pages.dev/job/chicago-operating-room-nurse-general-full-time-days</link>
+      <guid isPermaLink="false">sc-7f684608d16cf4a1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>105132.11 $/mo · Full-time · On-site · Chicago — via Adzuna. Original: https://www.adzuna.com/land/ad/6009620841?se=bDE2yd368RGjks5RnmX__g&amp;utm_medium=api&amp;utm_source=3fc05b79&amp;v=611F207FBD4411CC1226B9D2498DB8B3411E3D1A</description>
+    </item>
+</channel>
+</rss>

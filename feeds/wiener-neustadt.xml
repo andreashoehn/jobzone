@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wiener Neustadt</title>
+  <link>https://jobzone.pages.dev/city/wiener-neustadt</link>
+  <description>Live job listings in Wiener Neustadt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wiener-neustadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Reisebürofachkraft (m|w|d) — Allmer Reisen GmbH (Wiener Neustadt)</title>
+      <link>https://jobzone.pages.dev/job/wiener-neustadt-reisebuerofachkraft-m-w-d</link>
+      <guid isPermaLink="false">sc-4d9479e4b9e16978</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2520 €/mo · Full-time · On-site · Wiener Neustadt — via karriere.at. Original: https://www.karriere.at/jobs/10042530</description>
+    </item>
+    <item>
+      <title>Sonnenschutztechniker / Monteur für Sonnenschutzanlagen (m/w/d) — Sonnenschutz Gruber FlexCo (Wiener Neustadt)</title>
+      <link>https://jobzone.pages.dev/job/wiener-neustadt-sonnenschutztechniker-monteur-fuer-sonnenschutzanlagen-m-w-d</link>
+      <guid isPermaLink="false">sc-6518331f2e048f74</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>45000 €/y · Full-time · On-site · Wiener Neustadt — via karriere.at. Original: https://www.karriere.at/jobs/10042556</description>
+    </item>
+</channel>
+</rss>

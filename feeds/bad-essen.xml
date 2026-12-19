@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bad Essen</title>
+  <link>https://jobzone.pages.dev/city/bad-essen</link>
+  <description>Live job listings in Bad Essen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bad-essen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Produktionsmitarbeiter (gn) in Bad Essen — Buss NetworkPartner GmbH (Bad Essen)</title>
+      <link>https://jobzone.pages.dev/job/bad-essen-produktionsmitarbeiter-gn-in-bad-essen</link>
+      <guid isPermaLink="false">sc-e98c9249722081ce</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bad Essen — via Arbeitsagentur. Original: https://bewerbung.jobs/99b4a797-ad1f-40c6-9a83-bc0d72d59eb4?source=00119ac8-3a27-4400-916b-5fea8eefc2a6</description>
+    </item>
+    <item>
+      <title>Verkäufer für die Frischetheke (m/w/d) - Bad Essen — K+K Klaas &amp; Kock B.V. &amp; Co. KG (Bad Essen)</title>
+      <link>https://jobzone.pages.dev/job/bad-essen-verkaeufer-fuer-die-frischetheke-m-w-d-bad-essen</link>
+      <guid isPermaLink="false">sc-411ed9e6cf101750</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bad Essen — via Arbeitsagentur. Original: https://jobs4us.de/jobad/verkaeufer-frischetheke-_n6hwdv1mbo</description>
+    </item>
+    <item>
+      <title>Verkäufer (m/w/d) - Bad Essen — K+K Klaas &amp; Kock B.V. &amp; Co. KG (Bad Essen)</title>
+      <link>https://jobzone.pages.dev/job/bad-essen-verkaeufer-m-w-d-bad-essen</link>
+      <guid isPermaLink="false">sc-62d1655cd5ce0585</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bad Essen — via Arbeitsagentur. Original: https://jobs4us.de/jobad/verkaeufer-_18e7dnjts81</description>
+    </item>
+    <item>
+      <title>Mitarbeiter/in für die Tourist-Information Bad Essen (w/m/d) — Gemeindeverwaltung Bad Essen (Bad Essen)</title>
+      <link>https://jobzone.pages.dev/job/bad-essen-mitarbeiter-in-fuer-die-tourist-information-bad-essen-w-m-d</link>
+      <guid isPermaLink="false">sc-0ae69cd5684bc7ed</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bad Essen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092201-S</description>
+    </item>
+</channel>
+</rss>

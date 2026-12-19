@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Alfter jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d3c941136b35d518@jobzone.pages.dev
+DTSTAMP:20261219T141431Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Koch (m/w/d) Kita- und Schulverpflegung Bonn Alfter Bornheim — Lu
+ kullus Schulcatering GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Alfter. Open: https://job
+ zone.pages.dev/job/alfter-koch-m-w-d-kita-und-schulverpflegung-bonn-alfter
+ -bornheim
+URL:https://jobzone.pages.dev/job/alfter-koch-m-w-d-kita-und-schulverpflegu
+ ng-bonn-alfter-bornheim
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fbcb56de47712fa1@jobzone.pages.dev
+DTSTAMP:20261219T141425Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Zahntechniker (m/w/d) Kombitechnik – Voll- oder Teilzeit – Alft
+ er bei Bonn — Zahntechnik Rauch GmbH & Co.KG
+DESCRIPTION:Negotiable · Full-time · On-site · Alfter. Open: https://job
+ zone.pages.dev/job/alfter-zahntechniker-m-w-d-kombitechnik-voll-oder-teilz
+ eit-alfter-bei-bonn
+URL:https://jobzone.pages.dev/job/alfter-zahntechniker-m-w-d-kombitechnik-v
+ oll-oder-teilzeit-alfter-bei-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e7312242289bb4e0@jobzone.pages.dev
+DTSTAMP:20261219T141425Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Zahntechniker (m/w/d) CAD/CAM – Voll- oder Teilzeit – Alfter be
+ i Bonn — Zahntechnik Rauch GmbH & Co.KG
+DESCRIPTION:Negotiable · Full-time · On-site · Alfter. Open: https://job
+ zone.pages.dev/job/alfter-zahntechniker-m-w-d-cad-cam-voll-oder-teilzeit-a
+ lfter-bei-bonn
+URL:https://jobzone.pages.dev/job/alfter-zahntechniker-m-w-d-cad-cam-voll-o
+ der-teilzeit-alfter-bei-bonn
+END:VEVENT
+END:VCALENDAR

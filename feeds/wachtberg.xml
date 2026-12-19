@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wachtberg</title>
+  <link>https://jobzone.pages.dev/city/wachtberg</link>
+  <description>Live job listings in Wachtberg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wachtberg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Verwaltungskraft (m/w/d) – Jugendhilfe Wachtberg bei Bonn | Teilzeit — Gemeinnützige Jugendhilfe einrichtung Leuchtturm GmbH (Wachtberg)</title>
+      <link>https://jobzone.pages.dev/job/wachtberg-verwaltungskraft-m-w-d-jugendhilfe-wachtberg-bei-bonn-teilzeit</link>
+      <guid isPermaLink="false">sc-12777bf0e3ee8143</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Wachtberg — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004150398-S</description>
+    </item>
+    <item>
+      <title>Generalist Technischer Kundenservice (m/w/d) Wachtberg bei Bonn — Heizkurier GmbH (Wachtberg)</title>
+      <link>https://jobzone.pages.dev/job/wachtberg-generalist-technischer-kundenservice-m-w-d-wachtberg-bei-bonn</link>
+      <guid isPermaLink="false">sc-3057390f813afa25</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Wachtberg — via Arbeitsagentur. Original: https://www.persy.jobs/persy/l/job-jzi3k-b</description>
+    </item>
+    <item>
+      <title>Sachbearbeiter Verwaltung (m/w/d) - Bonn — Heizkurier GmbH (Wachtberg)</title>
+      <link>https://jobzone.pages.dev/job/wachtberg-sachbearbeiter-verwaltung-m-w-d-bonn</link>
+      <guid isPermaLink="false">sc-c600bd9470a5a649</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Wachtberg — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/18346-0069073336-S</description>
+    </item>
+    <item>
+      <title>Sachbearbeiter Verwaltung (m/w/d) Bonn — Heizkurier GmbH - Ihre mobile Heizzentrale (Wachtberg)</title>
+      <link>https://jobzone.pages.dev/job/wachtberg-sachbearbeiter-verwaltung-m-w-d-bonn-2</link>
+      <guid isPermaLink="false">sc-35713b242f39d3ea</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Wachtberg — via Arbeitsagentur. Original: https://www.persy.jobs/persy/l/job-jzexg-b</description>
+    </item>
+</channel>
+</rss>

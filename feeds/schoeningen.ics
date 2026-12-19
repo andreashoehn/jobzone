@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schöningen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-26d52b9278301e33@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632
+DESCRIPTION:Negotiable · Internship · On-site · Schöningen. Open: https
+ ://jobzone.pages.dev/job/schoeningen-azubi-sport-und-fitnesskaufmann-frau-
+ m-w-d-ist
+URL:https://jobzone.pages.dev/job/schoeningen-azubi-sport-und-fitnesskaufma
+ nn-frau-m-w-d-ist
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a4122464a4e0b037@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) —
+  96033632
+DESCRIPTION:Negotiable · Internship · On-site · Schöningen. Open: https
+ ://jobzone.pages.dev/job/schoeningen-duales-studium-fitnessoekonomie-fitne
+ sswissenschaften-m-w-d
+URL:https://jobzone.pages.dev/job/schoeningen-duales-studium-fitnessoekonom
+ ie-fitnesswissenschaften-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3a3d7591fad3ca29@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Studioleitung (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Schöningen. Open: https:
+ //jobzone.pages.dev/job/schoeningen-studioleitung-m-w-d
+URL:https://jobzone.pages.dev/job/schoeningen-studioleitung-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f7bda4e85544d400@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:stellv. Studioleitung (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Schöningen. Open: https:
+ //jobzone.pages.dev/job/schoeningen-stellv-studioleitung-m-w-d
+URL:https://jobzone.pages.dev/job/schoeningen-stellv-studioleitung-m-w-d
+END:VEVENT
+END:VCALENDAR

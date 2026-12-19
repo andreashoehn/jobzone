@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Torrent jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-40ebd987d19cc020@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Presupuesto para valla de madera de 10\,41 m en casa adosada — Cr
+ onoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Torrent. Open: https://jo
+ bzone.pages.dev/job/torrent-presupuesto-para-valla-de-madera-de-10-41-m-en
+ -casa-adosada
+URL:https://jobzone.pages.dev/job/torrent-presupuesto-para-valla-de-madera-
+ de-10-41-m-en-casa-adosada
+END:VEVENT
+END:VCALENDAR

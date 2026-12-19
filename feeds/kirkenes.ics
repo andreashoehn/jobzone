@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kirkenes jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c73afad8a3fec5fb@jobzone.pages.dev
+DTSTAMP:20261219T142736Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bymisjonsprest — Stiftelsen Kirkens Bymisjon Tromsø
+DESCRIPTION:Negotiable · Part-time · On-site · Kirkenes. Open: https://j
+ obzone.pages.dev/job/kirkenes-bymisjonsprest
+URL:https://jobzone.pages.dev/job/kirkenes-bymisjonsprest
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ffbb15f303ce61a9@jobzone.pages.dev
+DTSTAMP:20261219T142728Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Rådgiver marked og kommunikasjon — Stiftelsen Kirkens Bymisjon T
+ romsø
+DESCRIPTION:Negotiable · Full-time · On-site · Kirkenes. Open: https://j
+ obzone.pages.dev/job/kirkenes-radgiver-marked-og-kommunikasjon
+URL:https://jobzone.pages.dev/job/kirkenes-radgiver-marked-og-kommunikasjon
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,417 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Köln jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-993336ca58b306b9@jobzone.pages.dev
+DTSTAMP:20261219T174303Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent Operations Solutions REWE E-Food (m/w/d) — REWE Markt
+  GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-werkstudent-operations-solutions-rewe-e-food-m-w-d
+URL:https://jobzone.pages.dev/job/koeln-werkstudent-operations-solutions-re
+ we-e-food-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-dfac2cc9d81a9089@jobzone.pages.dev
+DTSTAMP:20261219T174253Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent Kommunikation Kaufleute (m/w/d) — REWE Markt GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-werkstudent-kommunikation-kaufleute-m-w-d
+URL:https://jobzone.pages.dev/job/koeln-werkstudent-kommunikation-kaufleute
+ -m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d7d7a018fd290211@jobzone.pages.dev
+DTSTAMP:20261219T142114Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-dualer-bachelor-bwl-m-w-d-spezialisierung-digital-
+ business-b-a
+URL:https://jobzone.pages.dev/job/koeln-dualer-bachelor-bwl-m-w-d-spezialis
+ ierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5614cfa5883af458@jobzone.pages.dev
+DTSTAMP:20261219T141754Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teamassistenz / Kundenberatung (m/w/x) — GFN GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-teamassistenz-kundenberatung-m-w-x
+URL:https://jobzone.pages.dev/job/koeln-teamassistenz-kundenberatung-m-w-x
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3653667e6edd930f@jobzone.pages.dev
+DTSTAMP:20261219T141554Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent:in KI-Entwicklung und Automatisierung — Sinus - Büro
+  für Kommunikation GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · Köln. Open: https://jobzo
+ ne.pages.dev/job/koeln-werkstudent-in-ki-entwicklung-und-automatisierung
+URL:https://jobzone.pages.dev/job/koeln-werkstudent-in-ki-entwicklung-und-a
+ utomatisierung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b00f7ce3f574ba27@jobzone.pages.dev
+DTSTAMP:20261219T141431Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Elektroniker (m/w/d) für die Betriebstechnik am Flughafen Köln/Bo
+ nn — UPS DE S.à.r.l. & Co. OHG
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-elektroniker-m-w-d-fuer-die-betriebstechnik-am-flu
+ ghafen-koeln-bonn
+URL:https://jobzone.pages.dev/job/koeln-elektroniker-m-w-d-fuer-die-betrieb
+ stechnik-am-flughafen-koeln-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-54de15163343405c@jobzone.pages.dev
+DTSTAMP:20261219T141431Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskraft (m/w/d) Schichtdienst am Flughafen Köln/Bonn — S
+ asse Aviation Service GmbH Niederlassung Köln
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-reinigungskraft-m-w-d-schichtdienst-am-flughafen-k
+ oeln-bonn
+URL:https://jobzone.pages.dev/job/koeln-reinigungskraft-m-w-d-schichtdienst
+ -am-flughafen-koeln-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e2b4a79ab41a5bc0@jobzone.pages.dev
+DTSTAMP:20261219T141431Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent (m/w/d) Logistik am Flughafen Köln/Bonn — UPS DE S.
+ à.r.l. & Co. OHG
+DESCRIPTION:Negotiable · Part-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-werkstudent-m-w-d-logistik-am-flughafen-koeln-bonn
+URL:https://jobzone.pages.dev/job/koeln-werkstudent-m-w-d-logistik-am-flugh
+ afen-koeln-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1652d0a2a6f1cbc4@jobzone.pages.dev
+DTSTAMP:20261219T141430Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Technische:r Projektleiter:in im Raum Köln/Bonn/Aachen (m/w/d) —
+  ED. ZÜBLIN AG
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-technische-r-projektleiter-in-im-raum-koeln-bonn-a
+ achen-m-w-d
+URL:https://jobzone.pages.dev/job/koeln-technische-r-projektleiter-in-im-ra
+ um-koeln-bonn-aachen-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a40aecfa5bdfc7eb@jobzone.pages.dev
+DTSTAMP:20261219T141430Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Lagerhelfer und Gabelstaplerfahrer (m/w/d) für den Flughafen Köln
+ -Bonn — WISAG Airport Personal Service GmbH & Co. KG NL Köln
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-lagerhelfer-und-gabelstaplerfahrer-m-w-d-fuer-den-
+ flughafen-koeln-bonn
+URL:https://jobzone.pages.dev/job/koeln-lagerhelfer-und-gabelstaplerfahrer-
+ m-w-d-fuer-den-flughafen-koeln-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-610eae892129c61b@jobzone.pages.dev
+DTSTAMP:20261219T141430Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionsmitarbeiter Küche am Flughafen Köln/Bonn (m/w/d) — A
+ utogrill Deutschland GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-produktionsmitarbeiter-kueche-am-flughafen-koeln-b
+ onn-m-w-d
+URL:https://jobzone.pages.dev/job/koeln-produktionsmitarbeiter-kueche-am-fl
+ ughafen-koeln-bonn-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4e8a6b0cba4ae783@jobzone.pages.dev
+DTSTAMP:20261219T141430Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sales Manager On-Trade (w/m/d) (Köln/Bonn) — Henkell & Co. Sektk
+ ellerei KG
+DESCRIPTION:Negotiable · Full-time · Remote · Köln. Open: https://jobzo
+ ne.pages.dev/job/koeln-sales-manager-on-trade-w-m-d-koeln-bonn
+URL:https://jobzone.pages.dev/job/koeln-sales-manager-on-trade-w-m-d-koeln-
+ bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d64572f2fff8e05b@jobzone.pages.dev
+DTSTAMP:20261219T050119Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Maler (m/w/d )-Essen\, Leverkusen\, Bonn\, Köln — work InTime Gm
+ bH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-maler-m-w-d-essen-leverkusen-bonn-koeln
+URL:https://jobzone.pages.dev/job/koeln-maler-m-w-d-essen-leverkusen-bonn-k
+ oeln
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2d96659072d1e03c@jobzone.pages.dev
+DTSTAMP:20261219T141428Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Technische:r Gesamtprojektleiter:in im Raum Köln/Bonn/Aachen (m/w/
+ d) — ED. ZÜBLIN AG
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-technische-r-gesamtprojektleiter-in-im-raum-koeln-
+ bonn-aachen-m-w-d
+URL:https://jobzone.pages.dev/job/koeln-technische-r-gesamtprojektleiter-in
+ -im-raum-koeln-bonn-aachen-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1ba7818d75c378f0@jobzone.pages.dev
+DTSTAMP:20261219T141427Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kfz-Mechatroniker (m/w/d) am Flughafen Köln/Bonn — Skytanking Ho
+ lding GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-kfz-mechatroniker-m-w-d-am-flughafen-koeln-bonn
+URL:https://jobzone.pages.dev/job/koeln-kfz-mechatroniker-m-w-d-am-flughafe
+ n-koeln-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b25965952fda43ad@jobzone.pages.dev
+DTSTAMP:20261219T141422Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Elektrohelfer (m/w/d) – Regional Bonn/Köln — work InTime GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-elektrohelfer-m-w-d-regional-bonn-koeln
+URL:https://jobzone.pages.dev/job/koeln-elektrohelfer-m-w-d-regional-bonn-k
+ oeln
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5505e0adb2a049ed@jobzone.pages.dev
+DTSTAMP:20261219T141421Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Servicetechniker (m/w/d) Schädlingsbekämpfung | Köln | Bonn — 
+ WISAG Job & Karriere GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-servicetechniker-m-w-d-schaedlingsbekaempfung-koel
+ n-bonn
+URL:https://jobzone.pages.dev/job/koeln-servicetechniker-m-w-d-schaedlingsb
+ ekaempfung-koeln-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-62e4d2acaf442747@jobzone.pages.dev
+DTSTAMP:20261219T141421Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Stellvertretende Stationsleitung (m/w/d) am Flughafen Köln/bonn 
+ — Aviation Handling Services GmbH Flughafen Köln-Bonn/Terminal D
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-stellvertretende-stationsleitung-m-w-d-am-flughafe
+ n-koeln-bonn
+URL:https://jobzone.pages.dev/job/koeln-stellvertretende-stationsleitung-m-
+ w-d-am-flughafen-koeln-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-52fbb1c42ca37bb1@jobzone.pages.dev
+DTSTAMP:20261219T112634Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflichtpraktikant (m/w/d) Market Development — spized GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-pflichtpraktikant-m-w-d-market-development
+URL:https://jobzone.pages.dev/job/koeln-pflichtpraktikant-m-w-d-market-deve
+ lopment
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a23c12dea99a86e7@jobzone.pages.dev
+DTSTAMP:20261219T110639Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Praktikant:in Sales & Podcast Advertising (m/w/d) — Julep Media G
+ mbH
+DESCRIPTION:Negotiable · Full-time · Remote · Köln. Open: https://jobzo
+ ne.pages.dev/job/koeln-praktikant-in-sales-podcast-advertising-m-w-d
+URL:https://jobzone.pages.dev/job/koeln-praktikant-in-sales-podcast-adverti
+ sing-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-20546d1ac7de78ea@jobzone.pages.dev
+DTSTAMP:20261219T064411Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:B2B Sales Manager:in - New Energy (d/w/m) — SpotmyEnergy GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · Köln. Open: https://jobzo
+ ne.pages.dev/job/koeln-b2b-sales-manager-in-new-energy-d-w-m
+URL:https://jobzone.pages.dev/job/koeln-b2b-sales-manager-in-new-energy-d-w
+ -m
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b8645d5a3d474b46@jobzone.pages.dev
+DTSTAMP:20261219T063801Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:(Senior) Manager Medical Science – Data & AI (m/w/d) — BetterDo
+ c GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-senior-manager-medical-science-data-ai-m-w-d
+URL:https://jobzone.pages.dev/job/koeln-senior-manager-medical-science-data
+ -ai-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1fc8b32e50a6bc00@jobzone.pages.dev
+DTSTAMP:20261219T063651Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Finanzbuchhalter (m/w/d) — Carmen Zimmermann Personalberatung
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-finanzbuchhalter-m-w-d
+URL:https://jobzone.pages.dev/job/koeln-finanzbuchhalter-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9ed4640dfa69f4b0@jobzone.pages.dev
+DTSTAMP:20261219T063601Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bezirksleiter / Regional Sales Manager (m/w/d) Außendienst LEH —
+  ooha
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-bezirksleiter-regional-sales-manager-m-w-d-aussend
+ ienst-leh
+URL:https://jobzone.pages.dev/job/koeln-bezirksleiter-regional-sales-manage
+ r-m-w-d-aussendienst-leh
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9475386971e8980e@jobzone.pages.dev
+DTSTAMP:20261219T050440Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Director Sales — Top Line Advisory
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-director-sales
+URL:https://jobzone.pages.dev/job/koeln-director-sales
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1a79b9f0d325b464@jobzone.pages.dev
+DTSTAMP:20261219T050119Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Versicherungsfachmann (m/w/d) Innendienst Essen - Berufseinsteiger 
+ Willkommen\,Essen\,Köln — Global-Gruppe
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-versicherungsfachmann-m-w-d-innendienst-essen-beru
+ fseinsteiger-willkommen-essen-koeln
+URL:https://jobzone.pages.dev/job/koeln-versicherungsfachmann-m-w-d-innendi
+ enst-essen-berufseinsteiger-willkommen-essen-koeln
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-15281b7517be16a8@jobzone.pages.dev
+DTSTAMP:20261218T234937Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Videooperator / Videooperatorin (m/w/d) Musicalproduktion (Vollzeit
+  / Teilzeit / freiberuflich) — apiro Stage gemeinnützige GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-videooperator-videooperatorin-m-w-d-musicalprodukt
+ ion-vollzeit-teilzeit-freiberuflich
+URL:https://jobzone.pages.dev/job/koeln-videooperator-videooperatorin-m-w-d
+ -musicalproduktion-vollzeit-teilzeit-freiberuflich
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7b36f440695a3eaa@jobzone.pages.dev
+DTSTAMP:20261218T234608Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bauleiter Elektrotechnik (w/m/d) — PAUL Tech AG
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-bauleiter-elektrotechnik-w-m-d
+URL:https://jobzone.pages.dev/job/koeln-bauleiter-elektrotechnik-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-295f0f7915d8a5a1@jobzone.pages.dev
+DTSTAMP:20261218T194149Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Psychiatrische Pflegekraft (w/m/d) gesucht — promenta GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-psychiatrische-pflegekraft-w-m-d-gesucht
+URL:https://jobzone.pages.dev/job/koeln-psychiatrische-pflegekraft-w-m-d-ge
+ sucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-dd916710eed6b0c8@jobzone.pages.dev
+DTSTAMP:20261218T194029Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Approbierter Psychologischer Psychotherapeut (w/m/d) — promenta G
+ mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-approbierter-psychologischer-psychotherapeut-w-m-d
+URL:https://jobzone.pages.dev/job/koeln-approbierter-psychologischer-psycho
+ therapeut-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5cf788bbc95315d0@jobzone.pages.dev
+DTSTAMP:20261218T193709Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Student (w/m/d) für die Auftragsabwicklung — Medicproof GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-student-w-m-d-fuer-die-auftragsabwicklung
+URL:https://jobzone.pages.dev/job/koeln-student-w-m-d-fuer-die-auftragsabwi
+ cklung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4a2e470d51c928fd@jobzone.pages.dev
+DTSTAMP:20261218T190517Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-dualer-bachelor-bwl-m-w-d-spezialisierung-unterneh
+ mensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/koeln-dualer-bachelor-bwl-m-w-d-spezialis
+ ierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8c1705d54f342cbd@jobzone.pages.dev
+DTSTAMP:20261218T190117Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-dualer-bachelor-bwl-m-w-d-spezialisierung-projektm
+ anagement-b-a
+URL:https://jobzone.pages.dev/job/koeln-dualer-bachelor-bwl-m-w-d-spezialis
+ ierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a475d59ebd93b158@jobzone.pages.dev
+DTSTAMP:20261218T185717Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Pflegemanagement (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Köln. Open: https://jobz
+ one.pages.dev/job/koeln-dualer-bachelor-bwl-m-w-d-spezialisierung-pflegema
+ nagement-b-a
+URL:https://jobzone.pages.dev/job/koeln-dualer-bachelor-bwl-m-w-d-spezialis
+ ierung-pflegemanagement-b-a
+END:VEVENT
+END:VCALENDAR

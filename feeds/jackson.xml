@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Jackson</title>
+  <link>https://jobzone.pages.dev/city/jackson</link>
+  <description>Live job listings in Jackson. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/jackson" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Charge Nurse | $46.00-$51.00 | GDCP (Prison) | 32 hours a week | Day shift (83535) — Centurion Health (Jackson)</title>
+      <link>https://jobzone.pages.dev/job/jackson-charge-nurse-46-00-51-00-gdcp-prison-32-hours-a-week-day-shift-83535</link>
+      <guid isPermaLink="false">sc-711cc0d56cd24b1a</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>95680–106080 $/mo · Full-time · On-site · Jackson — via Adzuna. Original: https://www.adzuna.com/details/6009619498?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kenzingen</title>
+  <link>https://jobzone.pages.dev/city/kenzingen</link>
+  <description>Live job listings in Kenzingen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kenzingen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Assistenz des Geschäftsbereichs (m/w/d) - in Ettlingen/Karlsruhe — FREYLER GmbH &amp; Co. KG (Kenzingen)</title>
+      <link>https://jobzone.pages.dev/job/kenzingen-assistenz-des-geschaeftsbereichs-m-w-d-in-ettlingen-karlsruhe</link>
+      <guid isPermaLink="false">sc-8ca33c0a5956c987</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kenzingen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004137663-S</description>
+    </item>
+</channel>
+</rss>

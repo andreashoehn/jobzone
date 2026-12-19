@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Ålesund</title>
+  <link>https://jobzone.pages.dev/city/alesund</link>
+  <description>Live job listings in Ålesund. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/alesund" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Head of IT Governance &amp; Architecture — Vard Group AS (Ålesund)</title>
+      <link>https://jobzone.pages.dev/job/alesund-head-of-it-governance-architecture</link>
+      <guid isPermaLink="false">sc-0614acd9ffce92a5</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Ålesund — via finn.no. Original: https://www.finn.no/483098188</description>
+    </item>
+</channel>
+</rss>

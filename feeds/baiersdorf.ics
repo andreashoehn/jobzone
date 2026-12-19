@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Baiersdorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ca7e50b493171d09@jobzone.pages.dev
+DTSTAMP:20261219T050720Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Zweiradmechatroniker / Fahrradmechaniker / Zweiradmechaniker (m/w/d
+ ) - Vollzeit/Teilzeit - Mo-Fr — Hey Little GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Baiersdorf. Open: https:/
+ /jobzone.pages.dev/job/baiersdorf-zweiradmechatroniker-fahrradmechaniker-z
+ weiradmechaniker-m-w-d-vollzeit-teilzeit-mo-fr
+URL:https://jobzone.pages.dev/job/baiersdorf-zweiradmechatroniker-fahrradme
+ chaniker-zweiradmechaniker-m-w-d-vollzeit-teilzeit-mo-fr
+END:VEVENT
+END:VCALENDAR

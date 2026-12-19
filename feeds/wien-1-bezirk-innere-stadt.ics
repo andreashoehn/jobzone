@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wien 1. Bezirk (Innere Stadt) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6e41cd79ff17124a@jobzone.pages.dev
+DTSTAMP:20261219T112037Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:R&D Technologist (m/w/d) — Hain Celestial
+DESCRIPTION:41300 €/y · Full-time · On-site · Wien 1. Bezirk (Innere S
+ tadt). Open: https://jobzone.pages.dev/job/wien-1-bezirk-innere-stadt-r-d-
+ technologist-m-w-d
+URL:https://jobzone.pages.dev/job/wien-1-bezirk-innere-stadt-r-d-technologi
+ st-m-w-d
+END:VEVENT
+END:VCALENDAR

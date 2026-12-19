@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schkeuditz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-827e3c1dc36a28c7@jobzone.pages.dev
+DTSTAMP:20261219T192025Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Servicetechniker (m/w/d) Industriemotoren im Außendienst im Raum N
+ iedersachsen-Ost / Mecklenburg-Vorpommern / Sachsen-An — Viertel Motoren
+  GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Schkeuditz. Open: https:/
+ /jobzone.pages.dev/job/schkeuditz-servicetechniker-m-w-d-industriemotoren-
+ im-aussendienst-im-raum-niedersachsen-ost-mecklenburg-vorpommern-sachsen-a
+ n
+URL:https://jobzone.pages.dev/job/schkeuditz-servicetechniker-m-w-d-industr
+ iemotoren-im-aussendienst-im-raum-niedersachsen-ost-mecklenburg-vorpommern
+ -sachsen-an
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9c8e536324738f5b@jobzone.pages.dev
+DTSTAMP:20261218T193144Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fachkraft (m/w/d) Industriereinigung | Großraum Leipzig — WISAG 
+ Produktionsservice Hauptverwaltung GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Schkeuditz. Open: https:/
+ /jobzone.pages.dev/job/schkeuditz-fachkraft-m-w-d-industriereinigung-gross
+ raum-leipzig
+URL:https://jobzone.pages.dev/job/schkeuditz-fachkraft-m-w-d-industriereini
+ gung-grossraum-leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-169bb4004764ca14@jobzone.pages.dev
+DTSTAMP:20261218T193133Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Examinierte Pflegefachkraft (w/m/d)\, MEDICLIN Campus Leipzig — M
+ EDICLIN Campus Leipzig
+DESCRIPTION:Negotiable · Full-time · On-site · Schkeuditz. Open: https:/
+ /jobzone.pages.dev/job/schkeuditz-examinierte-pflegefachkraft-w-m-d-medicl
+ in-campus-leipzig
+URL:https://jobzone.pages.dev/job/schkeuditz-examinierte-pflegefachkraft-w-
+ m-d-mediclin-campus-leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5c0afe66147035c9@jobzone.pages.dev
+DTSTAMP:20261218T193133Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegefachkraft als Dauernachtwache (w/m/d)\, MEDICLIN Campus Leipz
+ ig — MEDICLIN Campus Leipzig
+DESCRIPTION:Negotiable · Full-time · On-site · Schkeuditz. Open: https:/
+ /jobzone.pages.dev/job/schkeuditz-pflegefachkraft-als-dauernachtwache-w-m-
+ d-mediclin-campus-leipzig
+URL:https://jobzone.pages.dev/job/schkeuditz-pflegefachkraft-als-dauernacht
+ wache-w-m-d-mediclin-campus-leipzig
+END:VEVENT
+END:VCALENDAR

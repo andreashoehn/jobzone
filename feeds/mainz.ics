@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Mainz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-79158444b87c6938@jobzone.pages.dev
+DTSTAMP:20261219T142134Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mainz. Open: https://jobz
+ one.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialisierung-digital-
+ business-b-a
+URL:https://jobzone.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialis
+ ierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-05fe1af9b8c7f0cd@jobzone.pages.dev
+DTSTAMP:20261219T141504Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Nachhaltigkeitsmana
+ gement (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mainz. Open: https://jobz
+ one.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialisierung-nachhalt
+ igkeitsmanagement-b-a
+URL:https://jobzone.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialis
+ ierung-nachhaltigkeitsmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3264720c637da3f7@jobzone.pages.dev
+DTSTAMP:20261219T110739Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Teamleitung Auftragssachbearbeitung & Disposition Reha Technik (w/m
+ /d) in VZ — Lammert Scherer
+DESCRIPTION:Negotiable · Full-time · On-site · Mainz. Open: https://jobz
+ one.pages.dev/job/mainz-teamleitung-auftragssachbearbeitung-disposition-re
+ ha-technik-w-m-d-in-vz
+URL:https://jobzone.pages.dev/job/mainz-teamleitung-auftragssachbearbeitung
+ -disposition-reha-technik-w-m-d-in-vz
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b6af1c50159ac315@jobzone.pages.dev
+DTSTAMP:20261218T190537Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mainz. Open: https://jobz
+ one.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialisierung-unterneh
+ mensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialis
+ ierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8e89ce4f3ad990c3@jobzone.pages.dev
+DTSTAMP:20261218T190137Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mainz. Open: https://jobz
+ one.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialisierung-projektm
+ anagement-b-a
+URL:https://jobzone.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialis
+ ierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-76c1fd9170ce1051@jobzone.pages.dev
+DTSTAMP:20261218T185737Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Pflegemanagement (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Mainz. Open: https://jobz
+ one.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialisierung-pflegema
+ nagement-b-a
+URL:https://jobzone.pages.dev/job/mainz-dualer-bachelor-bwl-m-w-d-spezialis
+ ierung-pflegemanagement-b-a
+END:VEVENT
+END:VCALENDAR

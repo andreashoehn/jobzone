@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Garbagnate Milanese jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-36dbd673e80ce291@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:OSS a Garbagnate milanese\, Milano — Gi Group
+DESCRIPTION:23698 €/mo · Full-time · On-site · Garbagnate Milanese. Op
+ en: https://jobzone.pages.dev/job/garbagnate-milanese-oss-a-garbagnate-mil
+ anese-milano
+URL:https://jobzone.pages.dev/job/garbagnate-milanese-oss-a-garbagnate-mila
+ nese-milano
+END:VEVENT
+END:VCALENDAR

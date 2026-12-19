@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bornheim</title>
+  <link>https://jobzone.pages.dev/city/bornheim</link>
+  <description>Live job listings in Bornheim. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bornheim" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Verlader Vollzeit in Bonn (m/w/d) — PERSUS Personal GmbH (Bornheim)</title>
+      <link>https://jobzone.pages.dev/job/bornheim-verlader-vollzeit-in-bonn-m-w-d</link>
+      <guid isPermaLink="false">sc-7ecf2c9cc094625a</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bornheim — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/18223-QIBFZG2BMTW7Y5BP-S</description>
+    </item>
+</channel>
+</rss>

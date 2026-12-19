@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Aachen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9010d55e993645cc@jobzone.pages.dev
+DTSTAMP:20261219T141431Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter (w/m/d) für den Apotheken-Außendienst für den Raum K
+ öln\, Bonn\, Aachen — EurimPharm Verwaltungs-GmbH & Co Beteiligungs-KG
+DESCRIPTION:Negotiable · Full-time · Remote · Aachen. Open: https://jobz
+ one.pages.dev/job/aachen-mitarbeiter-w-m-d-fuer-den-apotheken-aussendienst
+ -fuer-den-raum-koeln-bonn-aachen
+URL:https://jobzone.pages.dev/job/aachen-mitarbeiter-w-m-d-fuer-den-apothek
+ en-aussendienst-fuer-den-raum-koeln-bonn-aachen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-81673bd32f53be64@jobzone.pages.dev
+DTSTAMP:20261218T190237Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Aachen. Open: https://job
+ zone.pages.dev/job/aachen-dualer-bachelor-bwl-m-w-d-spezialisierung-untern
+ ehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/aachen-dualer-bachelor-bwl-m-w-d-speziali
+ sierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-71eb27f7963d7cc1@jobzone.pages.dev
+DTSTAMP:20261218T185837Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Aachen. Open: https://job
+ zone.pages.dev/job/aachen-dualer-bachelor-bwl-m-w-d-spezialisierung-projek
+ tmanagement-b-a
+URL:https://jobzone.pages.dev/job/aachen-dualer-bachelor-bwl-m-w-d-speziali
+ sierung-projektmanagement-b-a
+END:VEVENT
+END:VCALENDAR

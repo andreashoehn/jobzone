@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in New Bloomfield</title>
+  <link>https://jobzone.pages.dev/city/new-bloomfield</link>
+  <description>Live job listings in New Bloomfield. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/new-bloomfield" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Physical Therapist Assistant (PTA) – PRN — Premier at Perry Village (New Bloomfield)</title>
+      <link>https://jobzone.pages.dev/job/new-bloomfield-physical-therapist-assistant-pta-prn</link>
+      <guid isPermaLink="false">sc-28299f1026ffa214</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>68404.18 $/mo · Full-time · On-site · New Bloomfield — via Adzuna. Original: https://www.adzuna.com/details/6009619233?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

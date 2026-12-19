@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Sandnes</title>
+  <link>https://jobzone.pages.dev/city/sandnes</link>
+  <description>Live job listings in Sandnes. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/sandnes" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ingeniør — Sandnes kommune (Sandnes)</title>
+      <link>https://jobzone.pages.dev/job/sandnes-ingeni-r</link>
+      <guid isPermaLink="false">sc-e8ac513fd87b2141</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Sandnes — via finn.no. Original: https://www.finn.no/483076154</description>
+    </item>
+    <item>
+      <title>VIC butikkleder — Voice Norge AS (Sandnes)</title>
+      <link>https://jobzone.pages.dev/job/sandnes-vic-butikkleder</link>
+      <guid isPermaLink="false">sc-825878d490784905</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Sandnes — via finn.no. Original: https://www.finn.no/483077531</description>
+    </item>
+    <item>
+      <title>Administrasjonskonsulent — Sandnes kommune (Sandnes)</title>
+      <link>https://jobzone.pages.dev/job/sandnes-administrasjonskonsulent</link>
+      <guid isPermaLink="false">sc-ec197a393cb1dd32</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Sandnes — via finn.no. Original: https://www.finn.no/483109736</description>
+    </item>
+</channel>
+</rss>

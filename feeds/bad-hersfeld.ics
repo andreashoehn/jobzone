@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Hersfeld jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5b8b4f207ee788d7@jobzone.pages.dev
+DTSTAMP:20261218T193609Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sachbearbeitung und Assistenz im Studierendensekretariat - Inklusiv
+ er Job — Deutsche Gesetzliche Unfallversicherung e.V. (DGUV)
+DESCRIPTION:Negotiable · Part-time · On-site · Bad Hersfeld. Open: https
+ ://jobzone.pages.dev/job/bad-hersfeld-sachbearbeitung-und-assistenz-im-stu
+ dierendensekretariat-inklusiver-job
+URL:https://jobzone.pages.dev/job/bad-hersfeld-sachbearbeitung-und-assisten
+ z-im-studierendensekretariat-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4c779d9945cab450@jobzone.pages.dev
+DTSTAMP:20261218T193409Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bibliothekar/Bibliothekarin (m/w/d) für Benutzungsdienste und För
+ derung von Informationskompetenz - Inklusiver Job — Deutsche Gesetzliche
+  Unfallversicherung e.V. (DGUV)
+DESCRIPTION:Negotiable · Part-time · On-site · Bad Hersfeld. Open: https
+ ://jobzone.pages.dev/job/bad-hersfeld-bibliothekar-bibliothekarin-m-w-d-fu
+ er-benutzungsdienste-und-foerderung-von-informationskompetenz-inklusiver-j
+ ob
+URL:https://jobzone.pages.dev/job/bad-hersfeld-bibliothekar-bibliothekarin-
+ m-w-d-fuer-benutzungsdienste-und-foerderung-von-informationskompetenz-inkl
+ usiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2e50083d38f2934f@jobzone.pages.dev
+DTSTAMP:20261218T193359Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sachbearbeitung Lehrveranstaltungsorganisation im Arbeitsbereich Pl
+ anung Studiengänge\, Anwendungsforschung - Inklusiver  — Deutsche Geset
+ zliche Unfallversicherung e.V. (DGUV)
+DESCRIPTION:Negotiable · Part-time · On-site · Bad Hersfeld. Open: https
+ ://jobzone.pages.dev/job/bad-hersfeld-sachbearbeitung-lehrveranstaltungsor
+ ganisation-im-arbeitsbereich-planung-studiengaenge-anwendungsforschung-ink
+ lusiver
+URL:https://jobzone.pages.dev/job/bad-hersfeld-sachbearbeitung-lehrveransta
+ ltungsorganisation-im-arbeitsbereich-planung-studiengaenge-anwendungsforsc
+ hung-inklusiver
+END:VEVENT
+END:VCALENDAR

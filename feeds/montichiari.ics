@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Montichiari jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cef8628bbcd9232e@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERI/ INFERMIERE a Brescia — Gi Group
+DESCRIPTION:28995 €/mo · Full-time · On-site · Montichiari. Open: http
+ s://jobzone.pages.dev/job/montichiari-infermieri-infermiere-a-brescia
+URL:https://jobzone.pages.dev/job/montichiari-infermieri-infermiere-a-bresc
+ ia
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Us</title>
+  <link>https://jobzone.pages.dev/city/us</link>
+  <description>Live job listings in Us. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/us" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RN Nursery Level II PRN Nights — HonorHealth (Us)</title>
+      <link>https://jobzone.pages.dev/job/us-rn-nursery-level-ii-prn-nights</link>
+      <guid isPermaLink="false">sc-78ef77dd7904fee7</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>114305.54 $/mo · Full-time · On-site · Us — via Adzuna. Original: https://www.adzuna.com/details/6009622334?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+    <item>
+      <title>Physical Therapist (PT) — PACS Group (Us)</title>
+      <link>https://jobzone.pages.dev/job/us-physical-therapist-pt</link>
+      <guid isPermaLink="false">sc-c366e58fd5a82c41</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>93600–114400 $/mo · Full-time · On-site · Us — via Adzuna. Original: https://www.adzuna.com/details/6009622041?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+    <item>
+      <title>Certified Nursing Assistant, CNA - Nights - PRN — ScionHealth (Us)</title>
+      <link>https://jobzone.pages.dev/job/us-certified-nursing-assistant-cna-nights-prn</link>
+      <guid isPermaLink="false">sc-f612047d802ab03e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>48676.22 $/mo · Full-time · On-site · Us — via Adzuna. Original: https://www.adzuna.com/details/6009619899?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+    <item>
+      <title>Travel LPN (Free Housing) — Delta Staffing LTC (Us)</title>
+      <link>https://jobzone.pages.dev/job/us-travel-lpn-free-housing</link>
+      <guid isPermaLink="false">sc-6e12c8d0725afe34</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>76960–83200 $/mo · Full-time · On-site · Us — via Adzuna. Original: https://www.adzuna.com/details/6009619257?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

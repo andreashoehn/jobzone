@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bremervörde jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-eec6abf9a8787ace@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632
+DESCRIPTION:Negotiable · Internship · On-site · Bremervörde. Open: http
+ s://jobzone.pages.dev/job/bremervoerde-azubi-sport-und-fitnesskaufmann-fra
+ u-m-w-d-ist
+URL:https://jobzone.pages.dev/job/bremervoerde-azubi-sport-und-fitnesskaufm
+ ann-frau-m-w-d-ist
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-db5dd7d289063325@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) —
+  96033632
+DESCRIPTION:Negotiable · Internship · On-site · Bremervörde. Open: http
+ s://jobzone.pages.dev/job/bremervoerde-duales-studium-fitnessoekonomie-fit
+ nesswissenschaften-m-w-d
+URL:https://jobzone.pages.dev/job/bremervoerde-duales-studium-fitnessoekono
+ mie-fitnesswissenschaften-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cd388dc71ac1ddaf@jobzone.pages.dev
+DTSTAMP:20261219T063529Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegehelfer (m/w/d) in und um Bremen — House of Healthcare Profe
+ ssionals GmbH | Niederlassung Bremen
+DESCRIPTION:Negotiable · Full-time · On-site · Bremervörde. Open: https
+ ://jobzone.pages.dev/job/bremervoerde-pflegehelfer-m-w-d-in-und-um-bremen
+URL:https://jobzone.pages.dev/job/bremervoerde-pflegehelfer-m-w-d-in-und-um
+ -bremen
+END:VEVENT
+END:VCALENDAR

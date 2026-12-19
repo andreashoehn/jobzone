@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lehrte jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cf74a1b1aa6e6d84@jobzone.pages.dev
+DTSTAMP:20261219T111040Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Wartungsfahrer in der Verkehrssicherung (m/w/d) — AVS
+DESCRIPTION:Negotiable · Full-time · On-site · Lehrte. Open: https://job
+ zone.pages.dev/job/lehrte-wartungsfahrer-in-der-verkehrssicherung-m-w-d
+URL:https://jobzone.pages.dev/job/lehrte-wartungsfahrer-in-der-verkehrssich
+ erung-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-bbe04b28dc065e31@jobzone.pages.dev
+DTSTAMP:20261219T064321Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:MTA/ BTA/ CTA (w/m/d) für die klinische Chemie — Limbach Nord Gm
+ bH
+DESCRIPTION:Negotiable · Full-time · On-site · Lehrte. Open: https://job
+ zone.pages.dev/job/lehrte-mta-bta-cta-w-m-d-fuer-die-klinische-chemie
+URL:https://jobzone.pages.dev/job/lehrte-mta-bta-cta-w-m-d-fuer-die-klinisc
+ he-chemie
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-340e10675f0f0598@jobzone.pages.dev
+DTSTAMP:20261218T234957Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Teilprojektleiter Softwareeinführung im Energiesektor (m/w/d) — 
+ ATLAS TITAN Ost GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Lehrte. Open: https://job
+ zone.pages.dev/job/lehrte-teilprojektleiter-softwareeinfuehrung-im-energie
+ sektor-m-w-d
+URL:https://jobzone.pages.dev/job/lehrte-teilprojektleiter-softwareeinfuehr
+ ung-im-energiesektor-m-w-d
+END:VEVENT
+END:VCALENDAR

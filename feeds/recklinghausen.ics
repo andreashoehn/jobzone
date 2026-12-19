@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Recklinghausen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e5c652d17e264862@jobzone.pages.dev
+DTSTAMP:20261219T111459Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Solutions Manager EMEA - Lifecycle & Professional Services — TES 
+ AMM Central Europe GmbH
+DESCRIPTION:Negotiable · Full-time · Remote · Recklinghausen. Open: http
+ s://jobzone.pages.dev/job/recklinghausen-solutions-manager-emea-lifecycle-
+ professional-services
+URL:https://jobzone.pages.dev/job/recklinghausen-solutions-manager-emea-lif
+ ecycle-professional-services
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-743fbfb83de318bf@jobzone.pages.dev
+DTSTAMP:20261218T193259Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fachassistenz (w/m/d) Kundenservice in der Agentur für Arbeit (Arb
+ eitsort: Recklinghausen) - Inklusiver Job — Bundesagentur für Arbeit
+DESCRIPTION:Negotiable · Part-time · On-site · Recklinghausen. Open: htt
+ ps://jobzone.pages.dev/job/recklinghausen-fachassistenz-w-m-d-kundenservic
+ e-in-der-agentur-fuer-arbeit-arbeitsort-recklinghausen-inklusiver-job
+URL:https://jobzone.pages.dev/job/recklinghausen-fachassistenz-w-m-d-kunden
+ service-in-der-agentur-fuer-arbeit-arbeitsort-recklinghausen-inklusiver-jo
+ b
+END:VEVENT
+END:VCALENDAR

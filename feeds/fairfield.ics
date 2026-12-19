@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Fairfield jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-eeadbb2b01aabb87@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Housekeeping/Laundry Aide — Prestige Care of Fairfield
+DESCRIPTION:27040–45760 $/mo · Part-time · On-site · Fairfield. Open: 
+ https://jobzone.pages.dev/job/fairfield-housekeeping-laundry-aide
+URL:https://jobzone.pages.dev/job/fairfield-housekeeping-laundry-aide
+END:VEVENT
+END:VCALENDAR

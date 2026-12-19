@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Briarwood Beach jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9ee942d55ea1aaa7@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Occupational Therapist\, OT\, Home Health Visits — BAYADA Home He
+ alth Care
+DESCRIPTION:254617.67 $/mo · Part-time · On-site · Briarwood Beach. Open
+ : https://jobzone.pages.dev/job/briarwood-beach-occupational-therapist-ot-
+ home-health-visits
+URL:https://jobzone.pages.dev/job/briarwood-beach-occupational-therapist-ot
+ -home-health-visits
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Tretten jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5a867f0cd1439d15@jobzone.pages.dev
+DTSTAMP:20261219T142651Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Helsesykepleier — Øyer kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Tretten. Open: https://jo
+ bzone.pages.dev/job/tretten-helsesykepleier
+URL:https://jobzone.pages.dev/job/tretten-helsesykepleier
+END:VEVENT
+END:VCALENDAR

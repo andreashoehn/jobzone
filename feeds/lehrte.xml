@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Lehrte</title>
+  <link>https://jobzone.pages.dev/city/lehrte</link>
+  <description>Live job listings in Lehrte. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/lehrte" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Wartungsfahrer in der Verkehrssicherung (m/w/d) — AVS (Lehrte)</title>
+      <link>https://jobzone.pages.dev/job/lehrte-wartungsfahrer-in-der-verkehrssicherung-m-w-d</link>
+      <guid isPermaLink="false">sc-cf74a1b1aa6e6d84</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Lehrte — via jobs.de. Original: https://www.jobs.de/job/wartungsfahrer-der-verkehrssicherung-mwd-2308787</description>
+    </item>
+    <item>
+      <title>MTA/ BTA/ CTA (w/m/d) für die klinische Chemie — Limbach Nord GmbH (Lehrte)</title>
+      <link>https://jobzone.pages.dev/job/lehrte-mta-bta-cta-w-m-d-fuer-die-klinische-chemie</link>
+      <guid isPermaLink="false">sc-bbe04b28dc065e31</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Lehrte — via jobs.de. Original: https://www.jobs.de/job/mta-bta-cta-wmd-fuer-die-klinische-chemie-2307772</description>
+    </item>
+    <item>
+      <title>Teilprojektleiter Softwareeinführung im Energiesektor (m/w/d) — ATLAS TITAN Ost GmbH (Lehrte)</title>
+      <link>https://jobzone.pages.dev/job/lehrte-teilprojektleiter-softwareeinfuehrung-im-energiesektor-m-w-d</link>
+      <guid isPermaLink="false">sc-340e10675f0f0598</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Lehrte — via jobs.de. Original: https://www.jobs.de/job/teilprojektleiter-softwareeinfuehrung-im-energiesektor-mwd-2306978</description>
+    </item>
+</channel>
+</rss>

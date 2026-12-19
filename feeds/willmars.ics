@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Willmars jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9329b963a57dac2a@jobzone.pages.dev
+DTSTAMP:20261218T135536Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Verwaltungsfachkraft / Assistenz der Heimleitung (m/w/d) — Diakon
+ isches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Willmars. Open: https://j
+ obzone.pages.dev/job/willmars-verwaltungsfachkraft-assistenz-der-heimleitu
+ ng-m-w-d
+URL:https://jobzone.pages.dev/job/willmars-verwaltungsfachkraft-assistenz-d
+ er-heimleitung-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3cef3a2161202e66@jobzone.pages.dev
+DTSTAMP:20261218T135226Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Gruppenleitung (Erzieher oder vergleichbare Qualifikation) (m/w/d) 
+ — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Willmars. Open: https://j
+ obzone.pages.dev/job/willmars-gruppenleitung-erzieher-oder-vergleichbare-q
+ ualifikation-m-w-d
+URL:https://jobzone.pages.dev/job/willmars-gruppenleitung-erzieher-oder-ver
+ gleichbare-qualifikation-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-9425159ba6849cdb@jobzone.pages.dev
+DTSTAMP:20261218T135216Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Psychologe (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Willmars. Open: https://j
+ obzone.pages.dev/job/willmars-psychologe-m-w-d
+URL:https://jobzone.pages.dev/job/willmars-psychologe-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8896a49f5c44f228@jobzone.pages.dev
+DTSTAMP:20261218T135146Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Erzieher / Heilerziehungspfleger (m/w/d) — Diakonisches Werk Schw
+ einfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Willmars. Open: https://j
+ obzone.pages.dev/job/willmars-erzieher-heilerziehungspfleger-m-w-d
+URL:https://jobzone.pages.dev/job/willmars-erzieher-heilerziehungspfleger-m
+ -w-d
+END:VEVENT
+END:VCALENDAR

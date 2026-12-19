@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gescher jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-14f9b3d0d43a0ee5@jobzone.pages.dev
+DTSTAMP:20261219T172852Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Performance Marketing Manager (m/w/d)\,Gescher\,Münster — Office
+  Partner
+DESCRIPTION:Negotiable · Full-time · On-site · Gescher. Open: https://jo
+ bzone.pages.dev/job/gescher-performance-marketing-manager-m-w-d-gescher-mu
+ enster
+URL:https://jobzone.pages.dev/job/gescher-performance-marketing-manager-m-w
+ -d-gescher-muenster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a5d7a105cdf58bb2@jobzone.pages.dev
+DTSTAMP:20261219T172850Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vertriebsmitarbeiter - eProcurement (m/w/d)\,Gescher\,Münster — 
+ Office Partner
+DESCRIPTION:Negotiable · Full-time · On-site · Gescher. Open: https://jo
+ bzone.pages.dev/job/gescher-vertriebsmitarbeiter-eprocurement-m-w-d-gesche
+ r-muenster
+URL:https://jobzone.pages.dev/job/gescher-vertriebsmitarbeiter-eprocurement
+ -m-w-d-gescher-muenster
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-845f00a0d56f7a91@jobzone.pages.dev
+DTSTAMP:20261219T172848Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vertriebsmitarbeiter - Innendienst (m/w/d)\,Gescher\,Münster — O
+ ffice Partner
+DESCRIPTION:Negotiable · Full-time · On-site · Gescher. Open: https://jo
+ bzone.pages.dev/job/gescher-vertriebsmitarbeiter-innendienst-m-w-d-gescher
+ -muenster
+URL:https://jobzone.pages.dev/job/gescher-vertriebsmitarbeiter-innendienst-
+ m-w-d-gescher-muenster
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Laußig jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5a7ed9a1531c6fa9@jobzone.pages.dev
+DTSTAMP:20261219T050930Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dein Praktikum und Ferienjob in der Pflege — AWO Kreisverband Nor
+ dsachsen e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Laußig. Open: https://jo
+ bzone.pages.dev/job/laussig-dein-praktikum-und-ferienjob-in-der-pflege
+URL:https://jobzone.pages.dev/job/laussig-dein-praktikum-und-ferienjob-in-d
+ er-pflege
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-841a7ff2e842edac@jobzone.pages.dev
+DTSTAMP:20261219T050900Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ausbildung zur Pflegefachfrau bzw. zum Pflegefachmann (m/w/d) ab So
+ mmer 2027 — AWO Kreisverband Nordsachsen e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Laußig. Open: https://jo
+ bzone.pages.dev/job/laussig-ausbildung-zur-pflegefachfrau-bzw-zum-pflegefa
+ chmann-m-w-d-ab-sommer-2027
+URL:https://jobzone.pages.dev/job/laussig-ausbildung-zur-pflegefachfrau-bzw
+ -zum-pflegefachmann-m-w-d-ab-sommer-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-c6d18f6dc1a38722@jobzone.pages.dev
+DTSTAMP:20261219T050800Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reinigungskraft/Springer (m/w/d) für unsere Einrichtungen - bis 20
+  Wochenstunden — AWO Kreisverband Nordsachsen e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Laußig. Open: https://jo
+ bzone.pages.dev/job/laussig-reinigungskraft-springer-m-w-d-fuer-unsere-ein
+ richtungen-bis-20-wochenstunden
+URL:https://jobzone.pages.dev/job/laussig-reinigungskraft-springer-m-w-d-fu
+ er-unsere-einrichtungen-bis-20-wochenstunden
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-896073e6e212cee6@jobzone.pages.dev
+DTSTAMP:20261219T050710Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegekraft (m/w/d) und Pflegefachkraft (m/w/d) für unser Pflege- 
+ und Betreuungszentrum — AWO Kreisverband Nordsachsen e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Laußig. Open: https://jo
+ bzone.pages.dev/job/laussig-pflegekraft-m-w-d-und-pflegefachkraft-m-w-d-fu
+ er-unser-pflege-und-betreuungszentrum
+URL:https://jobzone.pages.dev/job/laussig-pflegekraft-m-w-d-und-pflegefachk
+ raft-m-w-d-fuer-unser-pflege-und-betreuungszentrum
+END:VEVENT
+END:VCALENDAR

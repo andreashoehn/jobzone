@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Tallahassee jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3b2e4ee7f49aac70@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Unit Manager RN/LPN — Aviata at Tallahassee
+DESCRIPTION:133211.34 $/mo · Full-time · On-site · Tallahassee. Open: ht
+ tps://jobzone.pages.dev/job/tallahassee-unit-manager-rn-lpn
+URL:https://jobzone.pages.dev/job/tallahassee-unit-manager-rn-lpn
+END:VEVENT
+END:VCALENDAR

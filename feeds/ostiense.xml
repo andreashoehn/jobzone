@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Ostiense</title>
+  <link>https://jobzone.pages.dev/city/ostiense</link>
+  <description>Live job listings in Ostiense. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/ostiense" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>INFERMIERE/I PEDIATRICHE CON ESPERIENZA ALTA INTENSITA&#39; RM1-ZONA LABARO — A.D.I. Gruppo Sanimedica srl (Ostiense)</title>
+      <link>https://jobzone.pages.dev/job/ostiense-infermiere-i-pediatriche-con-esperienza-alta-intensita-rm1-zona-labaro</link>
+      <guid isPermaLink="false">sc-96506798fdbae63f</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Ostiense — via Adzuna. Original: https://www.adzuna.it/details/6009485687?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

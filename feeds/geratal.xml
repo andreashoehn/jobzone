@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Geratal</title>
+  <link>https://jobzone.pages.dev/city/geratal</link>
+  <description>Live job listings in Geratal. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/geratal" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Residenzberatung — Pro Seniore Residenz Rosental, Gräfenroda (Geratal)</title>
+      <link>https://jobzone.pages.dev/job/geratal-residenzberatung</link>
+      <guid isPermaLink="false">sc-697a2cf671c4cfd3</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Geratal — via jobs.de. Original: https://www.jobs.de/job/residenzberatung-2305739</description>
+    </item>
+</channel>
+</rss>

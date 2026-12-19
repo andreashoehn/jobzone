@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Larvik jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1655c9a66cbf104d@jobzone.pages.dev
+DTSTAMP:20261219T142652Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Summer Intern 2027 — Treschow-Fritzøe AS
+DESCRIPTION:Negotiable · Part-time · On-site · Larvik. Open: https://job
+ zone.pages.dev/job/larvik-summer-intern-2027
+URL:https://jobzone.pages.dev/job/larvik-summer-intern-2027
+END:VEVENT
+END:VCALENDAR

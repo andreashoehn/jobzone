@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Koblenz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d196472270cc0ff5@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pädagogische Fachkräfte/ Integrationshilfe (m/w/d) — GFBI GmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Koblenz. Open: https://jo
+ bzone.pages.dev/job/koblenz-paedagogische-fachkraefte-integrationshilfe-m-
+ w-d
+URL:https://jobzone.pages.dev/job/koblenz-paedagogische-fachkraefte-integra
+ tionshilfe-m-w-d
+END:VEVENT
+END:VCALENDAR

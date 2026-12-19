@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Erlangen</title>
+  <link>https://jobzone.pages.dev/city/erlangen</link>
+  <description>Live job listings in Erlangen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/erlangen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Working Student (f/m/d) Communications for Grid Software - Inklusiver Job — Siemens AG (Erlangen)</title>
+      <link>https://jobzone.pages.dev/job/erlangen-working-student-f-m-d-communications-for-grid-software-inklusiver-job</link>
+      <guid isPermaLink="false">sc-89b5f2596824ad3f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Erlangen — via jobs.de. Original: https://www.jobs.de/job/working-student-fmd-communications-grid-software-inklusiver-job-2309719</description>
+    </item>
+    <item>
+      <title>Senior Public Funding Professional (f/m/d) - Inklusiver Job — Omterra (Erlangen)</title>
+      <link>https://jobzone.pages.dev/job/erlangen-senior-public-funding-professional-f-m-d-inklusiver-job</link>
+      <guid isPermaLink="false">sc-c28712d97025b23c</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Erlangen — via jobs.de. Original: https://www.jobs.de/job/senior-public-funding-professional-fmd-inklusiver-job-2304676</description>
+    </item>
+    <item>
+      <title>Talent Acquisition Service Manager (f/m/d) - Inklusiver Job — Omterra (Erlangen)</title>
+      <link>https://jobzone.pages.dev/job/erlangen-talent-acquisition-service-manager-f-m-d-inklusiver-job</link>
+      <guid isPermaLink="false">sc-a4f7cd383321d763</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Erlangen — via jobs.de. Original: https://www.jobs.de/job/talent-acquisition-service-manager-fmd-inklusiver-job-2304662</description>
+    </item>
+</channel>
+</rss>

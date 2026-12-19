@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Untermerzbach jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a4f1ddadc992f00e@jobzone.pages.dev
+DTSTAMP:20261218T193809Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Projektmanager - Organisationsentwicklung (m/w/d) — Rösler Oberf
+ lächentechnik GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Untermerzbach. Open: http
+ s://jobzone.pages.dev/job/untermerzbach-projektmanager-organisationsentwic
+ klung-m-w-d
+URL:https://jobzone.pages.dev/job/untermerzbach-projektmanager-organisation
+ sentwicklung-m-w-d
+END:VEVENT
+END:VCALENDAR

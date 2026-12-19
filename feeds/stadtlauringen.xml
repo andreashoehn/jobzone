@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Stadtlauringen</title>
+  <link>https://jobzone.pages.dev/city/stadtlauringen</link>
+  <description>Live job listings in Stadtlauringen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/stadtlauringen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pädagogische Fachkraft (m/w/d) – Heilpädagogische Tagesstätte — Diakonisches Werk Schweinfurt (Stadtlauringen)</title>
+      <link>https://jobzone.pages.dev/job/stadtlauringen-paedagogische-fachkraft-m-w-d-heilpaedagogische-tagesstaette</link>
+      <guid isPermaLink="false">sc-5ecc4514b819545e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Stadtlauringen — via jobs.de. Original: https://www.jobs.de/job/paedagogische-fachkraft-mwd-heilpaedagogische-tagesstaette-2309951</description>
+    </item>
+    <item>
+      <title>Pädagogische Fachkraft (m/w/d) - Stationäre Wohngruppen für Kinder und Jugendliche — Diakonisches Werk Schweinfurt (Stadtlauringen)</title>
+      <link>https://jobzone.pages.dev/job/stadtlauringen-paedagogische-fachkraft-m-w-d-stationaere-wohngruppen-fuer-kinder-und-jugendliche</link>
+      <guid isPermaLink="false">sc-1e1b736a11bd4ce8</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Stadtlauringen — via jobs.de. Original: https://www.jobs.de/job/paedagogische-fachkraft-mwd-stationaere-wohngruppen-fuer-kinder-und-jugendliche-2309925</description>
+    </item>
+</channel>
+</rss>

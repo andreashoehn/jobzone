@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Eschborn jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-dcf52c72344f215c@jobzone.pages.dev
+DTSTAMP:20261219T063941Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Shopmitarbeiter in Vollzeit - gerne Quereinsteiger (m/w/d) — Tipi
+ co
+DESCRIPTION:Negotiable · Full-time · On-site · Eschborn. Open: https://j
+ obzone.pages.dev/job/eschborn-shopmitarbeiter-in-vollzeit-gerne-quereinste
+ iger-m-w-d
+URL:https://jobzone.pages.dev/job/eschborn-shopmitarbeiter-in-vollzeit-gern
+ e-quereinsteiger-m-w-d
+END:VEVENT
+END:VCALENDAR

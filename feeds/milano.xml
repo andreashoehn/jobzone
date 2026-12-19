@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Milano</title>
+  <link>https://jobzone.pages.dev/city/milano</link>
+  <description>Live job listings in Milano. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/milano" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Infermieri/e Area Riabilitazione — Lavoropiù (Milano)</title>
+      <link>https://jobzone.pages.dev/job/milano-infermieri-e-area-riabilitazione</link>
+      <guid isPermaLink="false">sc-b22a0f977291ab48</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>25–27 €/mo · Full-time · On-site · Milano — via Adzuna. Original: https://www.adzuna.it/land/ad/6009605186?se=vjO3E-v68RGAI_3gMjwOcg&amp;utm_medium=api&amp;utm_source=3fc05b79&amp;v=64B8360BFB5D4E8AC1A7D0D4956BBF3157446511</description>
+    </item>
+    <item>
+      <title>INFERMIERE/A a Milano — Gi Group (Milano)</title>
+      <link>https://jobzone.pages.dev/job/milano-infermiere-a-a-milano</link>
+      <guid isPermaLink="false">sc-f5bb1f1699f10f41</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>28266 €/mo · Full-time · On-site · Milano — via Adzuna. Original: https://www.adzuna.it/details/6009603228?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+    <item>
+      <title>Infermiere a Milano — Gi Group (Milano)</title>
+      <link>https://jobzone.pages.dev/job/milano-infermiere-a-milano</link>
+      <guid isPermaLink="false">sc-5a2748622ba7b045</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>28266 €/mo · Full-time · On-site · Milano — via Adzuna. Original: https://www.adzuna.it/details/6009602135?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

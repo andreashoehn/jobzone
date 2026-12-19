@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Oberhausen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-84eb27fcab624b14@jobzone.pages.dev
+DTSTAMP:20261219T142825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Head of Supply Chain (m/f/d) — Eppowergrit
+DESCRIPTION:Negotiable · Full-time · On-site · Oberhausen. Open: https:/
+ /jobzone.pages.dev/job/oberhausen-head-of-supply-chain-m-f-d
+URL:https://jobzone.pages.dev/job/oberhausen-head-of-supply-chain-m-f-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-a1da203090a86498@jobzone.pages.dev
+DTSTAMP:20261219T050116Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Anlagenmechaniker (m/w/d) -Essen\, Leverkusen\, Bonn\, Köln — wo
+ rk InTime GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Oberhausen. Open: https:/
+ /jobzone.pages.dev/job/oberhausen-anlagenmechaniker-m-w-d-essen-leverkusen
+ -bonn-koeln
+URL:https://jobzone.pages.dev/job/oberhausen-anlagenmechaniker-m-w-d-essen-
+ leverkusen-bonn-koeln
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-889a770fcfc41d18@jobzone.pages.dev
+DTSTAMP:20261219T141417Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Objektleitung (m/w/d) in Bonn — GEWA Gesellschaft für Gebäude r
+ einigung und Wartung mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Oberhausen. Open: https:/
+ /jobzone.pages.dev/job/oberhausen-objektleitung-m-w-d-in-bonn
+URL:https://jobzone.pages.dev/job/oberhausen-objektleitung-m-w-d-in-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4412cc9e47846cb6@jobzone.pages.dev
+DTSTAMP:20261219T105600Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projektingenieur (m/w/d) Oberhausen/Duisburg — thyssenkrupp AG
+DESCRIPTION:Negotiable · Full-time · On-site · Oberhausen. Open: https:/
+ /jobzone.pages.dev/job/oberhausen-projektingenieur-m-w-d-oberhausen-duisbu
+ rg
+URL:https://jobzone.pages.dev/job/oberhausen-projektingenieur-m-w-d-oberhau
+ sen-duisburg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d09920271855e884@jobzone.pages.dev
+DTSTAMP:20261219T050107Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Disponent Essen / Oberhausen (m/w/d) — Ludwig Meyer GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Oberhausen. Open: https:/
+ /jobzone.pages.dev/job/oberhausen-disponent-essen-oberhausen-m-w-d
+URL:https://jobzone.pages.dev/job/oberhausen-disponent-essen-oberhausen-m-w
+ -d
+END:VEVENT
+END:VCALENDAR

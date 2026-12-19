@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Hokksund</title>
+  <link>https://jobzone.pages.dev/city/hokksund</link>
+  <description>Live job listings in Hokksund. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/hokksund" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Salgs- og prosjektansvarlig Arnkværn Miljø og Renovasjon — Arnkværn Miljø og Renovasjon Oslo AS (Hokksund)</title>
+      <link>https://jobzone.pages.dev/job/hokksund-salgs-og-prosjektansvarlig-arnkv-rn-milj-og-renovasjon</link>
+      <guid isPermaLink="false">sc-8ee46c0c2fcf68bd</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Hokksund — via finn.no. Original: https://www.finn.no/483027264</description>
+    </item>
+</channel>
+</rss>

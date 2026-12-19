@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wien 22. Bezirk (Donaustadt)</title>
+  <link>https://jobzone.pages.dev/city/wien-22-bezirk-donaustadt</link>
+  <description>Live job listings in Wien 22. Bezirk (Donaustadt). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wien-22-bezirk-donaustadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>IT-Applikationsbetreuer:in Kassensysteme (m/w/d) — Ströck GmbH (Wien 22. Bezirk (Donaustadt))</title>
+      <link>https://jobzone.pages.dev/job/wien-22-bezirk-donaustadt-it-applikationsbetreuer-in-kassensysteme-m-w-d</link>
+      <guid isPermaLink="false">sc-3fd05ab3c96ba197</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>4200 €/mo · Full-time · On-site · Wien 22. Bezirk (Donaustadt) — via karriere.at. Original: https://www.karriere.at/jobs/10042494</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Landau in der Pfalz jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-abe94d0d1b018b19@jobzone.pages.dev
+DTSTAMP:20261219T190802Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mobiler Servicetechniker – Raum Karlsruhe/Landau (m/w/d) — Toyo
+ ta Material Handling Deutschland GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Landau in der Pfalz. Open
+ : https://jobzone.pages.dev/job/landau-in-der-pfalz-mobiler-servicetechnik
+ er-raum-karlsruhe-landau-m-w-d
+URL:https://jobzone.pages.dev/job/landau-in-der-pfalz-mobiler-servicetechni
+ ker-raum-karlsruhe-landau-m-w-d
+END:VEVENT
+END:VCALENDAR

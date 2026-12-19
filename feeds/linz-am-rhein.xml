@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Linz am Rhein</title>
+  <link>https://jobzone.pages.dev/city/linz-am-rhein</link>
+  <description>Live job listings in Linz am Rhein. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/linz-am-rhein" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Maschinenbediener (m/w/d) – Raum Bonn | Linz -Rheinbreitbach — BS Caban GmbH (Linz am Rhein)</title>
+      <link>https://jobzone.pages.dev/job/linz-am-rhein-maschinenbediener-m-w-d-raum-bonn-linz-rheinbreitbach</link>
+      <guid isPermaLink="false">sc-9a33080c047afd40</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Linz am Rhein — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/13356-105550A48909C9-S</description>
+    </item>
+</channel>
+</rss>

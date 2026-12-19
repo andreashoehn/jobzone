@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Laksevåg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-f8bb82ddcbd85b47@jobzone.pages.dev
+DTSTAMP:20261219T111742Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Servicetekniker Bergen — ENVAC NORGE AS
+DESCRIPTION:Negotiable · Full-time · On-site · Laksevåg. Open: https://
+ jobzone.pages.dev/job/laksevag-servicetekniker-bergen
+URL:https://jobzone.pages.dev/job/laksevag-servicetekniker-bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7f7fa9ec6e11bd88@jobzone.pages.dev
+DTSTAMP:20261219T111721Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Technical Account Manager — Atea AS
+DESCRIPTION:Negotiable · Full-time · On-site · Laksevåg. Open: https://
+ jobzone.pages.dev/job/laksevag-technical-account-manager
+URL:https://jobzone.pages.dev/job/laksevag-technical-account-manager
+END:VEVENT
+END:VCALENDAR

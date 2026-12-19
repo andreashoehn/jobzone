@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Rastatt</title>
+  <link>https://jobzone.pages.dev/city/rastatt</link>
+  <description>Live job listings in Rastatt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/rastatt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sicherheitsmitarbeiter / Sicherheitskraft (m/w/d) – Karlsruhe, Rastatt &amp; Baden-Baden — PS Sicherheit Südwest (Rastatt)</title>
+      <link>https://jobzone.pages.dev/job/rastatt-sicherheitsmitarbeiter-sicherheitskraft-m-w-d-karlsruhe-rastatt-baden-baden</link>
+      <guid isPermaLink="false">sc-f96251cdeec1ac0e</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Rastatt — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003633501-S</description>
+    </item>
+    <item>
+      <title>Instandhalter Raum Karlsruhe (m/w/d) — TempoRatio Consulting GmbH (Rastatt)</title>
+      <link>https://jobzone.pages.dev/job/rastatt-instandhalter-raum-karlsruhe-m-w-d</link>
+      <guid isPermaLink="false">sc-c5f30bebe4d97d86</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Rastatt — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/20837-5507-TPU4G1-S</description>
+    </item>
+</channel>
+</rss>

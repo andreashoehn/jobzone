@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Radeburg</title>
+  <link>https://jobzone.pages.dev/city/radeburg</link>
+  <description>Live job listings in Radeburg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/radeburg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Auslieferungsfahrer (m/w/d) für das Essen — Rollendes Gastmahl Steffen Bischoff (Radeburg)</title>
+      <link>https://jobzone.pages.dev/job/radeburg-auslieferungsfahrer-m-w-d-fuer-das-essen</link>
+      <guid isPermaLink="false">sc-80a75718a4e57a03</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Radeburg — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207092583-S</description>
+    </item>
+    <item>
+      <title>Filialhandwerker (m/w/d), Region Leipzig / Chemnitz — Lidl Dienstleistung GmbH &amp; Co. KG (Radeburg)</title>
+      <link>https://jobzone.pages.dev/job/radeburg-filialhandwerker-m-w-d-region-leipzig-chemnitz</link>
+      <guid isPermaLink="false">sc-a168057d5c3bf5f3</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Radeburg — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-f35d1bdbb7ea9e2a-S</description>
+    </item>
+</channel>
+</rss>

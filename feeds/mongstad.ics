@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Mongstad jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-33ed038327538ddf@jobzone.pages.dev
+DTSTAMP:20261219T174725Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Industrielektriker — Jernbro
+DESCRIPTION:Negotiable · Full-time · On-site · Mongstad. Open: https://j
+ obzone.pages.dev/job/mongstad-industrielektriker
+URL:https://jobzone.pages.dev/job/mongstad-industrielektriker
+END:VEVENT
+END:VCALENDAR

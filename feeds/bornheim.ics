@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bornheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7ecf2c9cc094625a@jobzone.pages.dev
+DTSTAMP:20261219T141417Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verlader Vollzeit in Bonn (m/w/d) — PERSUS Personal GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bornheim. Open: https://j
+ obzone.pages.dev/job/bornheim-verlader-vollzeit-in-bonn-m-w-d
+URL:https://jobzone.pages.dev/job/bornheim-verlader-vollzeit-in-bonn-m-w-d
+END:VEVENT
+END:VCALENDAR

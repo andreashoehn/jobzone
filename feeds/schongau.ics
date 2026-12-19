@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schongau jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d8d4382200534e00@jobzone.pages.dev
+DTSTAMP:20261218T134216Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:LKW-Fahrer (m/w/d) — Geiger FM Home of Healthcare
+DESCRIPTION:Negotiable · Full-time · On-site · Schongau. Open: https://j
+ obzone.pages.dev/job/schongau-lkw-fahrer-m-w-d
+URL:https://jobzone.pages.dev/job/schongau-lkw-fahrer-m-w-d
+END:VEVENT
+END:VCALENDAR

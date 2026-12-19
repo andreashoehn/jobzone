@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Delmenhorst jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b81132c72d7c6f30@jobzone.pages.dev
+DTSTAMP:20261219T063529Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Maler/Lackierer (m/w/d) in Bremen — Personal Service PSH Bremen G
+ mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Delmenhorst. Open: https:
+ //jobzone.pages.dev/job/delmenhorst-maler-lackierer-m-w-d-in-bremen
+URL:https://jobzone.pages.dev/job/delmenhorst-maler-lackierer-m-w-d-in-brem
+ en
+END:VEVENT
+END:VCALENDAR

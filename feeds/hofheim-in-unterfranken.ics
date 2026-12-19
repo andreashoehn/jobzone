@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hofheim in Unterfranken jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-303b674dbf27f29a@jobzone.pages.dev
+DTSTAMP:20261218T134846Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Auszubildende*r zur/zum Pflegefachhelfer*in (m/w/d) — Caritasverb
+ and für den Landkreis Haßberge e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Hofheim in Unterfranken. 
+ Open: https://jobzone.pages.dev/job/hofheim-in-unterfranken-auszubildende-
+ r-zur-zum-pflegefachhelfer-in-m-w-d
+URL:https://jobzone.pages.dev/job/hofheim-in-unterfranken-auszubildende-r-z
+ ur-zum-pflegefachhelfer-in-m-w-d
+END:VEVENT
+END:VCALENDAR

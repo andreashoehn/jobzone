@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Untermerzbach</title>
+  <link>https://jobzone.pages.dev/city/untermerzbach</link>
+  <description>Live job listings in Untermerzbach. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/untermerzbach" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Projektmanager - Organisationsentwicklung (m/w/d) — Rösler Oberflächentechnik GmbH (Untermerzbach)</title>
+      <link>https://jobzone.pages.dev/job/untermerzbach-projektmanager-organisationsentwicklung-m-w-d</link>
+      <guid isPermaLink="false">sc-a4f1ddadc992f00e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Untermerzbach — via jobs.de. Original: https://www.jobs.de/job/projektmanager-organisationsentwicklung-mwd-2305016</description>
+    </item>
+</channel>
+</rss>

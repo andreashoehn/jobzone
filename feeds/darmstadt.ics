@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Darmstadt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1c2fc6622b2b9bfa@jobzone.pages.dev
+DTSTAMP:20261219T050115Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fachplaner Elektrotechnik (m/w/d) / Elektroplaner (m/w/d)\,Darmstad
+ t\,Essen\,Darmstadt — Müller & Bleher GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Darmstadt. Open: https://
+ jobzone.pages.dev/job/darmstadt-fachplaner-elektrotechnik-m-w-d-elektropla
+ ner-m-w-d-darmstadt-essen-darmstadt
+URL:https://jobzone.pages.dev/job/darmstadt-fachplaner-elektrotechnik-m-w-d
+ -elektroplaner-m-w-d-darmstadt-essen-darmstadt
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Pforzheim</title>
+  <link>https://jobzone.pages.dev/city/pforzheim</link>
+  <description>Live job listings in Pforzheim. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/pforzheim" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sonderreiniger in Karlsruhe/Pforzheim gesucht — COWA Service Gebäudedienste GmbH (Pforzheim)</title>
+      <link>https://jobzone.pages.dev/job/pforzheim-sonderreiniger-in-karlsruhe-pforzheim-gesucht</link>
+      <guid isPermaLink="false">sc-68d5b6c57f064816</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Pforzheim — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003379983-S</description>
+    </item>
+    <item>
+      <title>Produktionshelfer (m/w/d) | Vollzeit | Karlsruhe — MANPOWER GmbH &amp; Co. KG (Pforzheim)</title>
+      <link>https://jobzone.pages.dev/job/pforzheim-produktionshelfer-m-w-d-vollzeit-karlsruhe</link>
+      <guid isPermaLink="false">sc-ea9841a16e1e49e1</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Pforzheim — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/11081-EYJOM45BS4NC3RLB-S</description>
+    </item>
+    <item>
+      <title>Senior Controller m/w/d — Lemon- Albrecht &amp; Mangold GbR (Pforzheim)</title>
+      <link>https://jobzone.pages.dev/job/pforzheim-senior-controller-m-w-d</link>
+      <guid isPermaLink="false">sc-20476dea834da43b</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Pforzheim — via jobs.de. Original: https://www.jobs.de/job/senior-controller-mwd-2306977</description>
+    </item>
+</channel>
+</rss>

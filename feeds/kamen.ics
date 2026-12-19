@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kamen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e5b71b46288512bd@jobzone.pages.dev
+DTSTAMP:20261218T234003Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Regionalleiter Gewerbe (all genders) Dortmund — Provinzial Holdin
+ g AG
+DESCRIPTION:Negotiable · Full-time · On-site · Kamen. Open: https://jobz
+ one.pages.dev/job/kamen-regionalleiter-gewerbe-all-genders-dortmund
+URL:https://jobzone.pages.dev/job/kamen-regionalleiter-gewerbe-all-genders-
+ dortmund
+END:VEVENT
+END:VCALENDAR

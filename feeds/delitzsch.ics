@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Delitzsch jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-11ffcfae799ade62@jobzone.pages.dev
+DTSTAMP:20261219T050740Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft (m/w/d) für unseren ambulanten Pflegedienst - 30 W
+ ochenstunden — AWO Kreisverband Nordsachsen e.V.
+DESCRIPTION:Negotiable · Full-time · On-site · Delitzsch. Open: https://
+ jobzone.pages.dev/job/delitzsch-pflegefachkraft-m-w-d-fuer-unseren-ambulan
+ ten-pflegedienst-30-wochenstunden
+URL:https://jobzone.pages.dev/job/delitzsch-pflegefachkraft-m-w-d-fuer-unse
+ ren-ambulanten-pflegedienst-30-wochenstunden
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-32d7c86b87c7f182@jobzone.pages.dev
+DTSTAMP:20261218T193146Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sozialpädagoge (m/w/d)\, Akademie Leipzig\, Außenstelle — Fortb
+ ildungsakademie der Wirtschaft (faw) gemeinnützige Gesellschaft mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Delitzsch. Open: https://
+ jobzone.pages.dev/job/delitzsch-sozialpaedagoge-m-w-d-akademie-leipzig-aus
+ senstelle
+URL:https://jobzone.pages.dev/job/delitzsch-sozialpaedagoge-m-w-d-akademie-
+ leipzig-aussenstelle
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Holmestrand</title>
+  <link>https://jobzone.pages.dev/city/holmestrand</link>
+  <description>Live job listings in Holmestrand. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/holmestrand" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Avdelingsleder Rema 1000 Toppen — REMA 1000 TOPPEN (Holmestrand)</title>
+      <link>https://jobzone.pages.dev/job/holmestrand-avdelingsleder-rema-1000-toppen</link>
+      <guid isPermaLink="false">sc-87e9b2711b4221c2</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Holmestrand — via finn.no. Original: https://www.finn.no/483114864</description>
+    </item>
+</channel>
+</rss>

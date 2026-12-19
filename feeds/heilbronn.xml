@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Heilbronn</title>
+  <link>https://jobzone.pages.dev/city/heilbronn</link>
+  <description>Live job listings in Heilbronn. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/heilbronn" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Immobilienmakler (m/w/d) im Quereinstieg,Mannheim,Heilbronn,Karlsruhe — Schürrer &amp; Fleischer Immobilien GmbH &amp; Co. KG (Heilbronn)</title>
+      <link>https://jobzone.pages.dev/job/heilbronn-immobilienmakler-m-w-d-im-quereinstieg-mannheim-heilbronn-karlsruhe</link>
+      <guid isPermaLink="false">sc-c19d017b78c76ba0</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Heilbronn — via Arbeitsagentur. Original: https://www.finest-jobs.com/stellenanzeige/Immobilienmakler-D-Im-Quereinstieg-867908?cp=BA</description>
+    </item>
+    <item>
+      <title>Reinigungskräfte (m/w/d) in Stuttgart gesucht - Teilzeit oder Minijob — Kramer GmbH (Heilbronn)</title>
+      <link>https://jobzone.pages.dev/job/heilbronn-reinigungskraefte-m-w-d-in-stuttgart-gesucht-teilzeit-oder-minijob</link>
+      <guid isPermaLink="false">sc-21de0cb0aaeef302</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Heilbronn — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004062597-S</description>
+    </item>
+</channel>
+</rss>

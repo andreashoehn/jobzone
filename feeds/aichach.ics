@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Aichach jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d22569a6b926b0a6@jobzone.pages.dev
+DTSTAMP:20261218T234658Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Steuerberater (m/w/d) — HIRSCHBECK Steuerberatungsgesellschaft mb
+ H
+DESCRIPTION:Negotiable · Full-time · On-site · Aichach. Open: https://jo
+ bzone.pages.dev/job/aichach-steuerberater-m-w-d
+URL:https://jobzone.pages.dev/job/aichach-steuerberater-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-cb658c724dfe27a7@jobzone.pages.dev
+DTSTAMP:20261218T234418Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Steuerfachkraft (m/w/d) — HIRSCHBECK Steuerberatungsgesellschaft 
+ mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Aichach. Open: https://jo
+ bzone.pages.dev/job/aichach-steuerfachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/aichach-steuerfachkraft-m-w-d
+END:VEVENT
+END:VCALENDAR

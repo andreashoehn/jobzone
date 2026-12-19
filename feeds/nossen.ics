@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Nossen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-845df0fc48d876c7@jobzone.pages.dev
+DTSTAMP:20261218T190647Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Ausbildung Gebäudereiniger*in (w/m/d) — Veolia Solutions Deutsch
+ land GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Nossen. Open: https://job
+ zone.pages.dev/job/nossen-ausbildung-gebaeudereiniger-in-w-m-d
+URL:https://jobzone.pages.dev/job/nossen-ausbildung-gebaeudereiniger-in-w-m
+ -d
+END:VEVENT
+END:VCALENDAR

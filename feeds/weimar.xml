@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Weimar</title>
+  <link>https://jobzone.pages.dev/city/weimar</link>
+  <description>Live job listings in Weimar. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/weimar" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>LKW-Fahrer im Nahverkehr (m/w/d) – Weimar — Sagasser-Vertriebs GmbH (Weimar)</title>
+      <link>https://jobzone.pages.dev/job/weimar-lkw-fahrer-im-nahverkehr-m-w-d-weimar</link>
+      <guid isPermaLink="false">sc-316a6857d4d5de8d</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Weimar — via jobs.de. Original: https://www.jobs.de/job/lkw-fahrer-im-nahverkehr-mwd-weimar-2309612</description>
+    </item>
+    <item>
+      <title>LKW-Fahrer im Nahverkehr (m/w/d) – Weimar — Sagasser-Vertriebs GmbH (Weimar)</title>
+      <link>https://jobzone.pages.dev/job/weimar-lkw-fahrer-im-nahverkehr-m-w-d-weimar-2</link>
+      <guid isPermaLink="false">sc-fd0d644b77b3d439</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Weimar — via jobs.de. Original: https://www.jobs.de/job/lkw-fahrer-im-nahverkehr-mwd-weimar-2309914</description>
+    </item>
+</channel>
+</rss>

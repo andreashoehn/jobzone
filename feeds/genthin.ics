@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Genthin jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-eb183b3fb2d35188@jobzone.pages.dev
+DTSTAMP:20261219T050119Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrer (m/w/d) "Essen auf Rädern" in Genthin und Umgebu ... — Vo
+ lkssolidarität Landesverband Sachsen-Anhalt e.V.
+DESCRIPTION:Negotiable · Part-time · On-site · Genthin. Open: https://jo
+ bzone.pages.dev/job/genthin-fahrer-m-w-d-essen-auf-raedern-in-genthin-und-
+ umgebu
+URL:https://jobzone.pages.dev/job/genthin-fahrer-m-w-d-essen-auf-raedern-in
+ -genthin-und-umgebu
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Schweinfurt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0aa0fa1a8a7d92ff@jobzone.pages.dev
+DTSTAMP:20261218T135626Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mitarbeiter in der Elternbegleitung (m/w/d) — Diakonisches Werk S
+ chweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Schweinfurt. Open: https:
+ //jobzone.pages.dev/job/schweinfurt-mitarbeiter-in-der-elternbegleitung-m-
+ w-d
+URL:https://jobzone.pages.dev/job/schweinfurt-mitarbeiter-in-der-elternbegl
+ eitung-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8d84ff72f4d518d6@jobzone.pages.dev
+DTSTAMP:20261218T135236Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Pflegedienstleitung (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Schweinfurt. Open: https:
+ //jobzone.pages.dev/job/schweinfurt-pflegedienstleitung-m-w-d
+URL:https://jobzone.pages.dev/job/schweinfurt-pflegedienstleitung-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-aacbf21aebb72ec0@jobzone.pages.dev
+DTSTAMP:20261218T135106Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Praktikant für die Sozialen Dienste (m/w/d) — Diakonisches Werk 
+ Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Schweinfurt. Open: https:
+ //jobzone.pages.dev/job/schweinfurt-praktikant-fuer-die-sozialen-dienste-m
+ -w-d
+URL:https://jobzone.pages.dev/job/schweinfurt-praktikant-fuer-die-sozialen-
+ dienste-m-w-d
+END:VEVENT
+END:VCALENDAR

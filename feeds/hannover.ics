@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hannover jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e3a3de408724b6f4@jobzone.pages.dev
+DTSTAMP:20261219T142054Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Hannover. Open: https://j
+ obzone.pages.dev/job/hannover-dualer-bachelor-bwl-m-w-d-spezialisierung-di
+ gital-business-b-a
+URL:https://jobzone.pages.dev/job/hannover-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-98e8b8ba57ac102b@jobzone.pages.dev
+DTSTAMP:20261219T063536Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Elektrohelfer(m/w/d) in Bremen und Hannover gesucht! — Meilenstei
+ n Tiefbau GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hannover. Open: https://j
+ obzone.pages.dev/job/hannover-elektrohelfer-m-w-d-in-bremen-und-hannover-g
+ esucht
+URL:https://jobzone.pages.dev/job/hannover-elektrohelfer-m-w-d-in-bremen-un
+ d-hannover-gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1ae7481e1ed10871@jobzone.pages.dev
+DTSTAMP:20261218T194119Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:SEO Growth Manager (m/w/d) — Better Sell Online GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hannover. Open: https://j
+ obzone.pages.dev/job/hannover-seo-growth-manager-m-w-d
+URL:https://jobzone.pages.dev/job/hannover-seo-growth-manager-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-022af2da09cc5dd0@jobzone.pages.dev
+DTSTAMP:20261218T193719Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:pädagogische Fachkraft / Erzieher:in (d/m/w) Familienzentrum Schat
+ zinsel — Venito Diakonische Gesellschaft für Kinder\, Jugendliche und F
+ amilien gGmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Hannover. Open: https://j
+ obzone.pages.dev/job/hannover-paedagogische-fachkraft-erzieher-in-d-m-w-fa
+ milienzentrum-schatzinsel
+URL:https://jobzone.pages.dev/job/hannover-paedagogische-fachkraft-erzieher
+ -in-d-m-w-familienzentrum-schatzinsel
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-5c46576644576121@jobzone.pages.dev
+DTSTAMP:20261218T190457Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Hannover. Open: https://j
+ obzone.pages.dev/job/hannover-dualer-bachelor-bwl-m-w-d-spezialisierung-un
+ ternehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/hannover-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d088a3f900728c91@jobzone.pages.dev
+DTSTAMP:20261218T190057Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Hannover. Open: https://j
+ obzone.pages.dev/job/hannover-dualer-bachelor-bwl-m-w-d-spezialisierung-pr
+ ojektmanagement-b-a
+URL:https://jobzone.pages.dev/job/hannover-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-71514f6f61b21cd8@jobzone.pages.dev
+DTSTAMP:20261218T134206Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Erzieher (w/m/d) Kita Kronsrode — CJD Baden-Württemberg
+DESCRIPTION:Negotiable · Full-time · On-site · Hannover. Open: https://j
+ obzone.pages.dev/job/hannover-erzieher-w-m-d-kita-kronsrode
+URL:https://jobzone.pages.dev/job/hannover-erzieher-w-m-d-kita-kronsrode
+END:VEVENT
+END:VCALENDAR

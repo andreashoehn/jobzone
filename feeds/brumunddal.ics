@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Brumunddal jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c89fff0a84726dfe@jobzone.pages.dev
+DTSTAMP:20261219T174656Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Miljøterapeut\, sommervikar — Kirkens Bymisjon
+DESCRIPTION:Negotiable · Part-time · On-site · Brumunddal. Open: https:/
+ /jobzone.pages.dev/job/brumunddal-milj-terapeut-sommervikar
+URL:https://jobzone.pages.dev/job/brumunddal-milj-terapeut-sommervikar
+END:VEVENT
+END:VCALENDAR

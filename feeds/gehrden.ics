@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gehrden jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6b515fe78feefe83@jobzone.pages.dev
+DTSTAMP:20261218T193729Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:pädagogische Fachkraft / Erzieher:in (d/m/w) Kita "Am Spehrteich" 
+ Gehrden — Venito Diakonische Gesellschaft für Kinder\, Jugendliche und 
+ Familien gGmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Gehrden. Open: https://jo
+ bzone.pages.dev/job/gehrden-paedagogische-fachkraft-erzieher-in-d-m-w-kita
+ -am-spehrteich-gehrden
+URL:https://jobzone.pages.dev/job/gehrden-paedagogische-fachkraft-erzieher-
+ in-d-m-w-kita-am-spehrteich-gehrden
+END:VEVENT
+END:VCALENDAR

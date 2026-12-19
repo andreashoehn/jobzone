@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kornwestheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-ac583e5d9b35c1eb@jobzone.pages.dev
+DTSTAMP:20261219T050510Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter Controlling in Vollzeit (m/w/d) — Kleeblatt Pflegehei
+ me gGmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Kornwestheim. Open: https
+ ://jobzone.pages.dev/job/kornwestheim-mitarbeiter-controlling-in-vollzeit-
+ m-w-d
+URL:https://jobzone.pages.dev/job/kornwestheim-mitarbeiter-controlling-in-v
+ ollzeit-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-532c1b66baffd625@jobzone.pages.dev
+DTSTAMP:20261218T185636Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mitarbeiter Instandhaltung / Gartenbau (m/w/d) - Stuttgart — Vono
+ via SE
+DESCRIPTION:Negotiable · Full-time · On-site · Kornwestheim. Open: https
+ ://jobzone.pages.dev/job/kornwestheim-mitarbeiter-instandhaltung-gartenbau
+ -m-w-d-stuttgart
+URL:https://jobzone.pages.dev/job/kornwestheim-mitarbeiter-instandhaltung-g
+ artenbau-m-w-d-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2b7ea7cf011eb92a@jobzone.pages.dev
+DTSTAMP:20261218T185630Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Veterinary Account Manager (w/m/d) - Stuttgart — Vet Med Labor Gm
+ bH
+DESCRIPTION:Negotiable · Full-time · On-site · Kornwestheim. Open: https
+ ://jobzone.pages.dev/job/kornwestheim-veterinary-account-manager-w-m-d-stu
+ ttgart
+URL:https://jobzone.pages.dev/job/kornwestheim-veterinary-account-manager-w
+ -m-d-stuttgart
+END:VEVENT
+END:VCALENDAR

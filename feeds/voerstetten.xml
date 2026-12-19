@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Vörstetten</title>
+  <link>https://jobzone.pages.dev/city/voerstetten</link>
+  <description>Live job listings in Vörstetten. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/voerstetten" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SPS und PLS Programmierer (M/W/D) — PM-Technik GmbH (Vörstetten)</title>
+      <link>https://jobzone.pages.dev/job/voerstetten-sps-und-pls-programmierer-m-w-d</link>
+      <guid isPermaLink="false">sc-f82b95bbbbe38d01</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Vörstetten — via jobs.de. Original: https://www.jobs.de/job/sps-und-pls-programmierer-mwd-2306968</description>
+    </item>
+</channel>
+</rss>

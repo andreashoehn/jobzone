@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Iserlohn jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-0c17ee593ad6b35a@jobzone.pages.dev
+DTSTAMP:20261219T050350Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Weiterbildungsassistent Nephrologie (m/w/d) – Iserlohn — DaVita
+  Deutschland AG
+DESCRIPTION:Negotiable · Full-time · On-site · Iserlohn. Open: https://j
+ obzone.pages.dev/job/iserlohn-weiterbildungsassistent-nephrologie-m-w-d-is
+ erlohn
+URL:https://jobzone.pages.dev/job/iserlohn-weiterbildungsassistent-nephrolo
+ gie-m-w-d-iserlohn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d753baf5cfa1f269@jobzone.pages.dev
+DTSTAMP:20261219T050113Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Servicemitarbeiter - Essen/Getränke (m/w/d) — Internationales Bi
+ ldungs- u. Sozialwerk e.V. Haus St. Martin
+DESCRIPTION:Negotiable · Part-time · On-site · Iserlohn. Open: https://j
+ obzone.pages.dev/job/iserlohn-servicemitarbeiter-essen-getraenke-m-w-d
+URL:https://jobzone.pages.dev/job/iserlohn-servicemitarbeiter-essen-getraen
+ ke-m-w-d
+END:VEVENT
+END:VCALENDAR

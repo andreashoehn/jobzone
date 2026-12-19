@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Jülich jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2e00a05c77caeb49@jobzone.pages.dev
+DTSTAMP:20261218T193439Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sachbearbeiter:in für den Gesamtbetriebsrat / Betriebsrat (19\,5 S
+ td./Woche) (w/m/d) - Inklusiver Job — Forschungszentrum Jülich
+DESCRIPTION:Negotiable · Part-time · On-site · Jülich. Open: https://jo
+ bzone.pages.dev/job/juelich-sachbearbeiter-in-fuer-den-gesamtbetriebsrat-b
+ etriebsrat-19-5-std-woche-w-m-d-inklusiver-job
+URL:https://jobzone.pages.dev/job/juelich-sachbearbeiter-in-fuer-den-gesamt
+ betriebsrat-betriebsrat-19-5-std-woche-w-m-d-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-81e962d40e01b003@jobzone.pages.dev
+DTSTAMP:20261218T193339Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Beamline- und Instrumentierungsingenieur:in (w/m/d) - Inklusiver Jo
+ b — Forschungszentrum Jülich
+DESCRIPTION:Negotiable · Full-time · On-site · Jülich. Open: https://jo
+ bzone.pages.dev/job/juelich-beamline-und-instrumentierungsingenieur-in-w-m
+ -d-inklusiver-job
+URL:https://jobzone.pages.dev/job/juelich-beamline-und-instrumentierungsing
+ enieur-in-w-m-d-inklusiver-job
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1ae2f8e1d0d66746@jobzone.pages.dev
+DTSTAMP:20261218T193229Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Masterarbeit – Modellierung und Optimierung zukünftiger Strommä
+ rkte und des Engpassmanagements in Übertragungsnetzen - I — Forschungsz
+ entrum Jülich
+DESCRIPTION:Negotiable · Full-time · On-site · Jülich. Open: https://jo
+ bzone.pages.dev/job/juelich-masterarbeit-modellierung-und-optimierung-zuku
+ enftiger-strommaerkte-und-des-engpassmanagements-in-uebertragungsnetzen-i
+URL:https://jobzone.pages.dev/job/juelich-masterarbeit-modellierung-und-opt
+ imierung-zukuenftiger-strommaerkte-und-des-engpassmanagements-in-uebertrag
+ ungsnetzen-i
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-e2105fde61c27f58@jobzone.pages.dev
+DTSTAMP:20261218T193209Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fachkraft für Wasserversorgungstechnik (w/m/d) - Inklusiver Job 
+ — Forschungszentrum Jülich
+DESCRIPTION:Negotiable · Full-time · On-site · Jülich. Open: https://jo
+ bzone.pages.dev/job/juelich-fachkraft-fuer-wasserversorgungstechnik-w-m-d-
+ inklusiver-job
+URL:https://jobzone.pages.dev/job/juelich-fachkraft-fuer-wasserversorgungst
+ echnik-w-m-d-inklusiver-job
+END:VEVENT
+END:VCALENDAR

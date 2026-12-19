@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kenzingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8ca33c0a5956c987@jobzone.pages.dev
+DTSTAMP:20261219T190759Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Assistenz des Geschäftsbereichs (m/w/d) - in Ettlingen/Karlsruhe 
+ — FREYLER GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Kenzingen. Open: https://
+ jobzone.pages.dev/job/kenzingen-assistenz-des-geschaeftsbereichs-m-w-d-in-
+ ettlingen-karlsruhe
+URL:https://jobzone.pages.dev/job/kenzingen-assistenz-des-geschaeftsbereich
+ s-m-w-d-in-ettlingen-karlsruhe
+END:VEVENT
+END:VCALENDAR

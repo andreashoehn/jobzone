@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Seregno jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-fdb1a5aeced22a52@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/A C-DOM E PRELIEVI — Sociosfera Onlus Società Coopera
+ tiva Sociale
+DESCRIPTION:Negotiable · Full-time · On-site · Seregno. Open: https://jo
+ bzone.pages.dev/job/seregno-infermiere-a-c-dom-e-prelievi
+URL:https://jobzone.pages.dev/job/seregno-infermiere-a-c-dom-e-prelievi
+END:VEVENT
+END:VCALENDAR

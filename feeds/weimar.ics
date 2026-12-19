@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Weimar jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-316a6857d4d5de8d@jobzone.pages.dev
+DTSTAMP:20261219T191225Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:LKW-Fahrer im Nahverkehr (m/w/d) – Weimar — Sagasser-Vertriebs 
+ GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Weimar. Open: https://job
+ zone.pages.dev/job/weimar-lkw-fahrer-im-nahverkehr-m-w-d-weimar
+URL:https://jobzone.pages.dev/job/weimar-lkw-fahrer-im-nahverkehr-m-w-d-wei
+ mar
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fd0d644b77b3d439@jobzone.pages.dev
+DTSTAMP:20261218T134946Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:LKW-Fahrer im Nahverkehr (m/w/d) – Weimar — Sagasser-Vertriebs 
+ GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Weimar. Open: https://job
+ zone.pages.dev/job/weimar-lkw-fahrer-im-nahverkehr-m-w-d-weimar-2
+URL:https://jobzone.pages.dev/job/weimar-lkw-fahrer-im-nahverkehr-m-w-d-wei
+ mar-2
+END:VEVENT
+END:VCALENDAR

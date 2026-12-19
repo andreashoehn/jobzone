@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Provincia di Vicenza jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-dec641b4248e23f6@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE/A DIPENDENTE o LP PUNTO PRELIEVI - SEDE DI VALDAGNO (VI)
+  — Centro di Medicina Spa
+DESCRIPTION:Negotiable · Full-time · On-site · Provincia di Vicenza. Ope
+ n: https://jobzone.pages.dev/job/provincia-di-vicenza-infermiere-a-dipende
+ nte-o-lp-punto-prelievi-sede-di-valdagno-vi
+URL:https://jobzone.pages.dev/job/provincia-di-vicenza-infermiere-a-dipende
+ nte-o-lp-punto-prelievi-sede-di-valdagno-vi
+END:VEVENT
+END:VCALENDAR

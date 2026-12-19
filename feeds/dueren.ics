@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Düren jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-776628fdc9ee3788@jobzone.pages.dev
+DTSTAMP:20261219T110605Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer MINI (m/w/d) in Düren\, Procar Automobile Wuppertal Gmb
+ H & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Düren. Open: https://job
+ zone.pages.dev/job/dueren-verkaeufer-mini-m-w-d-in-dueren-procar-automobil
+ e-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/dueren-verkaeufer-mini-m-w-d-in-dueren-pr
+ ocar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-fa506a0d02231da3@jobzone.pages.dev
+DTSTAMP:20261219T110603Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kfz-Mechatroniker (m/w/d) in Düren\, Procar Automobile Wuppertal G
+ mbH & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Düren. Open: https://job
+ zone.pages.dev/job/dueren-kfz-mechatroniker-m-w-d-in-dueren-procar-automob
+ ile-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/dueren-kfz-mechatroniker-m-w-d-in-dueren-
+ procar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6e69b497eabed82c@jobzone.pages.dev
+DTSTAMP:20261219T110603Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Verkäufer Neue Automobile BMW (m/w/d) in Düren\, Procar Automobil
+ e Wuppertal GmbH & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Düren. Open: https://job
+ zone.pages.dev/job/dueren-verkaeufer-neue-automobile-bmw-m-w-d-in-dueren-p
+ rocar-automobile-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/dueren-verkaeufer-neue-automobile-bmw-m-w
+ -d-in-dueren-procar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6eb8a4a8723e4d9a@jobzone.pages.dev
+DTSTAMP:20261219T110602Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Karosseriebauer (m/w/d) in Düren\, Procar Automobile Wuppertal Gmb
+ H & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Düren. Open: https://job
+ zone.pages.dev/job/dueren-karosseriebauer-m-w-d-in-dueren-procar-automobil
+ e-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/dueren-karosseriebauer-m-w-d-in-dueren-pr
+ ocar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d9e8a19aa84cdabd@jobzone.pages.dev
+DTSTAMP:20261219T110602Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Serviceberater (m/w/d) in Düren\, Procar Automobile Wuppertal GmbH
+  & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Düren. Open: https://job
+ zone.pages.dev/job/dueren-serviceberater-m-w-d-in-dueren-procar-automobile
+ -wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/dueren-serviceberater-m-w-d-in-dueren-pro
+ car-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+END:VCALENDAR

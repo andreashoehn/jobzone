@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Ottersberg bei Bremen</title>
+  <link>https://jobzone.pages.dev/city/ottersberg-bei-bremen</link>
+  <description>Live job listings in Ottersberg bei Bremen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/ottersberg-bei-bremen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>KFZ-Mechatroniker / Automechaniker (m/w/d) - Bremen — Tesla Germany GmbH (Ottersberg bei Bremen)</title>
+      <link>https://jobzone.pages.dev/job/ottersberg-bei-bremen-kfz-mechatroniker-automechaniker-m-w-d-bremen</link>
+      <guid isPermaLink="false">sc-777e04f8fb96ea3c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Ottersberg bei Bremen — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/15158-2026279468-S</description>
+    </item>
+</channel>
+</rss>

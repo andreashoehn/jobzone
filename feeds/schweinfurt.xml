@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Schweinfurt</title>
+  <link>https://jobzone.pages.dev/city/schweinfurt</link>
+  <description>Live job listings in Schweinfurt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/schweinfurt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mitarbeiter in der Elternbegleitung (m/w/d) — Diakonisches Werk Schweinfurt (Schweinfurt)</title>
+      <link>https://jobzone.pages.dev/job/schweinfurt-mitarbeiter-in-der-elternbegleitung-m-w-d</link>
+      <guid isPermaLink="false">sc-0aa0fa1a8a7d92ff</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schweinfurt — via jobs.de. Original: https://www.jobs.de/job/mitarbeiter-der-elternbegleitung-mwd-2309954</description>
+    </item>
+    <item>
+      <title>Pflegedienstleitung (m/w/d) — Diakonisches Werk Schweinfurt (Schweinfurt)</title>
+      <link>https://jobzone.pages.dev/job/schweinfurt-pflegedienstleitung-m-w-d</link>
+      <guid isPermaLink="false">sc-8d84ff72f4d518d6</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schweinfurt — via jobs.de. Original: https://www.jobs.de/job/pflegedienstleitung-mwd-2309931</description>
+    </item>
+    <item>
+      <title>Praktikant für die Sozialen Dienste (m/w/d) — Diakonisches Werk Schweinfurt (Schweinfurt)</title>
+      <link>https://jobzone.pages.dev/job/schweinfurt-praktikant-fuer-die-sozialen-dienste-m-w-d</link>
+      <guid isPermaLink="false">sc-aacbf21aebb72ec0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Schweinfurt — via jobs.de. Original: https://www.jobs.de/job/praktikant-fuer-die-sozialen-dienste-mwd-2309922</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Salzburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b8cf4b58a2744d16@jobzone.pages.dev
+DTSTAMP:20261219T112001Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter (m/w/d) Verkaufsinnendienst / Auftragsbearbeitung — W
+ ein Wolf Import GmbH & Co Vertriebs KG
+DESCRIPTION:3100 €/mo · Full-time · On-site · Salzburg. Open: https://
+ jobzone.pages.dev/job/salzburg-mitarbeiter-m-w-d-verkaufsinnendienst-auftr
+ agsbearbeitung
+URL:https://jobzone.pages.dev/job/salzburg-mitarbeiter-m-w-d-verkaufsinnend
+ ienst-auftragsbearbeitung
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Henndorf am Wallersee jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b388723b21946329@jobzone.pages.dev
+DTSTAMP:20261219T112149Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Einkäufer:in (m/w/d) — ETHERMA Elektrowärme GmbH
+DESCRIPTION:49000 €/y · Full-time · On-site · Henndorf am Wallersee. O
+ pen: https://jobzone.pages.dev/job/henndorf-am-wallersee-einkaeufer-in-m-w
+ -d
+URL:https://jobzone.pages.dev/job/henndorf-am-wallersee-einkaeufer-in-m-w-d
+END:VEVENT
+END:VCALENDAR

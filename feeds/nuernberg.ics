@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Nürnberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-96b4da9528bb1510@jobzone.pages.dev
+DTSTAMP:20261219T192115Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pädagogische Fachkraft KITA (m/w/d) — Stadtmission Nürnberg e.V
+ .
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-paedagogische-fachkraft-kita-m-w-d
+URL:https://jobzone.pages.dev/job/nuernberg-paedagogische-fachkraft-kita-m-
+ w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-efdaccd789146cf8@jobzone.pages.dev
+DTSTAMP:20261219T142234Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezialisierung-
+ digital-business-b-a
+URL:https://jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezi
+ alisierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-598b626afb26dcff@jobzone.pages.dev
+DTSTAMP:20261219T141914Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Nachhaltigkeitsmana
+ gement (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezialisierung-
+ nachhaltigkeitsmanagement-b-a
+URL:https://jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezi
+ alisierung-nachhaltigkeitsmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f1dcde6653de85d8@jobzone.pages.dev
+DTSTAMP:20261219T111159Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Finanzbuchhalter (m/w/d) gesucht — Becker\, Zeiler & Partner Steu
+ erberatungsgesellschaft mbB
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-finanzbuchhalter-m-w-d-gesucht
+URL:https://jobzone.pages.dev/job/nuernberg-finanzbuchhalter-m-w-d-gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b37c19d38fc4c1f4@jobzone.pages.dev
+DTSTAMP:20261219T050700Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Werkstudent Logistik & Office Administration (m/w/d) — RISSMANN G
+ mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-werkstudent-logistik-office-administration
+ -m-w-d
+URL:https://jobzone.pages.dev/job/nuernberg-werkstudent-logistik-office-adm
+ inistration-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-48ee6282b30b3706@jobzone.pages.dev
+DTSTAMP:20261218T190617Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezialisierung-
+ unternehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezi
+ alisierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-165ba4271795e7d6@jobzone.pages.dev
+DTSTAMP:20261218T190217Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezialisierung-
+ projektmanagement-b-a
+URL:https://jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezi
+ alisierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-b680935105ba00be@jobzone.pages.dev
+DTSTAMP:20261218T185817Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Pflegemanagement (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezialisierung-
+ pflegemanagement-b-a
+URL:https://jobzone.pages.dev/job/nuernberg-dualer-bachelor-bwl-m-w-d-spezi
+ alisierung-pflegemanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8651d91725c34666@jobzone.pages.dev
+DTSTAMP:20261218T185637Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Auslieferungsfahrer (m/w/d) Sprinter oder LKW Fahrer:in in Stuttgar
+ t — Culligan Deutschland GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-auslieferungsfahrer-m-w-d-sprinter-oder-lk
+ w-fahrer-in-in-stuttgart
+URL:https://jobzone.pages.dev/job/nuernberg-auslieferungsfahrer-m-w-d-sprin
+ ter-oder-lkw-fahrer-in-in-stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-56172bdade06438e@jobzone.pages.dev
+DTSTAMP:20261218T185634Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:PROJEKTKOORDINATOR (m/w/d) ELEKTROTECHNIK\,Stuttgart\,Nürnberg —
+  Bremer Süd GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Nürnberg. Open: https://
+ jobzone.pages.dev/job/nuernberg-projektkoordinator-m-w-d-elektrotechnik-st
+ uttgart-nuernberg
+URL:https://jobzone.pages.dev/job/nuernberg-projektkoordinator-m-w-d-elektr
+ otechnik-stuttgart-nuernberg
+END:VEVENT
+END:VCALENDAR

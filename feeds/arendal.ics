@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Arendal jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2eaf5f01b5de778b@jobzone.pages.dev
+DTSTAMP:20261219T111817Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Butikkmedarbeider\, deltid — REMA 1000 HAREBAKKEN SENTER
+DESCRIPTION:Negotiable · Part-time · On-site · Arendal. Open: https://jo
+ bzone.pages.dev/job/arendal-butikkmedarbeider-deltid
+URL:https://jobzone.pages.dev/job/arendal-butikkmedarbeider-deltid
+END:VEVENT
+END:VCALENDAR

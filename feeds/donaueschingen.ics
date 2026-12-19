@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Donaueschingen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7dfc3904ce0f9253@jobzone.pages.dev
+DTSTAMP:20261219T141744Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kundenberatung für Bildungsträger in unserem Trainingscenter - Vo
+ llzeit(m/w/x) — GFN GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Donaueschingen. Open: htt
+ ps://jobzone.pages.dev/job/donaueschingen-kundenberatung-fuer-bildungstrae
+ ger-in-unserem-trainingscenter-vollzeit-m-w-x
+URL:https://jobzone.pages.dev/job/donaueschingen-kundenberatung-fuer-bildun
+ gstraeger-in-unserem-trainingscenter-vollzeit-m-w-x
+END:VEVENT
+END:VCALENDAR

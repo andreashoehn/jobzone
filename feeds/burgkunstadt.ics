@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Burgkunstadt jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-7ff68b0a5ce558e8@jobzone.pages.dev
+DTSTAMP:20261219T192624Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Einrichtungsleitung (m/w/d) — Caritas gGmbH St. Heinrich und Kuni
+ gunde
+DESCRIPTION:Negotiable · Full-time · On-site · Burgkunstadt. Open: https
+ ://jobzone.pages.dev/job/burgkunstadt-einrichtungsleitung-m-w-d
+URL:https://jobzone.pages.dev/job/burgkunstadt-einrichtungsleitung-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7c0dd31e0cd2785b@jobzone.pages.dev
+DTSTAMP:20261219T191245Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Einrichtungsleitung (m/w/d) — Caritas gGmbH St. Heinrich und Kuni
+ gunde
+DESCRIPTION:Negotiable · Full-time · On-site · Burgkunstadt. Open: https
+ ://jobzone.pages.dev/job/burgkunstadt-einrichtungsleitung-m-w-d-2
+URL:https://jobzone.pages.dev/job/burgkunstadt-einrichtungsleitung-m-w-d-2
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6d72a9fa64518bff@jobzone.pages.dev
+DTSTAMP:20261218T135006Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Einrichtungsleitung (m/w/d) — Caritas gGmbH St. Heinrich und Kuni
+ gunde
+DESCRIPTION:Negotiable · Full-time · On-site · Burgkunstadt. Open: https
+ ://jobzone.pages.dev/job/burgkunstadt-einrichtungsleitung-m-w-d-3
+URL:https://jobzone.pages.dev/job/burgkunstadt-einrichtungsleitung-m-w-d-3
+END:VEVENT
+END:VCALENDAR

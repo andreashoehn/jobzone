@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wien jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-087719e401fcf0e7@jobzone.pages.dev
+DTSTAMP:20261219T112139Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior Business Development Manager (m/w/d) — Schachinger Logisti
+ k
+DESCRIPTION:5300–6000 €/mo · Full-time · On-site · Wien. Open: https
+ ://jobzone.pages.dev/job/wien-senior-business-development-manager-m-w-d
+URL:https://jobzone.pages.dev/job/wien-senior-business-development-manager-
+ m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d8100082ff8085ec@jobzone.pages.dev
+DTSTAMP:20261219T112137Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Junior Sustainability Data Management Specialist (m/w/d) — Schach
+ inger Logistik
+DESCRIPTION:3000–3500 €/mo · Full-time · On-site · Wien. Open: https
+ ://jobzone.pages.dev/job/wien-junior-sustainability-data-management-specia
+ list-m-w-d
+URL:https://jobzone.pages.dev/job/wien-junior-sustainability-data-managemen
+ t-specialist-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-af6192dfd97bc078@jobzone.pages.dev
+DTSTAMP:20261219T112133Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mitarbeiter im Back-Office (m/w/d) — LOOMIS ÖSTERREICH GmbH
+DESCRIPTION:3000 €/mo · Full-time · On-site · Wien. Open: https://jobz
+ one.pages.dev/job/wien-mitarbeiter-im-back-office-m-w-d
+URL:https://jobzone.pages.dev/job/wien-mitarbeiter-im-back-office-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f2739e119289d20c@jobzone.pages.dev
+DTSTAMP:20261219T112129Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projektmanager*in Deep Technologies - AI & Cybersecurity (m\,w\,d) 
+ — Austria Wirtschaftsservice Gesellschaft mbH
+DESCRIPTION:44500 €/y · Full-time · On-site · Wien. Open: https://jobz
+ one.pages.dev/job/wien-projektmanager-in-deep-technologies-ai-cybersecurit
+ y-m-w-d
+URL:https://jobzone.pages.dev/job/wien-projektmanager-in-deep-technologies-
+ ai-cybersecurity-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-57efb34684d5bd9d@jobzone.pages.dev
+DTSTAMP:20261219T112107Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Expert Trends & Collections (m/w/d) — MAM Baby Österreich
+DESCRIPTION:Negotiable · Part-time · On-site · Wien. Open: https://jobzo
+ ne.pages.dev/job/wien-expert-trends-collections-m-w-d
+URL:https://jobzone.pages.dev/job/wien-expert-trends-collections-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-153c822de6e24d62@jobzone.pages.dev
+DTSTAMP:20261219T112105Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Specialist Graphic Design & Artwork Management (m/w/d) — MAM Baby
+  Österreich
+DESCRIPTION:3490 €/mo · Part-time · On-site · Wien. Open: https://jobz
+ one.pages.dev/job/wien-specialist-graphic-design-artwork-management-m-w-d
+URL:https://jobzone.pages.dev/job/wien-specialist-graphic-design-artwork-ma
+ nagement-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6a4bb1317809931d@jobzone.pages.dev
+DTSTAMP:20261219T112041Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Löter/in - Bestücker/in — Labor Strauss Sicherungsanlagenbau Gm
+ bH
+DESCRIPTION:2680 €/mo · Full-time · On-site · Wien. Open: https://jobz
+ one.pages.dev/job/wien-loeter-in-bestuecker-in
+URL:https://jobzone.pages.dev/job/wien-loeter-in-bestuecker-in
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f563fcdccc8fa5cd@jobzone.pages.dev
+DTSTAMP:20261219T112029Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Prozessmanager (w/m/d) — Iterate Match GmbH
+DESCRIPTION:70000 €/y · Full-time · On-site · Wien. Open: https://jobz
+ one.pages.dev/job/wien-prozessmanager-w-m-d
+URL:https://jobzone.pages.dev/job/wien-prozessmanager-w-m-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-eb78ca717de6683b@jobzone.pages.dev
+DTSTAMP:20261219T112019Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Business Consultant Financial Services (m/w/d) — Senacor Technolo
+ gies AG
+DESCRIPTION:3270 €/mo · Full-time · On-site · Wien. Open: https://jobz
+ one.pages.dev/job/wien-business-consultant-financial-services-m-w-d
+URL:https://jobzone.pages.dev/job/wien-business-consultant-financial-servic
+ es-m-w-d
+END:VEVENT
+END:VCALENDAR

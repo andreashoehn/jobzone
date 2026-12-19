@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Landsberg bei Halle jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-27a367fbdcbc73a1@jobzone.pages.dev
+DTSTAMP:20261218T193137Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Gebietsverkaufsleiter (m/w/d) für den Großraum Leipzig — Kulina
+ ria Kreuzer GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Landsberg bei Halle. Open
+ : https://jobzone.pages.dev/job/landsberg-bei-halle-gebietsverkaufsleiter-
+ m-w-d-fuer-den-grossraum-leipzig
+URL:https://jobzone.pages.dev/job/landsberg-bei-halle-gebietsverkaufsleiter
+ -m-w-d-fuer-den-grossraum-leipzig
+END:VEVENT
+END:VCALENDAR

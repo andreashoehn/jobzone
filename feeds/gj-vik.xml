@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Gjøvik</title>
+  <link>https://jobzone.pages.dev/city/gj-vik</link>
+  <description>Live job listings in Gjøvik. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/gj-vik" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Administrativ Montasjekoordinator til vår avd. Gjøvik — CERTEGO Norge (Gjøvik)</title>
+      <link>https://jobzone.pages.dev/job/gj-vik-administrativ-montasjekoordinator-til-var-avd-gj-vik</link>
+      <guid isPermaLink="false">sc-6337eb061c6b6700</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Gjøvik — via finn.no. Original: https://www.finn.no/483076047</description>
+    </item>
+</channel>
+</rss>

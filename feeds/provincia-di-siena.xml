@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Provincia di Siena</title>
+  <link>https://jobzone.pages.dev/city/provincia-di-siena</link>
+  <description>Live job listings in Provincia di Siena. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/provincia-di-siena" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CAPO/A CENTRALE DI STRUMENTARIO CHIRUGICO — LAVOROPIÙ S.P.A. - AGENZIA PER IL LAVORO (Provincia di Siena)</title>
+      <link>https://jobzone.pages.dev/job/provincia-di-siena-capo-a-centrale-di-strumentario-chirugico</link>
+      <guid isPermaLink="false">sc-c4f52f780738c060</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Provincia di Siena — via Adzuna. Original: https://www.adzuna.it/details/6009083407?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

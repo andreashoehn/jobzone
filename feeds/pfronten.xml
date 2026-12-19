@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Pfronten</title>
+  <link>https://jobzone.pages.dev/city/pfronten</link>
+  <description>Live job listings in Pfronten. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/pfronten" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Produktionshelfer im Bereich Metallbau — Braun GmbH Fräs-und Fördertechnik (Pfronten)</title>
+      <link>https://jobzone.pages.dev/job/pfronten-produktionshelfer-im-bereich-metallbau</link>
+      <guid isPermaLink="false">sc-9a87fcd2bdba7dc0</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Pfronten — via jobs.de. Original: https://www.jobs.de/job/produktionshelfer-im-bereich-metallbau-2309647</description>
+    </item>
+    <item>
+      <title>Trainee (m/w/d) Software — DMG MORI Pfronten GmbH (Pfronten)</title>
+      <link>https://jobzone.pages.dev/job/pfronten-trainee-m-w-d-software</link>
+      <guid isPermaLink="false">sc-6079c60d8284f966</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Pfronten — via jobs.de. Original: https://www.jobs.de/job/trainee-mwd-software-2309644</description>
+    </item>
+    <item>
+      <title>CNC-Fräser (m/w/d) – 5-Achs-Bearbeitung ohne Schichtarbeit — Braun GmbH Fräs-und Fördertechnik (Pfronten)</title>
+      <link>https://jobzone.pages.dev/job/pfronten-cnc-fraeser-m-w-d-5-achs-bearbeitung-ohne-schichtarbeit</link>
+      <guid isPermaLink="false">sc-819980a8b95d8d02</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Pfronten — via jobs.de. Original: https://www.jobs.de/job/cnc-fraeser-mwd-5-achs-bearbeitung-ohne-schichtarbeit-2309555</description>
+    </item>
+</channel>
+</rss>

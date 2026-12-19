@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Nesøya</title>
+  <link>https://jobzone.pages.dev/city/nes-ya</link>
+  <description>Live job listings in Nesøya. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/nes-ya" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pedagogisk leder — Bikuben barnehage (Nesøya)</title>
+      <link>https://jobzone.pages.dev/job/nes-ya-pedagogisk-leder</link>
+      <guid isPermaLink="false">sc-5667d9fc97791773</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Nesøya — via finn.no. Original: https://www.finn.no/483073519</description>
+    </item>
+</channel>
+</rss>

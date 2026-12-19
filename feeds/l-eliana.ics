@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — L'Eliana jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e58af7e6d62fe3a8@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Instalación de asfalto en terreno pequeño con nivelación del ter
+ reno — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · L'Eliana. Open: https://j
+ obzone.pages.dev/job/l-eliana-instalacion-de-asfalto-en-terreno-pequeno-co
+ n-nivelacion-del-terreno
+URL:https://jobzone.pages.dev/job/l-eliana-instalacion-de-asfalto-en-terren
+ o-pequeno-con-nivelacion-del-terreno
+END:VEVENT
+END:VCALENDAR

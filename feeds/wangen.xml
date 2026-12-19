@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wangen</title>
+  <link>https://jobzone.pages.dev/city/wangen</link>
+  <description>Live job listings in Wangen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wangen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ausbildung 2027 Automobilkaufmann/-frau (m/w/d) Schwerpunkt Motorrad — Limbächer &amp; Limbächer GmbH (Wangen)</title>
+      <link>https://jobzone.pages.dev/job/wangen-ausbildung-2027-automobilkaufmann-frau-m-w-d-schwerpunkt-motorrad</link>
+      <guid isPermaLink="false">sc-0fed49d061b43fde</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Wangen — via jobs.de. Original: https://www.jobs.de/job/ausbildung-2027-automobilkaufmann-frau-mwd-schwerpunkt-motorrad-2307770</description>
+    </item>
+</channel>
+</rss>

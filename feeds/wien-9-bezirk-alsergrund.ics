@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wien 9. Bezirk (Alsergrund) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-86533241b9693414@jobzone.pages.dev
+DTSTAMP:20261219T112103Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bilanzbuchhalter*in m/w/d — Pharmazeutische Gehaltskasse für Ös
+ terreich
+DESCRIPTION:3630 €/mo · Full-time · On-site · Wien 9. Bezirk (Alsergru
+ nd). Open: https://jobzone.pages.dev/job/wien-9-bezirk-alsergrund-bilanzbu
+ chhalter-in-m-w-d
+URL:https://jobzone.pages.dev/job/wien-9-bezirk-alsergrund-bilanzbuchhalter
+ -in-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-522424b9a34d7103@jobzone.pages.dev
+DTSTAMP:20261219T112059Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktmanager:in Softwareprodukte (m/w/d) — Österreichische Apo
+ theker-Verlagsgesellschaft m.b.H.
+DESCRIPTION:3800 €/mo · Full-time · On-site · Wien 9. Bezirk (Alsergru
+ nd). Open: https://jobzone.pages.dev/job/wien-9-bezirk-alsergrund-produktm
+ anager-in-softwareprodukte-m-w-d
+URL:https://jobzone.pages.dev/job/wien-9-bezirk-alsergrund-produktmanager-i
+ n-softwareprodukte-m-w-d
+END:VEVENT
+END:VCALENDAR

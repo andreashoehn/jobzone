@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Randaberg</title>
+  <link>https://jobzone.pages.dev/city/randaberg</link>
+  <description>Live job listings in Randaberg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/randaberg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pedagogisk leder — RYGGSTRANDEN BARNEHAGE SA (Randaberg)</title>
+      <link>https://jobzone.pages.dev/job/randaberg-pedagogisk-leder</link>
+      <guid isPermaLink="false">sc-f56b486772a40894</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Randaberg — via finn.no. Original: https://www.finn.no/482943973</description>
+    </item>
+</channel>
+</rss>

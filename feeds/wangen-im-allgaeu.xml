@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Wangen im Allgäu</title>
+  <link>https://jobzone.pages.dev/city/wangen-im-allgaeu</link>
+  <description>Live job listings in Wangen im Allgäu. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/wangen-im-allgaeu" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amazon Spezialist (m/w/d) unbefristet, in Teilzeit, per sofort — NOCH Modell-Landschaftsbau (Wangen im Allgäu)</title>
+      <link>https://jobzone.pages.dev/job/wangen-im-allgaeu-amazon-spezialist-m-w-d-unbefristet-in-teilzeit-per-sofort</link>
+      <guid isPermaLink="false">sc-5f5278d3bc8e62f2</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Wangen im Allgäu — via jobs.de. Original: https://www.jobs.de/job/amazon-spezialist-mwd-unbefristet-teilzeit-sofort-2307744</description>
+    </item>
+    <item>
+      <title>Amazon Spezialist (m/w/d) unbefristet, in Vollzeitanstellung, per sofort — NOCH Modell-Landschaftsbau (Wangen im Allgäu)</title>
+      <link>https://jobzone.pages.dev/job/wangen-im-allgaeu-amazon-spezialist-m-w-d-unbefristet-in-vollzeitanstellung-per-sofort</link>
+      <guid isPermaLink="false">sc-14734f3b0f8d1111</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Wangen im Allgäu — via jobs.de. Original: https://www.jobs.de/job/amazon-spezialist-mwd-unbefristet-vollzeitanstellung-sofort-2307742</description>
+    </item>
+</channel>
+</rss>

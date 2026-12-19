@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Nyborg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-db67e3bc4969d1f8@jobzone.pages.dev
+DTSTAMP:20261219T142810Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Salgsmedarbeider med grøntfaglig kompetanse — Plantasjen
+DESCRIPTION:Negotiable · Part-time · On-site · Nyborg. Open: https://job
+ zone.pages.dev/job/nyborg-salgsmedarbeider-med-gr-ntfaglig-kompetanse
+URL:https://jobzone.pages.dev/job/nyborg-salgsmedarbeider-med-gr-ntfaglig-k
+ ompetanse
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-406294a5d895f2b1@jobzone.pages.dev
+DTSTAMP:20261219T111855Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Nybilselger — Møller Bil Åsane
+DESCRIPTION:Negotiable · Full-time · On-site · Nyborg. Open: https://job
+ zone.pages.dev/job/nyborg-nybilselger
+URL:https://jobzone.pages.dev/job/nyborg-nybilselger
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-deb32065d89eb81c@jobzone.pages.dev
+DTSTAMP:20261219T111757Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sykepleier - Helsetjenesteteam i Åsane — Bergen kommune
+DESCRIPTION:47450–56470 €/y · Full-time · On-site · Nyborg. Open: ht
+ tps://jobzone.pages.dev/job/nyborg-sykepleier-helsetjenesteteam-i-asane
+URL:https://jobzone.pages.dev/job/nyborg-sykepleier-helsetjenesteteam-i-asa
+ ne
+END:VEVENT
+END:VCALENDAR

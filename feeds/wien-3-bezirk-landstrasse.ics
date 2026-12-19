@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wien 3. Bezirk (Landstraße) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-5f940f2fed1aa025@jobzone.pages.dev
+DTSTAMP:20261219T112045Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Office Manager (all genders) — smart Energy Services GmbH
+DESCRIPTION:3150 €/mo · Full-time · On-site · Wien 3. Bezirk (Landstra
+ ße). Open: https://jobzone.pages.dev/job/wien-3-bezirk-landstrasse-office
+ -manager-all-genders
+URL:https://jobzone.pages.dev/job/wien-3-bezirk-landstrasse-office-manager-
+ all-genders
+END:VEVENT
+END:VCALENDAR

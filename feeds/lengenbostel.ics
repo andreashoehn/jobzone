@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lengenbostel jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8a71bd559c48b9c6@jobzone.pages.dev
+DTSTAMP:20261219T063536Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vertriebsmitarbeiter Standort Bremen (m/w/d) — Weinmann Aach AG S
+ tahlhandel
+DESCRIPTION:Negotiable · Full-time · On-site · Lengenbostel. Open: https
+ ://jobzone.pages.dev/job/lengenbostel-vertriebsmitarbeiter-standort-bremen
+ -m-w-d
+URL:https://jobzone.pages.dev/job/lengenbostel-vertriebsmitarbeiter-standor
+ t-bremen-m-w-d
+END:VEVENT
+END:VCALENDAR

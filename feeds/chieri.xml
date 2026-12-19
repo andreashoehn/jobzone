@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Chieri</title>
+  <link>https://jobzone.pages.dev/city/chieri</link>
+  <description>Live job listings in Chieri. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/chieri" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>INFERMIERE - INFERMIERA per Azienda Pubblica Sanitaria — Gi Group (Chieri)</title>
+      <link>https://jobzone.pages.dev/job/chieri-infermiere-infermiera-per-azienda-pubblica-sanitaria</link>
+      <guid isPermaLink="false">sc-583edf0bdec3e734</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>28266 €/mo · Full-time · On-site · Chieri — via Adzuna. Original: https://www.adzuna.it/details/6009604789?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

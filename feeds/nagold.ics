@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Nagold jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-79b6f0c028f62c81@jobzone.pages.dev
+DTSTAMP:20261219T064251Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Notarfachangestellte/r (m/w/d) — Notar Thorsten Glombik
+DESCRIPTION:Negotiable · Full-time · On-site · Nagold. Open: https://job
+ zone.pages.dev/job/nagold-notarfachangestellte-r-m-w-d
+URL:https://jobzone.pages.dev/job/nagold-notarfachangestellte-r-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Nossen</title>
+  <link>https://jobzone.pages.dev/city/nossen</link>
+  <description>Live job listings in Nossen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/nossen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ausbildung Gebäudereiniger*in (w/m/d) — Veolia Solutions Deutschland GmbH (Nossen)</title>
+      <link>https://jobzone.pages.dev/job/nossen-ausbildung-gebaeudereiniger-in-w-m-d</link>
+      <guid isPermaLink="false">sc-845df0fc48d876c7</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Nossen — via jobs.de. Original: https://www.jobs.de/job/ausbildung-gebaeudereinigerin-wmd-2310211</description>
+    </item>
+</channel>
+</rss>

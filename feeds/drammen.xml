@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Drammen</title>
+  <link>https://jobzone.pages.dev/city/drammen</link>
+  <description>Live job listings in Drammen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/drammen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ledig fast stilling som fysioterapeut/spesialfysioterapeut — Drammen kommune (Drammen)</title>
+      <link>https://jobzone.pages.dev/job/drammen-ledig-fast-stilling-som-fysioterapeut-spesialfysioterapeut</link>
+      <guid isPermaLink="false">sc-cd04c3a6ec84f849</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Drammen — via finn.no. Original: https://www.finn.no/483075893</description>
+    </item>
+    <item>
+      <title>Senior planlegger — Asplan Viak AS (Drammen)</title>
+      <link>https://jobzone.pages.dev/job/drammen-senior-planlegger</link>
+      <guid isPermaLink="false">sc-10a9b30c6c993bb5</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Drammen — via finn.no. Original: https://www.finn.no/483083530</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Offenburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-765147a8df6d0d81@jobzone.pages.dev
+DTSTAMP:20261219T173439Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fachkraft Oberbau / Fahrbahnmechaniker:in – Instandhaltung Oberba
+ u — Deutsche Bahn
+DESCRIPTION:Negotiable · Full-time · On-site · Offenburg. Open: https://
+ jobzone.pages.dev/job/offenburg-fachkraft-oberbau-fahrbahnmechaniker-in-in
+ standhaltung-oberbau
+URL:https://jobzone.pages.dev/job/offenburg-fachkraft-oberbau-fahrbahnmecha
+ niker-in-instandhaltung-oberbau
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-bebe97389ac02a19@jobzone.pages.dev
+DTSTAMP:20261218T193137Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Servicetechniker (m/w/d) - Großraum Leipzig — BS Schubert GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Offenburg. Open: https://
+ jobzone.pages.dev/job/offenburg-servicetechniker-m-w-d-grossraum-leipzig
+URL:https://jobzone.pages.dev/job/offenburg-servicetechniker-m-w-d-grossrau
+ m-leipzig
+END:VEVENT
+END:VCALENDAR

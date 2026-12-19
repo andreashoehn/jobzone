@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Ruhpolding</title>
+  <link>https://jobzone.pages.dev/city/ruhpolding</link>
+  <description>Live job listings in Ruhpolding. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/ruhpolding" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Betreuungskraft / Alltagsbegleitung — SenVital Senioren- und Pflegezentrum Ruhpolding am Rathausplatz (Ruhpolding)</title>
+      <link>https://jobzone.pages.dev/job/ruhpolding-betreuungskraft-alltagsbegleitung</link>
+      <guid isPermaLink="false">sc-a7d0670455e72ca0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Ruhpolding — via jobs.de. Original: https://www.jobs.de/job/betreuungskraft-alltagsbegleitung-2305740</description>
+    </item>
+</channel>
+</rss>

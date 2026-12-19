@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kristiansand S</title>
+  <link>https://jobzone.pages.dev/city/kristiansand-s</link>
+  <description>Live job listings in Kristiansand S. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kristiansand-s" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Montør – glass og fasade — CG Glass&amp;Fasade AS (Kristiansand S)</title>
+      <link>https://jobzone.pages.dev/job/kristiansand-s-mont-r-glass-og-fasade</link>
+      <guid isPermaLink="false">sc-f6a8a5a496f05aae</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kristiansand S — via finn.no. Original: https://www.finn.no/483097424</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Stolberg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-55857ce23613e8eb@jobzone.pages.dev
+DTSTAMP:20261219T142829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632
+DESCRIPTION:Negotiable · Internship · On-site · Stolberg. Open: https://
+ jobzone.pages.dev/job/stolberg-azubi-sport-und-fitnesskaufmann-frau-m-w-d-
+ ist
+URL:https://jobzone.pages.dev/job/stolberg-azubi-sport-und-fitnesskaufmann-
+ frau-m-w-d-ist
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-872d642e7beeb72f@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Initiativbewerbung Fitnesstrainer (m/w/d) — 96033632
+DESCRIPTION:Negotiable · Full-time · On-site · Stolberg. Open: https://j
+ obzone.pages.dev/job/stolberg-initiativbewerbung-fitnesstrainer-m-w-d
+URL:https://jobzone.pages.dev/job/stolberg-initiativbewerbung-fitnesstraine
+ r-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4b64dbd3ce99bbed@jobzone.pages.dev
+DTSTAMP:20261219T142827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) —
+  96033632
+DESCRIPTION:Negotiable · Internship · On-site · Stolberg. Open: https://
+ jobzone.pages.dev/job/stolberg-duales-studium-fitnessoekonomie-fitnesswiss
+ enschaften-m-w-d
+URL:https://jobzone.pages.dev/job/stolberg-duales-studium-fitnessoekonomie-
+ fitnesswissenschaften-m-w-d
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Gladbeck jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e0f50e47ebdb5fdd@jobzone.pages.dev
+DTSTAMP:20261219T050108Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Gleisbauer:in (m/w/d) im Straßenbahngleisbau in Essen — STRABAG 
+ Rail GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Gladbeck. Open: https://j
+ obzone.pages.dev/job/gladbeck-gleisbauer-in-m-w-d-im-strassenbahngleisbau-
+ in-essen
+URL:https://jobzone.pages.dev/job/gladbeck-gleisbauer-in-m-w-d-im-strassenb
+ ahngleisbau-in-essen
+END:VEVENT
+END:VCALENDAR

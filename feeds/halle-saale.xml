@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Halle (Saale)</title>
+  <link>https://jobzone.pages.dev/city/halle-saale</link>
+  <description>Live job listings in Halle (Saale). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/halle-saale" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Therapieexpert:in / Homecare Manager:in im Außendienst (m/w/d) — Amacuro Service GmbH (Halle (Saale))</title>
+      <link>https://jobzone.pages.dev/job/halle-saale-therapieexpert-in-homecare-manager-in-im-aussendienst-m-w-d</link>
+      <guid isPermaLink="false">sc-b46b4f9fb2550f59</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Halle (Saale) — via jobs.de. Original: https://www.jobs.de/job/therapieexpertin-homecare-managerin-im-aussendienst-mwd-2308768</description>
+    </item>
+    <item>
+      <title>Staplerfahrer (m/w/d) in Halle oder Leipzig — be4work GmbH Medizin Pflege (Halle (Saale))</title>
+      <link>https://jobzone.pages.dev/job/halle-saale-staplerfahrer-m-w-d-in-halle-oder-leipzig</link>
+      <guid isPermaLink="false">sc-ac5c28b920ca5f2a</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Halle (Saale) — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/12791-288f29bbb02b4ac-S</description>
+    </item>
+</channel>
+</rss>

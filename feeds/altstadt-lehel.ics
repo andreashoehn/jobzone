@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Altstadt-Lehel jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-57f4597c83d524d9@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Augenoptikermeister (gn) — Apollo-Optik Holding GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Altstadt-Lehel. Open: htt
+ ps://jobzone.pages.dev/job/altstadt-lehel-augenoptikermeister-gn
+URL:https://jobzone.pages.dev/job/altstadt-lehel-augenoptikermeister-gn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-0566eeb938f97f89@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vertriebsmitarbeiter (m/w/d) — JOB AG
+DESCRIPTION:Negotiable · Full-time · On-site · Altstadt-Lehel. Open: htt
+ ps://jobzone.pages.dev/job/altstadt-lehel-vertriebsmitarbeiter-m-w-d
+URL:https://jobzone.pages.dev/job/altstadt-lehel-vertriebsmitarbeiter-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-734fdd28b05dc4bd@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft Primary Nurse (m/w/d) in Führungsfunktion — MÜN
+ CHENSTIFT GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Altstadt-Lehel. Open: htt
+ ps://jobzone.pages.dev/job/altstadt-lehel-pflegefachkraft-primary-nurse-m-
+ w-d-in-fuehrungsfunktion
+URL:https://jobzone.pages.dev/job/altstadt-lehel-pflegefachkraft-primary-nu
+ rse-m-w-d-in-fuehrungsfunktion
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-22fe686f09247098@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Baubegleitung Backoffice (m/w/d) Telekom — Tempton Next Level Exp
+ erts
+DESCRIPTION:Negotiable · Full-time · On-site · Altstadt-Lehel. Open: htt
+ ps://jobzone.pages.dev/job/altstadt-lehel-baubegleitung-backoffice-m-w-d-t
+ elekom
+URL:https://jobzone.pages.dev/job/altstadt-lehel-baubegleitung-backoffice-m
+ -w-d-telekom
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ebf09de9e6b7f8ad@jobzone.pages.dev
+DTSTAMP:20261219T064643Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pflegefachkraft (m/w/d) als Assistenz der Heimleitung — Tertianum
+  Premium Group
+DESCRIPTION:20–22 €/mo · Full-time · On-site · Altstadt-Lehel. Open:
+  https://jobzone.pages.dev/job/altstadt-lehel-pflegefachkraft-m-w-d-als-as
+ sistenz-der-heimleitung
+URL:https://jobzone.pages.dev/job/altstadt-lehel-pflegefachkraft-m-w-d-als-
+ assistenz-der-heimleitung
+END:VEVENT
+END:VCALENDAR

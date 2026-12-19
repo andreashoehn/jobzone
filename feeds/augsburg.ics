@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Augsburg jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9e24086656018b84@jobzone.pages.dev
+DTSTAMP:20261219T142304Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Nachhaltigkeitsmana
+ gement (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Augsburg. Open: https://j
+ obzone.pages.dev/job/augsburg-dualer-bachelor-bwl-m-w-d-spezialisierung-na
+ chhaltigkeitsmanagement-b-a
+URL:https://jobzone.pages.dev/job/augsburg-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-nachhaltigkeitsmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ff30c7cc523ac7d7@jobzone.pages.dev
+DTSTAMP:20261219T142144Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Digital Business (B
+ .A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Augsburg. Open: https://j
+ obzone.pages.dev/job/augsburg-dualer-bachelor-bwl-m-w-d-spezialisierung-di
+ gital-business-b-a
+URL:https://jobzone.pages.dev/job/augsburg-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-digital-business-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8d6e12da54777ce5@jobzone.pages.dev
+DTSTAMP:20261219T064500Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Steuerfachangestellter (m/w/d) in Steuerberatung — MY Humancapita
+ l GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Augsburg. Open: https://j
+ obzone.pages.dev/job/augsburg-steuerfachangestellter-m-w-d-in-steuerberatu
+ ng
+URL:https://jobzone.pages.dev/job/augsburg-steuerfachangestellter-m-w-d-in-
+ steuerberatung
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4e9e1f66bc5d5c7b@jobzone.pages.dev
+DTSTAMP:20261218T234708Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Steuerberater (m/w/d) — HIRSCHBECK Steuerberatungsgesellschaft mb
+ H
+DESCRIPTION:Negotiable · Full-time · On-site · Augsburg. Open: https://j
+ obzone.pages.dev/job/augsburg-steuerberater-m-w-d
+URL:https://jobzone.pages.dev/job/augsburg-steuerberater-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-129101d2d3bba952@jobzone.pages.dev
+DTSTAMP:20261218T234648Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Steuerfachkraft (m/w/d) — HIRSCHBECK Steuerberatungsgesellschaft 
+ mbH
+DESCRIPTION:Negotiable · Full-time · On-site · Augsburg. Open: https://j
+ obzone.pages.dev/job/augsburg-steuerfachkraft-m-w-d
+URL:https://jobzone.pages.dev/job/augsburg-steuerfachkraft-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-491d17bb6101c0bf@jobzone.pages.dev
+DTSTAMP:20261218T190247Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Unternehmensführun
+ g (B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Augsburg. Open: https://j
+ obzone.pages.dev/job/augsburg-dualer-bachelor-bwl-m-w-d-spezialisierung-un
+ ternehmensfuehrung-b-a
+URL:https://jobzone.pages.dev/job/augsburg-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-unternehmensfuehrung-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d45ed556525e1054@jobzone.pages.dev
+DTSTAMP:20261218T185847Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dualer Bachelor BWL (m/w/d) – Spezialisierung Projektmanagement (
+ B.A.) — Duales Studium – IU Internationale Hochschule
+DESCRIPTION:Negotiable · Full-time · On-site · Augsburg. Open: https://j
+ obzone.pages.dev/job/augsburg-dualer-bachelor-bwl-m-w-d-spezialisierung-pr
+ ojektmanagement-b-a
+URL:https://jobzone.pages.dev/job/augsburg-dualer-bachelor-bwl-m-w-d-spezia
+ lisierung-projektmanagement-b-a
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-92c78b2ba7d5c5f9@jobzone.pages.dev
+DTSTAMP:20261218T185633Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Field Service Technician Raum Stuttgart (m/w/d) — KUKA
+DESCRIPTION:Negotiable · Full-time · On-site · Augsburg. Open: https://j
+ obzone.pages.dev/job/augsburg-field-service-technician-raum-stuttgart-m-w-
+ d
+URL:https://jobzone.pages.dev/job/augsburg-field-service-technician-raum-st
+ uttgart-m-w-d
+END:VEVENT
+END:VCALENDAR

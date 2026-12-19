@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Steiermark</title>
+  <link>https://jobzone.pages.dev/city/steiermark</link>
+  <description>Live job listings in Steiermark. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/steiermark" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Experte Mobilfunk RAN (m/w/d) — ArgoNET GmbH (Steiermark)</title>
+      <link>https://jobzone.pages.dev/job/steiermark-experte-mobilfunk-ran-m-w-d</link>
+      <guid isPermaLink="false">sc-a8dfbac8ec05b634</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3900 €/mo · Full-time · On-site · Steiermark — via karriere.at. Original: https://www.karriere.at/jobs/10042502</description>
+    </item>
+    <item>
+      <title>Sales Area Manager – Gebietsleiter (m/w/d) — Undercover GmbH (Steiermark)</title>
+      <link>https://jobzone.pages.dev/job/steiermark-sales-area-manager-gebietsleiter-m-w-d</link>
+      <guid isPermaLink="false">sc-586d4ec26895fa65</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>33070 €/y · Full-time · On-site · Steiermark — via karriere.at. Original: https://www.karriere.at/jobs/10042531</description>
+    </item>
+</channel>
+</rss>

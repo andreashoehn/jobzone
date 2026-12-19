@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Burgkunstadt</title>
+  <link>https://jobzone.pages.dev/city/burgkunstadt</link>
+  <description>Live job listings in Burgkunstadt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/burgkunstadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Einrichtungsleitung (m/w/d) — Caritas gGmbH St. Heinrich und Kunigunde (Burgkunstadt)</title>
+      <link>https://jobzone.pages.dev/job/burgkunstadt-einrichtungsleitung-m-w-d</link>
+      <guid isPermaLink="false">sc-7ff68b0a5ce558e8</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Burgkunstadt — via jobs.de. Original: https://www.jobs.de/job/einrichtungsleitung-mwd-2309696</description>
+    </item>
+    <item>
+      <title>Einrichtungsleitung (m/w/d) — Caritas gGmbH St. Heinrich und Kunigunde (Burgkunstadt)</title>
+      <link>https://jobzone.pages.dev/job/burgkunstadt-einrichtungsleitung-m-w-d-2</link>
+      <guid isPermaLink="false">sc-7c0dd31e0cd2785b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Burgkunstadt — via jobs.de. Original: https://www.jobs.de/job/einrichtungsleitung-mwd-2309614</description>
+    </item>
+    <item>
+      <title>Einrichtungsleitung (m/w/d) — Caritas gGmbH St. Heinrich und Kunigunde (Burgkunstadt)</title>
+      <link>https://jobzone.pages.dev/job/burgkunstadt-einrichtungsleitung-m-w-d-3</link>
+      <guid isPermaLink="false">sc-6d72a9fa64518bff</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Burgkunstadt — via jobs.de. Original: https://www.jobs.de/job/einrichtungsleitung-mwd-2309916</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bunde jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-78aa104c3e9dd34b@jobzone.pages.dev
+DTSTAMP:20261218T234428Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sachbearbeiter Sales Ersatzteile (m/w/d) — ENOVA Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bunde. Open: https://jobz
+ one.pages.dev/job/bunde-sachbearbeiter-sales-ersatzteile-m-w-d
+URL:https://jobzone.pages.dev/job/bunde-sachbearbeiter-sales-ersatzteile-m-
+ w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-4bcd1ad0f1dc0496@jobzone.pages.dev
+DTSTAMP:20261218T234358Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Sales Manager Spare Parts (m/w/d) — ENOVA Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bunde. Open: https://jobz
+ one.pages.dev/job/bunde-sales-manager-spare-parts-m-w-d
+URL:https://jobzone.pages.dev/job/bunde-sales-manager-spare-parts-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-8523064b540052ba@jobzone.pages.dev
+DTSTAMP:20261218T234348Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Fachkraft für Lagerlogistik (m/w/d) — ENOVA Service GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Bunde. Open: https://jobz
+ one.pages.dev/job/bunde-fachkraft-fuer-lagerlogistik-m-w-d
+URL:https://jobzone.pages.dev/job/bunde-fachkraft-fuer-lagerlogistik-m-w-d
+END:VEVENT
+END:VCALENDAR

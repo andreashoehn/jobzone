@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kaiserslautern jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-2cc29ccb092cc61a@jobzone.pages.dev
+DTSTAMP:20261219T173429Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fachkraft Oberbau / Fahrbahnmechaniker:in – Instandhaltung Oberba
+ u — Deutsche Bahn
+DESCRIPTION:Negotiable · Full-time · On-site · Kaiserslautern. Open: htt
+ ps://jobzone.pages.dev/job/kaiserslautern-fachkraft-oberbau-fahrbahnmechan
+ iker-in-instandhaltung-oberbau
+URL:https://jobzone.pages.dev/job/kaiserslautern-fachkraft-oberbau-fahrbahn
+ mechaniker-in-instandhaltung-oberbau
+END:VEVENT
+END:VCALENDAR

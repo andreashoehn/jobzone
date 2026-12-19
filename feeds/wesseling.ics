@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wesseling jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-865a03f3872ddaf9@jobzone.pages.dev
+DTSTAMP:20261219T141419Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fliesenleger (m/w/d) - NL Bonn — POLYGON Deutschland GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Wesseling. Open: https://
+ jobzone.pages.dev/job/wesseling-fliesenleger-m-w-d-nl-bonn
+URL:https://jobzone.pages.dev/job/wesseling-fliesenleger-m-w-d-nl-bonn
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-7587eda85606758c@jobzone.pages.dev
+DTSTAMP:20261219T110603Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kfz-Mechatroniker (m/w/d) in Wesseling\, Procar Automobile Wupperta
+ l GmbH & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Wesseling. Open: https://
+ jobzone.pages.dev/job/wesseling-kfz-mechatroniker-m-w-d-in-wesseling-proca
+ r-automobile-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/wesseling-kfz-mechatroniker-m-w-d-in-wess
+ eling-procar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-3a64d3042348608f@jobzone.pages.dev
+DTSTAMP:20261219T110602Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Karosseriebauer (m/w/d) in Wesseling\, Procar Automobile Wuppertal 
+ GmbH & Co. KG — Procar Automobile Wuppertal GmbH & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Wesseling. Open: https://
+ jobzone.pages.dev/job/wesseling-karosseriebauer-m-w-d-in-wesseling-procar-
+ automobile-wuppertal-gmbh-co-kg
+URL:https://jobzone.pages.dev/job/wesseling-karosseriebauer-m-w-d-in-wessel
+ ing-procar-automobile-wuppertal-gmbh-co-kg
+END:VEVENT
+END:VCALENDAR

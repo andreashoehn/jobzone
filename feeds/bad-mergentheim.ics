@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Bad Mergentheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-87a57060d4457baa@jobzone.pages.dev
+DTSTAMP:20261218T234005Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Angebotsprojektleiter (m/w/d)\, Dortmund\, Plankstadt\, Würzburg\,
+  Bad Mergentheim — LEONHARD WEISS GmbH & Co. KG BAUUNTERNEHMUNG / CONSTR
+ UCTION COMPANY
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Mergentheim. Open: ht
+ tps://jobzone.pages.dev/job/bad-mergentheim-angebotsprojektleiter-m-w-d-do
+ rtmund-plankstadt-wuerzburg-bad-mergentheim
+URL:https://jobzone.pages.dev/job/bad-mergentheim-angebotsprojektleiter-m-w
+ -d-dortmund-plankstadt-wuerzburg-bad-mergentheim
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-80eb2f6f1c66f916@jobzone.pages.dev
+DTSTAMP:20261218T234000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Angebotsprojektleiter (m/w/d)\, Dortmund Würzburg Bad Mergentheim 
+ — LEONHARD WEISS GmbH & Co. KG BAUUNTERNEHMUNG / CONSTRUCTION COMPANY
+DESCRIPTION:Negotiable · Full-time · On-site · Bad Mergentheim. Open: ht
+ tps://jobzone.pages.dev/job/bad-mergentheim-angebotsprojektleiter-m-w-d-do
+ rtmund-wuerzburg-bad-mergentheim
+URL:https://jobzone.pages.dev/job/bad-mergentheim-angebotsprojektleiter-m-w
+ -d-dortmund-wuerzburg-bad-mergentheim
+END:VEVENT
+END:VCALENDAR

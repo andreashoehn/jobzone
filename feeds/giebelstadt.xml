@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Giebelstadt</title>
+  <link>https://jobzone.pages.dev/city/giebelstadt</link>
+  <description>Live job listings in Giebelstadt. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/giebelstadt" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Praktikum Automatisierungstechnik (w/m/d) im Raum Stuttgart — SSI SCHÄFER Automation GmbH (Giebelstadt)</title>
+      <link>https://jobzone.pages.dev/job/giebelstadt-praktikum-automatisierungstechnik-w-m-d-im-raum-stuttgart</link>
+      <guid isPermaLink="false">sc-f826a83ea3c0dd34</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Giebelstadt — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/20468-44518532-1019-S</description>
+    </item>
+    <item>
+      <title>Praktikum Automatisierungstechnik (w/m/d) im Raum Stuttgart — SSI Schäfer Automation GmbH (Giebelstadt)</title>
+      <link>https://jobzone.pages.dev/job/giebelstadt-praktikum-automatisierungstechnik-w-m-d-im-raum-stuttgart-2</link>
+      <guid isPermaLink="false">sc-f29282badd89dfd4</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · Remote · Giebelstadt — via Arbeitsagentur. Original: https://www.yourfirm.de/job/detail/YF-53288/?utm_source=bundesagentur&amp;utm_medium=unpaid-partner&amp;utm_campaign=000</description>
+    </item>
+</channel>
+</rss>

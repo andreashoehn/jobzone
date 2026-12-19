@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Franconia jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3da3813867cd99fa@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Team Lead Position RN or LPN — Lafayette Center
+DESCRIPTION:77643.63 $/mo · Full-time · On-site · Franconia. Open: https
+ ://jobzone.pages.dev/job/franconia-team-lead-position-rn-or-lpn
+URL:https://jobzone.pages.dev/job/franconia-team-lead-position-rn-or-lpn
+END:VEVENT
+END:VCALENDAR

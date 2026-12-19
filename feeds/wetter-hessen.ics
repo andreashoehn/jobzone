@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wetter (Hessen) jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-afb7f2f0e633dff0@jobzone.pages.dev
+DTSTAMP:20261219T050115Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fahrer*in f. Essen auf Rädern (m/w/d) — Altenhilfe St. Elisabeth
+  gGmbH
+DESCRIPTION:Negotiable · Part-time · On-site · Wetter (Hessen). Open: ht
+ tps://jobzone.pages.dev/job/wetter-hessen-fahrer-in-f-essen-auf-raedern-m-
+ w-d
+URL:https://jobzone.pages.dev/job/wetter-hessen-fahrer-in-f-essen-auf-raede
+ rn-m-w-d
+END:VEVENT
+END:VCALENDAR

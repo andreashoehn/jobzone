@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Heilsbronn</title>
+  <link>https://jobzone.pages.dev/city/heilsbronn</link>
+  <description>Live job listings in Heilsbronn. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/heilsbronn" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Erzieher (m/w/d) für den Städtischen Hort in Teilzeit (15 Std.) — Stadt Heilsbronn (Heilsbronn)</title>
+      <link>https://jobzone.pages.dev/job/heilsbronn-erzieher-m-w-d-fuer-den-staedtischen-hort-in-teilzeit-15-std</link>
+      <guid isPermaLink="false">sc-fb326bdf7221a404</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Heilsbronn — via jobs.de. Original: https://www.jobs.de/job/erzieher-mwd-fuer-den-staedtischen-hort-teilzeit-15-std-2309667</description>
+    </item>
+</channel>
+</rss>

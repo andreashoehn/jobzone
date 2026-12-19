@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Pfronten jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9a87fcd2bdba7dc0@jobzone.pages.dev
+DTSTAMP:20261219T174423Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionshelfer im Bereich Metallbau — Braun GmbH Fräs-und Fö
+ rdertechnik
+DESCRIPTION:Negotiable · Full-time · On-site · Pfronten. Open: https://j
+ obzone.pages.dev/job/pfronten-produktionshelfer-im-bereich-metallbau
+URL:https://jobzone.pages.dev/job/pfronten-produktionshelfer-im-bereich-met
+ allbau
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6079c60d8284f966@jobzone.pages.dev
+DTSTAMP:20261219T174353Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Trainee (m/w/d) Software — DMG MORI Pfronten GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Pfronten. Open: https://j
+ obzone.pages.dev/job/pfronten-trainee-m-w-d-software
+URL:https://jobzone.pages.dev/job/pfronten-trainee-m-w-d-software
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-819980a8b95d8d02@jobzone.pages.dev
+DTSTAMP:20261219T173359Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:CNC-Fräser (m/w/d) – 5-Achs-Bearbeitung ohne Schichtarbeit — B
+ raun GmbH Fräs-und Fördertechnik
+DESCRIPTION:Negotiable · Full-time · On-site · Pfronten. Open: https://j
+ obzone.pages.dev/job/pfronten-cnc-fraeser-m-w-d-5-achs-bearbeitung-ohne-sc
+ hichtarbeit
+URL:https://jobzone.pages.dev/job/pfronten-cnc-fraeser-m-w-d-5-achs-bearbei
+ tung-ohne-schichtarbeit
+END:VEVENT
+END:VCALENDAR

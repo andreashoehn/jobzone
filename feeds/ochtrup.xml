@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Ochtrup</title>
+  <link>https://jobzone.pages.dev/city/ochtrup</link>
+  <description>Live job listings in Ochtrup. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/ochtrup" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Verkaufsberater (m/w/d) — Samsonite GmbH (Ochtrup)</title>
+      <link>https://jobzone.pages.dev/job/ochtrup-verkaufsberater-m-w-d</link>
+      <guid isPermaLink="false">sc-1f80199021f82e74</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Ochtrup — via jobs.de. Original: https://www.jobs.de/job/verkaufsberater-mwd-2307278</description>
+    </item>
+</channel>
+</rss>

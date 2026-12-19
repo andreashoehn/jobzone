@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Straume jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-e8c0027734d341b6@jobzone.pages.dev
+DTSTAMP:20261219T111835Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Personlig Trener Sotra — MOVA AS
+DESCRIPTION:Negotiable · Full-time · On-site · Straume. Open: https://jo
+ bzone.pages.dev/job/straume-personlig-trener-sotra
+URL:https://jobzone.pages.dev/job/straume-personlig-trener-sotra
+END:VEVENT
+END:VCALENDAR

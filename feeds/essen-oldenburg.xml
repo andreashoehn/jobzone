@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Essen (Oldenburg)</title>
+  <link>https://jobzone.pages.dev/city/essen-oldenburg</link>
+  <description>Live job listings in Essen (Oldenburg). Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/essen-oldenburg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Verkäufer (m/w/d) - Essen (Oldenburg) — K+K Klaas &amp; Kock B.V. &amp; Co. KG (Essen (Oldenburg))</title>
+      <link>https://jobzone.pages.dev/job/essen-oldenburg-verkaeufer-m-w-d-essen-oldenburg</link>
+      <guid isPermaLink="false">sc-445b59c41aa88f1b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Essen (Oldenburg) — via Arbeitsagentur. Original: https://jobs4us.de/jobad/verkaeufer-_1h6yrpby2hj</description>
+    </item>
+</channel>
+</rss>

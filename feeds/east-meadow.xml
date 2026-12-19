@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in East Meadow</title>
+  <link>https://jobzone.pages.dev/city/east-meadow</link>
+  <description>Live job listings in East Meadow. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/east-meadow" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nursing Staffing and Scheduling Coordinator — Fulton Commons Care Center (East Meadow)</title>
+      <link>https://jobzone.pages.dev/job/east-meadow-nursing-staffing-and-scheduling-coordinator</link>
+      <guid isPermaLink="false">sc-fc5897d324d4645f</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>66300 $/mo · Full-time · On-site · East Meadow — via Adzuna. Original: https://www.adzuna.com/details/6009619348?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

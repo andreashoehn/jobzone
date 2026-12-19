@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Tiller</title>
+  <link>https://jobzone.pages.dev/city/tiller</link>
+  <description>Live job listings in Tiller. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/tiller" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Enhetsleder — Trondheim kommune (Tiller)</title>
+      <link>https://jobzone.pages.dev/job/tiller-enhetsleder</link>
+      <guid isPermaLink="false">sc-a58f712e2a2e7c59</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Tiller — via finn.no. Original: https://www.finn.no/483055232</description>
+    </item>
+</channel>
+</rss>

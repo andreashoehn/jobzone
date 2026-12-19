@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Ostheim vor der Rhön</title>
+  <link>https://jobzone.pages.dev/city/ostheim-vor-der-rhoen</link>
+  <description>Live job listings in Ostheim vor der Rhön. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/ostheim-vor-der-rhoen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pflegehilfskraft (m/w/d) — Diakonisches Werk Schweinfurt (Ostheim vor der Rhön)</title>
+      <link>https://jobzone.pages.dev/job/ostheim-vor-der-rhoen-pflegehilfskraft-m-w-d</link>
+      <guid isPermaLink="false">sc-c135f2de20117395</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Ostheim vor der Rhön — via jobs.de. Original: https://www.jobs.de/job/pflegehilfskraft-mwd-2309950</description>
+    </item>
+    <item>
+      <title>Pflegefachkraft (m/w/d) — Diakonisches Werk Schweinfurt (Ostheim vor der Rhön)</title>
+      <link>https://jobzone.pages.dev/job/ostheim-vor-der-rhoen-pflegefachkraft-m-w-d</link>
+      <guid isPermaLink="false">sc-e35afe060d0d49da</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Ostheim vor der Rhön — via jobs.de. Original: https://www.jobs.de/job/pflegefachkraft-mwd-2309937</description>
+    </item>
+</channel>
+</rss>

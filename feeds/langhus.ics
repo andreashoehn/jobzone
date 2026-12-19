@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Langhus jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b15868c4c55b7a06@jobzone.pages.dev
+DTSTAMP:20261219T142703Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Saksbehandler — Nordre Follo kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Langhus. Open: https://jo
+ bzone.pages.dev/job/langhus-saksbehandler
+URL:https://jobzone.pages.dev/job/langhus-saksbehandler
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Achim bei Bremen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-59414c47ef593395@jobzone.pages.dev
+DTSTAMP:20261219T063534Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Integrationsfachkraft (m/w/d) für KiTa in Bremen gesucht! — Impu
+ ls Personal GmbH Niederlassung Bremen
+DESCRIPTION:Negotiable · Full-time · On-site · Achim bei Bremen. Open: h
+ ttps://jobzone.pages.dev/job/achim-bei-bremen-integrationsfachkraft-m-w-d-
+ fuer-kita-in-bremen-gesucht
+URL:https://jobzone.pages.dev/job/achim-bei-bremen-integrationsfachkraft-m-
+ w-d-fuer-kita-in-bremen-gesucht
+END:VEVENT
+END:VCALENDAR

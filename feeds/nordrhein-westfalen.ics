@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Nordrhein-Westfalen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-b980d27a0d380170@jobzone.pages.dev
+DTSTAMP:20261219T110603Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Elektroniker (m/w/d) Intralogistik Köln/Leverkusen/Wuppertal — K
+ ardex Deutschland GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Nordrhein-Westfalen. Open
+ : https://jobzone.pages.dev/job/nordrhein-westfalen-elektroniker-m-w-d-int
+ ralogistik-koeln-leverkusen-wuppertal
+URL:https://jobzone.pages.dev/job/nordrhein-westfalen-elektroniker-m-w-d-in
+ tralogistik-koeln-leverkusen-wuppertal
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-6a719ca16155ea95@jobzone.pages.dev
+DTSTAMP:20261219T105600Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mechatroniker (m/w/d) für Raum Duisburg — avitea GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Nordrhein-Westfalen. Open
+ : https://jobzone.pages.dev/job/nordrhein-westfalen-mechatroniker-m-w-d-fu
+ er-raum-duisburg
+URL:https://jobzone.pages.dev/job/nordrhein-westfalen-mechatroniker-m-w-d-f
+ uer-raum-duisburg
+END:VEVENT
+END:VCALENDAR

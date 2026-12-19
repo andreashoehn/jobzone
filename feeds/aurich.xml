@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Aurich</title>
+  <link>https://jobzone.pages.dev/city/aurich</link>
+  <description>Live job listings in Aurich. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/aurich" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bauingenieur/in (m/w/d) oder Architekt/in (m/w/d) im Baumanagement — ULPTS Architekten GmbH (Aurich)</title>
+      <link>https://jobzone.pages.dev/job/aurich-bauingenieur-in-m-w-d-oder-architekt-in-m-w-d-im-baumanagement</link>
+      <guid isPermaLink="false">sc-8327e2b76cb818e4</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Aurich — via jobs.de. Original: https://www.jobs.de/job/bauingenieurin-mwd-oder-architektin-mwd-im-baumanagement-2307276</description>
+    </item>
+    <item>
+      <title>Architekt:in (m/w/d) Schwerpunkt LP 1-5 — ULPTS Architekten GmbH (Aurich)</title>
+      <link>https://jobzone.pages.dev/job/aurich-architekt-in-m-w-d-schwerpunkt-lp-1-5</link>
+      <guid isPermaLink="false">sc-1d600fbe775c646c</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Aurich — via jobs.de. Original: https://www.jobs.de/job/architektin-mwd-schwerpunkt-lp-1-5-2307271</description>
+    </item>
+</channel>
+</rss>

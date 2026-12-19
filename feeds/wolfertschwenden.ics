@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Wolfertschwenden jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-70f4cf2c41babc0a@jobzone.pages.dev
+DTSTAMP:20261219T191915Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium/Studium mit vertiefter Praxis Wirtschaftsinformatik 
+ an der Hochschule Kempten — MULTIVAC Sepp Haggenmüller SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Wolfertschwenden. Open: h
+ ttps://jobzone.pages.dev/job/wolfertschwenden-duales-studium-studium-mit-v
+ ertiefter-praxis-wirtschaftsinformatik-an-der-hochschule-kempten
+URL:https://jobzone.pages.dev/job/wolfertschwenden-duales-studium-studium-m
+ it-vertiefter-praxis-wirtschaftsinformatik-an-der-hochschule-kempten
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-10a81825d373c15d@jobzone.pages.dev
+DTSTAMP:20261219T174513Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Duales Studium/Studium mit vertiefter Praxis Informatik an der Hoch
+ schule Kempten — MULTIVAC Sepp Haggenmüller SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Wolfertschwenden. Open: h
+ ttps://jobzone.pages.dev/job/wolfertschwenden-duales-studium-studium-mit-v
+ ertiefter-praxis-informatik-an-der-hochschule-kempten
+URL:https://jobzone.pages.dev/job/wolfertschwenden-duales-studium-studium-m
+ it-vertiefter-praxis-informatik-an-der-hochschule-kempten
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-f3a838f565c131ef@jobzone.pages.dev
+DTSTAMP:20261219T174503Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fachkraft für Lagerlogistik (m/w/d) — MULTIVAC Sepp Haggenmülle
+ r SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Wolfertschwenden. Open: h
+ ttps://jobzone.pages.dev/job/wolfertschwenden-fachkraft-fuer-lagerlogistik
+ -m-w-d
+URL:https://jobzone.pages.dev/job/wolfertschwenden-fachkraft-fuer-lagerlogi
+ stik-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-d8155351a7a944a2@jobzone.pages.dev
+DTSTAMP:20261219T174453Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Projektmanager (m/w/d) Globale Unternehmensentwicklung im Executive
+  Office — MULTIVAC Sepp Haggenmüller SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Wolfertschwenden. Open: h
+ ttps://jobzone.pages.dev/job/wolfertschwenden-projektmanager-m-w-d-globale
+ -unternehmensentwicklung-im-executive-office
+URL:https://jobzone.pages.dev/job/wolfertschwenden-projektmanager-m-w-d-glo
+ bale-unternehmensentwicklung-im-executive-office
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-1bc8d0d1bdf92740@jobzone.pages.dev
+DTSTAMP:20261219T174443Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Solution Manager Medical & Pharma (m/w/d) — MULTIVAC Sepp Haggenm
+ üller SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Wolfertschwenden. Open: h
+ ttps://jobzone.pages.dev/job/wolfertschwenden-solution-manager-medical-pha
+ rma-m-w-d
+URL:https://jobzone.pages.dev/job/wolfertschwenden-solution-manager-medical
+ -pharma-m-w-d
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-98621db92e13c35b@jobzone.pages.dev
+DTSTAMP:20261219T174433Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Jurist (m/w/d) in der Personalabteilung - Schwerpunkt Arbeitsrecht 
+ — MULTIVAC Sepp Haggenmüller SE & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Wolfertschwenden. Open: h
+ ttps://jobzone.pages.dev/job/wolfertschwenden-jurist-m-w-d-in-der-personal
+ abteilung-schwerpunkt-arbeitsrecht
+URL:https://jobzone.pages.dev/job/wolfertschwenden-jurist-m-w-d-in-der-pers
+ onalabteilung-schwerpunkt-arbeitsrecht
+END:VEVENT
+END:VCALENDAR

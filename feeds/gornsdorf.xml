@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Gornsdorf</title>
+  <link>https://jobzone.pages.dev/city/gornsdorf</link>
+  <description>Live job listings in Gornsdorf. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/gornsdorf" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Operativer Einkäufer (m/w/d) — Amphenol Sachsenkabel (Gornsdorf)</title>
+      <link>https://jobzone.pages.dev/job/gornsdorf-operativer-einkaeufer-m-w-d</link>
+      <guid isPermaLink="false">sc-9725ff2e46f82e32</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Gornsdorf — via jobs.de. Original: https://www.jobs.de/job/operativer-einkaeufer-mwd-2308762</description>
+    </item>
+</channel>
+</rss>

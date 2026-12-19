@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Lier</title>
+  <link>https://jobzone.pages.dev/city/lier</link>
+  <description>Live job listings in Lier. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/lier" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Lærer — Lier kommune (Lier)</title>
+      <link>https://jobzone.pages.dev/job/lier-l-rer</link>
+      <guid isPermaLink="false">sc-a8999efced0bbc25</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Lier — via finn.no. Original: https://www.finn.no/483075465</description>
+    </item>
+    <item>
+      <title>Villa Skaar Frogner søker bestyrer (daglig leder) i Lier — Villa Skaar Frogner (Lier)</title>
+      <link>https://jobzone.pages.dev/job/lier-villa-skaar-frogner-s-ker-bestyrer-daglig-leder-i-lier</link>
+      <guid isPermaLink="false">sc-6a9dc10662c30cc0</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Lier — via finn.no. Original: https://www.finn.no/483077242</description>
+    </item>
+    <item>
+      <title>Rådgiver — OKVIKEN OPPLÆRINGSKONTOR FOR OFFENTLIG OG PRIVAT SEKTOR (Lier)</title>
+      <link>https://jobzone.pages.dev/job/lier-radgiver</link>
+      <guid isPermaLink="false">sc-a4149a00bbfd3c42</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>59590–65240 €/y · Full-time · On-site · Lier — via finn.no. Original: https://www.finn.no/483089443</description>
+    </item>
+</channel>
+</rss>

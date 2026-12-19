@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Red Boiling Springs jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c8f0de21fc545bdc@jobzone.pages.dev
+DTSTAMP:20261218T122316Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:LPN/RN MDS Coordinator — The Palace Healthcare and Rehabilitation
+  Center
+DESCRIPTION:61778.76 $/mo · Full-time · On-site · Red Boiling Springs. O
+ pen: https://jobzone.pages.dev/job/red-boiling-springs-lpn-rn-mds-coordina
+ tor
+URL:https://jobzone.pages.dev/job/red-boiling-springs-lpn-rn-mds-coordinato
+ r
+END:VEVENT
+END:VCALENDAR

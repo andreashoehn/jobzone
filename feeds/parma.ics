@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Parma jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d9fc7e53b760b3e5@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:INFERMIERE a Parma — Gi Group
+DESCRIPTION:Negotiable · Full-time · On-site · Parma. Open: https://jobz
+ one.pages.dev/job/parma-infermiere-a-parma
+URL:https://jobzone.pages.dev/job/parma-infermiere-a-parma
+END:VEVENT
+END:VCALENDAR

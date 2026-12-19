@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Stolberg</title>
+  <link>https://jobzone.pages.dev/city/stolberg</link>
+  <description>Live job listings in Stolberg. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/stolberg" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Azubi Sport- und Fitnesskaufmann/-frau (m/w/d) | IST — 96033632 (Stolberg)</title>
+      <link>https://jobzone.pages.dev/job/stolberg-azubi-sport-und-fitnesskaufmann-frau-m-w-d-ist</link>
+      <guid isPermaLink="false">sc-55857ce23613e8eb</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Internship · On-site · Stolberg — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257120</description>
+    </item>
+    <item>
+      <title>Initiativbewerbung Fitnesstrainer (m/w/d) — 96033632 (Stolberg)</title>
+      <link>https://jobzone.pages.dev/job/stolberg-initiativbewerbung-fitnesstrainer-m-w-d</link>
+      <guid isPermaLink="false">sc-872d642e7beeb72f</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Stolberg — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257290</description>
+    </item>
+    <item>
+      <title>Duales Studium Fitnessökonomie / Fitnesswissenschaften (m/w/d) — 96033632 (Stolberg)</title>
+      <link>https://jobzone.pages.dev/job/stolberg-duales-studium-fitnessoekonomie-fitnesswissenschaften-m-w-d</link>
+      <guid isPermaLink="false">sc-4b64dbd3ce99bbed</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Internship · On-site · Stolberg — via cleanjobdata. Original: https://cleanjobdata.com/apply/138257236</description>
+    </item>
+</channel>
+</rss>

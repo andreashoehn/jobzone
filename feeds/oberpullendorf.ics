@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Oberpullendorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-c2a9c103f082e166@jobzone.pages.dev
+DTSTAMP:20261219T112153Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Diätologie (all gender) — Gesundheit Burgenland - Burgenländisc
+ he Krankenanstalten- Gesellschaft m.b.H.
+DESCRIPTION:62990 €/y · Full-time · On-site · Oberpullendorf. Open: ht
+ tps://jobzone.pages.dev/job/oberpullendorf-diaetologie-all-gender
+URL:https://jobzone.pages.dev/job/oberpullendorf-diaetologie-all-gender
+END:VEVENT
+END:VCALENDAR

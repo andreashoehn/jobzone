@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Alzenau</title>
+  <link>https://jobzone.pages.dev/city/alzenau</link>
+  <description>Live job listings in Alzenau. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/alzenau" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Berufspraktikant*in Erzieher*in (w/m/d) — Lebenshilfe Aschaffenburg e.V. (Alzenau)</title>
+      <link>https://jobzone.pages.dev/job/alzenau-berufspraktikant-in-erzieher-in-w-m-d</link>
+      <guid isPermaLink="false">sc-5f1a3cc6389bd692</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Alzenau — via jobs.de. Original: https://www.jobs.de/job/berufspraktikantin-erzieherin-wmd-2309580</description>
+    </item>
+</channel>
+</rss>

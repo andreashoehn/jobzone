@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Kirchdorf an der Iller jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-96de29e2be601a39@jobzone.pages.dev
+DTSTAMP:20261219T174403Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Abschlussarbeit: Konstruktion und Validierung von Ölanschlüssen a
+ n Hydraulikzylindern (m/w/d/o) — Liebherr-Components Kirchdorf GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Kirchdorf an der Iller. O
+ pen: https://jobzone.pages.dev/job/kirchdorf-an-der-iller-abschlussarbeit-
+ konstruktion-und-validierung-von-oelanschluessen-an-hydraulikzylindern-m-w
+ -d-o
+URL:https://jobzone.pages.dev/job/kirchdorf-an-der-iller-abschlussarbeit-ko
+ nstruktion-und-validierung-von-oelanschluessen-an-hydraulikzylindern-m-w-d
+ -o
+END:VEVENT
+END:VCALENDAR

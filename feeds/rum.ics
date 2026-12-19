@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Rum jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-3f63f34f1808c9fa@jobzone.pages.dev
+DTSTAMP:20261219T112035Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kaufmännischer Mitarbeiter Kundenservice/ Stammdatenmanagement (m/
+ w/d) — Techem Messtechnik GmbH
+DESCRIPTION:35000 €/y · Full-time · On-site · Rum. Open: https://jobzo
+ ne.pages.dev/job/rum-kaufmaennischer-mitarbeiter-kundenservice-stammdatenm
+ anagement-m-w-d
+URL:https://jobzone.pages.dev/job/rum-kaufmaennischer-mitarbeiter-kundenser
+ vice-stammdatenmanagement-m-w-d
+END:VEVENT
+END:VCALENDAR

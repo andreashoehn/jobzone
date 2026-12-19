@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Linz am Rhein jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-9a33080c047afd40@jobzone.pages.dev
+DTSTAMP:20261219T141433Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Maschinenbediener (m/w/d) – Raum Bonn | Linz -Rheinbreitbach — 
+ BS Caban GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Linz am Rhein. Open: http
+ s://jobzone.pages.dev/job/linz-am-rhein-maschinenbediener-m-w-d-raum-bonn-
+ linz-rheinbreitbach
+URL:https://jobzone.pages.dev/job/linz-am-rhein-maschinenbediener-m-w-d-rau
+ m-bonn-linz-rheinbreitbach
+END:VEVENT
+END:VCALENDAR

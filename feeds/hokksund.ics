@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Hokksund jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-8ee46c0c2fcf68bd@jobzone.pages.dev
+DTSTAMP:20261219T142552Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Salgs- og prosjektansvarlig Arnkværn Miljø og Renovasjon — Arnk
+ værn Miljø og Renovasjon Oslo AS
+DESCRIPTION:Negotiable · Full-time · On-site · Hokksund. Open: https://j
+ obzone.pages.dev/job/hokksund-salgs-og-prosjektansvarlig-arnkv-rn-milj-og-
+ renovasjon
+URL:https://jobzone.pages.dev/job/hokksund-salgs-og-prosjektansvarlig-arnkv
+ -rn-milj-og-renovasjon
+END:VEVENT
+END:VCALENDAR

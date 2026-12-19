@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Mörfelden-Walldorf jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-1a41c00b98f58324@jobzone.pages.dev
+DTSTAMP:20261219T064351Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Elektroniker/Prüftechniker (m/w/d) | Firmenwagen inkl. Privatnutzu
+ ng | PLZ 6 — DPT - Deutsche Prüftechnik GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Mörfelden-Walldorf. Open
+ : https://jobzone.pages.dev/job/moerfelden-walldorf-elektroniker-prueftech
+ niker-m-w-d-firmenwagen-inkl-privatnutzung-plz-6
+URL:https://jobzone.pages.dev/job/moerfelden-walldorf-elektroniker-prueftec
+ hniker-m-w-d-firmenwagen-inkl-privatnutzung-plz-6
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bergen</title>
+  <link>https://jobzone.pages.dev/city/bergen</link>
+  <description>Live job listings in Bergen. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bergen" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Operasjonssykepleier — Haraldsplass diakonale sykehus (Bergen)</title>
+      <link>https://jobzone.pages.dev/job/bergen-operasjonssykepleier</link>
+      <guid isPermaLink="false">sc-88c3bbab618fc2be</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bergen — via finn.no. Original: https://www.finn.no/483075542</description>
+    </item>
+    <item>
+      <title>DevOps infrastrukturingeniør (overingeniør/senioringeniør) ved IT-avdelinga - Sensitive data og Lab — Universitetet i Bergen (Bergen)</title>
+      <link>https://jobzone.pages.dev/job/bergen-devops-infrastrukturingeni-r-overingeni-r-senioringeni-r-ved-it-avdelinga-sensitive-data-og-lab</link>
+      <guid isPermaLink="false">sc-7086d13c7c5ccda7</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bergen — via finn.no. Original: https://www.finn.no/483078594</description>
+    </item>
+    <item>
+      <title>Jobbveileder — Adaptor Pluss AS (Bergen)</title>
+      <link>https://jobzone.pages.dev/job/bergen-jobbveileder</link>
+      <guid isPermaLink="false">sc-417e83ad5efd5c26</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Bergen — via finn.no. Original: https://www.finn.no/483076233</description>
+    </item>
+    <item>
+      <title>Ingeniør — Folk AS (Bergen)</title>
+      <link>https://jobzone.pages.dev/job/bergen-ingeni-r</link>
+      <guid isPermaLink="false">sc-5d0da488020e52bb</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Freelance · On-site · Bergen — via finn.no. Original: https://www.finn.no/483080213</description>
+    </item>
+    <item>
+      <title>Booking-, kurs- og konferansevert — Fløyen (Bergen)</title>
+      <link>https://jobzone.pages.dev/job/bergen-booking-kurs-og-konferansevert</link>
+      <guid isPermaLink="false">sc-fa06bbb28fdcef1e</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bergen — via finn.no. Original: https://www.finn.no/483085625</description>
+    </item>
+    <item>
+      <title>Fysioterapeut / osteopat / annen helsebehandler — One Body Klinikk (Bergen)</title>
+      <link>https://jobzone.pages.dev/job/bergen-fysioterapeut-osteopat-annen-helsebehandler</link>
+      <guid isPermaLink="false">sc-a43b0e7379dba435</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Bergen — via finn.no. Original: https://www.finn.no/482891841</description>
+    </item>
+    <item>
+      <title>Advisor — Randstad Norway AS (Bergen)</title>
+      <link>https://jobzone.pages.dev/job/bergen-advisor</link>
+      <guid isPermaLink="false">sc-7d651f0c94bf8e1b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bergen — via finn.no. Original: https://www.finn.no/483090620</description>
+    </item>
+    <item>
+      <title>Vernepleier/sykepleier søkes til Stoltzen bosenter — Bergen kommune (Bergen)</title>
+      <link>https://jobzone.pages.dev/job/bergen-vernepleier-sykepleier-s-kes-til-stoltzen-bosenter</link>
+      <guid isPermaLink="false">sc-5422917ecd01b6cf</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Bergen — via finn.no. Original: https://www.finn.no/482859047</description>
+    </item>
+</channel>
+</rss>

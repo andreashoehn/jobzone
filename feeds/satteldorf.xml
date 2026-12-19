@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Satteldorf</title>
+  <link>https://jobzone.pages.dev/city/satteldorf</link>
+  <description>Live job listings in Satteldorf. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/satteldorf" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Staplerfahrer / Verlader (m/w/d) im Umschlagslager — Geis Gruppe (Satteldorf)</title>
+      <link>https://jobzone.pages.dev/job/satteldorf-staplerfahrer-verlader-m-w-d-im-umschlagslager</link>
+      <guid isPermaLink="false">sc-2109d6bb389a736d</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Satteldorf — via jobs.de. Original: https://www.jobs.de/job/staplerfahrer-verlader-mwd-im-umschlagslager-2309634</description>
+    </item>
+    <item>
+      <title>Staplerfahrer / Verlader (m/w/d) im Umschlagslager — Geis Gruppe (Satteldorf)</title>
+      <link>https://jobzone.pages.dev/job/satteldorf-staplerfahrer-verlader-m-w-d-im-umschlagslager-2</link>
+      <guid isPermaLink="false">sc-b6985be42af67ff4</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Satteldorf — via jobs.de. Original: https://www.jobs.de/job/staplerfahrer-verlader-mwd-im-umschlagslager-2309920</description>
+    </item>
+</channel>
+</rss>

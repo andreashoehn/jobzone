@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Kiel</title>
+  <link>https://jobzone.pages.dev/city/kiel</link>
+  <description>Live job listings in Kiel. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/kiel" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sachbearbeitung Kreditorenbuchhaltung (m/w/d) in Bremen oder Kiel — TKMS GmbH (Kiel)</title>
+      <link>https://jobzone.pages.dev/job/kiel-sachbearbeitung-kreditorenbuchhaltung-m-w-d-in-bremen-oder-kiel</link>
+      <guid isPermaLink="false">sc-a8a3774dca13f902</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kiel — via Arbeitsagentur. Original: https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-979747-008-S</description>
+    </item>
+    <item>
+      <title>Bauleiter Elektrotechnik (w/m/d) — PAUL Tech AG (Kiel)</title>
+      <link>https://jobzone.pages.dev/job/kiel-bauleiter-elektrotechnik-w-m-d</link>
+      <guid isPermaLink="false">sc-f11674d87198c85c</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Full-time · On-site · Kiel — via jobs.de. Original: https://www.jobs.de/job/bauleiter-elektrotechnik-wmd-2306951</description>
+    </item>
+    <item>
+      <title>Mitarbeiter/in (m/w/d) Cafeteria - Kasse, Ausgabe, Produktion &amp; Spülküche — Studentenwerk Schleswig-Holstein (Kiel)</title>
+      <link>https://jobzone.pages.dev/job/kiel-mitarbeiter-in-m-w-d-cafeteria-kasse-ausgabe-produktion-spuelkueche</link>
+      <guid isPermaLink="false">sc-11b53fb90b835293</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Negotiable · Part-time · On-site · Kiel — via jobs.de. Original: https://www.jobs.de/job/mitarbeiterin-mwd-cafeteria-kasse-ausgabe-produktion-spuelkueche-2306719</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Drammen jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-cd04c3a6ec84f849@jobzone.pages.dev
+DTSTAMP:20261219T174636Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ledig fast stilling som fysioterapeut/spesialfysioterapeut — Dram
+ men kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Drammen. Open: https://jo
+ bzone.pages.dev/job/drammen-ledig-fast-stilling-som-fysioterapeut-spesialf
+ ysioterapeut
+URL:https://jobzone.pages.dev/job/drammen-ledig-fast-stilling-som-fysiotera
+ peut-spesialfysioterapeut
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-10a9b30c6c993bb5@jobzone.pages.dev
+DTSTAMP:20261219T111857Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Senior planlegger — Asplan Viak AS
+DESCRIPTION:Negotiable · Full-time · On-site · Drammen. Open: https://jo
+ bzone.pages.dev/job/drammen-senior-planlegger
+URL:https://jobzone.pages.dev/job/drammen-senior-planlegger
+END:VEVENT
+END:VCALENDAR

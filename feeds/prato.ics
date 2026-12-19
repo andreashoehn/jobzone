@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Prato jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-6736ae9ec6e36ca1@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere Professionale — Persevera s.r.l.
+DESCRIPTION:Negotiable · Full-time · On-site · Prato. Open: https://jobz
+ one.pages.dev/job/prato-infermiere-professionale
+URL:https://jobzone.pages.dev/job/prato-infermiere-professionale
+END:VEVENT
+END:VCALENDAR

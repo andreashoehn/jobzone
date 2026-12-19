@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Lanciano jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-d389774abc443190@jobzone.pages.dev
+DTSTAMP:20261218T135818Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Infermiere/a Professionale — IN OPERA SPA
+DESCRIPTION:Negotiable · Full-time · On-site · Lanciano. Open: https://j
+ obzone.pages.dev/job/lanciano-infermiere-a-professionale
+URL:https://jobzone.pages.dev/job/lanciano-infermiere-a-professionale
+END:VEVENT
+END:VCALENDAR

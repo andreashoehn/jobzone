@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Tiller jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-a58f712e2a2e7c59@jobzone.pages.dev
+DTSTAMP:20261219T111804Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Enhetsleder — Trondheim kommune
+DESCRIPTION:Negotiable · Full-time · On-site · Tiller. Open: https://job
+ zone.pages.dev/job/tiller-enhetsleder
+URL:https://jobzone.pages.dev/job/tiller-enhetsleder
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Oerlenbach jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-613a950bf9a0b21b@jobzone.pages.dev
+DTSTAMP:20261218T135446Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Reinigungskraft (m/w/d) — Diakonisches Werk Schweinfurt
+DESCRIPTION:Negotiable · Full-time · On-site · Oerlenbach. Open: https:/
+ /jobzone.pages.dev/job/oerlenbach-reinigungskraft-m-w-d
+URL:https://jobzone.pages.dev/job/oerlenbach-reinigungskraft-m-w-d
+END:VEVENT
+END:VCALENDAR

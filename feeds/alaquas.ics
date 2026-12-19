@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Alaquàs jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-fba1f5d469a3e35c@jobzone.pages.dev
+DTSTAMP:20261219T193126Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Instalación de gatera en puerta o ventana corredera para piso en p
+ róximos días — Cronoshare.com
+DESCRIPTION:Negotiable · Full-time · On-site · Alaquàs. Open: https://j
+ obzone.pages.dev/job/alaquas-instalacion-de-gatera-en-puerta-o-ventana-cor
+ redera-para-piso-en-proximos-dias
+URL:https://jobzone.pages.dev/job/alaquas-instalacion-de-gatera-en-puerta-o
+ -ventana-corredera-para-piso-en-proximos-dias
+END:VEVENT
+END:VCALENDAR

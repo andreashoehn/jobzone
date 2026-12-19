@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Pforzheim jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-68d5b6c57f064816@jobzone.pages.dev
+DTSTAMP:20261219T190756Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sonderreiniger in Karlsruhe/Pforzheim gesucht — COWA Service Geb
+ äudedienste GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Pforzheim. Open: https://
+ jobzone.pages.dev/job/pforzheim-sonderreiniger-in-karlsruhe-pforzheim-gesu
+ cht
+URL:https://jobzone.pages.dev/job/pforzheim-sonderreiniger-in-karlsruhe-pfo
+ rzheim-gesucht
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-ea9841a16e1e49e1@jobzone.pages.dev
+DTSTAMP:20261219T190751Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Produktionshelfer (m/w/d) | Vollzeit | Karlsruhe — MANPOWER GmbH 
+ & Co. KG
+DESCRIPTION:Negotiable · Full-time · On-site · Pforzheim. Open: https://
+ jobzone.pages.dev/job/pforzheim-produktionshelfer-m-w-d-vollzeit-karlsruhe
+URL:https://jobzone.pages.dev/job/pforzheim-produktionshelfer-m-w-d-vollzei
+ t-karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-20476dea834da43b@jobzone.pages.dev
+DTSTAMP:20261218T234948Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Senior Controller m/w/d — Lemon- Albrecht & Mangold GbR
+DESCRIPTION:Negotiable · Full-time · On-site · Pforzheim. Open: https://
+ jobzone.pages.dev/job/pforzheim-senior-controller-m-w-d
+URL:https://jobzone.pages.dev/job/pforzheim-senior-controller-m-w-d
+END:VEVENT
+END:VCALENDAR

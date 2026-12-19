@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>JobZone — jobs in Bentivoglio</title>
+  <link>https://jobzone.pages.dev/city/bentivoglio</link>
+  <description>Live job listings in Bentivoglio. Updated daily.</description>
+  <language>en</language>
+  <ttl>60</ttl>
+  <lastBuildDate>Sat, 19 Dec 2026 20:42:17 GMT</lastBuildDate>
+  <atom:link href="https://jobzone.pages.dev/city/bentivoglio" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>INFERMIERE INFERMIERA — Relizont (Bentivoglio)</title>
+      <link>https://jobzone.pages.dev/job/bentivoglio-infermiere-infermiera</link>
+      <guid isPermaLink="false">sc-a9c769d4925494a8</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>24000–33600 €/mo · Full-time · On-site · Bentivoglio — via Adzuna. Original: https://www.adzuna.it/details/6009081191?utm_medium=api&amp;utm_source=3fc05b79</description>
+    </item>
+</channel>
+</rss>

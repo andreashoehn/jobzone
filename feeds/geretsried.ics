@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobZone//Job Feed 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JobZone — Geretsried jobs
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:sc-16020b0beab76048@jobzone.pages.dev
+DTSTAMP:20261219T050610Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Technischer Mitarbeiter / Qualitätskontrolle / Prüffeldtechniker 
+ (m/w/d) — Lucius & Baer GmbH
+DESCRIPTION:Negotiable · Full-time · On-site · Geretsried. Open: https:/
+ /jobzone.pages.dev/job/geretsried-technischer-mitarbeiter-qualitaetskontro
+ lle-prueffeldtechniker-m-w-d
+URL:https://jobzone.pages.dev/job/geretsried-technischer-mitarbeiter-qualit
+ aetskontrolle-prueffeldtechniker-m-w-d
+END:VEVENT
+END:VCALENDAR
