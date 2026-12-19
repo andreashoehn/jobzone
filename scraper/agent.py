@@ -19,7 +19,7 @@ Rules (see AGENT.md): robots.txt + Crawl-delay honored, honest UA with
 contact, no logins/keys scraping/ToS circumvention, board only — no
 censorship (RU/UA/TR included), no visa or legal advice.
 """
-import argparse, datetime, gzip, hashlib, html as htmllib, json, os, re, subprocess, sys, time
+import argparse, collections, datetime, gzip, hashlib, html as htmllib, json, os, re, subprocess, sys, time
 import urllib.error, urllib.parse, urllib.request
 from urllib.robotparser import RobotFileParser
 
@@ -53,6 +53,13 @@ def _rotate(key, options):
     return opt
 
 MAX_FEED = 3000
+# per-source retention caps: the sum stays below MAX_FEED so the global hard cap
+# never binds mid-pass; an over-cap source drops its own oldest jobs instead of
+# the feed silently evicting whatever is globally oldest. Tune here, not in code.
+PER_SOURCE_CAPS = {'arbeitsagentur.de': 1500, 'jobs.de': 550, 'adzuna': 250,
+                   'finn.no': 150, 'cleanjobdata': 120, 'jobmensa.de': 80,
+                   'karriere.at': 80}
+DEFAULT_SRC_CAP = 100
 KEEP_DAYS = 30
 MAX_AGE_DAYS = 180
 HOST_DELAY = 1.0
@@ -698,7 +705,19 @@ def merge_feed(new_jobs, dry=False):
     seen_of = lambda j: j.get('lastSeen') or j.get('scrapedAt') or '9999'
     jobs = [j for j in by_id.values() if seen_of(j) >= cutoff]
     jobs.sort(key=seen_of, reverse=True)
-    jobs = jobs[:MAX_FEED]
+    # per-source caps (jobs already newest-first): over-cap sources shed their own
+    # oldest jobs, keeping headroom under MAX_FEED so the global trim stays idle
+    kept_by_src = collections.Counter()
+    capped = 0
+    out = []
+    for j in jobs:
+        s = j.get('source', '')
+        if kept_by_src[s] >= PER_SOURCE_CAPS.get(s, DEFAULT_SRC_CAP):
+            capped += 1; continue
+        kept_by_src[s] += 1; out.append(j)
+    jobs = out[:MAX_FEED]
+    if capped:
+        log('per-source caps trimmed %d jobs (feed %d/%d)' % (capped, len(jobs), MAX_FEED))
     if not dry:
         meta = feed.get('meta') or {}
         meta.update({'schema': 'jobzone-jobs-v1', 'version': int(meta.get('version') or 0) + 1,
