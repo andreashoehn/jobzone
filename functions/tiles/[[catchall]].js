@@ -6,7 +6,11 @@
  *   key missing → OSM direct (CARTO now returns 200 + "API KEY REQUIRED"
  *                 placeholder tiles for keyless requests, so the old
  *                 keyless light_all path just painted error tiles)
- * Set the key: jobzone → Settings → Variables and secrets → CARTO_KEY (encrypted).
+ * Set the key: jobzone → Settings → Variables and secrets → CARTO_KEY (encrypted,
+ * PRODUCTION scope). Gotchas learned 2026-12-19: the key is referer-restricted
+ * (this function must keep sending the jobzone.pages.dev Referer; keyless +
+ * no-referer requests get 403), and edited secret values only took effect
+ * after the next deploy.
  */
 const CARTO_BASE = 'https://basemaps.cartocdn.com/';
 const OSM_BASE = 'https://tile.openstreetmap.org/';
@@ -74,8 +78,6 @@ export async function onRequest(context) {
     // check below. Don't ask, serve OSM.
     const osm = await serveOsm(t);
     if (!osm) return notFound();
-    // TEMP DIAGNOSTIC: key presence only, never the value.
-    osm.headers.set('X-Jobzone-Diag', 'key=missing');
     return osm;
   }
 
@@ -97,18 +99,7 @@ export async function onRequest(context) {
 
   // CARTO quota/auth error or outage → OSM fallback (needs no key)
   const osm = await serveOsm(t);
-  if (osm) {
-    // TEMP DIAGNOSTIC: key present but upstream failed; status + sanitized
-    // error body (CARTO error JSON, key values never appear in it).
-    let body = '';
-    try { body = (await resp.text()).slice(0, 200); } catch (e) {}
-    const safe = body.replace(/[^A-Za-z0-9 ,.:;()_\/-]/g, ' ').trim();
-    // TEMP: key fingerprint (first 6 chars + length — not secret) to verify
-    // the CF secret matches the known-good env key; removed after diagnosis.
-    const fp = key.slice(0, 6) + ':' + key.length;
-    osm.headers.set('X-Jobzone-Diag', ('key=set,fp=' + fp + ',carto=' + resp.status + ',body=' + safe).slice(0, 250));
-    return osm;
-  }
+  if (osm) return osm;
 
   // C1: no pass-through of arbitrary upstream error bodies — minimal 502.
   return new Response('tile upstream error', { status: 502, headers: withCache(new Headers({ 'content-type': 'text/plain; charset=utf-8' })) });
