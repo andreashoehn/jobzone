@@ -196,7 +196,7 @@ ${jsonldTags}
 <script src="/vendor/share.js" defer></script>
 </head>
 <body>
-<div class="top"><a class="brand" href="${BASE}/">\ud83d\udcbc <b>JobZone</b></a><nav><a href="${BASE}/#jobs">Jobs</a><a href="${BASE}/cities">Cities</a><a href="${BASE}/for-employers">For employers</a></nav></div>
+<div class="top"><a class="brand" href="${BASE}/">\ud83d\udcbc <b>JobZone</b></a><nav><a href="${BASE}/#jobs">Jobs</a><a href="${BASE}/cities">Cities</a><a href="${BASE}/digest">Digest</a><a href="${BASE}/for-employers">For employers</a></nav></div>
 <div class="wrap">
 ${body}
 <footer class="foot">JobZone \u00b7 free job board \u00b7 <a href="${BASE}/">app</a> \u00b7 <a href="${BASE}/sitemap.xml">sitemap</a><br>Listings are aggregated from public job sources \u2014 applications go to the original employer or platform. Updated daily.</footer>
@@ -324,7 +324,7 @@ fs.writeFileSync(path.join(ROOT, 'data', 'jobs.json'), JSON.stringify({ generate
 
 /* ---------- sitemap.xml ---------- */
 {
-  const urls = ['/', '/for-employers', '/cities', ...jobs.map(j => `/job/${j._slug}`), ...cities.map(c => `/city/${citySlug(c)}`), ...cats.map(c => `/c/${slug(catName(c))}`)]
+  const urls = ['/', '/for-employers', '/cities', ...jobs.map(j => `/job/${j._slug}`), ...cities.map(c => `/city/${citySlug(c)}`), ...cats.map(c => `/c/${slug(catName(c))}`), '/digest']
     .map(u => `  <url>\n    <loc>${BASE}${u === '/' ? '/' : u}</loc>\n    <lastmod>${todayISO}</lastmod>\n    <changefreq>${u === '/' ? 'daily' : 'weekly'}</changefreq>\n  </url>`).join('\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
 }
@@ -430,4 +430,22 @@ for (const c of cities) {
   fs.writeFileSync(path.join(ROOT, 'feeds', citySlug(c) + '.ics'), icsFeed(cl.slice(0, FEED_CAP_CITY), `JobZone \u2014 ${c} jobs`));
 }
 console.log('feeds: feed.xml, feed.ics, feeds/' + cities.length + ' cities x2');
-console.log('done: data/jobs.json, job/, city/, c/, cities.html, sitemap.xml, feeds');
+
+/* ---------- weekly digest (/digest): shareable, print-friendly, last 7 days ---------- */
+const weekJobs = jobs.filter(j => typeof j.days === 'number' && j.days >= 0 && j.days <= 7).sort((a, b) => a.days - b.days);
+const wCities = new Set(weekJobs.map(j => j.city)).size;
+const fmtD = d => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+const weekLabel = `${fmtD(new Date(Date.now() - 7 * 86400000))} \u2013 ${fmtD(new Date())}`;
+const digestUrl = BASE + '/digest';
+const dRows = weekJobs.slice(0, 80).map(j => `<a class="jobrow" href="${jobUrl[j.id]}"><b>${esc(j.title)}</b><span class="sub">${esc(j.company)} \u00b7 ${esc(j.city)} \u00b7 ${esc(j.type)} \u00b7 ${esc(salText(j))} \u00b7 ${esc(remoteText(j))} \u00b7 ${esc(postedAgo(j))}</span></a>`).join('');
+const digestBody = `<h1>\ud83d\udcbc New jobs this week</h1>
+<p class="mut">${weekLabel} \u00b7 <b>${weekJobs.length}</b> new jobs \u00b7 <b>${wCities}</b> cities \u00b7 updated daily \u00b7 free</p>
+<p><a class="cta ghost" href="${BASE}/feed.xml">RSS feed</a> <a class="cta ghost" href="${BASE}/feed.ics">Calendar (ICS)</a> <a class="cta ghost" href="${BASE}/">Live map</a></p>
+<p><button class="cta" data-share data-title="JobZone \u2014 ${weekJobs.length} new jobs this week" data-text="New jobs ${weekLabel}: ${weekJobs.length} openings across ${wCities} EU cities. Free weekly digest." data-url="${digestUrl}">\u2934 Share this digest</button></p>
+${dRows || `<p class="mut">No new jobs in the last 7 days \u2014 browse the <a href="${BASE}/">live map</a> or check back soon.</p>`}
+${weekJobs.length > 80 ? `<p><a class="cta ghost" href="${BASE}/">All ${weekJobs.length} jobs on the map \u2192</a></p>` : ''}
+<h2>Never miss a week</h2>
+<p class="mut">Add the <a href="${BASE}/feed.xml">RSS feed</a> or the <a href="${BASE}/feed.ics">calendar feed</a> \u2014 new jobs arrive automatically. Paid subscribers also get instant push notifications.</p>`;
+fs.writeFileSync(path.join(ROOT, 'digest.html'), chrome(`JobZone weekly digest \u2014 ${weekJobs.length} new jobs (${weekLabel}) | JobZone`, `${weekJobs.length} new jobs across ${wCities} EU cities this week. Free, shareable, updated daily.`, digestBody, digestUrl, null));
+console.log('digest: digest.html (' + weekJobs.length + ' jobs, last 7 days)');
+console.log('done: data/jobs.json, job/, city/, c/, cities.html, sitemap.xml, feeds, digest.html');
