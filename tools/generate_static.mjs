@@ -81,6 +81,41 @@ const jobs = raw.filter(j => j && j.title && j.url).map(j => {
 });
 console.log(`scraped jobs loaded: ${jobs.length} (of ${raw.length} raw)`);
 
+/* city case-normalization (2026-12-19): merge case variants ("BREMEN"/"Bremen" collided on
+   one city slug) and title-case ALL-CAPS names ("SACHSEN" -> "Sachsen", "NORDRHEIN_WESTFALEN"
+   -> "Nordrhein-Westfalen") so no source dialect can split or overwrite a city page. */
+{
+  const variants = new Map();
+  for (const j of jobs) {
+    const c = String(j.city || '').replace(/_/g, '-').trim();
+    const k = c.toLowerCase();
+    if (!variants.has(k)) variants.set(k, new Set());
+    variants.get(k).add(c);
+  }
+  const scoreName = s => {
+    if (s === s.toUpperCase()) return 0;                       // ALL CAPS
+    if (s === s.toLowerCase()) return 1;                       // all lower
+    return /^[A-ZÄÖÜ][a-zäöüß]+(?:[- ][A-ZÄÖÜ][a-zäöüß]+)*$/.test(s) ? 3 : 2; // Title Case > mixed
+  };
+  const titleize = s => s.split(/([- ])/).map(w => /[- ]/.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join('');
+  const best = new Map();
+  for (const [k, set] of variants) {
+    let pick = null, pickScore = -1;
+    for (const s of set) {
+      const sc = scoreName(s);
+      if (sc > pickScore || (sc === pickScore && (pick === null || s < pick))) { pick = s; pickScore = sc; }
+    }
+    best.set(k, pickScore === 0 ? titleize(pick) : pick);
+  }
+  let changed = 0;
+  for (const j of jobs) {
+    const c = String(j.city || '').replace(/_/g, '-').trim();
+    const b = best.get(c.toLowerCase());
+    if (b && b !== j.city) { j.city = b; changed++; }
+  }
+  if (changed) console.log(`city normalization: ${changed} job(s) remapped`);
+}
+
 const slugUsed = new Set();
 function uniqueSlug(base) { let s = base, n = 2; while (slugUsed.has(s)) { s = `${base}-${n++}`; } slugUsed.add(s); return s; }
 const jobUrl = {};
