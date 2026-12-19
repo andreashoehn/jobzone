@@ -131,7 +131,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "TR": {
    "name": "Turkey",
@@ -224,13 +224,13 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "DE": {
    "name": "Germany",
    "pop_m": 83.6,
    "quota_target": 1612,
-   "progress": 1423,
+   "progress": 1692,
    "sources": [
     {
      "name": "jobs.de",
@@ -239,7 +239,7 @@
      "priority": 1,
      "note": "robots: Allow /, crawl-delay 10; /api/gmapi disallowed; sitemaps /sitemap.xml + /search/sitemap.xml",
      "status": "ok",
-     "lastChecked": "2026-12-18",
+     "lastChecked": "2026-12-19",
      "http": 200,
      "sitemap": "https://www.jobs.de/sitemap.xml",
      "jsonld": true,
@@ -267,7 +267,7 @@
      "priority": 1,
      "note": "robots Allow; sitemap sitemaps/jobsearch_jobs.xml.gz",
      "status": "ok",
-     "lastChecked": "2026-12-18",
+     "lastChecked": "2026-12-19",
      "http": 200,
      "sitemap": "https://www.jobmensa.de/sitemap.xml",
      "jsonld": false,
@@ -281,7 +281,7 @@
      "priority": 1,
      "note": "BA Jobsuche (SPA, no robots.txt fallback) — internal JSON API to probe",
      "status": "ok",
-     "lastChecked": "2026-12-18",
+     "lastChecked": "2026-12-19",
      "http": 200,
      "sitemap": "https://www.arbeitsagentur.de/sitemap-portal.xml",
      "jsonld": true,
@@ -407,7 +407,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "FR": {
    "name": "France",
@@ -538,7 +538,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "GB": {
    "name": "United Kingdom",
@@ -655,7 +655,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "IT": {
    "name": "Italy",
@@ -772,7 +772,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "ES": {
    "name": "Spain",
@@ -875,7 +875,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "UA": {
    "name": "Ukraine",
@@ -944,7 +944,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "PL": {
    "name": "Poland",
@@ -1061,7 +1061,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "RO": {
    "name": "Romania",
@@ -1154,7 +1154,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "NL": {
    "name": "Netherlands",
@@ -1257,7 +1257,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "BE": {
    "name": "Belgium",
@@ -1350,7 +1350,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "CZ": {
    "name": "Czechia",
@@ -1419,7 +1419,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "SE": {
    "name": "Sweden",
@@ -1498,7 +1498,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "PT": {
    "name": "Portugal",
@@ -1591,7 +1591,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "GR": {
    "name": "Greece",
@@ -1670,7 +1670,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "HU": {
    "name": "Hungary",
@@ -1749,7 +1749,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "AT": {
    "name": "Austria",
@@ -1832,7 +1832,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "BY": {
    "name": "Belarus",
@@ -1887,7 +1887,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "CH": {
    "name": "Switzerland",
@@ -1980,7 +1980,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "RS": {
    "name": "Serbia",
@@ -2049,7 +2049,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "BG": {
    "name": "Bulgaria",
@@ -2113,7 +2113,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "DK": {
    "name": "Denmark",
@@ -2177,7 +2177,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "FI": {
    "name": "Finland",
@@ -2246,7 +2246,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "NO": {
    "name": "Norway",
@@ -2310,7 +2310,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "IE": {
    "name": "Ireland",
@@ -2388,7 +2388,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "SK": {
    "name": "Slovakia",
@@ -2447,7 +2447,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "HR": {
    "name": "Croatia",
@@ -2511,7 +2511,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "BA": {
    "name": "Bosnia-Herzegovina",
@@ -2570,7 +2570,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "LT": {
    "name": "Lithuania",
@@ -2629,7 +2629,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "SI": {
    "name": "Slovenia",
@@ -2688,7 +2688,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "LV": {
    "name": "Latvia",
@@ -2728,7 +2728,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "EE": {
    "name": "Estonia",
@@ -2763,7 +2763,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   },
   "LU": {
    "name": "Luxembourg",
@@ -2793,7 +2793,7 @@
      "count": 0
     }
    },
-   "lastChecked": "2026-12-18"
+   "lastChecked": "2026-12-19"
   }
  }
 }
