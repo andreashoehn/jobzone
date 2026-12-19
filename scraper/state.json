@@ -1,13 +1,13 @@
 {
  "sources": {
   "DE|jobs.de": {
-   "passes": 25,
-   "jobsNew": 500,
-   "jobsTotal": 514,
+   "passes": 26,
+   "jobsNew": 507,
+   "jobsTotal": 521,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T14:24:34+00:00"
+   "lastRun": "2026-12-19T17:34:59+00:00"
   },
   "DE|interamt.de": {
    "passes": 1,
@@ -20,22 +20,22 @@
    "backoffH": 1
   },
   "DE|jobmensa.de": {
-   "passes": 25,
+   "passes": 26,
    "jobsNew": 60,
    "jobsTotal": 767,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T14:25:35+00:00"
+   "lastRun": "2026-12-19T17:34:59+00:00"
   },
   "DE|arbeitsagentur.de": {
-   "passes": 24,
-   "jobsNew": 2049,
-   "jobsTotal": 3258,
+   "passes": 25,
+   "jobsNew": 2077,
+   "jobsTotal": 3297,
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T14:14:33+00:00"
+   "lastRun": "2026-12-19T17:33:45+00:00"
   },
   "DE|stepstone.de": {
    "passes": 3,
@@ -73,12 +73,12 @@
    "failStreak": 1,
    "backoffUntil": 1797593472.250876,
    "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-19T14:25:35+00:00",
+   "lastRun": "2026-12-19T17:34:59+00:00",
    "backoffH": 1
   },
   "DE|jooble": {
    "passes": 1,
-   "jobsNew": 0,
+   "jobsNew": 91,
    "jobsTotal": 0,
    "failStreak": 1,
    "backoffUntil": 1797593475.3915899,
@@ -93,7 +93,7 @@
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T14:28:15+00:00"
+   "lastRun": "2026-12-19T17:35:02+00:00"
   },
   "AT|karriere.at": {
    "passes": 0,
@@ -102,7 +102,7 @@
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T14:28:17+00:00",
+   "lastRun": "2026-12-19T17:35:04+00:00",
    "lastId": 10042572
   },
   "DE|cleanjobdata": {
@@ -112,26 +112,35 @@
    "failStreak": 0,
    "backoffUntil": null,
    "lastError": null,
-   "lastRun": "2026-12-19T14:28:32+00:00"
+   "lastRun": "2026-12-19T17:35:04+00:00"
+  },
+  "ES|jooble": {
+   "passes": 0,
+   "jobsNew": 0,
+   "jobsTotal": 91,
+   "failStreak": 0,
+   "backoffUntil": null,
+   "lastError": null,
+   "lastRun": "2026-12-19T17:35:00+00:00"
   }
  },
  "patterns": {
   "ba": {
-   "maxErgebnisse": 2981,
+   "maxErgebnisse": 3406,
    "pageSize": 25
   },
   "jobs.de": {
    "sitemapPages": 1,
    "pages": 34,
    "page": 33,
-   "offset": 1592
+   "offset": 1624
   },
   "jobmensa.de": {
-   "sitemapUrls": 1444
+   "sitemapUrls": 1443
   }
  },
- "runs": 33,
- "lastRun": "2026-12-19T17:13:49+00:00",
+ "runs": 34,
+ "lastRun": "2026-12-19T17:35:44+00:00",
  "adzuna": {
   "used": 10,
   "cap": 20,
@@ -147,24 +156,24 @@
  },
  "rotations": {
   "ba": {
-   "i": 19
+   "i": 20
   },
   "adz_de": {
    "i": 2
   },
   "jooble_city": {
-   "i": 1
+   "i": 2
   }
  },
  "cleanjobdata": {
   "day": "2026-12-19",
   "used": 5,
   "cap": 280,
-  "lastSync": "2026-12-19T14:28:32+00:00"
+  "lastSync": "2026-12-19T17:35:04+00:00"
  },
  "jooble": {
   "day": "2026-12-19",
-  "calls_today": 1,
-  "lifetime": 4
+  "calls_today": 2,
+  "lifetime": 5
  }
 }

@@ -230,7 +230,7 @@
    "name": "Germany",
    "pop_m": 83.6,
    "quota_target": 1612,
-   "progress": 2610,
+   "progress": 2714,
    "sources": [
     {
      "name": "cleanjobdata",
@@ -676,7 +676,7 @@
    "name": "Italy",
    "pop_m": 58.9,
    "quota_target": 1136,
-   "progress": 0,
+   "progress": 49,
    "sources": [
     {
      "name": "indeed.it",
@@ -793,7 +793,7 @@
    "name": "Spain",
    "pop_m": 48.6,
    "quota_target": 937,
-   "progress": 0,
+   "progress": 91,
    "sources": [
     {
      "name": "indeed.es",
@@ -1175,7 +1175,7 @@
    "name": "Netherlands",
    "pop_m": 18.0,
    "quota_target": 347,
-   "progress": 0,
+   "progress": 47,
    "sources": [
     {
      "name": "werk.nl",
