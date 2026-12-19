@@ -1124,8 +1124,16 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   var t = window.jzT || function(k){ return k; };
   if('serviceWorker' in navigator){
     window.addEventListener('load', function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); });
-    // version pill beside the relay pill — bump with every release
-    try{ var vp = document.getElementById('verPill'); if(vp) vp.textContent = 'v25'; }catch(e){}
+    // version pill beside the relay pill — reads the real version from the live sw.js (no more manual bumps; 2026-12-19)
+    try{
+      var vp = document.getElementById('verPill');
+      if(vp){
+        vp.textContent = '…';
+        fetch('/sw.js', {cache:'no-store'}).then(function(r){ return r.text(); }).then(function(s){
+          var m = s.match(/jobzone-v(\d+)/); if(m) vp.textContent = 'v' + m[1];
+        }).catch(function(){ vp.textContent = ''; });
+      }
+    }catch(e){}
   }
   var deferredPrompt = null;
   window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferredPrompt = e; });

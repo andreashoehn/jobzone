@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v30'; // v30: cache-bust to settle 800-vs-2186 pill flicker (old SW caches removed on visit); drop v29 caches
+const V = 'jobzone-v31'; // v31: version pill reads live sw.js version (dynamic); drop v30 caches
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',
