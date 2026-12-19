@@ -30,6 +30,10 @@ const raw = Array.isArray(scraped.jobs) ? scraped.jobs : [];
 
 /* ---------- helpers ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+/* B2: only http(s) URLs may reach href attributes — scraped data must not inject javascript: etc. */
+const safeUrl = u => /^https?:\/\//i.test(String(u ?? '')) ? String(u) : '';
+/* B2: JSON.stringify does not escape "<" — a title containing </script> would break out of the LD+JSON tag */
+const ldJson = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const slug = s => String(s).toLowerCase()
   .replace(/\u00E4/g, 'ae').replace(/\u00F6/g, 'oe').replace(/\u00FC/g, 'ue').replace(/\u00DF/g, 'ss')
   .normalize('NFD').replace(/[\u0300-\u036F]/g, '')
@@ -126,8 +130,12 @@ ul{padding-left:20px}li{margin:4px 0}
 @media (max-width:560px){.top nav{font-size:12px;gap:8px}h1{font-size:24px}.meta{grid-template-columns:1fr 1fr}}
 `;
 
+/* B1: CSP style-src 'self' blocks inline <style> — emit external stylesheet instead */
+fs.mkdirSync(path.join(ROOT, 'css'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, 'css', 'seo.css'), CSS.trim() + '\n');
+
 function chrome(title, desc, body, canonical, jsonldList, ogtype = 'website') {
-  const jsonldTags = (jsonldList || []).map(o => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n');
+  const jsonldTags = (jsonldList || []).map(o => `<script type="application/ld+json">${ldJson(o)}</script>`).join('\n');
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -148,7 +156,7 @@ function chrome(title, desc, body, canonical, jsonldList, ogtype = 'website') {
 <link rel="icon" type="image/svg+xml" href="${BASE}/favicon.svg">
 <link rel="apple-touch-icon" href="${BASE}/apple-touch-icon.png">
 ${jsonldTags}
-<style>${CSS}</style>
+<link rel="stylesheet" href="/css/seo.css">
 </head>
 <body>
 <div class="top"><a class="brand" href="${BASE}/">\ud83d\udcbc <b>JobZone</b></a><nav><a href="${BASE}/#jobs">Jobs</a><a href="${BASE}/cities">Cities</a><a href="${BASE}/for-employers">For employers</a></nav></div>
@@ -212,7 +220,7 @@ ${crumb([['Home', BASE + '/'], [`Jobs in ${j.city}`, cityUrl[j.city]], [j.title,
 ${meta}
 <div class="card"><h2 class="mt-0">About this job</h2><p>${esc(j.desc)}</p></div>
 ${j.reqs && j.reqs.length ? `<div class="card"><h2 class="mt-0">Requirements</h2><ul>${j.reqs.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : ''}
-<p><a class="cta" href="${esc(j.url)}" rel="noopener nofollow" target="_blank">\u2197 Apply on ${esc(sourceLabel(j))} (original listing)</a><a class="cta ghost" href="${BASE}/">\ud83d\uddfa See all jobs on the map</a></p>
+<p>${safeUrl(j.url) ? `<a class="cta" href="${esc(safeUrl(j.url))}" rel="noopener nofollow" target="_blank">\u2197 Apply on ${esc(sourceLabel(j))} (original listing)</a>` : ''}<a class="cta ghost" href="${BASE}/">\ud83d\uddfa See all jobs on the map</a></p>
 ${moreCity.length ? `<h2>More jobs in ${esc(j.city)}</h2>${moreCity.map(row).join('')}` : ''}
 ${moreCat.length ? `<h2>More ${esc(catName(j.cat))} jobs</h2>${moreCat.map(row).join('')}
 <p><a href="${catUrl[j.cat]}">All ${esc(catName(j.cat))} jobs \u2192</a></p>` : ''}
