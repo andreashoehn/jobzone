@@ -98,8 +98,12 @@ export async function onRequest(context) {
   // CARTO quota/auth error or outage → OSM fallback (needs no key)
   const osm = await serveOsm(t);
   if (osm) {
-    // TEMP DIAGNOSTIC: key present but upstream failed; status only.
-    osm.headers.set('X-Jobzone-Diag', 'key=set,carto=' + resp.status);
+    // TEMP DIAGNOSTIC: key present but upstream failed; status + sanitized
+    // error body (CARTO error JSON, key values never appear in it).
+    let body = '';
+    try { body = (await resp.text()).slice(0, 200); } catch (e) {}
+    const safe = body.replace(/[^A-Za-z0-9 ,.:;()_\/-]/g, ' ').trim();
+    osm.headers.set('X-Jobzone-Diag', ('key=set,carto=' + resp.status + ',body=' + safe).slice(0, 250));
     return osm;
   }
 
