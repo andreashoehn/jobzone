@@ -63,25 +63,6 @@ async function serveOsm(t) {
 export async function onRequest(context) {
   const { request, env } = context;
   const u = new URL(request.url);
-  // TEMP DIAGNOSTIC (?refcheck=1): does the Pages runtime preserve our Referer
-  // on server-side fetch? CARTO's key is referer-restricted; if the runtime
-  // strips it, no correct key can ever work from here. Echoes back what the
-  // upstream saw. Remove once the CARTO 403 is resolved.
-  if (u.searchParams.get('refcheck') === '1') {
-    let got = 'fetch-failed';
-    try {
-      const r = await fetch('https://httpbingo.org/headers', {
-        headers: { 'User-Agent': UA, 'Referer': 'https://jobzone.pages.dev/' },
-        signal: AbortSignal.timeout(6000),
-      });
-      const j = await r.json();
-      got = (j.headers && (j.headers['Referer'] || j.headers.referer)) || 'NONE';
-    } catch (e) { got = 'err:' + (e && e.name || 'unknown'); }
-    const sent = 'https://jobzone.pages.dev/';
-    const h = withCache(new Headers({ 'content-type': 'text/plain; charset=utf-8' }));
-    h.set('X-Jobzone-Diag', ('refcheck:sent=' + sent + ',upstream-saw=' + got).slice(0, 200));
-    return new Response('refcheck upstream-saw=' + got, { headers: h });
-  }
   // C1: only the tile path is ever proxied; query strings are ignored.
   const t = parseTile(u.pathname.replace(/^\/tiles\//, ''));
   if (!t) return notFound();
