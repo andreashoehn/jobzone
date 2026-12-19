@@ -450,3 +450,33 @@ Sources: `sources.json` · State: `state.json` · Feed: `../data/scraped.json`
 - Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
 - Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
 - DE quota reached — move pilot to next country (AT or NL) or tune filters.
+
+## Pass 32 — 2026-12-19T11:26:58+00:00
+
+| step | detail | result |
+|---|---|---|
+| validate | jobs.de (DE) | ok |
+| validate | jobmensa.de (DE) | ok |
+| validate | arbeitsagentur.de (DE) | ok |
+| scrape BA | Bielefeld, 2 pages, 36 kept | ok |
+| scrape jobs.de | 7 kept | ok |
+| scrape jobmensa.de | 0 kept | ok |
+| scrape adzuna | 0 kept | keys-missing |
+| scrape finn.no | 0 kept | ok: 0 ads fetched, 0 known skipped, 2000 entries in feed |
+| scrape karriere.at | 0 kept | ok: 0 new ids of 12694 in sitemap |
+| scrape cleanjobdata | 0 kept | keys-missing |
+| merge | +42 new, 1 updated | 2763 in feed |
+
+**Feed:** 2763 jobs live · by country: {"DE": 2422, "AT": 60, "NO": 66, "de": 69, "it": 49, "nl": 47, "us": 50}
+
+**Warnings:**
+- Adzuna key missing → scraper/keys.json
+- CleanJobData key missing → secret CLEANJOBDATA_API_KEY or scraper/keys.json
+- D1 write-through failed: D1 credentials missing: set CF_API_TOKEN / CF_ACCOUNT_ID / D1_DATABASE_ID or create scraper/cf.json {api_token, account_id, database_id}
+- D1 verify failed: D1 credentials missing: set CF_API_TOKEN / CF_ACCOUNT_ID / D1_DATABASE_ID or create scraper/cf.json {api_token, account_id, database_id}
+
+**Next steps:**
+- Adzuna key: register free at https://developer.adzuna.com → put id+key in scraper/keys.json (gitignored).
+- Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
+- Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
+- DE quota reached — move pilot to next country (AT or NL) or tune filters.
