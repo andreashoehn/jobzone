@@ -8,7 +8,7 @@ Usage:
 Idempotent: re-running updates existing jobs (matched by id, and by source+url).
 A job marked 'dead' that reappears in a feed is automatically set back to 'active'.
 """
-import argparse, hashlib, json, os, sys
+import argparse, hashlib, json, os, sys, time
 from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -107,12 +107,17 @@ def build_upsert(rows):
     return sql, params
 
 
+MAX_VARS = 96  # D1 hard-limits queries at 100 bind params (measured 2026-12-19)
+
+
 def chunked(rows, max_bytes=40 * 1024):
-    """Split rows so each SQL statement stays well under D1 request limits."""
+    """Split rows so each SQL statement stays under BOTH the D1 request size
+    limit and SQLite's 999 bind-variable limit."""
+    max_rows = max(1, MAX_VARS // len(COLUMNS))
     cur, size = [], 0
     for r in rows:
         sz = sum(len(str(v).encode("utf-8")) if v is not None else 2 for v in r.values()) + 12
-        if cur and size + sz > max_bytes:
+        if cur and (size + sz > max_bytes or len(cur) >= max_rows):
             yield cur
             cur, size = [], 0
         cur.append(r)
@@ -172,6 +177,7 @@ def main():
         store.run(sql, params)
         done += len(chunk)
         print("\rimported %d/%d" % (done, len(rows)), end="", flush=True)
+        time.sleep(0.05)  # be polite to the D1 API
     print()
 
     total = store.run("SELECT COUNT(*) AS n FROM jobs")[0]["n"]
