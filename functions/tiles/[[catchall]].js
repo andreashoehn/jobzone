@@ -73,8 +73,10 @@ export async function onRequest(context) {
     // "API KEY REQUIRED" error tiles, which would slip past every status
     // check below. Don't ask, serve OSM.
     const osm = await serveOsm(t);
-    if (osm) return osm;
-    return notFound();
+    if (!osm) return notFound();
+    // TEMP DIAGNOSTIC: key presence only, never the value.
+    osm.headers.set('X-Jobzone-Diag', 'key=missing');
+    return osm;
   }
 
   // CARTO raster tiles live under the style prefix in the path; the frontend
@@ -95,7 +97,11 @@ export async function onRequest(context) {
 
   // CARTO quota/auth error or outage → OSM fallback (needs no key)
   const osm = await serveOsm(t);
-  if (osm) return osm;
+  if (osm) {
+    // TEMP DIAGNOSTIC: key present but upstream failed; status only.
+    osm.headers.set('X-Jobzone-Diag', 'key=set,carto=' + resp.status);
+    return osm;
+  }
 
   // C1: no pass-through of arbitrary upstream error bodies — minimal 502.
   return new Response('tile upstream error', { status: 502, headers: withCache(new Headers({ 'content-type': 'text/plain; charset=utf-8' })) });
