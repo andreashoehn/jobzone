@@ -287,7 +287,8 @@ def ld_jobposts(html_text):
 
 def ld_to_job(ld, url, source, country, city_filter=None):
     try:
-        if str(ld.get('validThrough') or '') < today(): return None
+        vt = str(ld.get('validThrough') or '')
+        if vt and vt < today(): return None  # only expire postings that actually carry validThrough
     except Exception: pass
     org = ld.get('hiringOrganization') or {}
     company = org.get('name') if isinstance(org, dict) else str(org)
@@ -926,6 +927,34 @@ def scrape_finnno(deadline=None, max_fetches=None):
                 jobs.append(j); break
     return jobs, 'ok: %d ads fetched, %d known skipped, %d entries in feed' % (fetched, skipped, len(entries))
 
+def scrape_karriereat(deadline=None, max_fetches=60):
+    """karriere.at (AT): flat jobs sitemap (newest-first, ~12.7k URLs) -> JobPosting JSON-LD.
+    State remembers the newest job id seen (lastId), so repeat passes only fetch genuinely new jobs.
+    Verified 2026-12-19: sitemap 1.5 MB / 12694 URLs; detail pages carry full JobPosting ld+json
+    (title, hiringOrganization, jobLocation.address.addressLocality, employmentType, datePosted)."""
+    SM = 'https://www.karriere.at/static/sitemaps/sitemap-jobs-https.xml'
+    if not robots_ok(SM): return [], 'robots-blocked'
+    data, st = http_get(SM)
+    if not data: return [], 'sitemap failed: ' + str(st)
+    ids = sorted((int(m) for m in re.findall(r'/jobs/(\d+)</loc>', data)), reverse=True)
+    st_k = sstate('AT', 'karriere.at')
+    last_id = int(st_k.get('lastId') or 0)
+    fresh = [i for i in ids if i > last_id][:max_fetches]
+    jobs = []
+    for jid in fresh:
+        if deadline and time.time() > deadline: break
+        u = 'https://www.karriere.at/jobs/%d' % jid
+        d, s2 = http_get(u)
+        if not d: continue
+        time.sleep(1.0)
+        for ld in ld_jobposts(d):
+            j = ld_to_job(ld, u, 'karriere.at', 'AT')
+            if j: jobs.append(j); break
+    if ids and ids[0] > last_id:
+        st_k['lastId'] = ids[0]
+        save_state()
+    return jobs, 'ok: %d new ids of %d in sitemap' % (len(fresh), len(ids))
+
 def do_pass(args):
     state['runs'] += 1
     save_state()
@@ -990,6 +1019,12 @@ def do_pass(args):
         st = sstate('NO', 'finn.no'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
         all_new += js
         stats.append(['scrape finn.no', '%d kept' % len(js), r])
+
+    if enabled('karriere.at'):
+        js, r = scrape_karriereat(deadline=dl, max_fetches=(8 if smoke else 60))
+        st = sstate('AT', 'karriere.at'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
+        all_new += js
+        stats.append(['scrape karriere.at', '%d kept' % len(js), r])
 
     # 3) merge
     added, updated, feed_total, per_src = merge_feed(all_new, dry=args.dry)

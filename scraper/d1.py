@@ -24,7 +24,7 @@ def load_creds(path=None):
         with open(p, encoding="utf-8") as f:
             c = json.load(f)
         return c["api_token"], c["account_id"], c["database_id"]
-    raise SystemExit("D1 credentials missing: set CF_API_TOKEN / CF_ACCOUNT_ID / "
+    raise RuntimeError("D1 credentials missing: set CF_API_TOKEN / CF_ACCOUNT_ID / "
                      "D1_DATABASE_ID or create scraper/cf.json "
                      "{api_token, account_id, database_id}")
 

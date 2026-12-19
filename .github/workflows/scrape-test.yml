@@ -25,6 +25,10 @@ jobs:
         with:
           python-version: '3.11'
       - name: Run one pass
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          D1_DATABASE_ID: ${{ secrets.D1_DATABASE_ID }}
         run: |
           cd scraper
           if [ "${{ github.event_name }}" = "schedule" ]; then
