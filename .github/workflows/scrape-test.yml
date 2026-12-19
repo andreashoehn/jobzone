@@ -1,7 +1,8 @@
 name: Scrape
 on:
-  schedule:
-    - cron: '13 * * * *'  # hourly at :13 (offset from top of hour; GitHub may delay under load)
+  # SCHEDULE PAUSED 2026-12-18 on request — re-enable by uncommenting:
+  # schedule:
+  #   - cron: '13 * * * *'  # hourly at :13 (offset from top of hour; GitHub may delay under load)
   workflow_dispatch:
     inputs:
       smoke:
