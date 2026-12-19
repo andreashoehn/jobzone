@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v31'; // v31: version pill reads live sw.js version (dynamic); drop v30 caches
+const V = 'jobzone-v32'; // v31: version pill reads live sw.js version (dynamic); drop v30 caches
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',
