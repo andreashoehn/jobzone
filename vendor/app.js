@@ -410,6 +410,8 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
 (function(){
   const $ = s => document.querySelector(s);
   const esc = s => String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  /* B3: href safety — scraped data must never reach an href as javascript:/data: etc. */
+  const safeUrl = u => { try { const x = new URL(String(u || ''), window.location.origin); return (x.protocol === 'http:' || x.protocol === 'https:') ? x.href : ''; } catch (e) { return ''; } };
   const hash = s => { let h=0; for(let i=0;i<s.length;i++){ h=(h*31+s.charCodeAt(i))>>>0; } return h; };
 
   // ---------- languages ----------
@@ -586,7 +588,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
   const STATES = ['new', 'screening', 'interview', 'offer', 'hired'];
   const nextOf = s => { const f = window.__flow; if(f && f.nextOf) return f.nextOf(s); const i = STATES.indexOf(s); return (i >= 0 && i < STATES.length - 1) ? STATES[i + 1] : null; };
   const TERMINAL = ['hired', 'rejected', 'withdrawn'];
-  const stChip = s => { const f = window.__flow; if(f && f.stChip) return f.stChip(s); return '<span class="vbadge bg-h8a8a96 c-hfff">' + String(s || 'new') + '</span>'; };
+  const stChip = s => { const f = window.__flow; if(f && f.stChip) return f.stChip(s); return '<span class="vbadge bg-h8a8a96 c-hfff">' + esc(s || 'new') + '</span>'; };
   const migrateStates = () => { const f = window.__flow; if(f && f.migrateStates) f.migrateStates(); };
 
   // ---------- feed ----------
@@ -691,19 +693,19 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     const PR0=(()=>{ try{ return JSON.parse(localStorage.getItem('su_profile')||'{}'); }catch(e){ return {}; } })();
     const isFav=SAVED.includes(j.id);
     return `
-      <div class="jcard ${j.promoted?'featured':''}" data-id="${j.id}">
+      <div class="jcard ${j.promoted?'featured':''}" data-id="${esc(j.id)}">
         ${(j.promoted&&(!j.featuredUntil||j.featuredUntil>Date.now()))?`<span class="featTag">${t('jobs.featured')}</span>`:''}
-        <button class="jbk ${isFav?'on':''}" data-save="${j.id}" title="${t(isFav?'jobs.unsave':'jobs.save')}" aria-label="${t(isFav?'jobs.unsave':'jobs.save')}">${isFav?'★':'☆'}</button>
+        <button class="jbk ${isFav?'on':''}" data-save="${esc(j.id)}" title="${t(isFav?'jobs.unsave':'jobs.save')}" aria-label="${t(isFav?'jobs.unsave':'jobs.save')}">${isFav?'★':'☆'}</button>
         <div class="jtitle">${(j.posted!=null&&j.posted<3&&!j.promoted)?`<span class="newIco" role="img" aria-label="${esc(t('jobs.new'))}" title="${esc(t('jobs.newTip'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></span>`:''}${esc(j.title)}</div>
         ${(j.reloc && PR0.reloc && PR0.reloc!=='none')?`<div class="relocBadge">🎯 ${esc(t('rd.match')||'Relocation match')}</div>`:''}
         <div class="mut fs-13">${esc(j.company)} ${j.verified?'· <span class="vbadge">✓ verified</span>':''}${j.source?` · via ${esc(j.source)}`:''}</div>
         <div class="jmeta">
           <span class="jsal">${fmtSal(j)}</span>
-          <span>${esc(j.city)}${(j.km == null) ? '' : ' · ' + j.km + ' km'}</span>
+          <span>${esc(j.city)}${(j.km == null) ? '' : ' · ' + esc(j.km) + ' km'}</span>
           <span>${esc(j.type)}</span>
-          <span>${j.posted}d ago</span>
+          <span>${esc(j.posted)}d ago</span>
         </div>
-        <div class="mt-6">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.langs.map(l=>`<span class="jchip">${LANGS[l]?LANGS[l].slice(0,7):l}</span>`).join('')}</div>
+        <div class="mt-6">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span>${j.langs.map(l=>`<span class="jchip">${esc(LANGS[l]?LANGS[l].slice(0,7):l)}</span>`).join('')}</div>
         ${APPLIED[j.id]?`<div class="mt-8">${stChip(APPLIED[j.id].status||'new')}</div>`:''}
       </div>`;
   }
@@ -761,8 +763,8 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       </div>
       <div class="jmeta mt-8">
         <span class="jsal fs-16">${fmtSal(j)}</span>
-        <span>${esc(j.city)}${(j.km == null) ? '' : ' · ~' + j.km + ' km'}</span><span>${esc(j.type)}</span>
-        <span>posted ${j.posted} d ago</span>${j.applies>0?`<span>${j.applies} applicants</span>`:''}
+        <span>${esc(j.city)}${(j.km == null) ? '' : ' · ~' + esc(j.km) + ' km'}</span><span>${esc(j.type)}</span>
+        <span>posted ${esc(j.posted)} d ago</span>${j.applies>0?`<span>${esc(j.applies)} applicants</span>`:''}
       </div>
       <div class="mt-6">${remoteChip(j.remote)}<span class="jchip">${esc(j.cat)}</span></div>
       ${(()=>{const pr=JSON.parse(localStorage.getItem('su_profile')||'null')||{};if(!pr.reloc||pr.reloc==='none')return '';
@@ -784,7 +786,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
       <div class="row mt-14-gap-8-fl-wrap">
         <select id="jdTrSel" class="flex-1 mw-150">${Object.keys(LANGS).filter(k=>k!=='en').map(k=>`<option value="${k}" ${k===(LANG!=='en'?LANG:'de')?'selected':''}>${esc(t('jd.trTo'))}: ${esc(LANGS[k])}</option>`).join('')}</select>
         <button  class="ghost w-auto" id="jdTrBtn"  title="${esc(t('jd.tr'))}">${esc(t('jd.tr'))}</button>
-        ${j.url?`<a class="primary w-auto flex-1 ta-center te-none" href="${esc(j.url)}" target="_blank" rel="noopener">Apply on ${esc(j.source||'original listing')} \u2197</a>`:`<button  class="primary w-auto flex-1" id="jdApply" >${APPLIED[j.id]?esc(t('jobs.applied')):esc(t('jd.applyNow'))}</button>`}
+        ${safeUrl(j.url)?`<a class="primary w-auto flex-1 ta-center te-none" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Apply on ${esc(j.source||'original listing')} \u2197</a>`:`<button  class="primary w-auto flex-1" id="jdApply" >${APPLIED[j.id]?esc(t('jobs.applied')):esc(t('jd.applyNow'))}</button>`}
         <button  class="ghost w-auto" id="jdMap" >${esc(t('jd.showOnMap'))}</button>
       </div>
       <div id="jdTrMsg" class="mut mt-8 fs-12.5"></div>`;
@@ -1146,7 +1148,7 @@ document.querySelectorAll('.tab').forEach(t=>{ if(t.dataset.p==='map') t.addEven
     if(/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && (navigator.maxTouchPoints || 0) > 1)) return 'ios';
     return 'desktop';
   }
-  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
   function openAppModal(){
     var p = platform(), html = '';
     html += '<div class="d-flex al-center gap-10 mb-6"><img src="/apple-touch-icon.png" width="44" height="44" class="br-10" alt="JobZone"><b class="fs-18">' + t('app.title') + '</b></div>';
