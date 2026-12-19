@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v33'; // v31: version pill reads live sw.js version (dynamic); drop v30 caches
+const V = 'jobzone-v34'; // v34: Stripe booking wiring (vendor/booking.js + data-book attrs); v31: version pill reads live sw.js (dynamic)
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',

@@ -42,9 +42,10 @@
     <li><b>Translation-ready</b> — your listing is shown to every applicant in their own language</li>
     <li><b>Click & apply tracking</b> per slot</li>
   </ul>
-  <a class="btn" href="/#me">Book a slot in the app</a>
+  <button type="button" class="btn" data-book="featuredWeekLink">Book featured week — €19</button>
+  <button type="button" class="btn ghost" data-book="blockLink">4-week block — €59</button>
   <a class="btn ghost" href="data/jobs.json">See the job catalog (JSON)</a>
-  <p class="mut mt-10">Sandbox build: bookings are demo-priced and manual. Real billing arrives with the production launch.</p>
+  <p class="mut mt-10">Secure checkout via Stripe · test mode until production launch — no real charges.</p>
 </div>
 
 <h2>Why JobZone</h2>
@@ -72,12 +73,13 @@
     <li>We place your job at the top with the FEATURED badge.</li>
     <li>You get per-slot click & apply counts and a renewal reminder before the block ends.</li>
   </ol>
-  <p class="mut">Today (sandbox): open the app → <b>Me &amp; account</b> tab → ad slots → "Book slot". Payments are simulated.</p>
+  <p class="mut">Checkout runs through <b>Stripe</b> (Payment Links open in a new tab; test mode until launch). After payment, send your job text + target city and the slot goes live within the hour.</p>
 </div>
 </main>
 <footer class="foot">
   <a href="/">JobZone home</a> · <a href="/cities.html">Cities</a> · <a href="/sitemap.xml">sitemap</a><br>
-  © 2026 JobZone · sandbox build · listings are synthetic demo data
+  © 2026 JobZone · free job board for Europe
 </footer>
+<script src="/vendor/booking.js?v=34" defer></script>
 </body>
 </html>

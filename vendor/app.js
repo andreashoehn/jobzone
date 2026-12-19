@@ -239,9 +239,8 @@ const styleify = root => (root || document).querySelectorAll('[data-style]').for
     if(tg){ window.__jzEl(tg, e); return; }
     const ob = t.closest('[data-open-job]');
     if(ob){ window.__openJob(ob.getAttribute('data-open-job')); return; }
-    if(t.closest('[data-book-demo]')) window.__bookDemo();
   });
-  window.__bookDemo = function(){ alert('Slot booked (demo) — featured ads go live in Phase 1.'); };
+  /* booking ([data-book]) is handled by vendor/booking.js — Stripe Payment Links from data/monetization.json */
   function addAvatar(p, ll, center){
     const km = haversine([ll.lat, ll.lng], [center.lat, center.lng]).toFixed(1);
     const html = '<div class="avWrap st-' + (p.remote==='onsite'?'active':'online') + '" title="' + escapeHtml(p.title||p.name||'') + '"><div class="jAvatar" data-style="background:' + catColor(p) + '">' + escInitial(p) + '</div></div>' + (p.verified?'<span class="avCheck">✓</span>':'');

@@ -18,6 +18,8 @@ let SCFG={week:'',block:''};
 try{ Object.assign(SCFG, JSON.parse(localStorage.getItem('jz_stripe')||'{}')); }catch(e){}
 function saveStripe(){ SCFG.week=($('#plWeek').value||'').trim(); SCFG.block=($('#plBlock').value||'').trim(); localStorage.setItem('jz_stripe',JSON.stringify(SCFG)); toast('✓ Stripe test links saved (this browser)'); }
 try{ $('#plWeek').value=SCFG.week||''; $('#plBlock').value=SCFG.block||''; $('#plSaveW').addEventListener('click',saveStripe); $('#plSaveB').addEventListener('click',saveStripe); }catch(e){}
+/* read-only status: which payment links are actually configured in the repo (data/monetization.json) */
+try{ fetch('/data/monetization.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(m=>{ const s=(m&&m.stripe)||{}, el=$('#plStatus'); if(el) el.innerHTML='Repo links (live on site): ' + [['week','featuredWeekLink'],['block','blockLink'],['city excl.','cityExclusiveLink']].map(p=>p[0]+' '+(s[p[1]]?'✓':'—')).join(' · '); }).catch(()=>{}); }catch(e){}
 
 async function load(){
   // read a data file as JSON; if the server answered HTML (SPA fallback / file:// preview), say so clearly instead of a parse error
