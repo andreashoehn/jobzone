@@ -7,6 +7,12 @@ Usage:
 
 Idempotent: re-running updates existing jobs (matched by id, and by source+url).
 A job marked 'dead' that reappears in a feed is automatically set back to 'active'.
+
+Incremental by default (since 2026-12-19): jobs whose content_hash is unchanged
+in the DB are skipped entirely, so a re-sync on a quiet day costs ~0 D1 row
+writes. Use --full to force a full re-upsert of every job.
+Note: skipping means last_seen_at is NOT refreshed for unchanged jobs; it only
+bumps when content changes (it is used solely as a sort fallback in d1verify).
 """
 import argparse, hashlib, json, os, sys, time
 from datetime import datetime, timezone
@@ -131,6 +137,8 @@ def main():
     ap.add_argument("--local", metavar="PATH", help="use a local SQLite file instead of D1")
     ap.add_argument("--dry-run", action="store_true", help="build + report, write nothing")
     ap.add_argument("--limit", type=int, help="only import the first N jobs (testing)")
+    ap.add_argument("--full", action="store_true",
+                    help="force full re-import (ignore content_hash, upsert everything)")
     args = ap.parse_args()
 
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -164,14 +172,30 @@ def main():
             r["id"] = eid
             collisions += 1
 
+    # incremental: skip jobs whose content_hash matches what the DB already has
+    unchanged = 0
+    if not args.full:
+        db_hash = {r["id"]: r["content_hash"] for r in store.run(
+            "SELECT id, content_hash FROM jobs")}
+        keep, rows = [], rows
+        for r in rows:
+            if db_hash.get(r["id"]) is not None and db_hash.get(r["id"]) == r["content_hash"]:
+                unchanged += 1
+            else:
+                keep.append(r)
+        rows = keep
+
     n_chunks = sum(1 for _ in chunked(rows))
-    print("mode=%s  jobs=%d  schema_statements=%d  collisions=%d  chunks=%d" %
-          (mode, len(rows), n_stmt, collisions, n_chunks))
+    print("mode=%s  jobs=%d  new+changed=%d  unchanged_skipped=%d  "
+          "schema_statements=%d  collisions=%d  chunks=%d" %
+          (mode, len(rows) + unchanged, len(rows), unchanged, n_stmt, collisions, n_chunks))
 
     if args.dry_run:
         return
 
     done = 0
+    if not rows:
+        print("nothing changed - 0 D1 writes")
     for chunk in chunked(rows):
         sql, params = build_upsert(chunk)
         store.run(sql, params)

@@ -343,3 +343,26 @@ Sources: `sources.json` · State: `state.json` · Feed: `../data/scraped.json`
 - Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
 - Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
 - DE quota reached — move pilot to next country (AT or NL) or tune filters.
+
+## Pass 25 — 2026-12-19T06:47:43+00:00
+
+| step | detail | result |
+|---|---|---|
+| validate | jobs.de (DE) | ok |
+| validate | jobmensa.de (DE) | ok |
+| validate | arbeitsagentur.de (DE) | ok |
+| scrape BA | Bremen, 12 pages, 227 kept | ok |
+| scrape jobs.de | 60 kept | ok |
+| scrape jobmensa.de | 59 kept | ok |
+| scrape adzuna | 21 kept | ok (1 calls used, de: pflegerin pflege) |
+| merge | +298 new, 69 updated | 2186 in feed |
+| d1 | upserted 367 jobs | mirror |
+| verify | 40 checked: 40 ok / 0 dead-hits / 0 errors | 0 marked dead, 0 deleted |
+
+**Feed:** 2186 jobs live · by country: {"de": 69, "DE": 1971, "it": 49, "nl": 47, "us": 50}
+
+**Next steps:**
+- Adzuna budget: 1/20 calls used (hard limit 25 — overage is BILLABLE; only Andreas may raise the cap).
+- Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).
+- Dead sources (verify manually, maybe fix URL): interamt.de, stepstone.de, indeed.de, jobscout24.de, jooble, indeed.fr, indeed.co.uk, indeed.it, indeed.es, indeed.nl, indeed.be, indeed.se, indeed.pt, indeed.ie
+- DE quota reached — move pilot to next country (AT or NL) or tune filters.

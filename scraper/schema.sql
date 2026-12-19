@@ -36,11 +36,16 @@ CREATE TABLE IF NOT EXISTS jobs (
 );
 
 CREATE UNIQUE INDEX IF NOT EXISTS jobs_source_url ON jobs(source, url);
-CREATE INDEX IF NOT EXISTS jobs_status   ON jobs(status);
 CREATE INDEX IF NOT EXISTS jobs_verify_q ON jobs(status, last_verified_at);
 CREATE INDEX IF NOT EXISTS jobs_geo      ON jobs(country, city);
 CREATE INDEX IF NOT EXISTS jobs_seen     ON jobs(last_seen_at);
-CREATE INDEX IF NOT EXISTS jobs_source   ON jobs(source);
+
+-- dropped 2026-12-19 (redundant prefixes, save index-write cost on every upsert):
+--   jobs_source is a prefix of jobs_source_url (source, url)  -> source-only queries use the composite
+--   jobs_status is a prefix of jobs_verify_q (status, last_verified_at) -> status-only queries use the composite
+-- DROP IF EXISTS migrates databases that still carry them
+DROP INDEX IF EXISTS jobs_source;
+DROP INDEX IF EXISTS jobs_status;
 
 -- Every URL check leaves a trace (cheap; gives history for tuning the dead policy)
 CREATE TABLE IF NOT EXISTS verify_log (

@@ -508,12 +508,16 @@ def scrape_jobmensa(max_fetches=60, deadline=None, city=PILOT_CITY):
 
 # ---------- key-based APIs (optional, from keys.json — never committed) ----------
 # Adzuna HARD BUDGET (Andreas, 18 Dec 2026): 25 API calls TOTAL — overage costs money.
-# Policy: 1 call per pass, soft cap 20 (5 reserved for manual checks), query rotation
-# across segments (API clamps results_per_page at 50 — verified), counter bumped
-# BEFORE the request so a crash can never overspend. Usage in state.json['adzuna'] + report.
+# 2026-12-19 (Andreas, dashboard plan details): test plan = 5 hits/min, 25 hits/DAY,
+# 25 hits/MONTH, job search (UK). The MONTHLY 25 is the binding constraint (an hourly
+# loop could burn 24/day), so the counter resets monthly, not daily or lifetime.
+# Policy: 1 call per pass, soft cap 20/month (5 reserved for manual checks), query
+# rotation across segments (API clamps results_per_page at 50 — verified), counter
+# bumped BEFORE the request so a crash can never overspend. Only Andreas may raise
+# the cap (e.g. after activating a paid plan in the Adzuna dashboard).
 # 2026-12-18: country rotation — each call hits the next country (de→at→fr→gb→us→…);
 # queries rotate per language; DE uses the BA city rotation for `where`.
-ADZUNA_SOFT_CAP = 20
+ADZUNA_SOFT_CAP = 20  # MONTHLY soft cap (test plan: 25/day AND 25/month; 5 kept for manual)
 ADZUNA_DE_QUERIES = ['pflegerin pflege', 'handwerk', 'lager logistik', 'kueche gastronomie',
                    'it software entwicklung', 'vertrieb sales', 'buero verwaltung',
                    'elektro', 'erzieher education', 'friseur beauty']
@@ -557,15 +561,14 @@ def _adz_first(v):
 def scrape_adzuna(deadline=None):
     k = keys.get('adzuna') or {}
     if not k.get('id') or not k.get('key'): return [], 'keys-missing'
-    a = state.setdefault('adzuna', {'used': 0, 'cap': ADZUNA_SOFT_CAP, 'calls': [], 'day': ''})
-    # 2026-12-18 (Andreas: hourly, 90-110 new/pass): budget is now per DAY.
-    # Daily reset keeps hourly loops inside the 25-call hard cap (1-2 calls/day).
-    today = datetime.date.today().isoformat()
-    if a.get('day') != today:
-        a['day'] = today; a['used'] = 0; a['calls'] = []
-        log('adzuna: daily budget reset (%s)' % today)
+    a = state.setdefault('adzuna', {'used': 0, 'cap': ADZUNA_SOFT_CAP, 'calls': []})
+    # 2026-12-19 (dashboard): monthly budget — test plan allows 25/day AND 25/month.
+    month = datetime.date.today().strftime('%Y-%m')
+    if a.get('month') != month:
+        a['month'] = month; a['used'] = 0; a['calls'] = []
+        log('adzuna: monthly budget reset (%s)' % month)
     if int(a.get('used', 0)) >= int(a.get('cap', ADZUNA_SOFT_CAP)):
-        return [], 'budget-exhausted today (%d/%d calls; hard limit 25 — overage billable)' % (a.get('used', 0), a.get('cap', ADZUNA_SOFT_CAP))
+        return [], 'monthly budget exhausted (%d/%d calls; Adzuna test plan = 25/day AND 25/month — Andreas must raise the cap or activate a paid plan)' % (a.get('used', 0), a.get('cap', ADZUNA_SOFT_CAP))
     n = int(a.get('used', 0))
     cc, queries, cur, langs = ADZUNA_COUNTRIES[n % len(ADZUNA_COUNTRIES)]
     what = queries[(n // len(ADZUNA_COUNTRIES)) % len(queries)]
@@ -936,7 +939,7 @@ def do_pass(args):
         next_steps.append('Adzuna key: register free at https://developer.adzuna.com → put id+key in scraper/keys.json (gitignored).')
     else:
         _a = state.get('adzuna') or {}
-        next_steps.append('Adzuna budget: %d/%d calls used (hard limit 25 — overage is BILLABLE; only Andreas may raise the cap).' % (_a.get('used', 0), _a.get('cap', ADZUNA_SOFT_CAP)))
+        next_steps.append('Adzuna budget: %d/%d calls used this MONTH (test plan: 5/min, 25/day, 25/month — overage is BILLABLE; Andreas raises the cap or activates a paid plan).' % (_a.get('used', 0), _a.get('cap', ADZUNA_SOFT_CAP)))
     if not (keys.get('jooble') or {}).get('key'):
         next_steps.append('Jooble key: register free at https://jooble.org/api → put key in scraper/keys.json (gitignored).')
     dead = [s['name'] for cc, s in iter_sources(pilot_only=False) if s.get('status') == 'dead']

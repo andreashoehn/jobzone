@@ -41,7 +41,7 @@ python3 scraper/agent.py --pass --dry
 
 | Secret | Location | Notes |
 |---|---|---|
-| Adzuna API key | `scraper/keys.json` (mode 600, **gitignored**) | Budget 20 calls/day. Rotate in Adzuna dashboard if leaked. |
+| Adzuna API key | `scraper/keys.json` (mode 600, **gitignored**) | Budget **20 calls LIFETIME** (Adzuna test quota = 25 TOTAL, not per day — dashboard shows "Pending activation: 25 test calls"). Counter in `state.json['adzuna']`, seeded 10 on 2026-12-19. Overage is billable — only Andreas raises the cap after activating a plan. Rotate key in Adzuna dashboard if leaked. |
 | GitHub PAT (push) | `.git/gh_credentials` (mode 600) + git credential helper | Scope: repo `jobzone` only — Contents/Actions/Workflows R/W. Rotate: github.com → Settings → Developer settings. |
 | `RUN_KEY`, `GH_TOKEN` | Cloudflare Pages secrets (env of `/api/run`) | Never in the repo. Rotate in Cloudflare dashboard → Pages → jobzone → Settings → Environment variables. |
 

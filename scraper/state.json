@@ -1,127 +1,128 @@
 {
- "sources": {
-  "DE|jobs.de": {
-   "passes": 16,
-   "jobsNew": 303,
-   "jobsTotal": 313,
-   "failStreak": 0,
-   "backoffUntil": null,
-   "lastError": null,
-   "lastRun": "2026-12-19T05:11:20+00:00"
+  "sources": {
+    "DE|jobs.de": {
+      "passes": 18,
+      "jobsNew": 359,
+      "jobsTotal": 373,
+      "failStreak": 0,
+      "backoffUntil": null,
+      "lastError": null,
+      "lastRun": "2026-12-19T06:54:40+00:00"
+    },
+    "DE|interamt.de": {
+      "passes": 1,
+      "jobsNew": 0,
+      "jobsTotal": 0,
+      "failStreak": 1,
+      "backoffUntil": 1797593454.496391,
+      "lastError": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag",
+      "lastRun": "2026-12-18T10:30:54+00:00",
+      "backoffH": 1
+    },
+    "DE|jobmensa.de": {
+      "passes": 18,
+      "jobsNew": 60,
+      "jobsTotal": 649,
+      "failStreak": 0,
+      "backoffUntil": null,
+      "lastError": null,
+      "lastRun": "2026-12-19T06:54:41+00:00"
+    },
+    "DE|arbeitsagentur.de": {
+      "passes": 17,
+      "jobsNew": 1453,
+      "jobsTotal": 2642,
+      "failStreak": 0,
+      "backoffUntil": null,
+      "lastError": null,
+      "lastRun": "2026-12-19T06:54:43+00:00"
+    },
+    "DE|stepstone.de": {
+      "passes": 3,
+      "jobsNew": 0,
+      "jobsTotal": 0,
+      "failStreak": 0,
+      "backoffUntil": null,
+      "lastError": null,
+      "lastRun": "2026-12-18T10:57:06+00:00"
+    },
+    "DE|indeed.de": {
+      "passes": 1,
+      "jobsNew": 0,
+      "jobsTotal": 0,
+      "failStreak": 1,
+      "backoffUntil": 1797593461.6961017,
+      "lastError": "HTTP Error 403: Forbidden",
+      "lastRun": "2026-12-18T10:31:01+00:00",
+      "backoffH": 1
+    },
+    "DE|jobscout24.de": {
+      "passes": 1,
+      "jobsNew": 0,
+      "jobsTotal": 0,
+      "failStreak": 1,
+      "backoffUntil": 1797593467.9858627,
+      "lastError": "<urlopen error [Errno -2] Name or service not known>",
+      "lastRun": "2026-12-18T10:31:07+00:00",
+      "backoffH": 1
+    },
+    "DE|adzuna": {
+      "passes": 1,
+      "jobsNew": 314,
+      "jobsTotal": 319,
+      "failStreak": 1,
+      "backoffUntil": 1797593472.250876,
+      "lastError": "HTTP Error 403: Forbidden",
+      "lastRun": "2026-12-19T06:46:43+00:00",
+      "backoffH": 1
+    },
+    "DE|jooble": {
+      "passes": 1,
+      "jobsNew": 0,
+      "jobsTotal": 0,
+      "failStreak": 1,
+      "backoffUntil": 1797593475.3915899,
+      "lastError": "HTTP Error 403: Forbidden",
+      "lastRun": "2026-12-18T10:31:15+00:00",
+      "backoffH": 1
+    }
   },
-  "DE|interamt.de": {
-   "passes": 1,
-   "jobsNew": 0,
-   "jobsTotal": 0,
-   "failStreak": 1,
-   "backoffUntil": 1797593454.496391,
-   "lastError": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag",
-   "lastRun": "2026-12-18T10:30:54+00:00",
-   "backoffH": 1
+  "patterns": {
+    "ba": {
+      "maxErgebnisse": 7670,
+      "pageSize": 25
+    },
+    "jobs.de": {
+      "sitemapPages": 1,
+      "pages": 34,
+      "page": 33,
+      "offset": 1016
+    },
+    "jobmensa.de": {
+      "sitemapUrls": 1441
+    }
   },
-  "DE|jobmensa.de": {
-   "passes": 16,
-   "jobsNew": 60,
-   "jobsTotal": 590,
-   "failStreak": 0,
-   "backoffUntil": null,
-   "lastError": null,
-   "lastRun": "2026-12-19T05:12:21+00:00"
+  "runs": 26,
+  "lastRun": "2026-12-19T06:54:43+00:00",
+  "adzuna": {
+    "used": 10,
+    "cap": 20,
+    "calls": [
+      {
+        "at": "2026-12-19T06:46:41+00:00",
+        "what": "pflegerin pflege",
+        "cc": "de"
+      }
+    ],
+    "seeded": "2026-12-19: monthly counter seeded from REPORT.md/loop.log history (10 calls in Dec: 8 on Dec 18, 2 on Dec 19 incl. one 403). Dashboard plan (test): 5 hits/min, 25 hits/day AND 25 hits/month — monthly is the binding constraint; counter resets on the 1st.",
+    "month": "2026-12"
   },
-  "DE|arbeitsagentur.de": {
-   "passes": 15,
-   "jobsNew": 1230,
-   "jobsTotal": 2415,
-   "failStreak": 0,
-   "backoffUntil": null,
-   "lastError": null,
-   "lastRun": "2026-12-19T05:01:19+00:00"
-  },
-  "DE|stepstone.de": {
-   "passes": 3,
-   "jobsNew": 0,
-   "jobsTotal": 0,
-   "failStreak": 0,
-   "backoffUntil": null,
-   "lastError": null,
-   "lastRun": "2026-12-18T10:57:06+00:00"
-  },
-  "DE|indeed.de": {
-   "passes": 1,
-   "jobsNew": 0,
-   "jobsTotal": 0,
-   "failStreak": 1,
-   "backoffUntil": 1797593461.6961017,
-   "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-18T10:31:01+00:00",
-   "backoffH": 1
-  },
-  "DE|jobscout24.de": {
-   "passes": 1,
-   "jobsNew": 0,
-   "jobsTotal": 0,
-   "failStreak": 1,
-   "backoffUntil": 1797593467.9858627,
-   "lastError": "<urlopen error [Errno -2] Name or service not known>",
-   "lastRun": "2026-12-18T10:31:07+00:00",
-   "backoffH": 1
-  },
-  "DE|adzuna": {
-   "passes": 1,
-   "jobsNew": 295,
-   "jobsTotal": 298,
-   "failStreak": 1,
-   "backoffUntil": 1797593472.250876,
-   "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-19T05:12:21+00:00",
-   "backoffH": 1
-  },
-  "DE|jooble": {
-   "passes": 1,
-   "jobsNew": 0,
-   "jobsTotal": 0,
-   "failStreak": 1,
-   "backoffUntil": 1797593475.3915899,
-   "lastError": "HTTP Error 403: Forbidden",
-   "lastRun": "2026-12-18T10:31:15+00:00",
-   "backoffH": 1
+  "rotations": {
+    "ba": {
+      "i": 12
+    },
+    "adz_de": {
+      "i": 2
+    }
   }
- },
- "patterns": {
-  "ba": {
-   "maxErgebnisse": 9148,
-   "pageSize": 25
-  },
-  "jobs.de": {
-   "sitemapPages": 1,
-   "pages": 34,
-   "page": 33,
-   "offset": 776
-  },
-  "jobmensa.de": {
-   "sitemapUrls": 1440
-  }
- },
- "runs": 23,
- "lastRun": "2026-12-19T05:12:21+00:00",
- "adzuna": {
-  "used": 1,
-  "cap": 20,
-  "calls": [
-   {
-    "at": "2026-12-18T19:07:48+00:00",
-    "what": "pflegerin pflege",
-    "cc": "de"
-   }
-  ],
-  "day": "2026-12-18"
- },
- "rotations": {
-  "ba": {
-   "i": 10
-  },
-  "adz_de": {
-   "i": 1
-  }
- }
 }
