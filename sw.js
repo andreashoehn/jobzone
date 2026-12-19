@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v29'; // v29: weekly digest subscription card in Me & account; drop v28 caches
+const V = 'jobzone-v30'; // v30: cache-bust to settle 800-vs-2186 pill flicker (old SW caches removed on visit); drop v29 caches
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',
