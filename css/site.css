@@ -15,7 +15,7 @@ body{background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-syste
 main{max-width:1180px;margin:0 auto;padding:22px 16px 90px}
 .screen{display:none;max-width:640px;margin:0 auto}
 .screen.on{display:block}
-h1{font-size:34px;line-height:1.15;margin:18px 0 10px;font-weight:800}
+h1,.screen-h{font-size:34px;line-height:1.15;margin:18px 0 10px;font-weight:800}
 .accent{background:var(--acc);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:var(--mut);font-size:17px;margin-bottom:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 1px 3px rgba(16,24,40,.08)}
@@ -71,7 +71,7 @@ button.tabPost{flex:0 0 auto;width:auto;padding:8px 15px;font-size:13.5px;border
 .pane{display:none}.pane.on{display:block}
 @media(max-width:760px){.chatwrap{grid-template-columns:1fr}.convlist{display:flex;overflow-x:auto}.convlist .conv{min-width:200px}}
 @media(max-width:600px){
-  h1{font-size:26px}
+  h1,.screen-h{font-size:26px}
   .sub{font-size:15.5px}
   main{padding:16px 12px 80px}
   .tabs{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:4px}
