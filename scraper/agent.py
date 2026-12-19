@@ -941,19 +941,27 @@ def scrape_karriereat(deadline=None, max_fetches=60):
     last_id = int(st_k.get('lastId') or 0)
     fresh = [i for i in ids if i > last_id][:max_fetches]
     jobs = []
+    errs, first_err = 0, None
     for jid in fresh:
         if deadline and time.time() > deadline: break
         u = 'https://www.karriere.at/jobs/%d' % jid
         d, s2 = http_get(u)
-        if not d: continue
+        if not d:
+            errs += 1
+            if first_err is None: first_err = str(s2)[:90]
+            continue
         time.sleep(1.0)
         for ld in ld_jobposts(d):
             j = ld_to_job(ld, u, 'karriere.at', 'AT')
             if j: jobs.append(j); break
-    if ids and ids[0] > last_id:
+    # cursor only advances when every id in this batch was actually fetched —
+    # otherwise a blocked/failed batch would skip those jobs forever (2026-12-19 bug)
+    if errs == 0 and ids and ids[0] > last_id:
         st_k['lastId'] = ids[0]
         save_state()
-    return jobs, 'ok: %d new ids of %d in sitemap' % (len(fresh), len(ids))
+    msg = 'ok: %d new ids of %d in sitemap' % (len(fresh), len(ids))
+    if errs: msg += '; %d fetch errors (first: %s)' % (errs, first_err)
+    return jobs, msg
 
 def do_pass(args):
     state['runs'] += 1
