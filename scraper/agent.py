@@ -906,6 +906,33 @@ def d1_upsert_jobs(jobs):
         time.sleep(0.05)
     return len(rows)
 
+def d1_reconcile(feed_jobs):
+    """P1-16: detect and heal mirror drift. Write-through only adds each pass's new
+    jobs and swallows failures, so one failed pass left a permanent, invisible gap.
+    Compares feed IDs against D1 IDs (paged SELECT), re-upserts everything missing
+    (dead URLs are cleaned by d1_verify on a later pass), and reports stale rows
+    (in mirror, no longer in feed) WITHOUT deleting them. Returns drift numbers."""
+    from d1 import D1, load_creds
+    t, acct, db_id = load_creds()
+    db = D1(t, acct, db_id)
+    mirror_ids = set()
+    off = 0
+    while True:
+        rows = db.run('SELECT id FROM jobs LIMIT 5000 OFFSET ?', [off])
+        for r in rows:
+            if r.get('id'):
+                mirror_ids.add(r['id'])
+        if len(rows) < 5000:
+            break
+        off += 5000
+    by_id = {j['id']: j for j in feed_jobs if isinstance(j, dict) and j.get('id')}
+    missing = set(by_id) - mirror_ids
+    stale = mirror_ids - set(by_id)
+    if missing:
+        d1_upsert_jobs([by_id[i] for i in sorted(missing)])
+    return {'feed': len(by_id), 'mirror_before': len(mirror_ids),
+            'missing': len(missing), 'stale': len(stale)}
+
 def d1_verify_pass():
     import d1verify
     return d1verify.run_pass(d1verify.connect(), limit=D1_VERIFY_PER_PASS)
@@ -1184,6 +1211,15 @@ def do_pass(args):
             stats.append(['d1', 'upserted %d jobs' % n, 'mirror'])
         except Exception as e:
             warnings.append('D1 write-through failed: ' + str(e)[:140])
+        # P1-16: heal any mirror gap left by failed/missed write-throughs and make
+        # drift visible in REPORT.md instead of silent
+        try:
+            rec = d1_reconcile(load_json(FEED_PATH, {'jobs': []}).get('jobs', []))
+            stats.append(['d1-reconcile',
+                          '%d missing refilled (mirror %d, feed %d)' % (rec['missing'], rec['mirror_before'], rec['feed']),
+                          '%d stale rows in mirror, left in place' % rec['stale']])
+        except Exception as e:
+            warnings.append('D1 reconcile failed: ' + str(e)[:140])
         if D1_VERIFY_PER_PASS > 0:
             try:
                 vs = d1_verify_pass()
