@@ -1,0 +1,61 @@
+=== reed.co.uk (https://www.reed.co.uk/sitemap.xml)
+  index entries: 20
+  job-ish subs: 10 -> ['https://www.reed.co.uk/sitemap/job-locations-static-1.xml', 'https://www.reed.co.uk/sitemap/job-searches-1.xml', 'https://www.reed.co.uk/sitemap/job-searches-2.xml', 'https://www.reed.co.uk/sitemap/job-searches-3.xml', 'https://www.reed.co.uk/sitemap/job-searches-4.xml']
+    sub www.reed.co.uk/sitemap/job-locations-static-1.xml -> 109 locs, samples: ['https://www.reed.co.uk/location', 'https://www.reed.co.uk/location/east-anglia', 'https://www.reed.co.uk/location/east-anglia/1']
+    jobpage:200 JSONLD=False meta={'og:title': False, 'salary-ish': True} title=Job Locations - Reed.co.uk
+    sub www.reed.co.uk/sitemap/job-searches-1.xml -> 18025 locs, samples: ['https://www.reed.co.uk/jobs/1st-line-support-jobs?keywords=1st%20line%20support', 'https://www.reed.co.uk/jobs/1st-line-support-jobs-in-aberdeen?locationid=337&amp;keywords=1st%20line%20support', 'https://www.reed.co.uk/jobs/1st-line-support-jobs-in-birmingham?locationid=495&amp;keywords=1st%20line%20support']
+    jobpage:200 JSONLD=False meta={'og:title': False, 'salary-ish': True} title=?
+=== jobs.ac.uk (https://www.jobs.ac.uk/sitemapindex.xml)
+  index entries: 1
+  job-ish subs: 1 -> ['https://www.jobs.ac.uk/sitemap0.xml']
+    sub www.jobs.ac.uk/sitemap0.xml -> 8676 locs, samples: ['www.jobs.ac.uk', 'www.jobs.ac.uk/search', 'www.jobs.ac.uk/china']
+    jobpage:ValueError
+=== karriere.at (https://www.karriere.at/sitemaps-https.xml)
+  index entries: 2
+  job-ish subs: 0 -> []
+    sub www.karriere.at/static/sitemaps/sitemap-https-0.xml -> 29964 locs, samples: ['https://www.karriere.at/jobs/man', 'https://www.karriere.at/jobs/%C3%B6sterreich', 'https://www.karriere.at/jobs/management']
+    jobpage:200 JSONLD=False meta={'og:title': True, 'salary-ish': True} title=MAN Jobs | aktuell 12.500+ offen | karriere.at
+    sub www.karriere.at/static/sitemaps/sitemap-https-1.xml -> 30215 locs, samples: ['https://www.karriere.at/jobs/b%C3%BCrokaufmann/neusiedl-am-see', 'https://www.karriere.at/jobs/international-sales-director', 'https://www.karriere.at/jobs/project-manager-tourismus/wien']
+    jobpage:200 JSONLD=False meta={'og:title': True, 'salary-ish': True} title=Bürokaufmann Jobs in Neusiedl am See | aktuell 9 offen | karriere.at
+=== finn.no (https://www.finn.no/sitemap.xml)
+  index entries: 54
+  job-ish subs: 3 -> ['https://www.finn.no/job/artikler/sitemap.xml', 'https://www.finn.no/sitemap-job.xml', 'https://www.finn.no/feed/job/atom.xml?rows=2000']
+    sub www.finn.no/job/artikler/sitemap.xml -> 0 locs, samples: []
+    sub www.finn.no/sitemap-job.xml -> 12261 locs, samples: ['https://www.finn.no/job/search', 'https://www.finn.no/job/search?extent=3942', 'https://www.finn.no/job/search?extent=3942&amp;location=1.20001.20002']
+    jobpage:200 JSONLD=False meta={'og:title': True, 'salary-ish': True} title=Ledige stillinger | FINN Jobb
+=== arbetsformedlingen.se (https://arbetsformedlingen.se/sitemap.xml)
+  index entries: 8
+  job-ish subs: 0 -> []
+    sub arbetsformedlingen.se/webdav/files/system/sitemaps/sitemap-atlas-sidor -> 1321 locs, samples: ['https://arbetsformedlingen.se/for-arbetssokande/arbetslos---vad-hander-nu/villkor-nar-du-har-ersattning-fran-a-kassan', 'https://arbetsformedlingen.se/for-arbetssokande/extra-stod/nar-du-deltar-i-ett-program/villkor-for-din-ersattning-i-program', 'https://arbetsformedlingen.se/other-languages/english-engelska/additional-support/when-you-take-part-in-a-programme/conditions-for-your-compensation-in-programmes']
+    jobpage:200 JSONLD=False meta={'og:title': True, 'salary-ish': False} title=Efter 50 bytte Petra karriär - hittade drömjobbet - Arbetsförmedlingen
+    sub arbetsformedlingen.se/webdav/files/system/sitemaps/sitemap-atlas-filer -> 912 locs, samples: ['https://arbetsformedlingen.se/download/18.55970b371a1ed20fe8d16e6/varsel-hittills-i-manaden-2026-11-27.xlsx', 'https://arbetsformedlingen.se/download/18.4804ef2a1a1ed3e13d113a7/remissvar-sakrare-verifiering-av%20identitet.pdf', 'https://arbetsformedlingen.se/download/18.162c5b27199507daaa7361/planerade-upphandlingar.docx']
+    jobpage:200 JSONLD=False meta={'og:title': False, 'salary-ish': True} title=?
+=== pracuj.pl (https://www.pracuj.pl/SiteMaps/SearchedOffers/City.index.xml)
+  index entries: 2
+  job-ish subs: 0 -> []
+    sub www.pracuj.pl/SiteMaps/SearchedOffers/City/City0.xml.gz -> 500 locs, samples: ['https://www.pracuj.pl/praca/wroc%c5%82aw;wp', 'https://www.pracuj.pl/praca/warszawa;wp', 'https://www.pracuj.pl/praca/sosnowiec;wp']
+    jobpage:200 JSONLD=False meta={'og:title': True, 'salary-ish': True} title=Wybrano język polski
+    sub www.pracuj.pl/SiteMaps/SearchedOffers/City/City1.xml.gz -> 224 locs, samples: ['https://www.pracuj.pl/praca/opat%c3%b3w;wp', 'https://www.pracuj.pl/praca/opoczno;wp', 'https://www.pracuj.pl/praca/orneta;wp']
+    jobpage:200 JSONLD=False meta={'og:title': True, 'salary-ish': True} title=Wybrano język polski
+=== jobs.ch (https://www.jobs.ch/sitemaps/jobs/de/sitemap.xml)
+  index entries: 26
+  job-ish subs: 26 -> ['https://www.jobs.ch/sitemaps/jobs/de/category/sitemap.category_de.xml.gz', 'https://www.jobs.ch/sitemaps/jobs/de/company/sitemap.company-segment_de.xml.gz', 'https://www.jobs.ch/sitemaps/jobs/de/company/sitemap.company_de.xml.gz', 'https://www.jobs.ch/sitemaps/jobs/de/company/sitemap.company_de_0.xml.gz', 'https://www.jobs.ch/sitemaps/jobs/de/company/sitemap.companysearch-category_de.xml.gz']
+    sub www.jobs.ch/sitemaps/jobs/de/category/sitemap.category_de.xml.gz -> 165 locs, samples: ['https://www.jobs.ch/de/stellenangebote/?category=97&amp;term=', 'https://www.jobs.ch/de/stellenangebote/administration-hr-consulting-ceo/', 'https://www.jobs.ch/de/stellenangebote/administration-hr-consulting-ceo/ceo-geschaeftsfuehrung/']
+    jobpage:200 JSONLD=False meta={'og:title': True, 'salary-ish': True} title=7 672 Kaufmännisch Jobs - jobs.ch
+    sub www.jobs.ch/sitemaps/jobs/de/company/sitemap.company-segment_de.xml.gz -> 3 locs, samples: ['https://www.jobs.ch/de/stellenangebote/?segment=pdl&amp;term=', 'https://www.jobs.ch/de/stellenangebote/?segment=kmu&amp;term=', 'https://www.jobs.ch/de/stellenangebote/?segment=gu&amp;term=']
+    jobpage:200 JSONLD=False meta={'og:title': True, 'salary-ish': True} title=Jobs - jobs.ch
+=== vdab.be (https://www.vdab.be/sitemap.xml)
+  index entries: 668
+  job-ish subs: 261 -> ['https://www.vdab.be/opleidingen/leren-en-werken/opleidingsstage', 'https://www.vdab.be/orienteren/buitenland/werken-als-grensarbeider', 'https://www.vdab.be/tewerkstellingsmaatregelen', 'https://www.vdab.be/vdab/samenwerking-over-grenzen', 'https://www.vdab.be/orienteren/beroepen-en-sectoren/uitzendsector/samenwerking.shtml']
+    sub www.vdab.be/opleidingen/leren-en-werken/opleidingsstage -> 0 locs, samples: []
+    sub www.vdab.be/orienteren/buitenland/werken-als-grensarbeider -> 0 locs, samples: []
+=== nationalevacaturebank.nl (https://www.nationalevacaturebank.nl/carriere/sitemap.xml)
+  index entries: 747
+  job-ish subs: 747 -> ['https://www.nationalevacaturebank.nl', 'https://www.nationalevacaturebank.nl/carriere', 'https://www.nationalevacaturebank.nl/werkgever/kennis-expertise', 'https://www.nationalevacaturebank.nl/carriere/ontwikkeling/loopbaan/nee-zeggen-op-je-werk', 'https://www.nationalevacaturebank.nl/carriere/ontwikkeling/loopbaan/altijd-bereikbaar-zijn']
+    sub www.nationalevacaturebank.nl -> 0 locs, samples: []
+    sub www.nationalevacaturebank.nl/carriere -> 0 locs, samples: []
+=== theprotocol.it (https://theprotocol.it/sitemap_index.xml)
+  index entries: 475
+  job-ish subs: 123 -> ['https://theprotocol.it/praca?kw=access', 'https://theprotocol.it/praca?kw=agile', 'https://theprotocol.it/praca?kw=aml', 'https://theprotocol.it/praca?kw=analityk', 'https://theprotocol.it/praca?kw=apollo']
+    sub theprotocol.it/praca?kw=access -> 0 locs, samples: []
+    sub theprotocol.it/praca?kw=agile -> 0 locs, samples: []

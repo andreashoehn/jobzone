@@ -574,8 +574,21 @@ def scrape_adzuna(deadline=None):
         log('adzuna: monthly budget reset (%s)' % month)
     if int(a.get('used', 0)) >= int(a.get('cap', ADZUNA_SOFT_CAP)):
         return [], 'monthly budget exhausted (%d/%d calls; Adzuna test plan = 25/day AND 25/month — Andreas must raise the cap or activate a paid plan)' % (a.get('used', 0), a.get('cap', ADZUNA_SOFT_CAP))
+    # Daily throttle (2026-12-19): at 1 call/HOUR the 25/month quota dies in <1 day.
+    # 1 call/24h stretches the monthly quota across the whole month (cap 20 leaves 5 for manual).
+    # Set JZ_ADZUNA_GAP_HOURS=0 to disable (e.g. if a paid plan is activated).
+    gap_h = float(os.environ.get('JZ_ADZUNA_GAP_HOURS', '23'))
+    if gap_h > 0:
+        for c in reversed(a.get('calls') or []):
+            try:
+                age_h = (datetime.datetime.now(datetime.timezone.utc) -
+                         datetime.datetime.fromisoformat(c['at'])).total_seconds() / 3600
+                if age_h < gap_h:
+                    return [], 'adzuna throttled: last call %.1fh ago < %.0fh gap (keeps 25/month quota alive all month)' % (age_h, gap_h)
+            except Exception:
+                continue
     n = int(a.get('used', 0))
-    countries = [c for c in ADZUNA_COUNTRIES if c[0] == 'gb'] if ADZUNA_UK_ONLY else ADZUNA_COUNTRIES
+    countries = [c for c in ADZUNA_COUNTRIES if c[0] == 'gb'] if ADZUNA_UK_ONLY else ADZUNA_COUNTRIES  # free plan = UK only until income
     cc, queries, cur, langs = countries[n % len(countries)]
     what = queries[(n // len(countries)) % len(queries)]
     # bump counter BEFORE the request — never risk an overspend

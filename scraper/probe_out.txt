@@ -1,0 +1,24 @@
+jobs.ac.uk | UK | robots:OK smdecl=1 jobdis=1 | sitemap:/sitemapindex.xml n=1 IDX | jobpage:none-found
+reed.co.uk | UK | robots:OK smdecl=3 jobdis=2 | sitemap:/sitemap.xml n=20 IDX | jobpage:none-found
+cv-library.co.uk | UK | robots:OK smdecl=1 jobdis=2 | sitemap:FAIL(403)
+totaljobs.com | UK | robots:OK jobdis=46 | sitemap:FAIL(200)
+jobs.nhs.uk | UK | robots:OK | sitemap:FAIL(200)
+jobserve.com | UK/EU | robots:OK jobdis=9 | sitemap:FAIL(404)
+eures.europa.eu | EU | robots:404 | sitemap:FAIL(404)
+france-travail.fr | FR | robots:OK | sitemap:FAIL(200)
+apec.fr | FR | robots:OK smdecl=4 | sitemap:FAIL(403)
+hellowork.com | FR | robots:OK smdecl=1 jobdis=13 | sitemap:FAIL(403)
+nationalevacaturebank.nl | NL | robots:OK smdecl=10 jobdis=36 | sitemap:/carriere/sitemap.xml n=747 | jobpage:200 JSONLD=False
+indeed.nl | NL | robots:OK jobdis=146 | sitemap:FAIL(403)
+infojobs.it | IT | robots:OK | sitemap:FAIL(200)
+infojobs.es | ES | robots:405 | sitemap:FAIL(405)
+pracuj.pl | PL | robots:OK smdecl=8 | sitemap:/SiteMaps/SearchedOffers/City.index.xml n=2 IDX | jobpage:none-found
+theprotocol.it | PL/EN | robots:OK smdecl=2 | sitemap:/sitemap_index.xml n=475 | jobpage:200 JSONLD=False
+karriere.at | AT | robots:OK smdecl=13 | sitemap:https://www.karriere.at/sitemaps-https.xml n=2 IDX | jobpage:none-found
+jobs.ch | CH | robots:OK smdecl=3 jobdis=4 | sitemap:/sitemaps/jobs/de/sitemap.xml n=26 IDX | jobpage:200 JSONLD=False
+jobscout24.ch | CH | robots:OK smdecl=3 | sitemap:/sitemaps/jobs/de/sitemap.xml n=20 IDX | jobpage:200 JSONLD=False
+finn.no | NO | robots:OK smdecl=1 jobdis=7 | sitemap:/sitemap.xml n=54 IDX | jobpage:none-found
+arbetsformedlingen.se | SE | robots:OK smdecl=9 | sitemap:/sitemap.xml n=8 IDX | jobpage:none-found
+vdab.be | BE | robots:OK smdecl=6 jobdis=3 | sitemap:/sitemap.xml n=668 | jobpage:200 JSONLD=False
+steunbanen.be | BE | robots:URLError | sitemap:FAIL(URLError)
+indeed.fr | FR | robots:OK jobdis=146 | sitemap:FAIL(403)
