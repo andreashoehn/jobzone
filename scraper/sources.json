@@ -233,6 +233,21 @@
    "progress": 2380,
    "sources": [
     {
+     "name": "cleanjobdata",
+     "url": "https://cleanjobdata.com/",
+     "type": "api",
+     "priority": 1,
+     "note": "CleanJobData normalized ATS feed — GET api.cleanjobdata.com/jobs, Bearer auth, cursor pagination. Trial: 300 req/day, 20 jobs/response, 14 days free; application_url = cleanjobdata.com/apply/{id} redirect until paid plan. Query: location=DE,AT,NO + created_max_age since last sync (+2h overlap), first run backfills 7d. Integrated 2026-12-19.",
+     "status": "active",
+     "api": true,
+     "scrape": "no",
+     "rate": "300/day (trial)",
+     "scrape_note": "JSON API via secret CLEANJOBDATA_API_KEY (CI) or scraper/keys.json cleanjobdata.key",
+     "http": null,
+     "failStreak": 0,
+     "backoffUntil": null
+    },
+    {
      "name": "jobs.de",
      "url": "https://www.jobs.de/",
      "type": "html+sitemap",

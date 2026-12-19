@@ -77,6 +77,9 @@ if os.environ.get('ADZUNA_APP_ID') and os.environ.get('ADZUNA_APP_KEY'):
     keys['adzuna']['key'] = keys.get('adzuna', {}).get('key') or os.environ['ADZUNA_APP_KEY']
 if os.environ.get('JOOBLE_KEY'):
     keys.setdefault('jooble', {})['key'] = keys.get('jooble', {}).get('key') or os.environ['JOOBLE_KEY']
+if os.environ.get('CLEANJOBDATA_API_KEY') or os.environ.get('CLEANJOBDATA_KEY'):
+    keys.setdefault('cleanjobdata', {})['key'] = (keys.get('cleanjobdata', {}).get('key')
+        or os.environ.get('CLEANJOBDATA_API_KEY') or os.environ.get('CLEANJOBDATA_KEY'))
 
 def save_state():
     state['lastRun'] = now_iso()
@@ -104,7 +107,7 @@ def apply_backoff(st):
 def log(msg): print('[agent] ' + str(msg), flush=True)
 
 # ---------- polite HTTP: per-host throttle + gzip + retry ----------
-def http_get(url, timeout=30, retries=1, binary=False):
+def http_get(url, timeout=30, retries=1, binary=False, headers=None):
     host = urllib.parse.urlsplit(url).netloc
     delay = max(HOST_DELAY, CRAWL_DELAY.get(host, 0.0))
     wait = delay - (time.time() - _lastreq.get(host, 0))
@@ -113,7 +116,7 @@ def http_get(url, timeout=30, retries=1, binary=False):
     last_err = None
     for attempt in range(retries + 1):
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Encoding': 'gzip'})
+            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Encoding': 'gzip', **(headers or {})})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 raw = r.read()
                 if raw[:2] == b'\x1f\x8b': raw = gzip.decompress(raw)
@@ -976,6 +979,103 @@ def scrape_karriereat(deadline=None, max_fetches=60):
     if diag: msg += '; no-job page diag: ' + diag
     return jobs, msg
 
+# ---------- CleanJobData (normalized ATS feed, Bearer API) ----------
+CJD_TYPES = {'FULL_TIME': 'Full-time', 'PART_TIME': 'Part-time', 'CONTRACT': 'Contract',
+             'INTERN': 'Internship', 'TEMPORARY': 'Temp', 'FREELANCE': 'Freelance',
+             'APPRENTICESHIP': 'Apprenticeship', 'VOLUNTEER': 'Volunteer',
+             'PER_DIEM': 'Per diem', 'OTHER': 'Other'}
+CJD_CC = {'DE': 'DE', 'AT': 'AT', 'NO': 'NO'}  # slice jobzone cares about
+
+def _cjd_job(r):
+    """Map one CleanJobData job object -> make_job, or None if unmappable."""
+    cc = city = None
+    locs = r.get('locations') or []
+    prim = next((l for l in locs if l.get('is_primary')), locs[0] if locs else None)
+    if prim:
+        cc = CJD_CC.get(str(prim.get('country_code') or '').upper())
+        city = collapse(prim.get('city_name') or prim.get('display_label') or '')
+    if not cc or not city:
+        loc = str(r.get('location') or '')
+        m = re.search(r'\b(DE|AT|NO)\b\s*$', loc)
+        if m:
+            cc = m.group(1); city = collapse(loc.split(',')[0])
+    if not cc or not city: return None
+    comp = r.get('company') or {}
+    company = collapse(str(comp.get('name') or '')) or str(r.get('employer_id') or '')
+    desc = strip_html(str(r.get('description') or ''))
+    sal = None
+    try:
+        lo, hi = r.get('salary_min'), r.get('salary_max')
+        if lo and hi:
+            sal = (float(lo), float(hi), str(r.get('salary_currency') or 'EUR').lower() + '/y')
+    except Exception: pass
+    lang = str(r.get('language') or '').lower()
+    return make_job(r.get('title'), company, city, desc, r.get('application_url'),
+                    'cleanjobdata', cc, posted_iso=r.get('published'), sal=sal,
+                    rtype=CJD_TYPES.get(str(r.get('employment_type') or '').upper(), 'Full-time'),
+                    remote='remote' if r.get('remote_type') == 'fully_remote' else 'onsite',
+                    cat_text=str(r.get('title') or '') + ' ' + desc[:300],
+                    langs=[lang] if lang in ('de', 'en', 'no', 'fr') else [])
+
+def scrape_cleanjobdata(deadline=None, max_pages=5):
+    """CleanJobData (DE/AT/NO): GET api.cleanjobdata.com/jobs, Bearer auth, cursor pagination.
+    Trial plan: 300 req/day, 20 jobs/response, 14 days free; application_url is a
+    cleanjobdata.com/apply/{id} redirect until a paid plan. Sync window = created_max_age
+    (indexing time) since last successful sync +2h overlap; first run backfills 7d.
+    Counter bumped BEFORE each request — never risk quota overspend."""
+    k = keys.get('cleanjobdata') or {}
+    key = k.get('key')
+    if not key: return [], 'keys-missing'
+    q = state.setdefault('cleanjobdata', {'day': today(), 'used': 0, 'cap': 280, 'lastSync': None})
+    if q.get('day') != today():
+        q['day'] = today(); q['used'] = 0
+        log('cleanjobdata: daily quota reset (%s)' % today())
+    if int(q.get('used', 0)) >= int(q.get('cap', 280)):
+        return [], 'daily quota exhausted (%d/%d; CleanJobData trial = 300 req/day)' % (q.get('used'), q.get('cap'))
+    if q.get('lastSync'):
+        try:
+            age_h = (datetime.datetime.now(datetime.timezone.utc) -
+                     datetime.datetime.fromisoformat(q['lastSync'])).total_seconds() / 3600
+            window_h = min(max(age_h + 2, 3), 168)
+        except Exception:
+            window_h = 24
+    else:
+        window_h = 168  # first run: backfill last 7d (trial only lasts 14 days)
+    params = {'location': 'DE,AT,NO', 'created_max_age': '%dh' % int(window_h),
+              'sort_by': 'published', 'limit': 20, 'extra_fields': 'description'}
+    hdrs = {'Authorization': 'Bearer ' + key}
+    jobs, pages, cursor, first_err = [], 0, None, None
+    while pages < max_pages:
+        if deadline and time.time() > deadline: break
+        p = dict(params)
+        if cursor: p['cursor'] = cursor
+        q['used'] = int(q.get('used', 0)) + 1  # bump before the request
+        save_state()
+        data, st = http_get('https://api.cleanjobdata.com/jobs?' + urllib.parse.urlencode(p), headers=hdrs)
+        pages += 1
+        if not data:
+            first_err = first_err or str(st)[:90]
+            break
+        try: j = json.loads(data)
+        except Exception:
+            first_err = first_err or 'bad json'
+            break
+        if j.get('errors') or j.get('error'):
+            first_err = first_err or str(j.get('errors') or j.get('error'))[:90]
+            break
+        for r in (j.get('data') or []):
+            jb = _cjd_job(r)
+            if jb: jobs.append(jb)
+        cursor = (j.get('pagination') or {}).get('next_page')
+        if not cursor: break
+        if deadline and time.time() + 5 > deadline: break
+        time.sleep(1.0)
+    q['lastSync'] = now_iso()
+    save_state()
+    msg = 'ok (%d calls today, window %dh, %d pages)' % (q['used'], int(window_h), pages)
+    if first_err: msg += '; first error: ' + first_err
+    return jobs, msg
+
 def do_pass(args):
     state['runs'] += 1
     save_state()
@@ -1046,6 +1146,13 @@ def do_pass(args):
         st = sstate('AT', 'karriere.at'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
         all_new += js
         stats.append(['scrape karriere.at', '%d kept' % len(js), r])
+
+    if enabled('cleanjobdata'):
+        js, r = scrape_cleanjobdata(deadline=dl, max_pages=(1 if smoke else 5))
+        st = sstate('DE', 'cleanjobdata'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
+        all_new += js
+        stats.append(['scrape cleanjobdata', '%d kept' % len(js), r])
+        if r == 'keys-missing': warnings.append('CleanJobData key missing → secret CLEANJOBDATA_API_KEY or scraper/keys.json')
 
     # 3) merge
     added, updated, feed_total, per_src = merge_feed(all_new, dry=args.dry)
