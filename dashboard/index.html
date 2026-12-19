@@ -111,12 +111,19 @@
 </section>
 </div>
 
+<section>
+  <h2>🐞 Client errors <span class="small mut" id="errCount"></span></h2>
+  <div class="card ma-340 ov-auto" id="errBox"></div>
+  <p class="small mut mt-8">JS errors captured in <b>this browser only</b> (ring buffer, max 50, repeats collapsed). <button class="btn" id="errClear" type="button">Clear buffer</button></p>
+</section>
+
 <div class="foot">
   <a href="/">JobZone</a> · <a href="/for-employers.html">Advertisers</a><br>
   Data: <code>data/ledger.json</code> (committed) + browser overlay · Dashboard is noindex &amp; unlinked — move behind auth before launch.
 </div>
 </div>
 <div class="toast" id="toast"></div>
+<script src="/vendor/errs.js"></script>
 <script src="/dashboard/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,53 @@
+name: ci-check
+
+# Phase D1 — fast pre-merge syntax + data-integrity checks (<30s target).
+# Runs on pushes that touch code/scraper/schema (not on data-only watcher commits
+# that change nothing here) and on PRs / manual dispatch.
+on:
+  pull_request:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scraper/**.py'
+      - 'scraper/schema.sql'
+      - 'functions/**'
+      - 'vendor/**'
+      - 'dashboard/**'
+      - 'tools/**.mjs'
+      - 'data/scraped.json'
+      - '.github/workflows/ci-check.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: JS syntax (node --check)
+        run: |
+          set -e
+          # Pages Functions are ESM but the repo has no package.json type field,
+          # so check them as .mjs via a temp copy.
+          for f in functions/_shared/security.js functions/api/run.js functions/api/subscribe.js 'functions/tiles/[[catchall]].js'; do
+            cp "$f" /tmp/chk.mjs && node --check /tmp/chk.mjs && echo "ok   $f"
+          done
+          # classic scripts + real modules
+          node --check vendor/app.js && echo "ok   vendor/app.js"
+          node --check vendor/errs.js && echo "ok   vendor/errs.js"
+          node --check dashboard/app.js && echo "ok   dashboard/app.js"
+          node --check tools/generate_static.mjs && echo "ok   tools/generate_static.mjs"
+
+      - name: Python syntax (py_compile)
+        run: python3 -m py_compile scraper/*.py && echo "ok   py_compile scraper/*.py"
+
+      - name: D1 dry-run (schema + row mapper vs data/scraped.json, in-memory SQLite)
+        run: python3 scraper/import_to_d1.py --dry-run

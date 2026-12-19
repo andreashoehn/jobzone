@@ -203,3 +203,26 @@ load();
  };
 })();
 
+/* D2 — render the client-error ring buffer written by /vendor/errs.js.
+ * Same-origin localStorage, so this shows what broke in THIS browser. */
+(function(){
+  var box=document.getElementById('errBox'),cnt=document.getElementById('errCount'),clr=document.getElementById('errClear');
+  if(!box) return;
+  function render(){
+    var list=[];
+    try{list=JSON.parse(localStorage.getItem('jz_errs')||'[]');}catch(e){}
+    if(!Array.isArray(list))list=[];
+    cnt.textContent=list.length?(list.length+' captured · max '+(window.JZ_ERRS?window.JZ_ERRS.max:50)):'clean';
+    if(!list.length){box.innerHTML='<span class="small mut">no errors captured in this browser</span>';return;}
+    box.innerHTML='<table><tr><th>when</th><th>kind</th><th>×</th><th>message</th><th>where</th></tr>'+
+      list.map(function(e){
+        var t=String(e.t||'').replace('T',' ').slice(0,16);
+        var wh=esc((e.s||'')+(e.l?(':'+e.l):''));
+        return '<tr><td class="nowrap">'+esc(t)+'</td><td>'+esc(e.k||'')+'</td><td>'+(e.n>1?('<b>'+e.n+'</b>'):'')+'</td><td>'+esc(e.m||'')+'</td><td class="small mut">'+(wh||'—')+'</td></tr>';
+      }).join('')+'</table>';
+  }
+  if(clr)clr.onclick=function(){try{localStorage.removeItem('jz_errs');}catch(e){}if(window.JZ_ERRS)window.JZ_ERRS.clear();render();toast('✓ error buffer cleared');};
+  render();
+  window.addEventListener('storage',function(ev){if(ev.key==='jz_errs')render();});
+})();
+
