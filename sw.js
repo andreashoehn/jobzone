@@ -1,5 +1,5 @@
 /* JobZone service worker — app-shell offline + installability */
-const V = 'jobzone-v34'; // v34: Stripe booking wiring (vendor/booking.js + data-book attrs); v31: version pill reads live sw.js (dynamic)
+const V = 'jobzone-v35'; // v35: B5 — /api/ + /tiles/ bypass SW, ok-only app-shell caching; v34: Stripe booking wiring
 const PRE = [
   '/', '/index.html', '/manifest.webmanifest', '/privacy.html',
   '/vendor/app.js', '/vendor/nostr.js',
@@ -30,14 +30,15 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // never touch API/relay/translation traffic
+  // B5: live endpoints — never cache API calls or map tiles (staleness + quota + privacy)
+  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/tiles/')) return;
 
   if (req.mode === 'navigate') {
     // network first, fresh app shell; offline -> cached shell
     e.respondWith(
       fetch(req)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(V).then((c) => c.put('/index.html', copy));
+          if (res.ok) { const copy = res.clone(); caches.open(V).then((c) => c.put('/index.html', copy)); } // B5: only cache good shells
           return res;
         })
         .catch(() => caches.match('/index.html').then((r) => r || caches.match('/')))
@@ -50,8 +51,7 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(
       fetch(req)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(V).then((c) => c.put(req, copy));
+          if (res.ok) { const copy = res.clone(); caches.open(V).then((c) => c.put(req, copy)); } // B5: never cache error payloads
           return res;
         })
         .catch(() => caches.match(req))
