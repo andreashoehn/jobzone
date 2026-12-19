@@ -71,6 +71,12 @@ def load_json(p, default):
 reg = load_json(REG_PATH, {'countries': {}})
 state = load_json(STATE_PATH, {'sources': {}, 'patterns': {}, 'runs': 0, 'lastRun': None})
 keys = load_json(KEYS_PATH, {})
+# CI fallback: keys.json is gitignored, so GitHub Actions passes keys via secrets → env vars
+if os.environ.get('ADZUNA_APP_ID') and os.environ.get('ADZUNA_APP_KEY'):
+    keys.setdefault('adzuna', {})['id'] = keys.get('adzuna', {}).get('id') or os.environ['ADZUNA_APP_ID']
+    keys['adzuna']['key'] = keys.get('adzuna', {}).get('key') or os.environ['ADZUNA_APP_KEY']
+if os.environ.get('JOOBLE_KEY'):
+    keys.setdefault('jooble', {})['key'] = keys.get('jooble', {}).get('key') or os.environ['JOOBLE_KEY']
 
 def save_state():
     state['lastRun'] = now_iso()
@@ -942,6 +948,7 @@ def scrape_karriereat(deadline=None, max_fetches=60):
     fresh = [i for i in ids if i > last_id][:max_fetches]
     jobs = []
     errs, first_err = 0, None
+    diag = None  # page diagnostics for the first fetched page that yielded no job
     for jid in fresh:
         if deadline and time.time() > deadline: break
         u = 'https://www.karriere.at/jobs/%d' % jid
@@ -951,9 +958,14 @@ def scrape_karriereat(deadline=None, max_fetches=60):
             if first_err is None: first_err = str(s2)[:90]
             continue
         time.sleep(1.0)
+        got = 0
         for ld in ld_jobposts(d):
             j = ld_to_job(ld, u, 'karriere.at', 'AT')
-            if j: jobs.append(j); break
+            if j: jobs.append(j); got = 1; break
+        if not got and diag is None:
+            tm = re.search(r'<title[^>]*>(.{0,80}?)</title>', d, re.S | re.I)
+            diag = 'page %dB, ld+json=%s, title=%r' % (
+                len(d), 'application/ld+json' in d, (tm.group(1).strip()[:60] if tm else '?'))
     # cursor only advances when every id in this batch was actually fetched —
     # otherwise a blocked/failed batch would skip those jobs forever (2026-12-19 bug)
     if errs == 0 and ids and ids[0] > last_id:
@@ -961,6 +973,7 @@ def scrape_karriereat(deadline=None, max_fetches=60):
         save_state()
     msg = 'ok: %d new ids of %d in sitemap' % (len(fresh), len(ids))
     if errs: msg += '; %d fetch errors (first: %s)' % (errs, first_err)
+    if diag: msg += '; no-job page diag: ' + diag
     return jobs, msg
 
 def do_pass(args):
