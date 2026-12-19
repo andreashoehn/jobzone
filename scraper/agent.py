@@ -52,8 +52,16 @@ def _rotate(key, options):
     save_state()
     return opt
 
-MAX_FEED = 3000
-KEEP_DAYS = 10
+# 2026-12-19 (Andreas): "max feed can be the capacity of our database — 3000 was for the json."
+# D1 free tier = 5 GB storage ≈ ~3M job rows (~1.4 KB/row) → the database is NOT the binding
+# limit at our scale. While the app merges scraped.json on load, the practical ceiling is the
+# Pages asset limit (25 MB/file ≈ 15–19k jobs @ ~1.3 KB); sources.json meta.target_total =
+# 15000 (band 10k–20k) → MAX_FEED = 15000 as the safety valve. KEEP_DAYS=10 self-regulates
+# the feed to ~4–9k (inflow × 10d), so the cap stays idle — "once reached we only add new
+# when old are outdated". When the app reads D1 directly (Phase B), the DB becomes the limit
+# and this valve can be removed. Env override: JOBZONE_MAX_FEED.
+MAX_FEED = int(os.environ.get('JOBZONE_MAX_FEED', '15000'))
+KEEP_DAYS = 10  # 2026-12-19 (Andreas): was 30 — "only add new when old are outdated"
 MAX_AGE_DAYS = 180
 HOST_DELAY = 1.0
 CRAWL_DELAY = {}
@@ -698,7 +706,23 @@ def merge_feed(new_jobs, dry=False):
     seen_of = lambda j: j.get('lastSeen') or j.get('scrapedAt') or '9999'
     jobs = [j for j in by_id.values() if seen_of(j) >= cutoff]
     jobs.sort(key=seen_of, reverse=True)
-    jobs = jobs[:MAX_FEED]
+    if len(jobs) > MAX_FEED:
+        # Capacity reached (2026-12-19 Andreas: "adding to most popular places first"):
+        # evict oldest first; within ~12h age bands, jobs from less popular cities
+        # (fewer live listings) go before popular ones.
+        city_n = {}
+        for j in jobs:
+            c = (j.get('city') or '?').strip().lower()
+            city_n[c] = city_n.get(c, 0) + 1
+        base = datetime.datetime.now(datetime.timezone.utc).timestamp()
+        def _evict_rank(j):
+            try:
+                age_h = (base - datetime.datetime.fromisoformat(seen_of(j))).timestamp() / 3600.0
+            except Exception:
+                age_h = 1e9
+            return (-int(age_h // 12), city_n.get((j.get('city') or '?').strip().lower(), 0))
+        jobs.sort(key=_evict_rank)
+        jobs = jobs[-MAX_FEED:]  # keep newest + most popular
     if not dry:
         meta = feed.get('meta') or {}
         meta.update({'schema': 'jobzone-jobs-v1', 'version': int(meta.get('version') or 0) + 1,
