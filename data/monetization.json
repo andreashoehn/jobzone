@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "adsense": {
     "enabled": false,
     "client": "ca-pub-XXXXXXXXXXXXXXXX",
@@ -14,8 +14,9 @@
     "ga4": ""
   },
   "stripe": {
-    "featuredWeekLink": "",
-    "blockLink": "",
-    "cityExclusiveLink": ""
+    "featuredWeekLink": "https://buy.stripe.com/6oU3cxbiLbK26rn1Y03Nm00",
+    "blockLink": "https://buy.stripe.com/3cI7sN3Qj9BU4jfdGI3Nm01",
+    "cityExclusiveLink": "https://buy.stripe.com/6oU28tbiL15o5nj6eg3Nm02",
+    "featuredSubLink": "https://buy.stripe.com/9B69AV4Un01kcPLgSU3Nm03"
   }
 }

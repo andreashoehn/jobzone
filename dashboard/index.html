@@ -55,14 +55,16 @@
   <h2>💳 Payments <span class="badge demo">STRIPE · TEST MODE</span></h2>
   <div class="grid2">
     <div class="card">
-      <p class="small m-0-0-8"><b>Processor: Stripe</b> — selected 18 Dec 2026. Test mode works <b>without a company</b>; go-live later needs only a <b>Kleingewerbe</b> (DE sole proprietorship) + Stripe verification. Methods: cards · SEPA · Klarna. EU cards ~1.9% + €0.25.</p>
+      <p class="small m-0-0-8"><b>Processor: Stripe</b> — selected 18 Dec 2026; <b>live</b> since 19 Dec 2026. Live Payment Links are active — complete Stripe's identity verification to unlock payouts. Methods: cards · SEPA · Klarna. EU cards ~1.9% + €0.25.</p>
       <table>
-        <tr><th>Product</th><th>Price</th><th class="mw-280">Test payment link</th></tr>
-        <tr><td>Featured slot · week</td><td class="fw-700">€29</td><td><div class="frow"><input id="plWeek" placeholder="https://buy.stripe.com/test_…" class="flex-1"><button class="btn" id="plSaveW" type="button">Save</button></div></td></tr>
-        <tr><td>Featured slot · 4-week block</td><td class="fw-700">€116</td><td><div class="frow"><input id="plBlock" placeholder="https://buy.stripe.com/test_…" class="flex-1"><button class="btn" id="plSaveB" type="button">Save</button></div></td></tr>
+        <tr><th>Product</th><th>Price</th><th class="mw-280">Payment link</th></tr>
+        <tr><td>Featured slot · week</td><td class="fw-700">€19</td><td><div class="frow"><input id="plWeek" placeholder="https://buy.stripe.com/test_…" class="flex-1"><button class="btn" id="plSaveW" type="button">Save</button></div></td></tr>
+        <tr><td>Featured slot · 4-week block</td><td class="fw-700">€59</td><td><div class="frow"><input id="plBlock" placeholder="https://buy.stripe.com/…" class="flex-1"><button class="btn" id="plSaveB" type="button">Save</button></div></td></tr>
+        <tr><td>City exclusivity · week</td><td class="fw-700">€79</td><td class="small mut">live link in repo (cityExclusiveLink)</td></tr>
+        <tr><td>Featured slot · subscription</td><td class="fw-700">€45/mo</td><td class="small mut">live link in repo (featuredSubLink)</td></tr>
       </table>
       <div class="frow mt-10">
-        <a class="btn" href="https://dashboard.stripe.com/test/payment_links" target="_blank" rel="noopener">↗ Stripe test dashboard</a>
+        <a class="btn" href="https://dashboard.stripe.com/payment_links" target="_blank" rel="noopener">↗ Stripe live dashboard</a>
         <a class="btn" href="https://docs.stripe.com/payment-links" target="_blank" rel="noopener">Payment Links docs</a>
       </div>
       <p id="plStatus" class="small mut m-8-0-0"></p>

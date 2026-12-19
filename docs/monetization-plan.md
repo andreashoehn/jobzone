@@ -6,6 +6,8 @@
 | Featured slot (top of feed, FEATURED badge) | €19/week | €100-400 per placement (StepStone/Indeed premium) |
 | 4-week block | €59 | - |
 | City exclusivity (one employer per city) | €79/week | - |
+| Featured slot subscription (auto-renews monthly) | €45/month | - |
+| Seeker weekly summary subscription | €2/month | - |
 
 Config: data/ledger.json · Page: /for-employers · Schema.org Offer updated.
 
@@ -15,7 +17,8 @@ Todo: GA4 measurement ID -> data/monetization.json analytics.ga4 (then injected 
 
 ## Track 2 - Self-serve promotion (built, awaiting Stripe)
 Done: /for-employers page · slot ledger · promoted flag renders FEATURED badge + top-of-feed in app.
-Todo: 3 Stripe payment links -> data/monetization.json stripe.* (featuredWeekLink, blockLink, cityExclusiveLink).
+Todo: 5 Stripe products -> payment links -> data/monetization.json stripe.* (featuredWeekLink, blockLink, cityExclusiveLink, featuredSubLink, seekerSubLink).
+Seeker digest delivery: TBD email sender — Stripe collects buyer email at checkout; weekly summary send pipeline still to build (city/category preference handling TBD).
 Flow: employer pays via link -> sends job text + city -> slot activated, badge live within the hour.
 
 ## Track 3 - Programmatic ads at ~5k sessions/month

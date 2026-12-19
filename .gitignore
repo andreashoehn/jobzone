@@ -8,3 +8,9 @@ __pycache__/
 .DS_Store
 scraper/loop.log
 scraper/loop.lock
+# Stripe API keys — never commit (chmod 600; test key: scraper/stripe_test_key.txt, live key: secrets/stripe_live_key.txt)
+scraper/stripe_test_key.txt
+secrets/
+stripe_*key*.txt
+# Stripe link records — local working files (live URLs live in data/monetization.json)
+scraper/stripe_*links*.json
