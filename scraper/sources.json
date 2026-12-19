@@ -2271,14 +2271,14 @@
     {
      "name": "finn.no",
      "url": "https://www.finn.no/",
-     "type": "html",
+     "type": "atom+jsonld",
      "priority": 1,
-     "note": "jobs section (jobb) — verify URL",
-     "status": "seed",
+     "note": "Atom feed (2000 entries/req) -> ad pages carry JobPosting JSON-LD; integrated 2026-12-19",
+     "status": "active",
      "lastChecked": null,
      "http": null,
-     "sitemap": null,
-     "jsonld": false,
+     "sitemap": "https://www.finn.no/feed/job/atom.xml?rows=2000",
+     "jsonld": true,
      "failStreak": 0,
      "backoffUntil": null
     }

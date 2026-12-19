@@ -161,8 +161,12 @@ def parse_salary_text(t):
     if not t: return None
     t = str(t).strip()
     if not re.search(r'\d', t) or 'KEINE' in t.upper() or 'VERHANDL' in t.upper(): return None
+    # normalize BEFORE number extraction: "555 000" → "555000" (NO/SE/CH style)
+    t = re.sub(r'(?<=\d)[ \u00a0\u2009](?=\d{3}(?!\d))', '', t)
     def f(x):
         x = x.strip()
+        # thousands separators: "1 050 000" (NO/SE/CH) → 1050000
+        x = re.sub(r'(?<=\d)[ \u00a0\u2009](?=\d{3}(?!\d))', '', x)
         if re.match(r'^\d{1,3}(\.\d{3})+(,\d{2})?$', x): x = x.replace('.', '').replace(',', '.')
         else: x = x.replace(',', '.')
         try: return float(x)
@@ -171,6 +175,11 @@ def parse_salary_text(t):
     if not vals: return None
     lo, hi = min(vals), max(vals)
     tl = t.lower()
+    # nordic/danish currency → € (approx rates, Dec 2026; JobZone displays in €)
+    if re.search(r'\b(nok|kr)\b', tl): lo, hi = lo * 0.0855, hi * 0.0855
+    elif re.search(r'\bsek\b', tl): lo, hi = lo * 0.0893, hi * 0.0893
+    elif re.search(r'\bdkk\b', tl): lo, hi = lo * 0.134, hi * 0.134
+    lo, hi = round(lo, -1), round(hi, -1)
     if re.search(r'(stunde|/h\b|std\b|hour)', tl): unit = '€/h'
     elif re.search(r'(monat|month|/mo\b)', tl): unit = '€/mo'
     elif re.search(r'(jahr|year|/y\b)', tl): unit = '€/y'
@@ -185,6 +194,10 @@ def parse_salary_ld(bs):
     if isinstance(bs, dict):
         v = bs.get('value')
         if isinstance(v, dict):
+            sv = v.get('value')
+            if isinstance(sv, str):  # e.g. finn.no: "1 050 000 - 1 150 000 kr"
+                r = parse_salary_text(sv + ' ' + str(v.get('unitText') or ''))
+                if r: return r
             mn, mx = v.get('minValue'), v.get('maxValue')
             if mn is not None or mx is not None:
                 lo = float(mn if mn is not None else mx); hi = float(mx if mx is not None else mn)
@@ -264,6 +277,12 @@ def ld_jobposts(html_text):
             if 'JobPosting' in ts: out.append(it)
             g = it.get('@graph')
             if isinstance(g, list): stack.extend(g)
+            # some sites wrap the schema in a container object (e.g. finn.no:
+            # {"script:ld+json": {...}}) — descend into dict values when the
+            # node itself carries no @type/@graph
+            if not isinstance(it.get('@type'), (str, list)) and '@graph' not in it:
+                vals = [v for v in it.values() if isinstance(v, dict)]
+                if 1 <= len(vals) <= 3: stack.extend(vals)
     return out
 
 def ld_to_job(ld, url, source, country, city_filter=None):
@@ -863,6 +882,50 @@ def d1_verify_pass():
     return d1verify.run_pass(d1verify.connect(), limit=D1_VERIFY_PER_PASS)
 
 
+def scrape_finnno(deadline=None, max_fetches=None):
+    """finn.no Atom feed (2,000 entries per request) -> ad URLs -> JobPosting JSON-LD.
+    The feed carries only title/link/date; each ad page (finn.no/<id>) embeds a full
+    schema.org JobPosting: title, organization, location, salary, employmentType,
+    validThrough, datePosted. Skips ad URLs already in our feed, budgeted by
+    max_fetches + deadline, 1s between ad fetches (no crawl-delay in finn robots).
+    Verified live 2026-12-19."""
+    if max_fetches is None:
+        try: max_fetches = int(os.environ.get('JZ_FINN_MAX', '100'))
+        except Exception: max_fetches = 100
+    feed_url = 'https://www.finn.no/feed/job/atom.xml?rows=2000'
+    if not robots_ok(feed_url):
+        return [], 'robots-blocked'
+    data, st = http_get(feed_url)
+    if not data:
+        return [], 'feed failed: ' + str(st)
+    txt = data if isinstance(data, str) else data.decode('utf-8', 'replace')
+    entries = re.findall(r'<entry>(.*?)</entry>', txt, re.S)
+    have = set()  # ad URLs already in the feed -> no re-fetch
+    try:
+        for j in load_json(FEED_PATH, {}).get('jobs', []):
+            if isinstance(j, dict) and j.get('url'): have.add(j['url'])
+    except Exception:
+        pass
+    jobs, fetched, skipped = [], 0, 0
+    for e in entries:
+        if fetched >= max_fetches: break
+        if deadline and time.time() > deadline: break
+        m = re.search(r'<link[^>]*href="([^"]+)"', e)
+        if not m: continue
+        u = m.group(1).strip()
+        if not u or u in have:
+            skipped += 1; continue
+        data, st = http_get(u)
+        if not data:
+            continue
+        fetched += 1
+        time.sleep(1.0)
+        for ld in ld_jobposts(data):
+            j = ld_to_job(ld, u, 'finn.no', 'NO')
+            if j:
+                jobs.append(j); break
+    return jobs, 'ok: %d ads fetched, %d known skipped, %d entries in feed' % (fetched, skipped, len(entries))
+
 def do_pass(args):
     state['runs'] += 1
     save_state()
@@ -921,6 +984,12 @@ def do_pass(args):
         all_new += js
         stats.append(['scrape jooble', '%d kept' % len(js), r])
         if r == 'keys-missing': warnings.append('Jooble key missing → scraper/keys.json')
+
+    if enabled('finn.no'):
+        js, r = scrape_finnno(deadline=dl, max_fetches=(8 if smoke else None))
+        st = sstate('NO', 'finn.no'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
+        all_new += js
+        stats.append(['scrape finn.no', '%d kept' % len(js), r])
 
     # 3) merge
     added, updated, feed_total, per_src = merge_feed(all_new, dry=args.dry)
