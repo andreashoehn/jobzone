@@ -118,7 +118,7 @@ function renderTx(M){
   let rows=[...M.tx].sort((a,b)=>(b.date||'').localeCompare(a.date||''));
   const months=[...new Set(rows.map(t=>(t.date||'').slice(0,7)).filter(Boolean))].sort().reverse();
   const mSel=$('#fMonth'); const cur=mSel.value;
-  mSel.innerHTML='<option value="">all months</option>'+months.map(m=>'<option value="'+m+'">'+m+'</option>').join(''); if(cur&&months.includes(cur))mSel.value=cur;
+  mSel.innerHTML='<option value="">all months</option>'+months.map(m=>'<option value="'+esc(m)+'">'+esc(m)+'</option>').join(''); if(cur&&months.includes(cur))mSel.value=cur;
   rows=rows.filter(t=>(!fS||t.status===fS)&&(!fA||(t.advertiser||'').toLowerCase().includes(fA))&&(!fM||((t.date||'').slice(0,7)===fM)));
   $('#txCount').textContent = rows.length+' of '+M.tx.length+' transactions';
   const head='<tr><th>Date</th><th>Slot</th><th>Advertiser</th><th>Amount</th><th>Period</th><th>Status</th><th>Method</th><th>Note</th></tr>';
@@ -188,7 +188,7 @@ load();
    var dd=(typeof j.days==='number')?j.days:null;if(dd===null&&j.datePosted){dd=Math.max(0,Math.round((Date.now()-new Date(j.datePosted))/864e5));}if(dd===null&&j.postedDate){dd=Math.max(0,Math.round((Date.now()-new Date(j.postedDate))/864e5));}if(dd!==null&&(newest===null||dd<newest))newest=dd;});
   var keys=Object.keys(bySrc).sort(function(a,b){return bySrc[b]-bySrc[a]});
   document.getElementById('jzmStats').innerHTML='<b>'+jobs.length+' jobs live</b><span>newest: '+(newest===null?'?':(newest===0?'today':newest+' d ago'))+'</span><span>sources: '+keys.length+'</span>';
-  document.getElementById('jzmSources').innerHTML=keys.map(function(k){return '<span class="jzmSrc">'+k+': <b>'+bySrc[k]+'</b></span>'}).join('');
+  document.getElementById('jzmSources').innerHTML=keys.map(function(k){return '<span class="jzmSrc">'+esc(k)+': <b>'+bySrc[k]+'</b></span>'}).join('');
  }).catch(function(e){document.getElementById('jzmStats').textContent='metrics unavailable: '+e.message});
  var btn=document.getElementById('jzRunBtn'),msg=document.getElementById('jzRunMsg');
  btn.onclick=function(){
@@ -197,7 +197,7 @@ load();
   btn.disabled=true;msg.textContent='triggering…';
   fetch('/api/run',{method:'POST',headers:{'content-type':'application/json','x-run-key':key},body:JSON.stringify({smoke:true})})
   .then(function(r){return r.text().then(function(t){var j={};try{j=JSON.parse(t)}catch(e){}return{ok:r.ok,st:r.status,j:j}})})
-  .then(function(x){if(x.ok){msg.innerHTML='✅ test pass triggered — <a href="https://github.com/andreashoehn/jobzone/actions" target="_blank" rel="noopener">view run</a> (data lands in ~10 min)';}else if(x.st===405||x.st===404){msg.innerHTML='⏳ function not deployed yet (HTTP '+x.st+') — Cloudflare → jobzone → Deployments → latest → Retry deployment, then try again.';}else{msg.innerHTML='❌ '+(x.j&&x.j.error||('HTTP '+x.st));}})
+  .then(function(x){if(x.ok){msg.innerHTML='✅ test pass triggered — <a href="https://github.com/andreashoehn/jobzone/actions" target="_blank" rel="noopener">view run</a> (data lands in ~10 min)';}else if(x.st===405||x.st===404){msg.innerHTML='⏳ function not deployed yet (HTTP '+x.st+') — Cloudflare → jobzone → Deployments → latest → Retry deployment, then try again.';}else{msg.innerHTML='❌ '+esc((x.j&&x.j.error)||('HTTP '+x.st));}})
   .catch(function(e){msg.textContent='❌ '+e.message})
   .then(function(){btn.disabled=false;});
  };
