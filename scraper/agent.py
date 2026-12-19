@@ -1179,7 +1179,11 @@ def do_pass(args):
         stats.append(['scrape adzuna', '%d kept' % len(js), r])
         if r == 'keys-missing': warnings.append('Adzuna key missing → scraper/keys.json')
 
-    if enabled('jooble'):
+    # jooble's website source is robots-blocked (status 'dead' in the registry), but the
+    # key-based API (jooble.org/api/<key>) is the sanctioned way to use Jooble — run it
+    # whenever a key exists, regardless of the website source status. (Andreas 2026-12-19:
+    # "i have the jooble key" — Europe/Dubai rotation plan.)
+    if enabled('jooble') or (keys.get('jooble') or {}).get('key'):
         js, r = scrape_jooble(deadline=dl)
         st = sstate('DE', 'jooble'); st['lastRun'] = now_iso(); st['jobsTotal'] += len(js)
         all_new += js

@@ -33,8 +33,8 @@ jobs:
           D1_DATABASE_ID: ${{ secrets.D1_DATABASE_ID }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
-          # JOOBLE_KEY removed 2026-12-19 (review O4): jooble source is dead (robots-blocked);
-          # re-add here + secret if it is ever revived.
+          # Jooble API (sanctioned, key-based) — website source stays 'dead' (robots-blocked).
+          JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
           CLEANJOBDATA_API_KEY: ${{ secrets.CLEANJOBDATA_API_KEY }}
         run: |
           cd scraper
