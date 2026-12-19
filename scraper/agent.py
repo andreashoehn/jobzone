@@ -931,10 +931,14 @@ D1_VERIFY_PER_PASS = int(os.environ.get('JOBZONE_D1_VERIFY', '40'))  # URLs per 
 def d1_upsert_jobs(jobs):
     """Write-through: upsert newly seen/updated jobs into the D1 mirror. Raises on failure."""
     from d1 import D1, load_creds
-    from import_to_d1 import map_job, chunked, build_upsert
+    from import_to_d1 import map_job, chunked, build_upsert, adopt_ids
     t, acct, db_id = load_creds()
     db = D1(t, acct, db_id)
     rows = [map_job(j, now_iso()) for j in jobs if j and j.get('id')]
+    # adopt existing ids for (source, url) matches + dedupe within batch:
+    # without this the unique index on (source, url) rejects whole chunks
+    # whenever the id scheme drifted between passes (fixes 2026-12-19 pass 34)
+    rows, _coll = adopt_ids(db, rows)
     for ch in chunked(rows):
         sql, params = build_upsert(ch)
         db.run(sql, params)
@@ -950,22 +954,28 @@ def d1_reconcile(feed_jobs):
     from d1 import D1, load_creds
     t, acct, db_id = load_creds()
     db = D1(t, acct, db_id)
-    mirror_ids = set()
+    # gap detection keys on the BUSINESS key (source, url), not the surrogate id:
+    # feed ids hash title/company/city (volatile), so an id-keyed diff reports
+    # permanent false 'missing' rows whenever an id drifted (2026-12-19 pass 34)
+    mirror = {}
     off = 0
     while True:
-        rows = db.run('SELECT id FROM jobs LIMIT 5000 OFFSET ?', [off])
+        rows = db.run('SELECT id, source, url FROM jobs LIMIT 5000 OFFSET ?', [off])
         for r in rows:
             if r.get('id'):
-                mirror_ids.add(r['id'])
+                mirror[(r.get('source'), r.get('url'))] = r['id']
         if len(rows) < 5000:
             break
         off += 5000
-    by_id = {j['id']: j for j in feed_jobs if isinstance(j, dict) and j.get('id')}
-    missing = set(by_id) - mirror_ids
-    stale = mirror_ids - set(by_id)
+    feed_keys = {}
+    for j in feed_jobs:
+        if isinstance(j, dict) and j.get('id'):
+            feed_keys[(j.get('source'), j.get('url'))] = j
+    missing = set(feed_keys) - set(mirror)
+    stale = set(mirror) - set(feed_keys)
     if missing:
-        d1_upsert_jobs([by_id[i] for i in sorted(missing)])
-    return {'feed': len(by_id), 'mirror_before': len(mirror_ids),
+        d1_upsert_jobs([feed_keys[k] for k in sorted(missing, key=str)])
+    return {'feed': len(feed_keys), 'mirror_before': len(mirror),
             'missing': len(missing), 'stale': len(stale)}
 
 def d1_verify_pass():

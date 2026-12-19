@@ -100,6 +100,38 @@ def apply_schema(store):
     return n
 
 
+def adopt_ids(store, rows):
+    """Rewrite rows so jobs already present under the same (source, url) reuse the
+    existing row id (e.g. when the id scheme drifted between passes), and drop
+    within-batch duplicates. Without this the unique index on (source, url)
+    rejects the INSERT even though ON CONFLICT(id) would happily update it.
+    Paginated so it also works against the D1 REST API (5000 rows/page).
+    Returns (rows, collisions)."""
+    existing = {}
+    off = 0
+    while True:
+        chunk = store.run("SELECT id, source, url FROM jobs LIMIT 5000 OFFSET ?", [off])
+        for r in chunk:
+            existing[(r["source"], r["url"])] = r["id"]
+        if len(chunk) < 5000:
+            break
+        off += 5000
+    out, pos, collisions = [], {}, 0
+    for r in rows:
+        key = (r["source"], r["url"])
+        eid = existing.get(key)
+        if eid and eid != r["id"]:
+            r = dict(r)
+            r["id"] = eid
+            collisions += 1
+        if key in pos:
+            out[pos[key]] = r  # duplicate within batch → last write wins
+        else:
+            pos[key] = len(out)
+            out.append(r)
+    return out, collisions
+
+
 def build_upsert(rows):
     ph = "(" + ",".join("?" * len(COLUMNS)) + ")"
     sql = ("INSERT INTO jobs (" + ",".join(COLUMNS) + ") VALUES "
@@ -162,15 +194,9 @@ def main():
     rows = [map_job(j, now) for j in jobs]
 
     # collisions: same source+url but different id (e.g. id scheme changed) ->
-    # adopt the existing id so the unique index never breaks
-    existing = {(r["source"], r["url"]): r["id"] for r in store.run(
-        "SELECT id, source, url FROM jobs")}
-    collisions = 0
-    for r in rows:
-        eid = existing.get((r["source"], r["url"]))
-        if eid and eid != r["id"]:
-            r["id"] = eid
-            collisions += 1
+    # adopt the existing id so the unique index never breaks (shared helper,
+    # also used by agent.d1_upsert_jobs)
+    rows, collisions = adopt_ids(store, rows)
 
     # incremental: skip jobs whose content_hash matches what the DB already has
     unchanged = 0
